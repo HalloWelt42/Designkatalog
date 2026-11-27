@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Prüft je Design, dass Elementverzeichnis (lib/elements.json) und Code übereinstimmen:
+// Prüft je Design, dass Elementverzeichnis (lib/elements/*.json) und Code übereinstimmen:
 // - jede Kennung hat die Form <design>/<name> (Kleinbuchstaben, Ziffern, Bindestrich)
 // - jede im Code genutzte Kennung steht im Verzeichnis
 // - jede Kennung im Verzeichnis kommt im Code vor (Bibliothek oder Demos)
@@ -7,7 +7,10 @@
 
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROOT, readDesigns, readInventory, coverage } from './designs.mjs';
+import { ROOT, readDesigns, readInventory, readRegistry, coverage } from './designs.mjs';
+
+// --group <id>: nur Elemente dieser Gruppe prüfen (für Arbeiten an einer einzelnen Gruppe)
+const groupArg = process.argv.includes('--group') ? process.argv[process.argv.indexOf('--group') + 1] : null;
 
 const inventory = readInventory();
 const kinds = new Set(inventory.kinds.map((k) => k.id));
@@ -30,15 +33,15 @@ const fail = (msg) => {
 };
 
 for (const { slug, base } of readDesigns()) {
-  const registryFile = join(base, 'lib', 'elements.json');
-  if (!existsSync(registryFile)) {
-    fail(`${slug}: lib/elements.json fehlt`);
+  if (!existsSync(join(base, 'lib', 'elements', 'groups.json'))) {
+    fail(`${slug}: lib/elements/groups.json fehlt`);
     continue;
   }
-  const registry = JSON.parse(readFileSync(registryFile, 'utf8'));
+  const registry = readRegistry(base);
   const groups = new Set(registry.groups.map((g) => g.id));
   const pattern = new RegExp(`^${slug}/[a-z0-9]+(?:-[a-z0-9]+)*$`);
   const known = new Map();
+  const checked = registry.elements.filter((el) => !groupArg || el.group === groupArg);
   for (const el of registry.elements) {
     if (!pattern.test(el.id)) fail(`${slug}: Kennung ungültig: ${el.id}`);
     if (known.has(el.id)) fail(`${slug}: Kennung doppelt: ${el.id}`);
@@ -56,8 +59,8 @@ for (const { slug, base } of readDesigns()) {
       if (!used.has(m[1])) used.set(m[1], relative(ROOT, file));
     }
   }
-  for (const [id, file] of used) if (!known.has(id)) fail(`${slug}: ${id} in ${file} fehlt im Verzeichnis`);
-  for (const id of known.keys()) if (!used.has(id)) fail(`${slug}: ${id} steht im Verzeichnis, kommt aber im Code nicht vor`);
+  if (!groupArg) for (const [id, file] of used) if (!known.has(id)) fail(`${slug}: ${id} in ${file} fehlt im Verzeichnis`);
+  for (const el of checked) if (!used.has(el.id)) fail(`${slug}: ${el.id} steht im Verzeichnis, kommt aber im Code nicht vor`);
   if (!failed) console.log(`${slug}: ${known.size} Elemente, alle im Code und im Verzeichnis`);
   const cover = coverage(registry, inventory);
   console.log(`${slug}: Abdeckung ${cover.covered}/${cover.total} Arten` + (process.argv.includes('--missing') && cover.missing.length ? `\n  fehlt: ${cover.missing.map((k) => k.id).join(', ')}` : ''));

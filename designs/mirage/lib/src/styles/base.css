@@ -39,3 +39,31 @@
     --icon-stroke: --alpha(var(--color-white) / 60%);
   }
 }
+
+/* Bildlaufleiste, Tippen auf Telefonen (Vorgabe 1.1) */
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: --alpha(var(--color-gray-300) / 80%);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gray-300);
+  }
+  .dark ::-webkit-scrollbar-thumb {
+    background: --alpha(var(--color-cloud) / 60%);
+  }
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-cloud);
+  }
+}

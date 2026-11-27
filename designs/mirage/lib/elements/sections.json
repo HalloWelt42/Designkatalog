@@ -1,0 +1,51 @@
+{
+  "group": "sections",
+  "elements": [
+    {
+      "id": "mirage/announcement-bar",
+      "group": "sections",
+      "kind": "announcement",
+      "name": "Announcement bar",
+      "de": "Ankündigungsband",
+      "summary": "Band ganz oben mit warmem Verlauf, Schimmer-Text, Hinweis-Chip und Pfeil, der beim Überfahren nach rechts rückt.",
+      "aliases": [
+        "Banner",
+        "Hinweisband",
+        "Aktionsband",
+        "Top bar"
+      ],
+      "component": "AnnouncementBar"
+    },
+    {
+      "id": "mirage/feature-marquee-vertical",
+      "group": "sections",
+      "kind": "marquee",
+      "name": "Feature marquee vertical",
+      "de": "Funktions-Laufband senkrecht",
+      "summary": "Senkrechtes Laufband mit Duoton-Symbolen, oben und unten ausgeblendet, 24 s je Umlauf, hält beim Überfahren an.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Funktionsliste",
+        "Scroller"
+      ],
+      "component": "FeatureMarquee",
+      "props": "orientation=\"vertical\""
+    },
+    {
+      "id": "mirage/feature-marquee-horizontal",
+      "group": "sections",
+      "kind": "marquee",
+      "name": "Feature marquee horizontal",
+      "de": "Funktions-Laufband waagrecht",
+      "summary": "Waagrechtes Laufband für schmale Breiten, links und rechts ausgeblendet, 18 s je Umlauf.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Logoband"
+      ],
+      "component": "FeatureMarquee",
+      "props": "orientation=\"horizontal\""
+    }
+  ]
+}

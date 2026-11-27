@@ -1,5 +1,5 @@
 <script>
-  import { DuoIcon, DUO_ICONS, DUO_ICON_NAMES } from '@designkatalog/mirage';
+  import { DuoIcon, Icon, DUO_ICONS, DUO_ICON_NAMES } from '@designkatalog/mirage';
   import { TYPE_SCALE, WEIGHTS, SPACING, RADII, SHADOWS, BREAKPOINTS, LAYERS, MOTION } from '@designkatalog/mirage/tokens';
   import Specimen from '../Specimen.svelte';
 
@@ -120,5 +120,14 @@
         <code class="text-[11px] text-gray-500 dark:text-zinc-500">{name}</code>
       </div>
     {/each}
+  </div>
+</Specimen>
+
+<Specimen id="mirage/icon">
+  <div class="flex flex-wrap items-center gap-5 text-2xl text-gray-700 dark:text-slate-300">
+    {#each ['arrow-right', 'chevron-down', 'check', 'xmark', 'magnifying-glass', 'bars', 'copy', 'lock', 'bell', 'camera', 'triangle-exclamation', 'circle-info', 'star', 'heart', 'play', 'gear'] as name (name)}
+      <span class="flex flex-col items-center gap-1"><Icon {name} /><code class="text-[11px] text-gray-500 dark:text-zinc-500">{name}</code></span>
+    {/each}
+    <span class="flex flex-col items-center gap-1"><Icon name="star" variant="regular" /><code class="text-[11px] text-gray-500 dark:text-zinc-500">regular</code></span>
   </div>
 </Specimen>

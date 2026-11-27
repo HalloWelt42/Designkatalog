@@ -1,5 +1,5 @@
 // Verzeichnis und Angaben des Designs, eine Quelle für Leiste, Navigation und Musterblöcke.
-import registry from '@designkatalog/mirage/elements.json';
+import { registry } from '@designkatalog/mirage/registry';
 import design from '../../../design.json';
 
 export { registry, design };

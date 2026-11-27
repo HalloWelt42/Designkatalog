@@ -1,0 +1,122 @@
+{
+  "group": "foundations",
+  "elements": [
+    {
+      "id": "mirage/duo-icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Duotone icon",
+      "de": "Duoton-Symbol",
+      "summary": "Zweifarbiges Symbol aus Fläche, Strich (1,43) und Punkt; Farben kommen aus dem Farbraum icon-duo und wechseln mit Hell und Dunkel.",
+      "aliases": [
+        "Icon",
+        "Symbol",
+        "Piktogramm"
+      ],
+      "component": "DuoIcon"
+    },
+    {
+      "id": "mirage/type-scale",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type scale",
+      "de": "Schriftstufen",
+      "summary": "Alle Schriftgrößen mit Zeilenhöhe in Poppins, dazu die genutzten Gewichte 400 bis 700.",
+      "aliases": [
+        "Schriftgrößen",
+        "Typografie",
+        "Font sizes"
+      ]
+    },
+    {
+      "id": "mirage/spacing-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Spacing scale",
+      "de": "Abstandsstufen",
+      "summary": "Abstandsreihe in Schritten von 0.25rem für Innen- und Außenabstände, Lücken und Abstandshalter.",
+      "aliases": [
+        "Spacing",
+        "Abstände",
+        "Spacer",
+        "Margin",
+        "Padding"
+      ]
+    },
+    {
+      "id": "mirage/radius-scale",
+      "group": "foundations",
+      "kind": "radius",
+      "name": "Radius scale",
+      "de": "Rundungen",
+      "summary": "Eckenrundungen von klein bis voll rund mit typischem Einsatz.",
+      "aliases": [
+        "Ecken",
+        "Border radius"
+      ]
+    },
+    {
+      "id": "mirage/shadow-scale",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Shadow scale",
+      "de": "Schatten",
+      "summary": "Schattenstufen; im Dunkelmodus mit schwarzem Schattenton.",
+      "aliases": [
+        "Elevation",
+        "Tiefe"
+      ]
+    },
+    {
+      "id": "mirage/breakpoints",
+      "group": "foundations",
+      "kind": "breakpoints",
+      "name": "Breakpoints",
+      "de": "Umbruchpunkte",
+      "summary": "Umbruchpunkte von 20rem bis 96rem, darunter drei zusätzliche für Telefone.",
+      "aliases": [
+        "Responsive",
+        "Media queries",
+        "Breiten"
+      ]
+    },
+    {
+      "id": "mirage/layers",
+      "group": "foundations",
+      "kind": "z-index",
+      "name": "Layers",
+      "de": "Ebenen",
+      "summary": "Stapelreihenfolge von Effekten hinter der Fläche bis zu Dialogen und Meldungen.",
+      "aliases": [
+        "z-index",
+        "Stapel"
+      ]
+    },
+    {
+      "id": "mirage/motion-tokens",
+      "group": "foundations",
+      "kind": "motion",
+      "name": "Motion tokens",
+      "de": "Bewegung",
+      "summary": "Dauern, Kurven und Endlos-Animationen des Designs mit Vorschau.",
+      "aliases": [
+        "Animationen",
+        "Transitions",
+        "Übergänge"
+      ]
+    },
+    {
+      "id": "mirage/icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Icon",
+      "de": "Symbol",
+      "summary": "Allgemeines Symbol für Pfeile, Häkchen, Schließen, Warnung usw., gefüllt oder als Umriss; erbt Farbe und Größe vom Text.",
+      "aliases": [
+        "Glyph",
+        "Piktogramm"
+      ],
+      "component": "Icon"
+    }
+  ]
+}

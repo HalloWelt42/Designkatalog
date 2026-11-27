@@ -30,6 +30,38 @@
   --color-lime-glow: #d4fd7d;
   --color-iris: #9c90f0;
 
+  /* Weitere feste Töne der Vorlage (Rollen siehe tokens.js) */
+  --color-deep: #1a1a2e; /* alternative dunkle Fläche */
+  --color-seam: #242734; /* dunkle Trennlinie */
+  --color-mint-tile: #cbe7d8; /* helle Icon-Kachel */
+  --color-sage: #99ceb2; /* Hervorhebungswort in Titeln, hell */
+  --color-sage-deep: #5b9e7c; /* Überzeile, hell */
+  --color-orchid: #d68ffe; /* Häkchen-Kachel und Akzentknopf, dunkel */
+  --color-orchid-light: #e1acff; /* Hover dazu */
+  --color-lime-soft: #d7ff83; /* Limetten-Verlauf */
+  --color-lime-pale: #ebeeb7;
+  --color-lime-block: #d7f7a0; /* Diagrammblock */
+  --color-ink-line: #333333; /* Linien in Diagrammen, hell */
+  --color-chevron: #767981; /* Pfeil im Akkordeon */
+  --color-teal-anchor: #00aaa6; /* Raute an Überschriften beim Hover */
+  --color-screen-light: #fdfdfc; /* Bildschirm der Geräteattrappe */
+  --color-screen-dark: #0a0a0a;
+  --color-pill-from: #aadee9; /* Hervorhebungspille im Kopfbereich */
+  --color-pill-to: #bde7f0;
+  --color-pill-text: #589baa;
+  --color-hero-from: #e0e5eb; /* Kopfkarte der Startseite, hell */
+  --color-hero-to: #f9f9f9;
+
+  /* Code (Farbschema der Vorlage) */
+  --color-code-punct: #89ddff;
+  --color-code-fn: #82aaff;
+  --color-code-string: #c3e88d;
+  --color-code-class: #ffcb6b;
+  --color-code-keyword: #c792ea;
+  --color-code-number: #f78c6c;
+  --color-code-comment: #676e95;
+  --color-code-var: #f07178;
+
   /* Duoton-Icons (Laufband, Funktionslisten): Fläche, Strich, Punkt */
   --color-icon-bg-light: #d3edf1;
   --color-icon-stroke-light: #4197a5;

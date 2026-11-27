@@ -30,6 +30,21 @@ export function readDesigns() {
     .sort((a, b) => a.manifest.name.localeCompare(b.manifest.name, 'de'));
 }
 
+/**
+ * Elementverzeichnis eines Designs: lib/elements/groups.json (Gruppen) und je Gruppe lib/elements/<gruppe>.json.
+ * Eine Datei je Gruppe, damit mehrere Arbeiten gleichzeitig nicht in dieselbe Datei schreiben.
+ */
+export function readRegistry(base) {
+  const dir = join(base, 'lib', 'elements');
+  if (!existsSync(join(dir, 'groups.json'))) return { groups: [], elements: [] };
+  const { groups } = readJson(join(dir, 'groups.json'));
+  const elements = groups.flatMap((group) => {
+    const file = join(dir, `${group.id}.json`);
+    return existsSync(file) ? readJson(file).elements.map((el) => ({ ...el, group: el.group ?? group.id })) : [];
+  });
+  return { groups, elements };
+}
+
 /** Feste Beispielseiten und Geräte (tools/demo-themes.json). */
 export const readThemes = () => readJson(join(ROOT, 'tools', 'demo-themes.json'));
 
@@ -59,8 +74,7 @@ export function collectCatalog() {
     themes,
     devices,
     designs: readDesigns().map(({ slug, base, manifest, demos }) => {
-      const registryFile = join(base, 'lib', 'elements.json');
-      const registry = existsSync(registryFile) ? readJson(registryFile) : { groups: [], elements: [] };
+      const registry = readRegistry(base);
       return {
         ...manifest,
         slug,
