@@ -11,7 +11,8 @@
       "default": "./src/index.js"
     },
     "./styles.css": "./src/styles/index.css",
-    "./elements.json": "./elements.json"
+    "./elements.json": "./elements.json",
+    "./tokens": "./src/tokens.js"
   },
   "peerDependencies": {
     "svelte": "^5.46.4",
