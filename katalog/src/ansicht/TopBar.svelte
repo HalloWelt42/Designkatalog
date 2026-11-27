@@ -2,8 +2,9 @@
   // Feste Kopfleiste der Ansicht: zurück zum Katalog, Design, Demo, Gerät, Ausrichtung,
   // Erscheinungsbild, Schriftgröße, Elementnamen, Demo einzeln öffnen.
   import catalog from 'virtual:catalog';
-  import { prefs, setTheme, stepScale, setNames, SCALE } from '@designkatalog/demo-kit';
+  import { prefs, setNames } from '@designkatalog/demo-kit';
   import Menu from './Menu.svelte';
+  import PrefsControls from '../shared/PrefsControls.svelte';
   import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc } from './view-state.svelte.js';
 
   const design = $derived(currentDesign());
@@ -22,11 +23,6 @@
   const devices = [
     ...catalog.devices.map((d) => ({ id: d.id, title: d.title, icon: d.icon })),
     { id: 'all', title: 'Alle nebeneinander', icon: 'fa-table-columns' },
-  ];
-  const themes = [
-    { value: 'light', title: 'Hell', icon: 'fa-sun' },
-    { value: 'dark', title: 'Dunkel', icon: 'fa-moon' },
-    { value: 'system', title: 'System', icon: 'fa-circle-half-stroke' },
   ];
 
   // Quer nur dort, wo es etwas ändert (Tablet, Telefon, alle nebeneinander)
@@ -84,33 +80,7 @@
 
     <span class="sep"></span>
 
-    <div class="group" role="radiogroup" aria-label="Erscheinungsbild">
-      {#each themes as theme (theme.value)}
-        <button
-          type="button"
-          class="tool"
-          class:active={prefs.theme === theme.value}
-          role="radio"
-          aria-checked={prefs.theme === theme.value}
-          title={theme.title}
-          onclick={() => setTheme(theme.value)}
-        >
-          <i class="fa-solid {theme.icon}" aria-hidden="true"></i><span class="sr">{theme.title}</span>
-        </button>
-      {/each}
-    </div>
-
-    <div class="group" aria-label="Schriftgröße">
-      <button type="button" class="tool" title="Schrift kleiner" disabled={prefs.scale <= SCALE.min} onclick={() => stepScale(-1)}>
-        <i class="fa-solid fa-minus" aria-hidden="true"></i><span class="sr">Schrift kleiner</span>
-      </button>
-      <button type="button" class="tool scale" title="Schriftgröße zurücksetzen" disabled={prefs.scale === SCALE.base} onclick={() => stepScale(0)}>
-        {Math.round(prefs.scale * 100)}%
-      </button>
-      <button type="button" class="tool" title="Schrift größer" disabled={prefs.scale >= SCALE.max} onclick={() => stepScale(1)}>
-        <i class="fa-solid fa-plus" aria-hidden="true"></i><span class="sr">Schrift größer</span>
-      </button>
-    </div>
+    <PrefsControls />
 
     <button
       type="button"
@@ -178,57 +148,17 @@
     align-items: center;
     gap: 0.15rem;
   }
-  .tool {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.45rem;
-    min-width: 2.5rem;
-    min-height: 2.5rem;
-    padding: 0 0.6rem;
-    border: 0;
-    border-radius: var(--radius);
-    background: transparent;
-    color: inherit;
-    font: inherit;
-    font-weight: 600;
-    text-decoration: none;
-    cursor: pointer;
-  }
-  .tool:hover:not(:disabled) {
-    background: var(--surface-2);
-  }
-  .tool.active {
-    background: var(--accent);
-    color: var(--accent-fg);
-  }
-  .tool:disabled {
-    opacity: 0.4;
-    cursor: default;
-  }
   .home {
     color: var(--accent);
   }
   .home.tool:hover {
     color: inherit;
   }
-  .scale {
-    min-width: 3.6rem;
-    font-variant-numeric: tabular-nums;
-  }
   .sep {
     width: 1px;
     align-self: stretch;
     margin: 0.35rem 0.15rem;
     background: var(--line);
-  }
-  .sr {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
   }
   @media (max-width: 48rem) {
     .label,

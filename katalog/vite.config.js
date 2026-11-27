@@ -31,7 +31,14 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
-    // zwei Seiten: Katalog (Startseite) und Ansicht mit Geräterahmen
-    rollupOptions: { input: { katalog: 'index.html', ansicht: 'ansicht/index.html' } },
+    // Seiten: Übersicht aller Designs, Seite je Design, Elementsuche, Ansicht mit Geräterahmen
+    rollupOptions: {
+      input: {
+        katalog: 'index.html',
+        design: 'design/index.html',
+        elemente: 'elemente/index.html',
+        ansicht: 'ansicht/index.html',
+      },
+    },
   },
 });

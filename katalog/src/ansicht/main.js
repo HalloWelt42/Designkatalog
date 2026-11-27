@@ -1,5 +1,4 @@
-import { mount } from 'svelte';
-import '../katalog.css';
+import { startPage } from '../shared/setup.js';
 import Viewer from './Viewer.svelte';
 
-mount(Viewer, { target: document.getElementById('app') });
+startPage(Viewer);

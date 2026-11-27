@@ -1,8 +1,8 @@
 <script>
   // Verzeichnis aller benannten Elemente über alle Designs: suchen, kopieren, im Kitchensink zeigen.
 
-  /** @type {{ designs: any[], query: string, designFilter: string | null, onclear: () => void }} */
-  let { designs, query, designFilter, onclear } = $props();
+  /** @type {{ root: string, designs: any[], query: string, designFilter?: string | null, onclear?: () => void, showHeading?: boolean }} */
+  let { root, designs, query, designFilter = null, onclear, showHeading = true } = $props();
 
   let copied = $state('');
   let timer;
@@ -46,19 +46,19 @@
 
 <section aria-labelledby="elements-title">
   <div class="title-row">
-    <h2 id="elements-title">Elemente</h2>
+    {#if showHeading}<h2 id="elements-title">Elemente</h2>{/if}
     <span class="muted">{total} Treffer</span>
-    {#if designFilter}
+    {#if designFilter && onclear}
       <button type="button" class="chip" onclick={onclear}>
         {designs.find((d) => d.slug === designFilter)?.name}
         <i class="fa-solid fa-xmark" aria-hidden="true"></i><span class="sr">Filter entfernen</span>
       </button>
     {/if}
   </div>
-  <p class="muted lead">
+  {#if showHeading}<p class="muted lead">
     Jedes Element trägt eine feste Kennung (<code>design/name</code>). Wer sie nennt, meint genau dieses Element, in
     Gesprächen, Tickets und im Code (<code>data-el</code>).
-  </p>
+  </p>{/if}
 
   {#each rows as row (row.design.slug)}
     <div class="design">
@@ -82,7 +82,7 @@
               {#if row.sink}
                 <a
                   class="show"
-                  href="./ansicht/?design={row.design.slug}&demo={row.sink.slug}&el={encodeURIComponent(el.id)}"
+                  href="{root}ansicht/?design={row.design.slug}&demo={row.sink.slug}&el={encodeURIComponent(el.id)}"
                   title="Im Kitchensink zeigen"
                 >
                   <i class="fa-solid fa-eye" aria-hidden="true"></i><span class="sr">Im Kitchensink zeigen</span>
