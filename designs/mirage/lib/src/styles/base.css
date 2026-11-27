@@ -27,3 +27,15 @@
     animation: none;
   }
 }
+
+/* Farbraum der Duoton-Icons: Fläche, Strich, Punkt (hell türkis, dunkel gedämpftes Weiß) */
+@utility icon-duo {
+  --icon-bg: var(--color-icon-bg-light);
+  --icon-dot: var(--color-icon-dot-light);
+  --icon-stroke: var(--color-icon-stroke-light);
+  @variant dark {
+    --icon-bg: --alpha(var(--color-slate-400) / 30%);
+    --icon-dot: --alpha(var(--color-white) / 30%);
+    --icon-stroke: --alpha(var(--color-white) / 60%);
+  }
+}

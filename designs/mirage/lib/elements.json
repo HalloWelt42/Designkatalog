@@ -1,17 +1,61 @@
 {
   "design": "mirage",
   "groups": [
-    { "id": "foundations", "name": "Grundlagen", "summary": "Farben, Schrift, Abstände, Rundungen, Ringe, Schatten, Bewegung" },
-    { "id": "layout", "name": "Layout", "summary": "Container, Raster, Spalten, Abstandshalter, Stapel, Trenner" },
-    { "id": "content", "name": "Inhalt", "summary": "Überschriften, Fließtext, Prosa, Code, Tabellen, Abbildungen" },
-    { "id": "actions", "name": "Aktionen", "summary": "Knöpfe, Knopfgruppen, Links, Schließen" },
-    { "id": "forms", "name": "Formulare", "summary": "Eingaben, Auswahl, Haken, Schalter, Regler, Gruppen, Prüfung" },
-    { "id": "navigation", "name": "Navigation", "summary": "Kopfleiste, Menüs, Reiter, Brotkrumen, Seiten, Seitenleiste" },
-    { "id": "display", "name": "Anzeige", "summary": "Karten, Marken, Chips, Avatare, Listen, Akkordeon" },
-    { "id": "feedback", "name": "Rückmeldung", "summary": "Hinweise, Meldungen, Fortschritt, Lader, Platzhalter" },
-    { "id": "overlays", "name": "Überlagerungen", "summary": "Dialog, Schublade, Tooltip, Popover, Aufklappmenü" },
-    { "id": "sections", "name": "Abschnitte", "summary": "Ankündigungsband, Kopfbereich, Laufband, Funktionsraster, Stimmen, Preise, Fußzeile" },
-    { "id": "effects", "name": "Effekte", "summary": "Lichtlinien, Leuchtringe, Verläufe, Masken, Einblenden" }
+    {
+      "id": "foundations",
+      "name": "Grundlagen",
+      "summary": "Farben, Schrift, Abstände, Rundungen, Ringe, Schatten, Bewegung"
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "summary": "Container, Raster, Spalten, Abstandshalter, Stapel, Trenner"
+    },
+    {
+      "id": "content",
+      "name": "Inhalt",
+      "summary": "Überschriften, Fließtext, Prosa, Code, Tabellen, Abbildungen"
+    },
+    {
+      "id": "actions",
+      "name": "Aktionen",
+      "summary": "Knöpfe, Knopfgruppen, Links, Schließen"
+    },
+    {
+      "id": "forms",
+      "name": "Formulare",
+      "summary": "Eingaben, Auswahl, Haken, Schalter, Regler, Gruppen, Prüfung"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "summary": "Kopfleiste, Menüs, Reiter, Brotkrumen, Seiten, Seitenleiste"
+    },
+    {
+      "id": "display",
+      "name": "Anzeige",
+      "summary": "Karten, Marken, Chips, Avatare, Listen, Akkordeon"
+    },
+    {
+      "id": "feedback",
+      "name": "Rückmeldung",
+      "summary": "Hinweise, Meldungen, Fortschritt, Lader, Platzhalter"
+    },
+    {
+      "id": "overlays",
+      "name": "Überlagerungen",
+      "summary": "Dialog, Schublade, Tooltip, Popover, Aufklappmenü"
+    },
+    {
+      "id": "sections",
+      "name": "Abschnitte",
+      "summary": "Ankündigungsband, Kopfbereich, Laufband, Funktionsraster, Stimmen, Preise, Fußzeile"
+    },
+    {
+      "id": "effects",
+      "name": "Effekte",
+      "summary": "Lichtlinien, Leuchtringe, Verläufe, Masken, Einblenden"
+    }
   ],
   "elements": [
     {
@@ -20,8 +64,55 @@
       "name": "Announcement bar",
       "de": "Ankündigungsband",
       "summary": "Band ganz oben mit warmem Verlauf, Schimmer-Text, Hinweis-Chip und Pfeil, der beim Überfahren nach rechts rückt.",
-      "aliases": ["Banner", "Hinweisband", "Aktionsband", "Top bar"],
+      "aliases": [
+        "Banner",
+        "Hinweisband",
+        "Aktionsband",
+        "Top bar"
+      ],
       "component": "AnnouncementBar"
+    },
+    {
+      "id": "mirage/duo-icon",
+      "group": "foundations",
+      "name": "Duotone icon",
+      "de": "Duoton-Symbol",
+      "summary": "Zweifarbiges Symbol aus Fläche, Strich (1,43) und Punkt; Farben kommen aus dem Farbraum icon-duo und wechseln mit Hell und Dunkel.",
+      "aliases": [
+        "Icon",
+        "Symbol",
+        "Piktogramm"
+      ],
+      "component": "DuoIcon"
+    },
+    {
+      "id": "mirage/feature-marquee-vertical",
+      "group": "sections",
+      "name": "Feature marquee vertical",
+      "de": "Funktions-Laufband senkrecht",
+      "summary": "Senkrechtes Laufband mit Duoton-Symbolen, oben und unten ausgeblendet, 24 s je Umlauf, hält beim Überfahren an.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Funktionsliste",
+        "Scroller"
+      ],
+      "component": "FeatureMarquee",
+      "props": "orientation=\"vertical\""
+    },
+    {
+      "id": "mirage/feature-marquee-horizontal",
+      "group": "sections",
+      "name": "Feature marquee horizontal",
+      "de": "Funktions-Laufband waagrecht",
+      "summary": "Waagrechtes Laufband für schmale Breiten, links und rechts ausgeblendet, 18 s je Umlauf.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Logoband"
+      ],
+      "component": "FeatureMarquee",
+      "props": "orientation=\"horizontal\""
     }
   ]
 }

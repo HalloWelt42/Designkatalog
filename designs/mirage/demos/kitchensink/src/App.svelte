@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { DemoKit } from '@designkatalog/demo-kit';
   import { registry, design, designVersion, anchorFor } from './registry.js';
-  import Sections from './groups/Sections.svelte';
+  import { groupViews } from './groups/index.js';
 
   const groups = registry.groups
     .map((group) => ({ ...group, elements: registry.elements.filter((el) => el.group === group.id) }))
@@ -55,7 +55,7 @@
       <h1 class="text-3xl font-bold text-gray-900 xs:text-4xl dark:text-white">{design.name} Kitchensink</h1>
       <p class="mt-3 max-w-3xl leading-relaxed text-gray-600 dark:text-zinc-400">{design.summary}</p>
       <p class="mt-2 text-sm text-gray-500 dark:text-zinc-500">
-        {registry.elements.length} Elemente · {designVersion} · Namen zeigen mit Alt+N
+        {registry.elements.length} {registry.elements.length === 1 ? "Element" : "Elemente"} · {designVersion} · Namen zeigen mit Alt+N
       </p>
     </header>
 
@@ -65,7 +65,10 @@
           <h2 id="group-{group.id}" class="text-2xl font-semibold text-gray-900 dark:text-white">{group.name}</h2>
           <p class="mt-1 text-sm text-gray-500 dark:text-zinc-400">{group.summary}</p>
         </div>
-        {#if group.id === 'sections'}<Sections />{/if}
+        {#if groupViews[group.id]}
+          {@const View = groupViews[group.id]}
+          <View />
+        {/if}
       </section>
     {/each}
   </main>

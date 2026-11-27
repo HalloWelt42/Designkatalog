@@ -38,7 +38,7 @@
       {/each}
       <button type="button" class="button" class:on={selected} aria-pressed={selected} onclick={onfilter}>
         <i class="fa-solid fa-tags" aria-hidden="true"></i>
-        {design.elements.length} Elemente
+        {design.elements.length} {design.elements.length === 1 ? "Element" : "Elemente"}
       </button>
     </div>
   </div>
