@@ -1,4 +1,270 @@
 {
   "group": "effects",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/reveal",
+      "group": "effects",
+      "kind": "reveal",
+      "name": "Reveal on scroll",
+      "de": "Einblenden beim Rollen",
+      "summary": "Hülle, die ihren Inhalt beim Hereinrollen einmalig einblendet: Versatz, Größe, Drehung und Deckkraft mit Dauer, Verzögerung, Staffelung und Kurven der Vorlage; bei reduzierter Bewegung sofort sichtbar.",
+      "aliases": [
+        "Reveal",
+        "Einblenden",
+        "Scroll-Animation",
+        "inView",
+        "Fade in"
+      ],
+      "component": "Reveal"
+    },
+    {
+      "id": "mirage/light-beams",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Light beams",
+      "de": "Lichtstrahlen",
+      "summary": "Bündel aus 50 feinen senkrechten Lichtstrichen in einer Ecke, zur Mitte hin ausgeblendet.",
+      "aliases": [
+        "Lichtstrahlen",
+        "Linien",
+        "Vorhang",
+        "Beams"
+      ],
+      "component": "LightBeams"
+    },
+    {
+      "id": "mirage/light-cone",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Light cone",
+      "de": "Lichtkegel",
+      "summary": "Um 45 Grad gedrehter weißer Lichtstreifen, seitlich ausgeblendet.",
+      "aliases": [
+        "Lichtkegel",
+        "Lichtschein",
+        "Cone"
+      ],
+      "component": "LightCone"
+    },
+    {
+      "id": "mirage/light-streaks",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Light streaks",
+      "de": "Lichtstreifen",
+      "summary": "Drei schräge, weich gezeichnete Streifen in Weiß, Himmel und Violett hinter einer Karte.",
+      "aliases": [
+        "Streifen",
+        "Lichtschein",
+        "Streaks"
+      ],
+      "component": "LightStreaks"
+    },
+    {
+      "id": "mirage/glow-blob",
+      "group": "effects",
+      "kind": "glow",
+      "name": "Glow blob",
+      "de": "Leuchtfleck",
+      "summary": "Runde, stark weichgezeichnete Farbfläche hinter dem Inhalt in vielen Tönen und Größen, optional endlos treibend.",
+      "aliases": [
+        "Glow",
+        "Leuchten",
+        "Blob",
+        "Fleck",
+        "Aura"
+      ],
+      "component": "GlowBlob"
+    },
+    {
+      "id": "mirage/glow-ring",
+      "group": "effects",
+      "kind": "glow",
+      "name": "Glow ring",
+      "de": "Leuchtring",
+      "summary": "Rand mit umlaufendem Farbbogen aus einem drehenden Kegelverlauf und Indigo-Schein unten; beim Überfahren schneller.",
+      "aliases": [
+        "Leuchtring",
+        "Conic",
+        "Ring",
+        "Glow border"
+      ],
+      "component": "GlowRing"
+    },
+    {
+      "id": "mirage/gradient-text",
+      "group": "effects",
+      "kind": "gradient-text",
+      "name": "Gradient text",
+      "de": "Verlaufsschrift",
+      "summary": "Schrift mit Farbverlauf als Füllung in acht Tönen der Vorlage.",
+      "aliases": [
+        "Verlauf",
+        "Gradient",
+        "Textverlauf"
+      ],
+      "component": "GradientText"
+    },
+    {
+      "id": "mirage/shine-text",
+      "group": "effects",
+      "kind": "gradient-text",
+      "name": "Shine text",
+      "de": "Schimmertext",
+      "summary": "Schwarzer (dunkel weißer) Text, über den in 2 s ein orangefarbener Glanz läuft; bei reduzierter Bewegung einfarbig.",
+      "aliases": [
+        "Schimmer",
+        "Shine",
+        "Glanz",
+        "Shimmer"
+      ],
+      "component": "ShineText"
+    },
+    {
+      "id": "mirage/fade-mask",
+      "group": "effects",
+      "kind": "fade-mask",
+      "name": "Fade mask",
+      "de": "Ausblendmaske",
+      "summary": "Maske, die Inhalte an Kanten weich ausblendet: oben und unten, seitlich, nach links, rechts, oben, unten, radial oder beim Überfahren.",
+      "aliases": [
+        "Maske",
+        "Mask",
+        "Ausblenden",
+        "Fade"
+      ],
+      "component": "FadeMask"
+    },
+    {
+      "id": "mirage/blueprint-grid",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Blueprint grid",
+      "de": "Zeichenblatt-Raster",
+      "summary": "20 px Karoraster am rechten Rand, nach links ausgeblendet, mit gestrichelten und durchgehenden Hilfslinien.",
+      "aliases": [
+        "Raster",
+        "Grid",
+        "Blueprint",
+        "Hilfslinien"
+      ],
+      "component": "BlueprintGrid"
+    },
+    {
+      "id": "mirage/dashed-line",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Dashed line",
+      "de": "Strichellinie",
+      "summary": "Linie aus 8 px Strichen und 8 px Lücken, waagrecht oder senkrecht.",
+      "aliases": [
+        "Strichellinie",
+        "Gestrichelt",
+        "Dashed"
+      ],
+      "component": "DashedLine"
+    },
+    {
+      "id": "mirage/dashed-border",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Dashed border",
+      "de": "Gestrichelter Rahmen",
+      "summary": "Rahmen aus kurzen eckigen Strichen mit 8 px Rundung um einen Block.",
+      "aliases": [
+        "Gestrichelt",
+        "Rahmen",
+        "Dashed border"
+      ],
+      "component": "DashedBorder"
+    },
+    {
+      "id": "mirage/grid-backdrop",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Grid backdrop",
+      "de": "Rastergrund",
+      "summary": "Zartes 40 px Linienraster als Hintergrund einer Fläche.",
+      "aliases": [
+        "Raster",
+        "Grid",
+        "Hintergrund"
+      ],
+      "component": "GridBackdrop"
+    },
+    {
+      "id": "mirage/grid-backdrop-radial",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Grid backdrop radial",
+      "de": "Rastergrund radial",
+      "summary": "64 px Linienraster über einem Kopf, radial von oben ausgeblendet.",
+      "aliases": [
+        "Raster",
+        "Grid",
+        "Radial"
+      ],
+      "component": "GridBackdrop",
+      "props": "variant=\"radial\""
+    },
+    {
+      "id": "mirage/diamond-divider",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Diamond divider",
+      "de": "Rauten-Trennlinie",
+      "summary": "2 px Linie mit je einer kleinen Raute an beiden Enden, gleitet beim Hereinrollen ein.",
+      "aliases": [
+        "Trennlinie",
+        "Raute",
+        "Divider"
+      ],
+      "component": "DiamondDivider"
+    },
+    {
+      "id": "mirage/corner-frame",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Corner frame",
+      "de": "Eckwinkel",
+      "summary": "Vier Winkel aus je zwei Kanten in den Ecken einer Fläche.",
+      "aliases": [
+        "Eckwinkel",
+        "Ecken",
+        "Corner brackets",
+        "Rahmen"
+      ],
+      "component": "CornerFrame"
+    },
+    {
+      "id": "mirage/sparkle-twinkle",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Sparkle twinkle",
+      "de": "Sternchen",
+      "summary": "Vierzackiges Sternchen, ruhig, dauerhaft drehend oder funkelnd (pulsierend, aufblitzend, kreisend).",
+      "aliases": [
+        "Stern",
+        "Funkeln",
+        "Sparkle",
+        "Glitzer"
+      ],
+      "component": "SparkleTwinkle"
+    },
+    {
+      "id": "mirage/color-ladder",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Color ladder",
+      "de": "Farbleiter",
+      "summary": "Reihe kleiner Farbquadrate mit Verlauf unter Verlaufstiteln, kühl (4 Töne) oder warm (6 Töne).",
+      "aliases": [
+        "Farbleiter",
+        "Farben",
+        "Swatches",
+        "Punkte"
+      ],
+      "component": "ColorLadder"
+    }
+  ]
 }

@@ -1,4 +1,171 @@
 {
   "group": "helpers",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/visually-hidden",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Visually hidden",
+      "de": "Nur für Vorleser",
+      "summary": "Text, der unsichtbar bleibt und nur von Vorleseprogrammen gelesen wird.",
+      "aliases": [
+        "sr-only",
+        "screen reader",
+        "Barrierefreiheit"
+      ],
+      "component": "VisuallyHidden"
+    },
+    {
+      "id": "mirage/skip-link",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Skip link",
+      "de": "Sprunglink",
+      "summary": "Unsichtbarer Link zum Inhalt, der beim Tastaturfokus oben links als Pille erscheint.",
+      "aliases": [
+        "Skip to content",
+        "Zum Inhalt",
+        "Sprungmarke"
+      ],
+      "component": "SkipLink"
+    },
+    {
+      "id": "mirage/stretched-link",
+      "group": "helpers",
+      "kind": "stretched-link",
+      "name": "Stretched link",
+      "de": "Gestreckter Link",
+      "summary": "Link, dessen Klickfläche die ganze Karte füllt, mit Fokusring in der Kartenrundung.",
+      "aliases": [
+        "Card link",
+        "klickbare Karte",
+        "after inset"
+      ],
+      "component": "StretchedLink"
+    },
+    {
+      "id": "mirage/truncate",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Truncate",
+      "de": "Kürzen einzeilig",
+      "summary": "Einzeiler, der überlangen Text mit Auslassungspunkten abschneidet.",
+      "aliases": [
+        "Ellipsis",
+        "text-overflow",
+        "abschneiden"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "mirage/line-clamp",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Line clamp",
+      "de": "Kürzen mehrzeilig",
+      "summary": "Text nach 2, 3 oder 4 Zeilen gekürzt, wie Teaser und Kartentitel.",
+      "aliases": [
+        "line-clamp",
+        "Teaser",
+        "mehrzeilig"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "mirage/focus-ring",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus ring",
+      "de": "Fokusring",
+      "summary": "Sichtbarer Tastaturfokus: Ring 2 px blue-500 mit 60 %, nur bei Tastaturbedienung.",
+      "aliases": [
+        "focus-visible",
+        "Fokus",
+        "Outline"
+      ],
+      "component": "FocusRing"
+    },
+    {
+      "id": "mirage/focus-ring-offset",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus ring offset",
+      "de": "Fokusring mit Abstand",
+      "summary": "Fokusring mit 2 px Abstand zum Element, wie bei Formularknöpfen.",
+      "aliases": [
+        "ring-offset",
+        "Fokus"
+      ],
+      "component": "FocusRing"
+    },
+    {
+      "id": "mirage/focus-ring-inset",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus ring inset",
+      "de": "Fokusring innen",
+      "summary": "Fokusring nach innen für Flächen, die am Rand abschneiden.",
+      "aliases": [
+        "ring-inset",
+        "Fokus innen"
+      ],
+      "component": "FocusRing"
+    },
+    {
+      "id": "mirage/hover-lift",
+      "group": "helpers",
+      "kind": "hover-lift",
+      "name": "Hover lift",
+      "de": "Anheben",
+      "summary": "Fläche hebt sich beim Überfahren in 200 ms um 2 px.",
+      "aliases": [
+        "Hover",
+        "Lift",
+        "translate"
+      ],
+      "component": "HoverLift"
+    },
+    {
+      "id": "mirage/hover-lift-lg",
+      "group": "helpers",
+      "kind": "hover-lift",
+      "name": "Hover lift large",
+      "de": "Stark anheben",
+      "summary": "Fläche hebt sich in 300 ms um 4 px und bekommt einen großen Schatten.",
+      "aliases": [
+        "Hover",
+        "Lift",
+        "Schatten"
+      ],
+      "component": "HoverLift"
+    },
+    {
+      "id": "mirage/hover-scale",
+      "group": "helpers",
+      "kind": "hover-lift",
+      "name": "Hover scale",
+      "de": "Vergrößern",
+      "summary": "Element wächst beim Überfahren in 200 ms auf 105 %.",
+      "aliases": [
+        "Zoom",
+        "scale",
+        "Hover"
+      ],
+      "component": "HoverLift"
+    },
+    {
+      "id": "mirage/hover-nudge",
+      "group": "helpers",
+      "kind": "hover-lift",
+      "name": "Hover nudge",
+      "de": "Pfeil-Schub",
+      "summary": "Kind rückt 4 px nach rechts, wenn die umgebende Gruppe überfahren wird.",
+      "aliases": [
+        "Pfeil",
+        "Nudge",
+        "translate-x"
+      ],
+      "component": "HoverLift"
+    }
+  ]
 }

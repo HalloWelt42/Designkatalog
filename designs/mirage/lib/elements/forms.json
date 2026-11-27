@@ -1,4 +1,413 @@
 {
   "group": "forms",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/field",
+      "group": "forms",
+      "kind": "field",
+      "name": "Field",
+      "de": "Feld",
+      "summary": "Rahmen für ein Eingabeelement mit Beschriftung 14 px, optionaler Beschreibung, Pflichtstern und Meldung darunter; verbindet alles für Bildschirmleser.",
+      "aliases": [
+        "Field",
+        "Formularfeld",
+        "Label",
+        "Beschriftung",
+        "Form group"
+      ],
+      "component": "Field"
+    },
+    {
+      "id": "mirage/field-message",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Field message",
+      "de": "Feldmeldung",
+      "summary": "Kurze Meldung unter einem Feld: Fehler rot und fett, Erfolg smaragd, Warnung bernstein, Hinweis gedämpft; Fehler werden sofort vorgelesen.",
+      "aliases": [
+        "Fehlermeldung",
+        "Error",
+        "Hilfetext",
+        "Hint",
+        "Validation message"
+      ],
+      "component": "FieldMessage"
+    },
+    {
+      "id": "mirage/form-summary-error",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Form error summary",
+      "de": "Fehlerübersicht",
+      "summary": "Zartrote Fläche oben im Formular mit allen Fehlern als Liste; jeder Eintrag springt zum Feld, die Fläche erhält den Fokus.",
+      "aliases": [
+        "Error summary",
+        "Fehlerliste",
+        "Validierung",
+        "Formularfehler"
+      ],
+      "component": "FormSummary"
+    },
+    {
+      "id": "mirage/form-summary-success",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Form success summary",
+      "de": "Erfolgsmeldung",
+      "summary": "Zartgrüne Fläche mit Häkchen und kurzem Text nach erfolgreichem Absenden.",
+      "aliases": [
+        "Success",
+        "Erfolg",
+        "Gesendet",
+        "Bestätigung"
+      ],
+      "component": "FormSummary"
+    },
+    {
+      "id": "mirage/text-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input",
+      "de": "Eingabefeld",
+      "summary": "Einzeiliges Feld 40 px hoch mit 8 px Rundung und dunklerer Unterkante, dunkel 10 % Weiß; Fokus violett, Fehler rot, Erfolg grün mit Häkchen, lädt mit Ladekreis.",
+      "aliases": [
+        "Input",
+        "Textfeld",
+        "Eingabe",
+        "Text field"
+      ],
+      "component": "Input"
+    },
+    {
+      "id": "mirage/text-input-pill",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input pill",
+      "de": "Großes Eingabefeld",
+      "summary": "Höheres Feld mit 12 px Rundung und hellgrauem Rahmen, dunkel gray-800; für Anmelde- und Newsletter-Formulare.",
+      "aliases": [
+        "Pill input",
+        "Newsletter",
+        "Groß",
+        "E-Mail-Feld"
+      ],
+      "component": "Input"
+    },
+    {
+      "id": "mirage/password-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Password input",
+      "de": "Kennwortfeld",
+      "summary": "Eingabefeld mit Augen-Taste zum Zeigen und Verbergen des Kennworts; auf Wunsch mit Stärkeanzeige darunter.",
+      "aliases": [
+        "Password",
+        "Passwort",
+        "Kennwort",
+        "Show password"
+      ],
+      "component": "PasswordInput"
+    },
+    {
+      "id": "mirage/password-strength",
+      "group": "forms",
+      "kind": "password-strength",
+      "name": "Password strength",
+      "de": "Kennwortstärke",
+      "summary": "Vier Balken, die sich rot, bernstein und grün füllen, dazu die Stufe in Worten und auf Wunsch die erfüllten Regeln mit Häkchen.",
+      "aliases": [
+        "Password strength",
+        "Passwortstärke",
+        "Sicherheit",
+        "Meter"
+      ],
+      "component": "PasswordStrength"
+    },
+    {
+      "id": "mirage/textarea",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Textarea",
+      "de": "Textbereich",
+      "summary": "Mehrzeiliges Feld in der Machart des Eingabefelds, in der Höhe ziehbar; mit Zeichenzähler, der am Limit rot wird.",
+      "aliases": [
+        "Textarea",
+        "Mehrzeilig",
+        "Nachricht",
+        "Kommentar"
+      ],
+      "component": "Textarea"
+    },
+    {
+      "id": "mirage/select",
+      "group": "forms",
+      "kind": "select",
+      "name": "Select",
+      "de": "Auswahl",
+      "summary": "Natives Auswahlfeld mit Pfeil rechts, Fläche und Zustände wie das Eingabefeld, optional mit Platzhalter.",
+      "aliases": [
+        "Select",
+        "Dropdown",
+        "Auswahlliste",
+        "Menü"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "mirage/select-inline",
+      "group": "forms",
+      "kind": "select",
+      "name": "Inline select",
+      "de": "Knappe Auswahl",
+      "summary": "Randlose Auswahl im Text mit Symbol, gedämpft und beim Überfahren voll deckend, etwa für Versionen oder Sprachen.",
+      "aliases": [
+        "Inline select",
+        "Version",
+        "Sprache",
+        "Kompakt"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "mirage/combobox",
+      "group": "forms",
+      "kind": "combobox",
+      "name": "Combobox",
+      "de": "Auswahl mit Suche",
+      "summary": "Eingabefeld mit aufklappender Trefferliste im weißen Panel, markierte Zeile hell limettengrün, dunkel violett; voll per Tastatur bedienbar.",
+      "aliases": [
+        "Combobox",
+        "Autocomplete",
+        "Suchauswahl",
+        "Typeahead",
+        "Filter"
+      ],
+      "component": "Combobox"
+    },
+    {
+      "id": "mirage/checkbox",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox",
+      "de": "Kontrollkästchen",
+      "summary": "Kästchen 18 px mit feinem Rahmen, angehakt dunkel gefüllt (im Dunkelmodus weiß) mit Häkchen; auch halb gewählt, mit Beschriftung und Beschreibung.",
+      "aliases": [
+        "Checkbox",
+        "Haken",
+        "Ankreuzen",
+        "Häkchen"
+      ],
+      "component": "Checkbox"
+    },
+    {
+      "id": "mirage/radio",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio",
+      "de": "Optionsfeld",
+      "summary": "Kreis 18 px in der Machart des Kästchens, gewählt dunkel gefüllt mit hellem Punkt.",
+      "aliases": [
+        "Radio",
+        "Option",
+        "Auswahlkreis"
+      ],
+      "component": "Radio"
+    },
+    {
+      "id": "mirage/radio-group",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio group",
+      "de": "Optionsgruppe",
+      "summary": "Mehrere Optionsfelder unter einer Überschrift, untereinander oder nebeneinander, mit gemeinsamer Fehlermeldung.",
+      "aliases": [
+        "Radio group",
+        "Gruppe",
+        "Einzelauswahl",
+        "Fieldset"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "mirage/radio-cards",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio cards",
+      "de": "Auswahlkarten",
+      "summary": "Optionen als graue Karten mit Titel und Text, die gewählte weiß mit violettem Ring, dunkel nachtblau.",
+      "aliases": [
+        "Radio cards",
+        "Karten",
+        "Tarifwahl",
+        "Option cards"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "mirage/switch",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Switch",
+      "de": "Schalter",
+      "summary": "Schalter für An und Aus: getönte Spur, an dunkel gefüllt (im Dunkelmodus weiß), der Knopf gleitet in 200 ms zur Seite.",
+      "aliases": [
+        "Switch",
+        "Toggle",
+        "Kippschalter",
+        "An aus"
+      ],
+      "component": "Switch"
+    },
+    {
+      "id": "mirage/range",
+      "group": "forms",
+      "kind": "range",
+      "name": "Range",
+      "de": "Regler",
+      "summary": "Schieberegler mit 6 px Spur, gefülltem Teil in Violett und weißem Knopf mit Ring, der beim Überfahren wächst; Wert neben der Beschriftung.",
+      "aliases": [
+        "Range",
+        "Slider",
+        "Schieberegler",
+        "Lautstärke"
+      ],
+      "component": "Range"
+    },
+    {
+      "id": "mirage/file-input",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "File input",
+      "de": "Dateiauswahl",
+      "summary": "Ablagefläche mit gestricheltem Rand und mintgrüner Symbolkachel, beim Hineinziehen violett; gewählte Dateien als Zeilen mit Größe und Entfernen-Taste.",
+      "aliases": [
+        "File upload",
+        "Datei",
+        "Hochladen",
+        "Dropzone",
+        "Upload"
+      ],
+      "component": "FileInput"
+    },
+    {
+      "id": "mirage/floating-label",
+      "group": "forms",
+      "kind": "floating-label",
+      "name": "Floating label",
+      "de": "Schwebende Beschriftung",
+      "summary": "Feld 56 px hoch, die Beschriftung steht wie ein Platzhalter darin und rückt bei Fokus oder Inhalt verkleinert nach oben.",
+      "aliases": [
+        "Floating label",
+        "Schwebend",
+        "Label im Feld"
+      ],
+      "component": "FloatingLabel"
+    },
+    {
+      "id": "mirage/input-group",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Input group",
+      "de": "Eingabegruppe",
+      "summary": "Eingabefeld mit angesetztem Vorsatz und Nachsatz als graue Kästen und optional einer angesetzten Taste, alles mit gemeinsamer Kante.",
+      "aliases": [
+        "Input group",
+        "Addon",
+        "Prefix",
+        "Suffix",
+        "Einheit"
+      ],
+      "component": "InputGroup"
+    },
+    {
+      "id": "mirage/otp-input",
+      "group": "forms",
+      "kind": "otp-input",
+      "name": "One-time code",
+      "de": "Einmalcode",
+      "summary": "Einzelne Kästchen 48 px für jede Ziffer; Tippen rückt weiter, Rücktaste zurück, Einfügen verteilt den ganzen Code.",
+      "aliases": [
+        "OTP",
+        "PIN",
+        "Code",
+        "Bestätigungscode",
+        "Verification"
+      ],
+      "component": "OtpInput"
+    },
+    {
+      "id": "mirage/date-input",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date input",
+      "de": "Datumsfeld",
+      "summary": "Feld im Format TT.MM.JJJJ mit eigenem Kalender im Panel: Wochen ab Montag, heute mit violettem Ring, Wahl dunkel gefüllt; ganz per Tastatur bedienbar.",
+      "aliases": [
+        "Date",
+        "Datum",
+        "Kalender",
+        "Datepicker"
+      ],
+      "component": "DateInput"
+    },
+    {
+      "id": "mirage/search-input",
+      "group": "forms",
+      "kind": "search-input",
+      "name": "Search input",
+      "de": "Suchfeld",
+      "summary": "Runde Suchpille mit Lupe, Leeren-Taste sobald Text steht und Tastenkürzel-Hinweis; lädt mit Ladekreis.",
+      "aliases": [
+        "Search",
+        "Suche",
+        "Suchen",
+        "Find"
+      ],
+      "component": "SearchInput"
+    },
+    {
+      "id": "mirage/form-card",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form card",
+      "de": "Formularkarte",
+      "summary": "Graue Formularfläche 16 px gerundet, dunkel tiefes Nachtblau, Innenabstand 32 bis 48 px, Felder mit 24 px Abstand und Aktionen unten rechts.",
+      "aliases": [
+        "Form",
+        "Formular",
+        "Kontaktformular",
+        "Layout"
+      ],
+      "component": "FormCard"
+    },
+    {
+      "id": "mirage/form-grid",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form grid",
+      "de": "Formularraster",
+      "summary": "Raster für Felder nebeneinander: auf Telefonen eine Spalte, ab sm zwei, auf Wunsch ab lg drei.",
+      "aliases": [
+        "Form grid",
+        "Spalten",
+        "Zweispaltig"
+      ],
+      "component": "FormGrid"
+    },
+    {
+      "id": "mirage/form-section",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form section",
+      "de": "Formularabschnitt",
+      "summary": "Abschnitt mit Überschrift, kurzer Beschreibung und feiner Trennlinie darüber.",
+      "aliases": [
+        "Form section",
+        "Abschnitt",
+        "Fieldset",
+        "Gruppe"
+      ],
+      "component": "FormSection"
+    }
+  ]
 }

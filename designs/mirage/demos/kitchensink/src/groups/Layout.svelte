@@ -1,5 +1,5 @@
 <script>
-  import { Container, Grid, Col, Spacer, Stack, Divider, AspectRatio } from '@designkatalog/mirage';
+  import { Container, Grid, Col, Spacer, Stack, Divider, AspectRatio, Section } from '@designkatalog/mirage';
   import Specimen from '../Specimen.svelte';
 
   const box = 'rounded-lg bg-violet-400/30 px-3 py-2 text-center text-xs font-medium text-violet-900 ring-1 ring-violet-400/70 dark:text-violet-200';
@@ -108,5 +108,18 @@
         <span class="absolute inset-0 grid place-items-center text-xs font-medium text-gray-800 dark:text-white">{ratio}</span>
       </AspectRatio>
     {/each}
+  </div>
+</Specimen>
+
+<Specimen id="mirage/section">
+  <div class="rounded-xl bg-white/50 ring-1 ring-zinc-200/80 dark:bg-slate-950/30 dark:ring-white/10">
+    {#each [['sm', 'mt-16'], ['md', 'mt-20'], ['lg', 'mt-24']] as [space, cls] (space)}
+      <Section {space} contained={false} class="border-t border-dashed border-violet-400/50">
+        <div class={box}>space="{space}" · {cls}</div>
+      </Section>
+    {/each}
+    <Section space="sm" last contained={false} class="border-t border-dashed border-violet-400/50">
+      <div class={box}>last · pb-24</div>
+    </Section>
   </div>
 </Specimen>

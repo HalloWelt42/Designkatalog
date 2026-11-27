@@ -1,4 +1,290 @@
 {
   "group": "feedback",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/alert-note",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert note",
+      "de": "Hinweisbox Hinweis",
+      "summary": "Hinweisbox mit linker Linie 4 px und zartem Verlauf in blau, Titel mit Icon, hell und dunkel; optional schließbar.",
+      "aliases": [
+        "Info",
+        "Note",
+        "Alert",
+        "Callout",
+        "Hinweisbox"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "mirage/alert-tip",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert tip",
+      "de": "Hinweisbox Tipp",
+      "summary": "Hinweisbox mit linker Linie 4 px und zartem Verlauf in grün, Titel mit Icon, hell und dunkel; optional schließbar.",
+      "aliases": [
+        "Tipp",
+        "Tip",
+        "Erfolg",
+        "Alert",
+        "Callout",
+        "Hinweisbox"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "mirage/alert-important",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert important",
+      "de": "Hinweisbox Wichtig",
+      "summary": "Hinweisbox mit linker Linie 4 px und zartem Verlauf in lila, Titel mit Icon, hell und dunkel; optional schließbar.",
+      "aliases": [
+        "Wichtig",
+        "Important",
+        "Alert",
+        "Callout",
+        "Hinweisbox"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "mirage/alert-warning",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert warning",
+      "de": "Hinweisbox Warnung",
+      "summary": "Hinweisbox mit linker Linie 4 px und zartem Verlauf in bernstein, Titel mit Icon, hell und dunkel; optional schließbar.",
+      "aliases": [
+        "Warnung",
+        "Warning",
+        "Achtung",
+        "Alert",
+        "Callout",
+        "Hinweisbox"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "mirage/alert-caution",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert caution",
+      "de": "Hinweisbox Vorsicht",
+      "summary": "Hinweisbox mit linker Linie 4 px und zartem Verlauf in rot, Titel mit Icon, hell und dunkel; optional schließbar.",
+      "aliases": [
+        "Fehler",
+        "Gefahr",
+        "Caution",
+        "Danger",
+        "Alert",
+        "Callout",
+        "Hinweisbox"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "mirage/callout",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Callout",
+      "de": "Randnotiz",
+      "summary": "Randnotiz in Prosa mit violettem Verlauf zur Ecke, feinem Ring und Titel.",
+      "aliases": [
+        "Aside",
+        "Notiz",
+        "Kasten",
+        "Callout"
+      ],
+      "component": "Callout"
+    },
+    {
+      "id": "mirage/toast",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast",
+      "de": "Meldung",
+      "summary": "Schwebende Meldung mit Icon-Kachel im Ton, Titel, Klartext und Schließtaste.",
+      "aliases": [
+        "Toast",
+        "Snackbar",
+        "Benachrichtigung",
+        "Notification"
+      ],
+      "component": "Toast"
+    },
+    {
+      "id": "mirage/toast-stack",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast stack",
+      "de": "Meldungsbereich",
+      "summary": "Bereich für Meldungen am Bildrand mit Vorleser-Ansage; Meldungen blenden weich ein und schließen sich nach einstellbarer Frist.",
+      "aliases": [
+        "Toaster",
+        "Meldungen",
+        "Notifications"
+      ],
+      "component": "ToastStack"
+    },
+    {
+      "id": "mirage/progress",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress",
+      "de": "Fortschrittsbalken",
+      "summary": "Balken mit Verlauf auf grauer Spur in drei Höhen, optional mit Bezeichnung und Prozentwert.",
+      "aliases": [
+        "Progress",
+        "Fortschritt",
+        "Ladebalken"
+      ],
+      "component": "Progress"
+    },
+    {
+      "id": "mirage/progress-indeterminate",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress indeterminate",
+      "de": "Fortschritt unbestimmt",
+      "summary": "Balken ohne Wert, der durch die Spur läuft; bei reduzierter Bewegung pulsiert er ruhig.",
+      "aliases": [
+        "Laden",
+        "unbestimmt",
+        "Busy"
+      ],
+      "component": "Progress"
+    },
+    {
+      "id": "mirage/spinner",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Spinner",
+      "de": "Ladekreis",
+      "summary": "Drehender Ring in Schriftfarbe in drei Größen, auch im Knopf.",
+      "aliases": [
+        "Loader",
+        "Laden",
+        "Spinner"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "mirage/spinner-sparkle",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Sparkle spinner",
+      "de": "Lade-Sternchen",
+      "summary": "Langsam drehendes Sternchen als ruhiges Ladezeichen.",
+      "aliases": [
+        "Loader",
+        "Stern",
+        "Sparkle"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "mirage/placeholder",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder",
+      "de": "Platzhalter",
+      "summary": "Pulsierende Skelettfläche gray-300 (dunkel slate-900) für Inhalte, die noch laden.",
+      "aliases": [
+        "Skeleton",
+        "Skelett",
+        "Laden"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "mirage/placeholder-text",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder text",
+      "de": "Textplatzhalter",
+      "summary": "Mehrere pulsierende Skelettzeilen, die letzte kürzer.",
+      "aliases": [
+        "Skeleton",
+        "Zeilen",
+        "Text"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "mirage/placeholder-avatar",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder avatar",
+      "de": "Avatarplatzhalter",
+      "summary": "Runder pulsierender Platz für einen Avatar.",
+      "aliases": [
+        "Skeleton",
+        "Kreis",
+        "Avatar"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "mirage/placeholder-image",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Image placeholder",
+      "de": "Bildplatzhalter",
+      "summary": "Ruhige Verlaufsfläche mit weichem Lichtfleck als Ersatz für Fotos, Ton wählbar.",
+      "aliases": [
+        "Bild",
+        "Foto",
+        "Image",
+        "Cover"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "mirage/empty-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state",
+      "de": "Leerer Zustand",
+      "summary": "Zentrierte Fläche mit Icon-Kreis, Titel, kurzem Text und Aktionen, wenn nichts da ist.",
+      "aliases": [
+        "Leer",
+        "Keine Daten",
+        "Empty",
+        "Nichts gefunden"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "mirage/empty-state-dashed",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state dashed",
+      "de": "Leerer Zustand gestrichelt",
+      "summary": "Leerer Zustand ohne Fläche mit gestricheltem Rahmen, etwa als Ablagefläche.",
+      "aliases": [
+        "Leer",
+        "Ablage",
+        "Drop"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "mirage/error-page",
+      "group": "feedback",
+      "kind": "error-page",
+      "name": "Error page",
+      "de": "Fehlerseite",
+      "summary": "Seite nicht gefunden: großer Kreis mit Warndreieck, Titel, Text und zwei Tasten, ab sm nebeneinander.",
+      "aliases": [
+        "404",
+        "Nicht gefunden",
+        "Fehler",
+        "Not found"
+      ],
+      "component": "ErrorPage"
+    }
+  ]
 }

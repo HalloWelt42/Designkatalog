@@ -58,7 +58,23 @@
     applyPrefs({ darkClass });
   });
 
+  // ?el=<kennung> springt zum Element und hebt es kurz hervor (Verweise aus Katalog und Elementsuche).
+  // Zuerst ein Musterblock mit Anker (Kitchensink), sonst das erste Element mit dieser Kennung.
+  function jumpToElement() {
+    const id = new URLSearchParams(location.search).get('el');
+    if (!id) return;
+    const target =
+      document.getElementById(`el-${id.replace('/', '-')}`) ?? document.querySelector(`[data-el="${CSS.escape(id)}"]`);
+    if (!target) return;
+    target.scrollIntoView({ block: 'center' });
+    target.animate([{ outline: '3px solid #6aa1ff', outlineOffset: '4px' }, { outline: '3px solid transparent', outlineOffset: '4px' }], {
+      duration: 2000,
+      easing: 'ease-out',
+    });
+  }
+
   onMount(() => {
+    requestAnimationFrame(jumpToElement);
     const offSystem = onSystemThemeChange(() => applyPrefs({ darkClass }));
     const offSync = syncPrefsAcrossWindows();
     return () => {

@@ -26,6 +26,11 @@
   .animate-hmarquee {
     animation: none;
   }
+  /* Schimmer-Text ohne Bewegung einfarbig */
+  .text-shine {
+    background-image: none;
+    color: inherit;
+  }
 }
 
 /* Farbraum der Duoton-Icons: Fläche, Strich, Punkt (hell türkis, dunkel gedämpftes Weiß) */

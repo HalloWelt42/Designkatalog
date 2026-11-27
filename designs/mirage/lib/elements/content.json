@@ -1,4 +1,911 @@
 {
   "group": "content",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/heading-hero",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading hero",
+      "de": "Titel Startseite",
+      "summary": "Haupttitel der Startseite, fett in gray-700 (dunkel weiß), wächst von 20 über 24, 30, 36 bis 48 px.",
+      "aliases": [
+        "H1",
+        "Hero-Titel",
+        "Startseitentitel",
+        "hero title"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-page",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading page",
+      "de": "Seitentitel",
+      "summary": "Titel der Unterseiten in 36 / 48 / 60 px mit normalem Grundgewicht, einzelne Wörter fett oder als Akzentwort.",
+      "aliases": [
+        "H1",
+        "Page title",
+        "Unterseitentitel"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-page-compact",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading page compact",
+      "de": "Seitentitel kompakt",
+      "summary": "Kleinerer Seitentitel in 36 / 48 px, etwa für Beratung und Auftrag.",
+      "aliases": [
+        "H1",
+        "Seitentitel klein"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-page-bold",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading page bold",
+      "de": "Seitentitel fett",
+      "summary": "Durchgehend fetter Seitentitel in 36 / 48 / 60 px (Kurs, Vergleich).",
+      "aliases": [
+        "H1",
+        "fetter Titel",
+        "bold title"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-blog",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading blog",
+      "de": "Blogtitel",
+      "summary": "Fetter Titel in 30 / 36 px für Blogliste, Artikel und Markenseite.",
+      "aliases": [
+        "H1",
+        "Blog title",
+        "Artikeltitel"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-article",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading article",
+      "de": "Titel Langtextseite",
+      "summary": "Extrafetter Titel in 30 / 36 px für Förder- und Schnittstellenseiten mit Prosa.",
+      "aliases": [
+        "H1",
+        "extrabold",
+        "Langtext"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-docs",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading docs",
+      "de": "Doku-Titel",
+      "summary": "Titel einer Doku-Seite, 36 px halbfett.",
+      "aliases": [
+        "H1",
+        "Documentation title",
+        "Dokumentation"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-error",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading error",
+      "de": "Fehlertitel",
+      "summary": "Titel der Fehlerseite, 36 px fett in gray-900 (dunkel weiß).",
+      "aliases": [
+        "404",
+        "Error title",
+        "Fehlerseite"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-detail",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading detail",
+      "de": "Detailtitel",
+      "summary": "Titel einer Detailseite neben einer Kachel, 24 / 30 px fett.",
+      "aliases": [
+        "H1",
+        "Erweiterungstitel",
+        "detail title"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-section",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading section",
+      "de": "Abschnittstitel",
+      "summary": "Abschnittstitel der Startseite, 24 / 30 px fett in gray-800 (dunkel weiß).",
+      "aliases": [
+        "H2",
+        "Section title",
+        "Zwischenüberschrift"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-section-sub",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading section subpage",
+      "de": "Abschnittstitel Unterseite",
+      "summary": "Abschnittstitel der Unterseiten, 24 / 30 px halbfett, oft mittig.",
+      "aliases": [
+        "H2",
+        "Section title",
+        "Unterseite"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-promo",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading promo",
+      "de": "Werbetitel",
+      "summary": "Titel im Werbeblock, 24 / 30 / 36 px halbfett mit enger Laufweite.",
+      "aliases": [
+        "H2",
+        "CTA title",
+        "Werbeblock"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-card-lg",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading card large",
+      "de": "Kartentitel groß",
+      "summary": "Großer Kartentitel, 20 / 24 px halbfett in gray-800.",
+      "aliases": [
+        "H3",
+        "Card title",
+        "Kachel"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-card",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading card",
+      "de": "Kartentitel",
+      "summary": "Kartentitel 18 px halbfett.",
+      "aliases": [
+        "H3",
+        "Card title"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-card-sm",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading card small",
+      "de": "Kartentitel klein",
+      "summary": "Kleiner Kartentitel 14 px halbfett in gray-900 (dunkel weiß).",
+      "aliases": [
+        "H3",
+        "small title",
+        "klein"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "mirage/heading-accent",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading accent word",
+      "de": "Akzentwort",
+      "summary": "Hervorgehobenes Wort im Seitentitel, hell salbeigrün, dunkel indigo-500.",
+      "aliases": [
+        "Akzent",
+        "Highlight word",
+        "Farbwort"
+      ],
+      "component": "HeadingAccent"
+    },
+    {
+      "id": "mirage/heading-strong",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading strong word",
+      "de": "Fettes Titelwort",
+      "summary": "Fett gesetztes Wort im sonst normal gewichteten Seitentitel.",
+      "aliases": [
+        "bold word",
+        "fett"
+      ],
+      "component": "HeadingAccent"
+    },
+    {
+      "id": "mirage/display-heading",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading",
+      "de": "Verlaufstitel",
+      "summary": "Großer zweizeiliger Titel 48 / 60 px mit enger Laufweite: oben Zink-Verlauf, unten Blau-Cyan oder Lila als Textfüllung.",
+      "aliases": [
+        "Gradient title",
+        "Verlauf",
+        "Display",
+        "großer Titel"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "mirage/display-heading-compare",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading compare",
+      "de": "Vergleichstitel",
+      "summary": "Dreiteiliger Titel in Abstufung Grau, Hellgrau und Himmelblau-Verlauf.",
+      "aliases": [
+        "Vergleich",
+        "compare title",
+        "Gradient"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "mirage/display-heading-course",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading emerald",
+      "de": "Titel mit Smaragd-Verlauf",
+      "summary": "Fetter Titel, dessen zweiter Teil mit einem Smaragd-Türkis-Verlauf gefüllt ist.",
+      "aliases": [
+        "Kurs",
+        "emerald gradient",
+        "grüner Verlauf"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "mirage/display-heading-steps",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Color steps",
+      "de": "Farbleiter",
+      "summary": "Reihe kleiner Farbquadrate (10 px, 70 % Verlauf) unter dem Verlaufstitel.",
+      "aliases": [
+        "Color ladder",
+        "Farbquadrate",
+        "Farbpunkte"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "mirage/eyebrow",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow",
+      "de": "Überzeile",
+      "summary": "Überzeile direkt über dem Abschnittstitel der Startseite, 18 / 20 px gray-600 ohne Großbuchstaben.",
+      "aliases": [
+        "Kicker",
+        "Dachzeile",
+        "Overline"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/eyebrow-caps",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow caps",
+      "de": "Überzeile Großbuchstaben",
+      "summary": "Überzeile 14 px in Großbuchstaben mit weiter Laufweite, hell #5b9e7c, dunkel indigo-400.",
+      "aliases": [
+        "Kicker",
+        "Overline",
+        "uppercase"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/eyebrow-muted",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow muted",
+      "de": "Überzeile gedämpft",
+      "summary": "Gedämpfte Überzeile in Großbuchstaben über Logo-Reihen, gray-500.",
+      "aliases": [
+        "Logo-Reihe",
+        "Overline"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/eyebrow-aside",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow aside",
+      "de": "Überzeile Seitenkasten",
+      "summary": "Halbfette Überzeile in Großbuchstaben für Seitenkästen und Infotafeln.",
+      "aliases": [
+        "Sidebar label",
+        "Kastentitel"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/eyebrow-amber",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow amber",
+      "de": "Überzeile Bernstein",
+      "summary": "Kleine Überzeile 12 px in Bernstein, etwa über Countdown oder Preis.",
+      "aliases": [
+        "Countdown",
+        "Hinweis",
+        "amber"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/eyebrow-emerald",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow emerald",
+      "de": "Überzeile Smaragd",
+      "summary": "Kleine fette Überzeile 12 px in Smaragd für Erfolg und Ersparnis.",
+      "aliases": [
+        "Erfolg",
+        "emerald",
+        "Ersparnis"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "mirage/lead-home",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead home",
+      "de": "Einleitung Startseite",
+      "summary": "Mittige Einleitung unter dem Startseitentitel, 16 / 18 / 20 px mit großzügiger Zeilenhöhe.",
+      "aliases": [
+        "Intro",
+        "Hero lead",
+        "Unterzeile"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "mirage/lead",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead",
+      "de": "Einleitung",
+      "summary": "Einleitung unter dem Seitentitel der Unterseiten, 18 px gray-600.",
+      "aliases": [
+        "Intro",
+        "Lead paragraph",
+        "Untertitel"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "mirage/lead-blog",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead blog",
+      "de": "Einleitung Blog",
+      "summary": "Einleitung im Blogkopf, 16 / 18 px mit Zeilenhöhe 1.625.",
+      "aliases": [
+        "Intro",
+        "Blog lead"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "mirage/text",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Body text",
+      "de": "Fließtext",
+      "summary": "Fließtext 16 px gray-600, dunkel zinc-400.",
+      "aliases": [
+        "Paragraph",
+        "Absatz",
+        "body"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-small",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Small text",
+      "de": "Kleiner Text",
+      "summary": "Kartentext 14 px mit großzügiger Zeilenhöhe.",
+      "aliases": [
+        "small",
+        "klein",
+        "Kartentext"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-meta",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Meta text",
+      "de": "Metadaten",
+      "summary": "Sehr kleiner Text 12 px mit halber Deckkraft für Datum und Angaben.",
+      "aliases": [
+        "Meta",
+        "Datum",
+        "caption"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-strong",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Emphasis",
+      "de": "Betont",
+      "summary": "Betonte Stelle im Fließtext, Gewicht 500 in gray-700 (dunkel zinc-300).",
+      "aliases": [
+        "strong",
+        "fett",
+        "emphasis"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-muted",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Muted text",
+      "de": "Gedämpfter Text",
+      "summary": "Zurückhaltender Text gray-500 für Nebenangaben.",
+      "aliases": [
+        "muted",
+        "grau",
+        "secondary"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-mark",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Highlighted word",
+      "de": "Hervorgehobenes Wort",
+      "summary": "Wort im Lead, das kräftig in gray-900 (dunkel weiß) heraussticht.",
+      "aliases": [
+        "highlight",
+        "mark",
+        "hervorheben"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-link",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Prose link",
+      "de": "Textlink",
+      "summary": "Link im Fließtext: indigo-700 unterstrichen, beim Überfahren indigo-600 ohne Unterstrich, dunkel indigo-300.",
+      "aliases": [
+        "Link",
+        "Anchor",
+        "Verweis"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/text-link-card",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Card link",
+      "de": "Kartenlink",
+      "summary": "Link in Karten und Infokästen, indigo-600 ohne Unterstrich, dunkel indigo-400.",
+      "aliases": [
+        "Link",
+        "card link"
+      ],
+      "component": "Text"
+    },
+    {
+      "id": "mirage/blockquote",
+      "group": "content",
+      "kind": "blockquote",
+      "name": "Blockquote",
+      "de": "Zitat",
+      "summary": "Zitat mit linker Linie 4 px, kursiv und Gewicht 500, optional mit Quelle darunter.",
+      "aliases": [
+        "Quote",
+        "Zitat",
+        "Cite"
+      ],
+      "component": "Blockquote"
+    },
+    {
+      "id": "mirage/list-bullet",
+      "group": "content",
+      "kind": "lists",
+      "name": "Bullet list",
+      "de": "Aufzählung",
+      "summary": "Punktliste im Stil der Prosa mit hellgrauen Punkten.",
+      "aliases": [
+        "ul",
+        "Liste",
+        "bullets"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "mirage/list-ordered",
+      "group": "content",
+      "kind": "lists",
+      "name": "Ordered list",
+      "de": "Nummerierte Liste",
+      "summary": "Nummerierte Liste im Stil der Prosa.",
+      "aliases": [
+        "ol",
+        "Nummern",
+        "Schritte"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "mirage/list-check",
+      "group": "content",
+      "kind": "lists",
+      "name": "Check list",
+      "de": "Häkchenliste",
+      "summary": "Liste mit Häkchen in 28 px Kachel, hell Limette, dunkel Orchidee, Text 14 px Gewicht 500.",
+      "aliases": [
+        "Checklist",
+        "Merkmale",
+        "features"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "mirage/list-compact",
+      "group": "content",
+      "kind": "lists",
+      "name": "Compact check list",
+      "de": "Kompakte Häkchenliste",
+      "summary": "Dichte Liste 12 px mit kleinem blauen Häkchen, wie in Produktkarten.",
+      "aliases": [
+        "Checklist klein",
+        "features"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "mirage/description-list",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list tiles",
+      "de": "Angaben als Kacheln",
+      "summary": "Begriff und Wert in Kacheln zu zwei Spalten (gray-50, dunkel slate-700 30 %), breite Kacheln über beide Spalten.",
+      "aliases": [
+        "dl",
+        "Metadaten",
+        "Eigenschaften",
+        "key value"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "mirage/description-list-rows",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list rows",
+      "de": "Angaben als Zeilen",
+      "summary": "Begriff links gedämpft, Wert rechts, Zeilen durch feine Linien getrennt.",
+      "aliases": [
+        "dl",
+        "Tabelle",
+        "key value"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "mirage/prose",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose",
+      "de": "Langtext",
+      "summary": "Langtext für Artikel und Detailseiten: Typografie-Plugin mit eigenen Titelgrößen 24 / 20 / 18 / 16 px, Inline-Code violett, Links indigo, Tabellen scrollbar.",
+      "aliases": [
+        "Rich text",
+        "Artikel",
+        "Markdown",
+        "typography"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "mirage/prose-docs",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose docs",
+      "de": "Langtext Doku",
+      "summary": "Langtext der Doku mit invertierten Farben im Dunkelmodus und Sprungzielen unter der Kopfleiste.",
+      "aliases": [
+        "Documentation",
+        "Doku",
+        "Markdown"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "mirage/heading-anchor",
+      "group": "content",
+      "kind": "prose",
+      "name": "Heading anchor",
+      "de": "Überschriften-Raute",
+      "summary": "Raute rechts neben Überschriften, die beim Überfahren in 200 ms einblendet und sich beim Zeigen türkis färbt.",
+      "aliases": [
+        "Anchor",
+        "Permalink",
+        "Sprunglink",
+        "#"
+      ],
+      "component": "HeadingAnchor"
+    },
+    {
+      "id": "mirage/prose-gallery",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose gallery",
+      "de": "Bildergalerie",
+      "summary": "Galerie im Langtext als Raster 1 / 2 / 3 Spalten ohne Rundung und Schatten.",
+      "aliases": [
+        "Gallery",
+        "Bilder",
+        "Raster"
+      ],
+      "component": "ProseGallery"
+    },
+    {
+      "id": "mirage/code-inline",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code",
+      "de": "Code im Text",
+      "summary": "Code im Fließtext: grau hinterlegt, violette Schrift, Gewicht 500, ohne Backticks.",
+      "aliases": [
+        "code",
+        "Inline-Code",
+        "Monospace"
+      ],
+      "component": "Code"
+    },
+    {
+      "id": "mirage/code-inline-plain",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code plain",
+      "de": "Code schlicht",
+      "summary": "Code in Merkmalskarten, grau hinterlegt, Schrift erbt die Farbe.",
+      "aliases": [
+        "code",
+        "schlicht"
+      ],
+      "component": "Code"
+    },
+    {
+      "id": "mirage/code-inline-soft",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code soft",
+      "de": "Code zart",
+      "summary": "Code in Schrittlisten auf Schwarz bzw. Weiß 5 / 10 %.",
+      "aliases": [
+        "code",
+        "zart"
+      ],
+      "component": "Code"
+    },
+    {
+      "id": "mirage/code-package",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Package name",
+      "de": "Paketname",
+      "summary": "Paketname in Monospace 12 px, gedämpft.",
+      "aliases": [
+        "package",
+        "Paket",
+        "mono"
+      ],
+      "component": "Code"
+    },
+    {
+      "id": "mirage/code-block",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code block",
+      "de": "Codeblock",
+      "summary": "Codeblock auf #292d3e im Farbschema der Vorlage, waagrecht scrollbar, Kopiertaste ab sm mit Meldung, optional Zeilennummern und Fokuszeilen.",
+      "aliases": [
+        "pre",
+        "Code",
+        "Snippet",
+        "Syntax highlighting"
+      ],
+      "component": "CodeBlock"
+    },
+    {
+      "id": "mirage/code-snippet",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code snippet tabs",
+      "de": "Code mit Reitern",
+      "summary": "Codebeispiele mit Reitern, Rahmen 12 px Rundung und Schatten, per Pfeiltasten umschaltbar.",
+      "aliases": [
+        "Code tabs",
+        "Reiter",
+        "Beispiele"
+      ],
+      "component": "CodeSnippet"
+    },
+    {
+      "id": "mirage/kbd",
+      "group": "content",
+      "kind": "kbd",
+      "name": "Keyboard key",
+      "de": "Tastenkappe",
+      "summary": "Taste als kleine Kappe in Monospace mit feinem Innenring.",
+      "aliases": [
+        "kbd",
+        "Taste",
+        "Shortcut",
+        "Tastenkürzel"
+      ],
+      "component": "Kbd"
+    },
+    {
+      "id": "mirage/table",
+      "group": "content",
+      "kind": "table",
+      "name": "Table",
+      "de": "Tabelle",
+      "summary": "Tabelle im Stil der Prosa mit Kopflinie gray-300 und Zeilenlinien gray-200, waagrecht scrollbar.",
+      "aliases": [
+        "Table",
+        "Tabelle",
+        "Daten"
+      ],
+      "component": "Table"
+    },
+    {
+      "id": "mirage/table-card",
+      "group": "content",
+      "kind": "table",
+      "name": "Table in card",
+      "de": "Tabelle in Karte",
+      "summary": "Dieselbe Tabelle auf der Standardkarte (gray-100, dunkel Mirage).",
+      "aliases": [
+        "Table card",
+        "Tabelle"
+      ],
+      "component": "Table"
+    },
+    {
+      "id": "mirage/figure",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure",
+      "de": "Abbildung",
+      "summary": "Bild mit Unterschrift; Bild als Platzhalterfläche mit 12 px Rundung und Schatten.",
+      "aliases": [
+        "Figure",
+        "Bild",
+        "Caption",
+        "Bildunterschrift"
+      ],
+      "component": "Figure"
+    },
+    {
+      "id": "mirage/figure-plain",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure plain",
+      "de": "Abbildung schlicht",
+      "summary": "Abbildung ohne Rundung und Schatten (no-format).",
+      "aliases": [
+        "Figure",
+        "no-format"
+      ],
+      "component": "Figure"
+    },
+    {
+      "id": "mirage/rule-diamond",
+      "group": "content",
+      "kind": "divider",
+      "name": "Diamond rule",
+      "de": "Rauten-Trennlinie",
+      "summary": "Feine 2 px Linie mit gedrehten Quadraten an beiden Enden, hell gray-200, dunkel #242734.",
+      "aliases": [
+        "Divider",
+        "Trennlinie",
+        "Raute",
+        "hr"
+      ],
+      "component": "RuleDiamond"
+    },
+    {
+      "id": "mirage/header-back-link",
+      "group": "content",
+      "kind": "link",
+      "name": "Back link",
+      "de": "Zurück-Link",
+      "summary": "Zurück-Link mit gespiegeltem Pfeil, 60 % Deckkraft, beim Überfahren voll und 2 px nach links.",
+      "aliases": [
+        "Zurück",
+        "Back",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "id": "mirage/blog-header",
+      "group": "content",
+      "kind": "hero",
+      "name": "Blog header",
+      "de": "Blogkopf",
+      "summary": "Mittiger Kopf der Blogliste mit fettem Titel, Einleitung und Rauten-Trennlinie.",
+      "aliases": [
+        "Blog hero",
+        "Blogliste",
+        "Kopfbereich"
+      ],
+      "component": "BlogHeader"
+    },
+    {
+      "id": "mirage/article-header",
+      "group": "content",
+      "kind": "hero",
+      "name": "Article header",
+      "de": "Artikelkopf",
+      "summary": "Artikelkopf mit Zurück-Link, Titel, Datum, Rauten-Linie und großem Titelbild-Platzhalter.",
+      "aliases": [
+        "Article hero",
+        "Blogartikel",
+        "Kopfbereich"
+      ],
+      "component": "ArticleHeader"
+    },
+    {
+      "id": "mirage/extension-header",
+      "group": "content",
+      "kind": "hero",
+      "name": "Extension header",
+      "de": "Erweiterungskopf",
+      "summary": "Kopf einer Erweiterungsseite mit Farbkachel und Symbol, Titel, Paketname, Kurztext und Marken.",
+      "aliases": [
+        "Plugin header",
+        "Detailkopf",
+        "Kopfbereich"
+      ],
+      "component": "ExtensionHeader"
+    }
+  ]
 }

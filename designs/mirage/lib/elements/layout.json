@@ -196,6 +196,20 @@
         "Embed"
       ],
       "component": "AspectRatio"
+    },
+    {
+      "id": "mirage/section",
+      "group": "layout",
+      "kind": "section",
+      "name": "Section",
+      "de": "Seitenabschnitt",
+      "summary": "Abschnitt mit den Abständen der Vorlage (64, 80 oder 96 px nach oben, letzter mit 96 px nach unten), auf Wunsch im Seitencontainer.",
+      "aliases": [
+        "Abschnitt",
+        "Block",
+        "Section spacing"
+      ],
+      "component": "Section"
     }
   ]
 }

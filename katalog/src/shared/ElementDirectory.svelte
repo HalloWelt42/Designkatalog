@@ -82,8 +82,8 @@
               {#if row.sink}
                 <a
                   class="show"
-                  href="{root}ansicht/?design={row.design.slug}&demo={row.sink.slug}&el={encodeURIComponent(el.id)}"
-                  title="Im Kitchensink zeigen"
+                  href="{root}ansicht/?design={row.design.slug}&demo={el.demo ?? row.sink.slug}&el={encodeURIComponent(el.id)}"
+                  title={el.demo ? "Auf der Seite zeigen" : "Im Kitchensink zeigen"}
                 >
                   <i class="fa-solid fa-eye" aria-hidden="true"></i><span class="sr">Im Kitchensink zeigen</span>
                 </a>

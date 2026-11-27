@@ -1,4 +1,1144 @@
 {
   "group": "display",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/card",
+      "group": "display",
+      "kind": "card",
+      "name": "Card",
+      "de": "Standardkarte",
+      "summary": "Fläche der Unterseiten: hell gray-100, dunkel mirage, Radius 16 px; als Link mit hellerem Grund und feinem Ring beim Überfahren.",
+      "aliases": [
+        "Karte",
+        "Kachel",
+        "Box",
+        "Panel",
+        "Surface"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "mirage/card-panel",
+      "group": "display",
+      "kind": "card",
+      "name": "Panel",
+      "de": "Startseiten-Panel",
+      "summary": "Großes Panel der Startseite (gray-200 60 %) mit Überzeile und Abschnittstitel, schmal zentriert, ab 400 px linksbündig.",
+      "aliases": [
+        "Abschnittsfläche",
+        "Section card",
+        "Panel"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "mirage/card-deep",
+      "group": "display",
+      "kind": "card",
+      "name": "Card deep",
+      "de": "Karte tief",
+      "summary": "Standardkarte mit der alternativen dunklen Fläche #1a1a2e, etwa für Formulare und Infokästen.",
+      "aliases": [
+        "Formularkarte",
+        "dunkle Karte"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "mirage/card-bordered",
+      "group": "display",
+      "kind": "card",
+      "name": "Card bordered",
+      "de": "Karte mit Rahmen",
+      "summary": "Weiße Karte mit Rahmen gray-200 und kleinem Schatten, dunkel slate-800 50 %; als Link Rahmen indigo und Schatten md.",
+      "aliases": [
+        "Outline card",
+        "weiße Karte",
+        "Rahmenkarte"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "mirage/card-inset",
+      "group": "display",
+      "kind": "card",
+      "name": "Card inset",
+      "de": "Innenfläche",
+      "summary": "Innenfläche in Panels: weiß 50 %, dunkel slate-950 30 %.",
+      "aliases": [
+        "Inset",
+        "eingebettete Fläche",
+        "Unterkarte"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "mirage/card-tinted",
+      "group": "display",
+      "kind": "card",
+      "name": "Tinted tile",
+      "de": "Farbkachel",
+      "summary": "Kachel der Startseite mit zartem Verlauf in Gelb, Limette, Indigo oder Oliv, großes Icon, Titel und Untertitel; dunkel einheitlich mirage.",
+      "aliases": [
+        "Kachel",
+        "Verlaufskarte",
+        "Feature tile"
+      ],
+      "component": "CardTinted"
+    },
+    {
+      "id": "mirage/card-feature",
+      "group": "display",
+      "kind": "card",
+      "name": "Feature card",
+      "de": "Merkmalskarte",
+      "summary": "Zentrierte Merkmalskarte, deren mintgrüne Icon-Kachel 24 px über die Oberkante ragt.",
+      "aliases": [
+        "Feature",
+        "Merkmal",
+        "Vorteil",
+        "Icon-Karte",
+        "overhang"
+      ],
+      "component": "CardFeature"
+    },
+    {
+      "id": "mirage/card-gradient-border",
+      "group": "display",
+      "kind": "card",
+      "name": "Gradient border card",
+      "de": "Produktkarte mit Verlaufsrahmen",
+      "summary": "Link-Karte mit 2 px Verlaufsrahmen, Leuchtflecken, getönter Marke, Häkchenliste und Pfeil-Link; Ring und Flecken werden beim Überfahren kräftiger.",
+      "aliases": [
+        "Produktkarte",
+        "Verlaufsrahmen",
+        "Glow card"
+      ],
+      "component": "CardGradientBorder"
+    },
+    {
+      "id": "mirage/card-spotlight",
+      "group": "display",
+      "kind": "card",
+      "name": "Spotlight card",
+      "de": "Werbeblock",
+      "summary": "Großer Werbeblock mit Rasterlinien, drei Leuchtflecken, Verlaufsmarke, zweiteiligem Titel mit Verlaufszeile, Pillenknopf und Eckwinkeln.",
+      "aliases": [
+        "CTA",
+        "Promo",
+        "Hero card",
+        "Aufruf"
+      ],
+      "component": "CardSpotlight"
+    },
+    {
+      "id": "mirage/card-corners",
+      "group": "display",
+      "kind": "card",
+      "name": "Corner brackets",
+      "de": "Eckwinkel",
+      "summary": "Vier Eckwinkel aus je zwei 2 px Kanten als Dekor in einer Fläche.",
+      "aliases": [
+        "Ecken",
+        "Brackets",
+        "Rahmenecken"
+      ],
+      "component": "CardCorners"
+    },
+    {
+      "id": "mirage/card-testimonial",
+      "group": "display",
+      "kind": "testimonial",
+      "name": "Testimonial card",
+      "de": "Bewertungskarte",
+      "summary": "Zitatkarte mit hellem Verlauf und feinem Rahmen, Fuß mit Initialen-Avatar, Name, Rolle und runder Video-Taste.",
+      "aliases": [
+        "Stimme",
+        "Kundenstimme",
+        "Zitat",
+        "Review",
+        "Quote"
+      ],
+      "component": "TestimonialCard"
+    },
+    {
+      "id": "mirage/card-feedback",
+      "group": "display",
+      "kind": "testimonial",
+      "name": "Feedback card",
+      "de": "Rückmeldungskarte",
+      "summary": "Kleine weiße Zitatkarte für ein Mauerwerk-Raster, kleiner Avatar, Name optional als Link.",
+      "aliases": [
+        "Rückmeldung",
+        "Masonry",
+        "Kommentar",
+        "Feedback"
+      ],
+      "component": "TestimonialCard"
+    },
+    {
+      "id": "mirage/logo-mark",
+      "group": "display",
+      "kind": "icons",
+      "name": "Logo placeholder",
+      "de": "Logo-Platzhalter",
+      "summary": "Neutrales Logo-Feld aus Rundquadrat mit Kürzel und zwei Wortbalken in Schriftfarbe, ersetzt fremde Logos.",
+      "aliases": [
+        "Logo",
+        "Marke",
+        "Platzhalterlogo"
+      ],
+      "component": "LogoMark"
+    },
+    {
+      "id": "mirage/card-partner",
+      "group": "display",
+      "kind": "card",
+      "name": "Partner card",
+      "de": "Partnerkarte",
+      "summary": "Partnerkarte mit Logo-Feld und Text, hebt sich beim Überfahren 2 px mit Schatten und Ring; sichtbarer Tastaturfokus.",
+      "aliases": [
+        "Sponsor",
+        "Partner",
+        "Logo-Karte"
+      ],
+      "component": "CardPartner"
+    },
+    {
+      "id": "mirage/card-partner-slot",
+      "group": "display",
+      "kind": "card",
+      "name": "Partner slot",
+      "de": "Partnerplatz",
+      "summary": "Kleiner Partnerplatz für Seitenleisten mit Logo und Unterschrift, Hover mit Ring.",
+      "aliases": [
+        "Seitenleiste",
+        "Partner",
+        "Werbeplatz"
+      ],
+      "component": "PartnerSlot"
+    },
+    {
+      "id": "mirage/sponsor-slot",
+      "group": "display",
+      "kind": "card",
+      "name": "Sponsor slot",
+      "de": "Sponsorplatz",
+      "summary": "Nur Logo mit 70 % Deckkraft, beim Überfahren voll, optional mit kleinem Link und Trennlinie.",
+      "aliases": [
+        "Sponsor",
+        "Förderer",
+        "Logo"
+      ],
+      "component": "PartnerSlot"
+    },
+    {
+      "id": "mirage/card-lime",
+      "group": "display",
+      "kind": "card",
+      "name": "Lime box",
+      "de": "Limetten-Kasten",
+      "summary": "Kasten mit Limetten-Verlauf, Titel, Text und Limetten-Knopf; dunkel fast schwarz.",
+      "aliases": [
+        "Sponsor CTA",
+        "Förderer",
+        "grüne Box"
+      ],
+      "component": "CardLime"
+    },
+    {
+      "id": "mirage/list-steps",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Step list",
+      "de": "Schrittliste",
+      "summary": "Nummerierte Schritte als helle Zeilen mit getönter Icon-Kachel (blau, violett, cyan) und Duoton-Icon.",
+      "aliases": [
+        "Schritte",
+        "Anleitung",
+        "Steps",
+        "How-to"
+      ],
+      "component": "StepList"
+    },
+    {
+      "id": "mirage/card-blog",
+      "group": "display",
+      "kind": "card",
+      "name": "Blog card",
+      "de": "Blog-Karte",
+      "summary": "Artikel-Karte mit Titelbild-Platzhalter, Titel, Datum und Teaser; beim Überfahren violetter Grund, Lichtfleck und Pfeilschub.",
+      "aliases": [
+        "Artikel",
+        "Beitrag",
+        "Post",
+        "News"
+      ],
+      "component": "CardBlog"
+    },
+    {
+      "id": "mirage/card-extension",
+      "group": "display",
+      "kind": "card",
+      "name": "Extension card",
+      "de": "Erweiterungskarte",
+      "summary": "Weiße Karte mit Icon-Kachel im Verlauf, Zustandsmarken, Name, Paketname, Teaser, Plattform-Tags und Bewertung.",
+      "aliases": [
+        "Plugin",
+        "Paket",
+        "Erweiterung",
+        "App card"
+      ],
+      "component": "CardExtension"
+    },
+    {
+      "id": "mirage/card-bundle",
+      "group": "display",
+      "kind": "card",
+      "name": "Bundle card",
+      "de": "Paketkarte",
+      "summary": "Fassung der Erweiterungskarte für Bündel: bernsteinfarbene Kachel und Rand beim Überfahren, Preis und Streichpreis.",
+      "aliases": [
+        "Bundle",
+        "Paket",
+        "Angebot"
+      ],
+      "component": "CardExtension"
+    },
+    {
+      "id": "mirage/card-banner",
+      "group": "display",
+      "kind": "card",
+      "name": "Gradient banner",
+      "de": "Verlaufsbanner",
+      "summary": "Breiter Link-Banner in Lila und Indigo mit Glas-Icon-Kachel, Titel, Text und weißem Knopf.",
+      "aliases": [
+        "Banner",
+        "Werbebanner",
+        "Hinweisbanner"
+      ],
+      "component": "CardBanner"
+    },
+    {
+      "id": "mirage/card-banner-violet",
+      "group": "display",
+      "kind": "card",
+      "name": "Compare banner",
+      "de": "Vergleichsbanner",
+      "summary": "Großer violetter Banner mit Radius 24 px, Leuchtflecken, Häkchenliste und weißem Knopf.",
+      "aliases": [
+        "Banner",
+        "Vorteile",
+        "Liste"
+      ],
+      "component": "CardBanner"
+    },
+    {
+      "id": "mirage/card-banner-amber",
+      "group": "display",
+      "kind": "card",
+      "name": "Amber banner",
+      "de": "Bernsteinkasten",
+      "summary": "Zentrierter Kasten im Verlauf Bernstein zu Orange mit weißem Text und Knopf.",
+      "aliases": [
+        "Banner",
+        "Abo",
+        "orange Box"
+      ],
+      "component": "CardBanner"
+    },
+    {
+      "id": "mirage/card-cta",
+      "group": "display",
+      "kind": "card",
+      "name": "CTA box",
+      "de": "Aufrufbox",
+      "summary": "Zentrierte Aufrufbox am Seitenende mit Titel, Text und Knopfgruppe (gray-100, dunkel mirage).",
+      "aliases": [
+        "Call to action",
+        "CTA",
+        "Aufruf",
+        "Abschluss"
+      ],
+      "component": "CardCta"
+    },
+    {
+      "id": "mirage/card-cta-sky",
+      "group": "display",
+      "kind": "card",
+      "name": "CTA box sky",
+      "de": "Aufrufbox hellblau",
+      "summary": "Aufrufbox mit hellem Blau-Cyan-Verlauf, dunkel grau.",
+      "aliases": [
+        "CTA",
+        "blau"
+      ],
+      "component": "CardCta"
+    },
+    {
+      "id": "mirage/media-object",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Media object",
+      "de": "Medienobjekt",
+      "summary": "Icon-Kachel links, Titel und Text rechts; Kacheln mint, limette, weiß oder grau in drei Größen.",
+      "aliases": [
+        "Icon mit Text",
+        "Media",
+        "Zeile mit Icon"
+      ],
+      "component": "MediaObject"
+    },
+    {
+      "id": "mirage/card-checklist",
+      "group": "display",
+      "kind": "card",
+      "name": "Checklist panel",
+      "de": "Infokasten mit Häkchen",
+      "summary": "Großer Infokasten mit Titel und Häkchenzeilen in mintgrünen Kacheln (dunkel #1a1a2e).",
+      "aliases": [
+        "Vorteile",
+        "Checkliste",
+        "Info panel"
+      ],
+      "component": "CardChecklist"
+    },
+    {
+      "id": "mirage/stat",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat",
+      "de": "Statistik",
+      "summary": "Zahlkachel mit großer Zahl und kleiner Bezeichnung, zentriert (gray-100, dunkel mirage).",
+      "aliases": [
+        "Kennzahl",
+        "KPI",
+        "Zahl",
+        "Metric"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "mirage/stat-emerald",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat emerald",
+      "de": "Statistik grün",
+      "summary": "Zahlkachel im smaragdgrünen Verlauf mit fetter grüner Zahl.",
+      "aliases": [
+        "Kennzahl",
+        "positiv"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "mirage/stat-gray",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat gray",
+      "de": "Statistik grau",
+      "summary": "Grauer Gegenpart zur grünen Zahlkachel.",
+      "aliases": [
+        "Kennzahl",
+        "Vergleich"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "mirage/card-compare",
+      "group": "display",
+      "kind": "card",
+      "name": "Compare card",
+      "de": "Vergleichskarte",
+      "summary": "Karte mit smaragdgrünem Verlauf und Ring, Titel und Punkten mit Häkchen im Kreis.",
+      "aliases": [
+        "Vergleich",
+        "Pro",
+        "Vorteile"
+      ],
+      "component": "CardCompare"
+    },
+    {
+      "id": "mirage/card-compare-neutral",
+      "group": "display",
+      "kind": "card",
+      "name": "Compare card neutral",
+      "de": "Vergleichskarte neutral",
+      "summary": "Graue Gegenkarte mit Strichpunkten.",
+      "aliases": [
+        "Vergleich",
+        "Contra"
+      ],
+      "component": "CardCompare"
+    },
+    {
+      "id": "mirage/card-compare-code",
+      "group": "display",
+      "kind": "card",
+      "name": "Code compare card",
+      "de": "Codevergleich",
+      "summary": "Grüne Fläche mit Befehlszeilen samt Präfix und kleinem Codefeld.",
+      "aliases": [
+        "Befehl",
+        "Terminal",
+        "Code"
+      ],
+      "component": "CardCompare"
+    },
+    {
+      "id": "mirage/card-tile",
+      "group": "display",
+      "kind": "card",
+      "name": "Feature tile",
+      "de": "Merkmal-Kachel",
+      "summary": "Kleine Kachel gray-50 mit Ring, beim Überfahren eine Stufe kräftiger.",
+      "aliases": [
+        "Kachel",
+        "Merkmal",
+        "Tile"
+      ],
+      "component": "CardTile"
+    },
+    {
+      "id": "mirage/bar-chart",
+      "group": "display",
+      "kind": "stat",
+      "name": "Bar chart",
+      "de": "Balkendiagramm",
+      "summary": "Waagrechte Balken mit Bezeichnung und Wert in einer Karte; die Balken wachsen beim ersten Sichtbarwerden gestaffelt von links.",
+      "aliases": [
+        "Diagramm",
+        "Chart",
+        "Balken",
+        "Vergleich"
+      ],
+      "component": "BarChart"
+    },
+    {
+      "id": "mirage/card-audience",
+      "group": "display",
+      "kind": "card",
+      "name": "Audience card",
+      "de": "Zielgruppenkarte",
+      "summary": "Getönte Karte mit Ring, Icon-Kachel und farbigem Titel in Smaragd, Violett oder Himmelblau.",
+      "aliases": [
+        "Zielgruppe",
+        "getönte Karte",
+        "Feature"
+      ],
+      "component": "CardAudience"
+    },
+    {
+      "id": "mirage/card-person",
+      "group": "display",
+      "kind": "card",
+      "name": "Person card",
+      "de": "Personenkarte",
+      "summary": "Große Personenkarte mit grünem Verlauf, Initialen-Avatar 112 px, Name, Rolle und Text.",
+      "aliases": [
+        "Team",
+        "Person",
+        "Dozent",
+        "Profil"
+      ],
+      "component": "CardPerson"
+    },
+    {
+      "id": "mirage/card-person-small",
+      "group": "display",
+      "kind": "card",
+      "name": "Person card small",
+      "de": "Personenkarte klein",
+      "summary": "Kleine zentrierte Personenkarte mit Avatar 80 px.",
+      "aliases": [
+        "Team",
+        "Person"
+      ],
+      "component": "CardPerson"
+    },
+    {
+      "id": "mirage/card-person-team",
+      "group": "display",
+      "kind": "card",
+      "name": "Team card",
+      "de": "Teamkarte",
+      "summary": "Zentrierte Teamkarte mit Avatar 96 px und Kontakt-Links.",
+      "aliases": [
+        "Team",
+        "Kontakt",
+        "Person"
+      ],
+      "component": "CardPerson"
+    },
+    {
+      "id": "mirage/card-support",
+      "group": "display",
+      "kind": "card",
+      "name": "Support card",
+      "de": "Hilfe-Karte",
+      "summary": "Zentrierte Link-Karte mit Icon-Kreis, hebt sich beim Überfahren 4 px mit Schatten, der Kreis dreht sich leicht.",
+      "aliases": [
+        "Hilfe",
+        "Support",
+        "Kontakt"
+      ],
+      "component": "CardSupport"
+    },
+    {
+      "id": "mirage/card-hint-warm",
+      "group": "display",
+      "kind": "card",
+      "name": "Hint warm",
+      "de": "Hinweisfläche warm",
+      "summary": "Hinweisfläche mit warmem Verlauf von Pfirsich zu Hellblau.",
+      "aliases": [
+        "Hinweis",
+        "Info",
+        "Notiz"
+      ],
+      "component": "CardHint"
+    },
+    {
+      "id": "mirage/card-hint-violet",
+      "group": "display",
+      "kind": "card",
+      "name": "Hint violet",
+      "de": "Hinweisfläche violett",
+      "summary": "Violette Hinweisfläche mit Rahmen und violettem Icon-Kreis.",
+      "aliases": [
+        "Hinweis",
+        "Kontakt",
+        "Info"
+      ],
+      "component": "CardHint"
+    },
+    {
+      "id": "mirage/card-hint-plain",
+      "group": "display",
+      "kind": "card",
+      "name": "Hint plain",
+      "de": "Fußhinweis",
+      "summary": "Ruhiger Hinweis gray-50 mit Rahmen.",
+      "aliases": [
+        "Hinweis",
+        "Fußnote"
+      ],
+      "component": "CardHint"
+    },
+    {
+      "id": "mirage/device-sketch",
+      "group": "display",
+      "kind": "icons",
+      "name": "Device sketch",
+      "de": "Gerätezeichnung",
+      "summary": "Laptop als Strichzeichnung mit grauen Flächen, ersetzt Gerätefotos.",
+      "aliases": [
+        "Laptop",
+        "Gerät",
+        "Illustration",
+        "Mockup"
+      ],
+      "component": "DeviceSketch"
+    },
+    {
+      "id": "mirage/card-ad",
+      "group": "display",
+      "kind": "card",
+      "name": "Ad card",
+      "de": "Werbekarte",
+      "summary": "Werbekarte der Seitenleiste mit angeschnittener Gerätezeichnung, Funkelsternen und schrägen Lichtstreifen; das Gerät hebt sich beim Überfahren.",
+      "aliases": [
+        "Anzeige",
+        "Werbung",
+        "Seitenleiste",
+        "Promo"
+      ],
+      "component": "CardAd"
+    },
+    {
+      "id": "mirage/card-ad-gradient",
+      "group": "display",
+      "kind": "card",
+      "name": "Ad card gradient",
+      "de": "Werbekarte farbig",
+      "summary": "Werbekarte im Farbverlauf (Himmel, Lila, Bernstein, Smaragd) mit Glas-Kachel und Knopf-Attrappe.",
+      "aliases": [
+        "Anzeige",
+        "Werbung",
+        "Promo"
+      ],
+      "component": "CardAd"
+    },
+    {
+      "id": "mirage/carousel",
+      "group": "display",
+      "kind": "carousel",
+      "name": "Carousel",
+      "de": "Karussell",
+      "summary": "Bildfläche 16:9 mit runden Pfeiltasten, Punkten und weichem Einblenden; per Pfeiltasten bedienbar.",
+      "aliases": [
+        "Slider",
+        "Galerie",
+        "Bilder",
+        "Slideshow"
+      ],
+      "component": "Carousel"
+    },
+    {
+      "id": "mirage/card-showcase",
+      "group": "display",
+      "kind": "card",
+      "name": "Showcase card",
+      "de": "Präsentationskarte",
+      "summary": "Karte mit Bildkarussell, Marke, App-Kachel, Titel, Text und kleinem Knopf; Schatten beim Überfahren.",
+      "aliases": [
+        "Showcase",
+        "Referenz",
+        "App",
+        "Projekt"
+      ],
+      "component": "CardShowcase"
+    },
+    {
+      "id": "mirage/card-photo",
+      "group": "display",
+      "kind": "card",
+      "name": "Photo card",
+      "de": "Fotokarte",
+      "summary": "Fotowand-Karte mit Skelett, Bildfläche und Unterschrift im Verlauf; wächst beim Überfahren, Link-Pille blendet ein.",
+      "aliases": [
+        "Foto",
+        "Bild",
+        "Galerie",
+        "Masonry"
+      ],
+      "component": "CardPhoto"
+    },
+    {
+      "id": "mirage/card-asset",
+      "group": "display",
+      "kind": "card",
+      "name": "Asset tile",
+      "de": "Markenkachel",
+      "summary": "Feste helle oder dunkle Kachel mit Zeichen, das beim Überfahren wächst, und Herunterladen-Taste.",
+      "aliases": [
+        "Logo",
+        "Download",
+        "Marke",
+        "Brand"
+      ],
+      "component": "CardAsset"
+    },
+    {
+      "id": "mirage/window-mockup",
+      "group": "display",
+      "kind": "card",
+      "name": "Window mockup",
+      "de": "Fensterattrappe",
+      "summary": "Fenster mit Titelleiste und drei Ampelpunkten, Inhalt als halbtransparente Fläche.",
+      "aliases": [
+        "Fenster",
+        "Mockup",
+        "Browser",
+        "App-Fenster"
+      ],
+      "component": "WindowMockup"
+    },
+    {
+      "id": "mirage/badge-new",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge new",
+      "de": "Neu-Marke",
+      "summary": "Winzige grüne Marke 10 px fett für neue Einträge.",
+      "aliases": [
+        "Neu",
+        "New",
+        "Label",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-tinted",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge tinted",
+      "de": "Getönte Marke",
+      "summary": "Getönte Pille in Karten (blau, smaragd, himmel) mit Icon.",
+      "aliases": [
+        "Tag",
+        "Label",
+        "Kategorie",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-neutral",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge neutral",
+      "de": "Neutrale Marke",
+      "summary": "Graue Pille mit Ring für Kürzel.",
+      "aliases": [
+        "Kürzel",
+        "Tag",
+        "Plattform",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-status",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge status",
+      "de": "Zustandsmarke",
+      "summary": "Kleine Zustandspille: neutral, Erfolg, Paket, Rabatt.",
+      "aliases": [
+        "Status",
+        "Zustand",
+        "Label",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-tag",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge tag",
+      "de": "Plattform-Tag",
+      "summary": "Umrandete Pille mit Icon, klein und groß.",
+      "aliases": [
+        "Tag",
+        "Plattform",
+        "Schlagwort",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-gradient",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge gradient",
+      "de": "Verlaufsmarke",
+      "summary": "Pille im Verlauf Violett zu Fuchsia mit farbigem Schatten.",
+      "aliases": [
+        "Highlight",
+        "Marke",
+        "Promo",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-glass",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge glass",
+      "de": "Glasmarke",
+      "summary": "Halbtransparente Pille mit Unschärfe auf farbigen Flächen.",
+      "aliases": [
+        "Glas",
+        "Overlay",
+        "Label",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-highlight",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge highlight",
+      "de": "Hervorhebungsmarke",
+      "summary": "Grüner Verlauf, fett, mit Schatten, für ausgewählte Einträge.",
+      "aliases": [
+        "Empfohlen",
+        "Featured",
+        "Top",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-category",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge category",
+      "de": "Kategoriemarke",
+      "summary": "Lila Pille für Kategorien.",
+      "aliases": [
+        "Kategorie",
+        "Rubrik",
+        "Tag",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-savings",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge savings",
+      "de": "Spar-Marke",
+      "summary": "Kleine grüne Marke, die oben rechts aus einer Taste ragt.",
+      "aliases": [
+        "Rabatt",
+        "Ersparnis",
+        "Sale",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-live",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge live",
+      "de": "Live-Marke",
+      "summary": "Grüne Pille mit pulsierendem Lebend-Punkt.",
+      "aliases": [
+        "Live",
+        "Aktiv",
+        "Online",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-plan",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge plan",
+      "de": "Planname",
+      "summary": "Graue Pille um den Plannamen in Titeln.",
+      "aliases": [
+        "Plan",
+        "Tarif",
+        "Stufe",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/badge-dashed",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge dashed",
+      "de": "Gestrichelte Marke",
+      "summary": "Pille mit gestricheltem Rahmen für leere oder offene Werte.",
+      "aliases": [
+        "Platzhalter",
+        "offen",
+        "dashed",
+        "Badge",
+        "Pill"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "mirage/live-dot",
+      "group": "display",
+      "kind": "badge",
+      "name": "Live dot",
+      "de": "Lebend-Punkt",
+      "summary": "Grüner Punkt 8 px mit pulsierendem Ring, steht bei reduzierter Bewegung still.",
+      "aliases": [
+        "Status",
+        "Online",
+        "Ping",
+        "Indikator"
+      ],
+      "component": "LiveDot"
+    },
+    {
+      "id": "mirage/chip-link",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip link",
+      "de": "Chip-Link",
+      "summary": "Pille mit Icon und Ring, wächst beim Überfahren auf 105 % und wird heller.",
+      "aliases": [
+        "Chip",
+        "Pille",
+        "Link",
+        "Tag"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "mirage/chip-static",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip static",
+      "de": "Chip ruhig",
+      "summary": "Ruhige Pille mit Icon ohne Ring und ohne Hover.",
+      "aliases": [
+        "Chip",
+        "Merkmal"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "mirage/chip-removable",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip removable",
+      "de": "Chip entfernbar",
+      "summary": "Pille mit Ring und runder Entfernen-Taste, etwa für gewählte Filter.",
+      "aliases": [
+        "Filter",
+        "Auswahl",
+        "Tag",
+        "dismissible"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "mirage/avatar",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar",
+      "de": "Avatar",
+      "summary": "Runder Verlaufskreis mit Initialen in fünf Größen von 28 bis 112 px.",
+      "aliases": [
+        "Profilbild",
+        "Initialen",
+        "Person",
+        "User"
+      ],
+      "component": "Avatar"
+    },
+    {
+      "id": "mirage/avatar-group",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar group",
+      "de": "Avatargruppe",
+      "summary": "Überlappende Avatare mit Ring in Seitenfarbe und Zahl für den Rest.",
+      "aliases": [
+        "Stapel",
+        "Teilnehmer",
+        "Team"
+      ],
+      "component": "AvatarGroup"
+    },
+    {
+      "id": "mirage/list-group",
+      "group": "display",
+      "kind": "list-group",
+      "name": "List group",
+      "de": "Listengruppe",
+      "summary": "Liste in Kartenfläche mit Trennlinien, Icon, Titel, Beschreibung, Zusatz; Einträge als Link, aktiv oder gesperrt.",
+      "aliases": [
+        "Liste",
+        "Menüliste",
+        "List",
+        "Einträge"
+      ],
+      "component": "ListGroup"
+    },
+    {
+      "id": "mirage/list-group-flush",
+      "group": "display",
+      "kind": "list-group",
+      "name": "List group flush",
+      "de": "Listengruppe ohne Fläche",
+      "summary": "Listengruppe ohne eigene Fläche für Panels und Karten.",
+      "aliases": [
+        "Liste",
+        "flush"
+      ],
+      "component": "ListGroup"
+    },
+    {
+      "id": "mirage/accordion",
+      "group": "display",
+      "kind": "accordion",
+      "name": "Accordion",
+      "de": "Akkordeon",
+      "summary": "Nummerierte Karten mit Frage und rundem Pfeilkreis; offen grauer Grund, Pfeil dreht, Antwort klappt weich auf.",
+      "aliases": [
+        "FAQ",
+        "Fragen",
+        "Aufklappliste",
+        "Accordion"
+      ],
+      "component": "Accordion"
+    },
+    {
+      "id": "mirage/collapse",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Collapse",
+      "de": "Aufklappbereich",
+      "summary": "Kopf-Taste über die ganze Breite mit drehendem Pfeil, Inhalt mit animierter Höhe.",
+      "aliases": [
+        "Ausklappen",
+        "Disclosure",
+        "Details",
+        "Toggle"
+      ],
+      "component": "Collapse"
+    },
+    {
+      "id": "mirage/meta-panel",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Meta panel",
+      "de": "Infokasten",
+      "summary": "Aufklappbarer Kasten mit Überzeile und Kachelraster aus Bezeichnung und Wert, ab lg klebend.",
+      "aliases": [
+        "Details",
+        "Metadaten",
+        "Info",
+        "Seitenkasten"
+      ],
+      "component": "MetaPanel"
+    },
+    {
+      "id": "mirage/card-arrow",
+      "group": "display",
+      "kind": "icons",
+      "name": "Card arrow",
+      "de": "Kartenpfeil",
+      "summary": "Eigener Pfeil 29 x 27 aus Schaft und zweiteiliger Spitze in Schriftfarbe, auch gespiegelt.",
+      "aliases": [
+        "Pfeil",
+        "Arrow",
+        "weiter"
+      ],
+      "component": "CardArrow"
+    },
+    {
+      "id": "mirage/sparkle-star",
+      "group": "display",
+      "kind": "icons",
+      "name": "Sparkle star",
+      "de": "Sternchen",
+      "summary": "Vierzackiger gefüllter Stern als Funkeln und Ladezeichen.",
+      "aliases": [
+        "Stern",
+        "Funkeln",
+        "Sparkle"
+      ],
+      "component": "SparkleStar"
+    }
+  ]
 }

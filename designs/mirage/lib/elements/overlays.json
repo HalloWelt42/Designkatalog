@@ -1,4 +1,139 @@
 {
   "group": "overlays",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Dialog",
+      "de": "Dialog",
+      "summary": "Modal mit abgedunkeltem, leicht unscharfem Hintergrund: weiße Karte (dunkel Mirage) mit Ring, Leuchtfleck oben, Schließen-Taste, Titel, Text und Aktionen; zoomt sanft herein, Escape schließt.",
+      "aliases": [
+        "Modal",
+        "Popup",
+        "Overlay",
+        "Dialogfenster",
+        "Bestätigung"
+      ],
+      "component": "Dialog"
+    },
+    {
+      "id": "mirage/overlay-backdrop",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Backdrop",
+      "de": "Abdunklung",
+      "summary": "Schwarze Fläche mit 50 % Deckkraft und leichter Unschärfe hinter Dialog und Schublade; blendet in 300 ms ein.",
+      "aliases": [
+        "Backdrop",
+        "Hintergrund",
+        "Scrim",
+        "Overlay"
+      ]
+    },
+    {
+      "id": "mirage/overlay-close",
+      "group": "overlays",
+      "kind": "close-button",
+      "name": "Overlay close",
+      "de": "Schließen-Taste",
+      "summary": "Graues Kreuz oben rechts in Dialog und Schublade, beim Überfahren heller Grund.",
+      "aliases": [
+        "Schließen",
+        "Close",
+        "X",
+        "Kreuz"
+      ],
+      "component": "OverlayClose"
+    },
+    {
+      "id": "mirage/drawer",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Drawer",
+      "de": "Schublade",
+      "summary": "Schwebende Fläche, die von rechts hereinfährt, über der Abdunklung, mit Titel, Schließen-Taste, eigenem Bildlauf und Fußzeile für Aktionen.",
+      "aliases": [
+        "Seitenpanel",
+        "Off-Canvas",
+        "Sheet",
+        "Slide-over",
+        "Seitenleiste"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "mirage/drawer-bottom",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Bottom sheet",
+      "de": "Schublade unten",
+      "summary": "Blatt am unteren Rand mit Griffleiste, fährt von unten herein, höchstens 85 % der Bildschirmhöhe.",
+      "aliases": [
+        "Bottom sheet",
+        "Unteres Blatt",
+        "Aktionsblatt"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "mirage/menu",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu",
+      "de": "Aufklappmenü",
+      "summary": "Pillen-Taste mit Panel im Stil des Kopfleisten-Menüs: Einträge mit Icon und Tastenkürzel, Trenner, Warnfarbe, deaktivierte Einträge; voll mit Tastatur bedienbar.",
+      "aliases": [
+        "Dropdown",
+        "Kontextmenü",
+        "Aktionsmenü",
+        "Menu button",
+        "Mehr-Menü"
+      ],
+      "component": "Menu"
+    },
+    {
+      "id": "mirage/menu-item",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu item",
+      "de": "Menüeintrag",
+      "summary": "Eintrag im Aufklappmenü mit Limetten-Hover (dunkel Violett), Warnfarbe für gefährliche Aktionen, gedämpft wenn deaktiviert.",
+      "aliases": [
+        "Eintrag",
+        "Menu item",
+        "Aktion"
+      ]
+    },
+    {
+      "id": "mirage/tooltip",
+      "group": "overlays",
+      "kind": "tooltip",
+      "name": "Tooltip",
+      "de": "Kurzinfo",
+      "summary": "Dunkle Pille mit kurzem Text, erscheint beim Überfahren nach kurzer Verzögerung und beim Tastaturfokus, oben, unten, links oder rechts.",
+      "aliases": [
+        "Tooltip",
+        "Hinweis",
+        "Hover-Text",
+        "Title"
+      ],
+      "component": "Tooltip"
+    },
+    {
+      "id": "mirage/popover",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Popover",
+      "de": "Infofenster",
+      "summary": "Weißes Panel mit Titel, Text und Aktionen, öffnet per Klick an einer Pillen-Taste; Fokus springt hinein, Escape und Klick außerhalb schließen.",
+      "aliases": [
+        "Popover",
+        "Infobox",
+        "Flyout",
+        "Erklärung"
+      ],
+      "component": "Popover"
+    }
+  ]
 }

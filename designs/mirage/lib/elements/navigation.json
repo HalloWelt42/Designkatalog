@@ -1,4 +1,469 @@
 {
   "group": "navigation",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/navbar",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Navbar",
+      "de": "Kopfleiste",
+      "summary": "Klebende Kopfleiste: oben durchsichtig, beim Scrollen oder mit offenem Menü Glasfläche mit starker Unschärfe und feiner Unterkante; links Marke und Dropdowns, rechts Links, Leuchtring-Knopf und Menütaste.",
+      "aliases": [
+        "Header",
+        "Navigationsleiste",
+        "Topbar",
+        "Sticky Header",
+        "Kopfzeile",
+        "App Bar"
+      ],
+      "component": "Navbar"
+    },
+    {
+      "id": "mirage/nav-dropdown",
+      "group": "navigation",
+      "kind": "nav-dropdown",
+      "name": "Nav dropdown",
+      "de": "Menü der Kopfleiste",
+      "summary": "Pillen-Taste mit Icon und Pfeil, darunter ein weißes Panel (dunkel Mirage) mit großen Einträgen; öffnet beim Überfahren, schließt 200 ms nach dem Verlassen, per Tippen und Tastatur bedienbar.",
+      "aliases": [
+        "Dropdown",
+        "Mega-Menü",
+        "Flyout",
+        "Untermenü",
+        "Aufklappmenü Kopfleiste"
+      ],
+      "component": "NavDropdown"
+    },
+    {
+      "id": "mirage/nav-dropdown-item",
+      "group": "navigation",
+      "kind": "nav-dropdown",
+      "name": "Nav dropdown item",
+      "de": "Eintrag im Kopfleisten-Menü",
+      "summary": "Eintrag mit Icon-Kachel, Titel und Untertitel; beim Überfahren Limetten-Grund mit Ring (dunkel Violett), der Untertitel läuft aus und ein Pfeil gleitet herein.",
+      "aliases": [
+        "Menüeintrag",
+        "Dropdown item",
+        "Menu item"
+      ],
+      "component": "NavDropdownItem"
+    },
+    {
+      "id": "mirage/nav-pill",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Nav pill",
+      "de": "Navigationspille",
+      "summary": "Einfacher Link in der Kopfleiste als graue Pille, dunkel mit feinem Innenring; aktive Seite violett hinterlegt, deaktiviert gedämpft.",
+      "aliases": [
+        "Nav-Link",
+        "Menülink",
+        "Navigationslink",
+        "Pill link"
+      ],
+      "component": "NavPill"
+    },
+    {
+      "id": "mirage/nav-hint",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Nav hint",
+      "de": "Hinweis mit Pfeil",
+      "summary": "Grauer Hinweistext in der Kopfleiste mit Pfeil, der einmal pro Sekunde nach rechts stupst.",
+      "aliases": [
+        "Hinweis",
+        "Teaser",
+        "Bounce arrow",
+        "Callout"
+      ],
+      "component": "NavHint"
+    },
+    {
+      "id": "mirage/nav-cta",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Glow ring button",
+      "de": "Leuchtring-Knopf",
+      "summary": "Pille mit umlaufendem Farbring aus einem drehenden Kegelverlauf und Indigo-Schein unten; beim Überfahren breiter und schneller drehend.",
+      "aliases": [
+        "Handlungsaufruf",
+        "CTA",
+        "Glow button",
+        "Conic gradient",
+        "Farbring"
+      ],
+      "component": "NavCta"
+    },
+    {
+      "id": "mirage/nav-search",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Search button",
+      "de": "Such-Taste",
+      "summary": "Pillen-Taste mit Lupe, Beschriftung und Tastenkürzel, wahlweise mit Strg+K als Tastenbefehl.",
+      "aliases": [
+        "Suche",
+        "Search",
+        "Suchen",
+        "Command K"
+      ],
+      "component": "NavSearch"
+    },
+    {
+      "id": "mirage/nav-arrow",
+      "group": "navigation",
+      "kind": "icons",
+      "name": "Arrow mark",
+      "de": "Pfeil-Motiv",
+      "summary": "Prägender Pfeil der Vorlage mit langem Schaft und zweiteiliger Spitze, gefüllt und konturiert, für Links, Karten und Menüs.",
+      "aliases": [
+        "Pfeil",
+        "Arrow",
+        "Weiter-Pfeil"
+      ],
+      "component": "NavArrow"
+    },
+    {
+      "id": "mirage/hamburger-toggle",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Hamburger toggle",
+      "de": "Menütaste",
+      "summary": "Drei Striche verschwinden gestaffelt nach rechts, zwei Balken fliegen von oben zu einem Kreuz zusammen.",
+      "aliases": [
+        "Burger",
+        "Hamburger",
+        "Menü-Taste",
+        "Menu button"
+      ],
+      "component": "HamburgerToggle"
+    },
+    {
+      "id": "mirage/mobile-menu",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Mobile menu",
+      "de": "Menü-Glasblatt",
+      "summary": "Natives Popover aus grauem Glas: am Telefon unter der Kopfleiste bis kurz über den unteren Rand, ab lg schwebendes Panel rechts; große Links in zwei Spalten, Werkzeugzeile und Leuchtring-Knopf.",
+      "aliases": [
+        "Telefonmenü",
+        "Off-Canvas",
+        "Mobile Navigation",
+        "Hauptmenü",
+        "Popover-Menü"
+      ],
+      "component": "MobileMenu"
+    },
+    {
+      "id": "mirage/mobile-menu-link",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Mobile menu link",
+      "de": "Link im Menü-Glasblatt",
+      "summary": "Großer gedämpfter Link, beim Überfahren voll sichtbar und leicht nach rechts; aktive Seite mittelfett mit Icon, optional Neu-Marke.",
+      "aliases": [
+        "Menülink",
+        "Mobile link"
+      ],
+      "component": "MobileMenuLink"
+    },
+    {
+      "id": "mirage/theme-switch",
+      "group": "navigation",
+      "kind": "segmented",
+      "name": "Theme switch",
+      "de": "Themen-Umschalter",
+      "summary": "Dreiteiliger Umschalter Hell, System, Dunkel in grauer Pille; die gewählte Taste blendet ihren Grund ein. Wert und Änderung kommen von außen.",
+      "aliases": [
+        "Darkmode",
+        "Hell Dunkel",
+        "Theme toggle",
+        "Farbschema",
+        "Erscheinungsbild"
+      ],
+      "component": "ThemeSwitch"
+    },
+    {
+      "id": "mirage/segmented",
+      "group": "navigation",
+      "kind": "segmented",
+      "name": "Segmented control",
+      "de": "Segmentwahl",
+      "summary": "Graue Pille mit Tasten, gewählte Taste weiß mit leichtem Schatten (dunkel Zink), optional Spar-Marke an einer Option.",
+      "aliases": [
+        "Monat Jahr",
+        "Umschalter",
+        "Toggle group",
+        "Segmented toggle"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "mirage/platform-tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Platform tabs",
+      "de": "Plattform-Umschalter",
+      "summary": "Große dunkle Reiter mit Verlaufsschrift, drei Punkten, die sich beim Überfahren umformen, und wandernden Leuchtflecken; gewählter Reiter mit Cyan- oder Violett-Ring.",
+      "aliases": [
+        "Plattformwahl",
+        "Big tabs",
+        "Reiter groß",
+        "Tab switcher"
+      ],
+      "component": "PlatformTabs"
+    },
+    {
+      "id": "mirage/tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Tabs",
+      "de": "Reiter",
+      "summary": "Reiterleiste auf feiner Grundlinie, aktiver Reiter mit violetter 2 px Linie und kräftiger Schrift, darunter der Inhalt; deaktivierte Reiter gedämpft.",
+      "aliases": [
+        "Tabs",
+        "Registerkarten",
+        "Tab bar",
+        "Reiterleiste"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "mirage/breadcrumb",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Breadcrumb",
+      "de": "Brotkrumen",
+      "summary": "Pfad aus kleinen grauen Links mit gedämpften Pfeilen, aktuelle Seite mittelfett ohne Link.",
+      "aliases": [
+        "Pfad",
+        "Breadcrumbs",
+        "Krümelpfad",
+        "Navigationspfad"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "mirage/pagination",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Pagination",
+      "de": "Seitenwahl",
+      "summary": "Verbundene Tastengruppe mit Seitenzahlen, Lücken und Pfeilen; aktuelle Seite grau hinterlegt, Enden deaktiviert gedämpft, am Telefon nur Zurück und Weiter.",
+      "aliases": [
+        "Paginierung",
+        "Seiten",
+        "Pager",
+        "Blättern"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "mirage/pagination-simple",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Pagination simple",
+      "de": "Blättern mit Pillen",
+      "summary": "Zwei Pillen Zurück und Weiter mit Pfeil, die beim Überfahren in Pfeilrichtung rücken, dazwischen die Seitenanzeige.",
+      "aliases": [
+        "Weiter",
+        "Zurück",
+        "Prev next",
+        "Blog-Paginierung"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "mirage/stepper",
+      "group": "navigation",
+      "kind": "stepper",
+      "name": "Stepper",
+      "de": "Schrittfolge",
+      "summary": "Runde Schrittmarken mit Verbindern: erledigt als Häkchen auf Limette, aktueller Schritt violett mit Ring, offene grau; waagrecht oder senkrecht.",
+      "aliases": [
+        "Schritte",
+        "Wizard",
+        "Fortschritt",
+        "Steps",
+        "Assistent"
+      ],
+      "component": "Stepper"
+    },
+    {
+      "id": "mirage/docs-sidebar",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Docs navigation",
+      "de": "Doku-Navigation",
+      "summary": "Seitenleiste mit aufklappbaren Gruppen, Seiten an einer linken Linie, die beim Überfahren violett wird; aktuelle Seite violett hervorgehoben, dritte Ebene kleiner.",
+      "aliases": [
+        "Seitenleiste",
+        "Sidebar",
+        "Doku-Menü",
+        "Docs nav",
+        "Navigationsbaum"
+      ],
+      "component": "DocsSidebar"
+    },
+    {
+      "id": "mirage/docs-platform-card",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Docs platform card",
+      "de": "Doku-Wechselkarte",
+      "summary": "Karte mit zartem Violett-Verlauf über der Doku-Navigation; beim Überfahren fällt der Inhalt weg und die Wechselzeile kommt von oben herein.",
+      "aliases": [
+        "Plattformwechsel",
+        "Version wechseln",
+        "Docs switcher"
+      ],
+      "component": "DocsPlatformCard"
+    },
+    {
+      "id": "mirage/docs-mobile-menu",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Docs mobile menu",
+      "de": "Doku-Menü am Telefon",
+      "summary": "Breite Taste mit Violett-Verlauf, darunter klappt die Doku-Navigation in einem grauen Feld auf.",
+      "aliases": [
+        "Doku-Menü mobil",
+        "Sidebar mobil",
+        "Docs menu"
+      ],
+      "component": "DocsMobileMenu"
+    },
+    {
+      "id": "mirage/docs-toc",
+      "group": "navigation",
+      "kind": "toc",
+      "name": "On this page",
+      "de": "Inhaltsverzeichnis",
+      "summary": "Klebende Rundtaste rechts über dem Artikel, die ein Panel mit den Überschriften öffnet; Ebene 3 eingerückt, Klick springt weich zum Abschnitt.",
+      "aliases": [
+        "Auf dieser Seite",
+        "TOC",
+        "Table of contents",
+        "Sprungmarken",
+        "Gliederung"
+      ],
+      "component": "DocsToc"
+    },
+    {
+      "id": "mirage/docs-pager",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Docs pager",
+      "de": "Doku-Weiter-Karten",
+      "summary": "Zwei graue Kacheln für vorige und nächste Seite mit Pfeil und Titel, beim Überfahren dunkler, darunter optional der Bearbeiten-Link.",
+      "aliases": [
+        "Vorige Seite",
+        "Nächste Seite",
+        "Prev next cards",
+        "Seitenwechsel"
+      ],
+      "component": "DocsPager"
+    },
+    {
+      "id": "mirage/docs-layout",
+      "group": "navigation",
+      "kind": "docs-layout",
+      "name": "Docs layout",
+      "de": "Dokuseite",
+      "summary": "Dreispaltiges Doku-Gerüst: klebende Navigation links, Artikel in der Mitte, Meta-Spalte rechts ab xl; unter lg klappt das Doku-Menü über dem Artikel auf.",
+      "aliases": [
+        "Doku-Gerüst",
+        "Dokumentation",
+        "Docs page",
+        "Drei Spalten",
+        "Handbuchseite"
+      ],
+      "component": "DocsLayout"
+    },
+    {
+      "id": "mirage/footer",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Footer",
+      "de": "Fußleiste",
+      "summary": "Fußleiste mit Marke, Symbol-Links, Newsletter-Taste und Linkspalten, darunter Rauten-Trennlinie, rechtliche Links und Hinweis; Teile blenden beim Scrollen gestaffelt ein.",
+      "aliases": [
+        "Fußzeile",
+        "Footer",
+        "Seitenende",
+        "Sitemap"
+      ],
+      "component": "Footer"
+    },
+    {
+      "id": "mirage/footer-column",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Footer column",
+      "de": "Linkspalte",
+      "summary": "Spalte mit mittelfettem Titel und kleinen grauen Links, die beim Überfahren dunkler werden und nach rechts gleiten; lange Listen in Spalten zu fünf Zeilen.",
+      "aliases": [
+        "Linkliste",
+        "Footer links"
+      ],
+      "component": "FooterColumn"
+    },
+    {
+      "id": "mirage/footer-newsletter",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Newsletter button",
+      "de": "Newsletter-Taste",
+      "summary": "Hellblaue Kachel mit Cyan-Leuchtfleck, Icon mit Unterschrift, Text und pendelndem Pfeil; beim Überfahren kräftiger.",
+      "aliases": [
+        "Newsletter",
+        "Anmelden",
+        "Abo-Taste"
+      ],
+      "component": "FooterNewsletter"
+    },
+    {
+      "id": "mirage/footer-social-link",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Social link",
+      "de": "Symbol-Link",
+      "summary": "Graues Symbol in 32 px Feld, das beim Überfahren violett wird.",
+      "aliases": [
+        "Social",
+        "Symbol",
+        "Icon-Link"
+      ],
+      "component": "FooterSocialLink"
+    },
+    {
+      "id": "mirage/footer-legal-link",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Legal link",
+      "de": "Rechtlicher Link",
+      "summary": "Mittelfetter Link mit Unterstrich, der beim Überfahren von links wächst und beim Verlassen nach rechts wegschrumpft.",
+      "aliases": [
+        "Impressum",
+        "Datenschutz",
+        "Legal"
+      ],
+      "component": "FooterLegalLink"
+    },
+    {
+      "id": "mirage/footer-divider",
+      "group": "navigation",
+      "kind": "divider",
+      "name": "Diamond divider",
+      "de": "Rauten-Trennlinie",
+      "summary": "Feine 2 px Linie mit je einer kleinen Raute an beiden Enden.",
+      "aliases": [
+        "Trennlinie",
+        "Divider",
+        "Raute",
+        "Separator"
+      ],
+      "component": "FooterDivider"
+    }
+  ]
 }

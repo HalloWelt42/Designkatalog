@@ -33,6 +33,7 @@ export function readDesigns() {
 /**
  * Elementverzeichnis eines Designs: lib/elements/groups.json (Gruppen) und je Gruppe lib/elements/<gruppe>.json.
  * Eine Datei je Gruppe, damit mehrere Arbeiten gleichzeitig nicht in dieselbe Datei schreiben.
+ * Dazu die Seitenteile jeder Demo aus demos/<demo>/elements.json.
  */
 export function readRegistry(base) {
   const dir = join(base, 'lib', 'elements');
@@ -42,6 +43,14 @@ export function readRegistry(base) {
     const file = join(dir, `${group.id}.json`);
     return existsSync(file) ? readJson(file).elements.map((el) => ({ ...el, group: el.group ?? group.id })) : [];
   });
+  // Seitenteile: je Demo eine eigene Datei demos/<demo>/elements.json (Gruppe "pages", Feld demo)
+  const demoDir = join(base, 'demos');
+  if (existsSync(demoDir)) {
+    for (const demo of readdirSync(demoDir).sort()) {
+      const file = join(demoDir, demo, 'elements.json');
+      if (existsSync(file)) elements.push(...readJson(file).elements.map((el) => ({ ...el, group: 'pages', demo })));
+    }
+  }
   return { groups, elements };
 }
 

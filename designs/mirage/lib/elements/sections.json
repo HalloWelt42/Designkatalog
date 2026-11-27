@@ -46,6 +46,530 @@
       ],
       "component": "FeatureMarquee",
       "props": "orientation=\"horizontal\""
+    },
+    {
+      "id": "mirage/hero-home",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Home hero",
+      "de": "Startseiten-Kopf",
+      "summary": "Große Kopfkarte mit Verlauf und Ring: Geräte-Attrappe mit Laufband, Titel mit Hervorhebungspille, drehendem Sternchen und Video-Hinweis, Lead, dahinter Lichtkegel, Lichtstrahlen und Leuchtflecken; Titel und Lead gleiten beim Laden herein.",
+      "aliases": [
+        "Hero",
+        "Kopfbereich",
+        "Startseite",
+        "Landing hero",
+        "Bühne"
+      ],
+      "component": "HeroHome"
+    },
+    {
+      "id": "mirage/hero-title",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero title",
+      "de": "Startseiten-Titel",
+      "summary": "Titel der Startseite, 20 bis 48 px fett, mit Sternchen links oben und Video-Hinweis rechts oben, gleitet beim Laden 10 px von links ein.",
+      "aliases": [
+        "Titel",
+        "Headline",
+        "H1"
+      ],
+      "component": "HeroHome"
+    },
+    {
+      "id": "mirage/hero-lead",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero lead",
+      "de": "Startseiten-Lead",
+      "summary": "Einleitender Absatz unter dem Startseiten-Titel, 16 bis 20 px, steigt beim Laden 10 px auf.",
+      "aliases": [
+        "Lead",
+        "Einleitung",
+        "Intro"
+      ],
+      "component": "HeroHome"
+    },
+    {
+      "id": "mirage/hero-highlight",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero highlight pill",
+      "de": "Hervorhebungspille",
+      "summary": "Pille im Titel mit hellem Türkis-Verlauf (dunkel tiefes Cyan), steht im Satz und bricht mit um.",
+      "aliases": [
+        "Hervorhebung",
+        "Highlight",
+        "Markierung",
+        "Pill"
+      ],
+      "component": "HeroHighlight"
+    },
+    {
+      "id": "mirage/hero-lead-link",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero lead link",
+      "de": "Link im Lead",
+      "summary": "Kräftiger Link im Lead, der sich beim Überfahren 2 px anhebt.",
+      "aliases": [
+        "Link",
+        "Verweis",
+        "Inline link"
+      ],
+      "component": "HeroLeadLink"
+    },
+    {
+      "id": "mirage/hero-device-stage",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Device stage",
+      "de": "Geräte-Attrappe",
+      "summary": "Selbst gezeichneter Laptop mit echtem Fenster (Titelleiste mit Ampelpunkten, Bildschirminhalt hell und dunkel) und überlappendem Telefon; das Fenster skaliert mit der Breite.",
+      "aliases": [
+        "Mockup",
+        "Gerät",
+        "Laptop",
+        "Telefon",
+        "Device mockup"
+      ],
+      "component": "HeroDeviceStage"
+    },
+    {
+      "id": "mirage/hero-video-teaser",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Video teaser",
+      "de": "Video-Hinweis",
+      "summary": "Hinweis rechts oben am Titel ab lg: Startpunkt, gestrichelte Kurve mit wandernden Strichen, Glas-Abspielknopf, Überzeile, Titel und Vorschaufläche.",
+      "aliases": [
+        "Video",
+        "Teaser",
+        "Hinweis",
+        "Abspielen"
+      ],
+      "component": "HeroVideoTeaser"
+    },
+    {
+      "id": "mirage/hero-video-preview",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Video preview",
+      "de": "Video-Vorschau",
+      "summary": "Vorschaufläche unter dem Lead auf schmalen Breiten mit großem Glas-Abspielknopf in der Mitte.",
+      "aliases": [
+        "Video",
+        "Vorschau",
+        "Thumbnail"
+      ],
+      "component": "HeroVideoPreview"
+    },
+    {
+      "id": "mirage/hero-play-button",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Glass play button",
+      "de": "Glas-Abspielknopf",
+      "summary": "Runder Glasknopf mit Unschärfe und feinem Ring, das Dreieck pendelt dauerhaft; beim Überfahren wächst er und das Dreieck färbt sich.",
+      "aliases": [
+        "Play",
+        "Abspielen",
+        "Video",
+        "Glasknopf"
+      ],
+      "component": "HeroPlayButton"
+    },
+    {
+      "id": "mirage/page-hero",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Page hero",
+      "de": "Unterseiten-Kopf",
+      "summary": "Zentrierter Kopf für Unterseiten: Icon-Kachel mit Verlauf, Titel mit Akzentwort und fettem Teil, Lead und zwei Knöpfe; Titel, Lead und Knöpfe gleiten beim Hereinrollen ein.",
+      "aliases": [
+        "Hero",
+        "Seitenkopf",
+        "Kopfbereich",
+        "Page header"
+      ],
+      "component": "PageHero"
+    },
+    {
+      "id": "mirage/page-hero-gradient",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Page hero gradient",
+      "de": "Unterseiten-Kopf mit Verlaufstitel",
+      "summary": "Zentrierter Kopf mit zweizeiligem Verlaufstitel, Farbleiter, Lead und weichem Leuchtfleck dahinter.",
+      "aliases": [
+        "Hero",
+        "Verlaufstitel",
+        "Gradient headline"
+      ],
+      "component": "PageHero",
+      "props": "variant=\"gradient\""
+    },
+    {
+      "id": "mirage/home-bento",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Home bento grid",
+      "de": "Kachelraster der Startseite",
+      "summary": "Dichtes Kachelraster mit 20 px Abstand: Panel neben (oder über) einer Spalte aus kleinen und breiten Kacheln, darunter Schritte neben einer Kachel.",
+      "aliases": [
+        "Bento",
+        "Kachelraster",
+        "Feature grid",
+        "Kacheln"
+      ],
+      "component": "HomeBento"
+    },
+    {
+      "id": "mirage/section-panel",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Section panel",
+      "de": "Panel der Startseite",
+      "summary": "Graue Fläche mit Überzeile und Titel, auf schmalen Geräten zentriert, optional mit Zeichenblatt-Raster; gleitet beim Hereinrollen von links ein.",
+      "aliases": [
+        "Panel",
+        "Kasten",
+        "Fläche",
+        "Card"
+      ],
+      "component": "SectionPanel"
+    },
+    {
+      "id": "mirage/tinted-tile",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Tinted tile",
+      "de": "Farbkachel",
+      "summary": "Kachel mit zartem Farbverlauf in Gelb, Limette, Indigo oder Oliv mit Symbol, Titel, Untertitel oder Chips; dunkel einheitlich, jede Farbe mit eigener Einblendrichtung.",
+      "aliases": [
+        "Kachel",
+        "Tile",
+        "Farbkarte",
+        "Feature tile"
+      ],
+      "component": "TintedTile"
+    },
+    {
+      "id": "mirage/tile-chip",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Tile chip",
+      "de": "Kachel-Chip",
+      "summary": "Chip in Kacheln: als Link eine Pille mit Ring, die beim Überfahren wächst; sonst ruhiger Chip mit Duoton-Symbol.",
+      "aliases": [
+        "Chip",
+        "Tag",
+        "Pille",
+        "Werkzeug"
+      ],
+      "component": "TileChip"
+    },
+    {
+      "id": "mirage/panel-steps",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Panel steps",
+      "de": "Schrittliste im Panel",
+      "summary": "Nummerierte Schritte mit halbdurchsichtiger Zeile und Duoton-Kachel in Blau, Violett oder Cyan.",
+      "aliases": [
+        "Schritte",
+        "Steps",
+        "Anleitung",
+        "Liste"
+      ],
+      "component": "PanelSteps"
+    },
+    {
+      "id": "mirage/feature-cards",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Feature cards",
+      "de": "Merkmalskarten",
+      "summary": "Raster aus Merkmalskarten mit überstehender Icon-Kachel, ab md zwei-, ab lg dreispaltig; Karten wachsen beim Hereinrollen gestaffelt ein.",
+      "aliases": [
+        "Features",
+        "Merkmale",
+        "Vorteile",
+        "Feature grid"
+      ],
+      "component": "FeatureCards"
+    },
+    {
+      "id": "mirage/feature-cards-item",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Feature card",
+      "de": "Merkmalskarte",
+      "summary": "Graue Karte mit mintgrüner Icon-Kachel, die 24 px über die Oberkante ragt, Titel und Text.",
+      "aliases": [
+        "Merkmal",
+        "Feature",
+        "Karte"
+      ],
+      "component": "FeatureCards"
+    },
+    {
+      "id": "mirage/logo-cloud",
+      "group": "sections",
+      "kind": "logo-cloud",
+      "name": "Logo cloud",
+      "de": "Logo-Reihe",
+      "summary": "Überzeile in Großbuchstaben und eine umbrechende Reihe neutraler Logos, die beim Überfahren voll deckend werden, mit Textlink am Ende.",
+      "aliases": [
+        "Logos",
+        "Partner",
+        "Förderer",
+        "Logo wall",
+        "Kunden"
+      ],
+      "component": "LogoCloud"
+    },
+    {
+      "id": "mirage/logo-placeholder",
+      "group": "sections",
+      "kind": "logo-cloud",
+      "name": "Logo placeholder",
+      "de": "Platzhalter-Logo",
+      "summary": "Neutrale eigene Bildmarke (Orbit, Stapel, Welle, Sechseck, Funke, Balken) mit Namenszug, hell schwarz, dunkel weiß.",
+      "aliases": [
+        "Logo",
+        "Marke",
+        "Platzhalter"
+      ],
+      "component": "LogoPlaceholder"
+    },
+    {
+      "id": "mirage/testimonials-row",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Testimonials row",
+      "de": "Bewertungen oben",
+      "summary": "Drei Bewertungskarten nebeneinander mit Zitat, Avatar, Name, Rolle und Video-Knopf; steigen beim Hereinrollen gestaffelt auf.",
+      "aliases": [
+        "Stimmen",
+        "Bewertungen",
+        "Testimonials",
+        "Zitate"
+      ],
+      "component": "TestimonialsRow"
+    },
+    {
+      "id": "mirage/testimonials-masonry",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Testimonials masonry",
+      "de": "Rückmeldungen als Mauerwerk",
+      "summary": "Viele kleine Rückmeldungen in 1 bis 4 Spalten wie ein Mauerwerk, mit Titel und Untertitel; Karten blenden gestaffelt ein.",
+      "aliases": [
+        "Mauerwerk",
+        "Masonry",
+        "Rückmeldungen",
+        "Wall of love"
+      ],
+      "component": "TestimonialsMasonry"
+    },
+    {
+      "id": "mirage/quote-card",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Quote card",
+      "de": "Bewertungskarte",
+      "summary": "Karte mit zartem Verlauf, Zitat, Initialen-Avatar 40 px, Name, Rolle und rundem Video-Knopf.",
+      "aliases": [
+        "Zitat",
+        "Bewertung",
+        "Testimonial"
+      ],
+      "component": "QuoteCard"
+    },
+    {
+      "id": "mirage/quote-card-small",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Quote card small",
+      "de": "Rückmeldungskarte",
+      "summary": "Weiße kleine Karte mit Zitat, Avatar 28 px mit Verlauf, Name (optional Link) und Rolle.",
+      "aliases": [
+        "Zitat",
+        "Rückmeldung",
+        "Feedback"
+      ],
+      "component": "QuoteCard",
+      "props": "size=\"small\""
+    },
+    {
+      "id": "mirage/pricing-section",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing section",
+      "de": "Preisabschnitt",
+      "summary": "Überzeile, Titel, Untertitel, Umschalter Monat/Jahr und eine oder mehrere Preiskarten, die beim Hereinrollen einblenden.",
+      "aliases": [
+        "Preise",
+        "Pricing",
+        "Tarife",
+        "Abo"
+      ],
+      "component": "PricingSection"
+    },
+    {
+      "id": "mirage/pricing-interval",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Billing interval toggle",
+      "de": "Umschalter Monat/Jahr",
+      "summary": "Pillen-Umschalter mit zwei Tasten und Spar-Marke an der Jahrestaste, als Optionsgruppe mit Pfeiltasten bedienbar.",
+      "aliases": [
+        "Monat",
+        "Jahr",
+        "Abrechnung",
+        "Toggle",
+        "Segment"
+      ],
+      "component": "PricingInterval"
+    },
+    {
+      "id": "mirage/pricing-tier",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing tier",
+      "de": "Abo-Stufe",
+      "summary": "Preiskarte mit hartem Ring, Planname als Pille, großem Preis mit Einheit, Ersparnis bei Jahr, invertiertem Knopf und Häkchenliste mit Limetten-Kacheln.",
+      "aliases": [
+        "Preis",
+        "Abo",
+        "Plan",
+        "Tarif"
+      ],
+      "component": "PricingCard",
+      "props": "variant=\"tier\""
+    },
+    {
+      "id": "mirage/pricing-card",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing card",
+      "de": "Preiskarte",
+      "summary": "Schlichte Preiskarte mit 24 px Rundung, grüner Überzeile, großem Preis, Häkchenliste und Umrissknopf.",
+      "aliases": [
+        "Preis",
+        "Tarif",
+        "Plan"
+      ],
+      "component": "PricingCard"
+    },
+    {
+      "id": "mirage/pricing-card-featured",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing card featured",
+      "de": "Hervorgehobene Preiskarte",
+      "summary": "Hervorgehobene Stufe mit Smaragd-Verlauf, 2 px Ring, Eckmarke und optionalem Countdown; nach Ablauf zeigt sie den Hinweis ohne Marke.",
+      "aliases": [
+        "Empfohlen",
+        "Featured",
+        "Beliebt",
+        "Preis"
+      ],
+      "component": "PricingCard",
+      "props": "variant=\"featured\""
+    },
+    {
+      "id": "mirage/pricing-countdown",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing countdown",
+      "de": "Countdown",
+      "summary": "Countdown bis zu einer Frist mit Tagen, Stunden, Minuten und Sekunden in gleich breiten Ziffern; verschwindet nach Ablauf.",
+      "aliases": [
+        "Countdown",
+        "Frist",
+        "Timer",
+        "Zähler"
+      ],
+      "component": "PricingCountdown"
+    },
+    {
+      "id": "mirage/promo-spotlight",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Promo spotlight",
+      "de": "Werbeblock",
+      "summary": "Großer Werbeblock mit Rastergrund, treibenden Leuchtflecken, Eckwinkeln, Verlaufsmarke, zweizeiligem Titel mit Verlaufsschrift und dunkler Pille; blendet gestaffelt ein.",
+      "aliases": [
+        "Werbung",
+        "Promo",
+        "Spotlight",
+        "Aufruf",
+        "Banner"
+      ],
+      "component": "PromoSpotlight"
+    },
+    {
+      "id": "mirage/cta-panel",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Call to action panel",
+      "de": "Aufrufbox",
+      "summary": "Graue Box am Seitenende mit Titel, Text und zwei Knöpfen, gleitet beim Hereinrollen von rechts ein.",
+      "aliases": [
+        "CTA",
+        "Aufruf",
+        "Handlungsaufruf",
+        "Box"
+      ],
+      "component": "CtaPanel"
+    },
+    {
+      "id": "mirage/cta-panel-tinted",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Call to action tinted",
+      "de": "Aufrufbox getönt",
+      "summary": "Aufrufbox mit Verlauf Blau zu Cyan und blauer Pille.",
+      "aliases": [
+        "CTA",
+        "Aufruf",
+        "Banner"
+      ],
+      "component": "CtaPanel",
+      "props": "tone=\"tinted\""
+    },
+    {
+      "id": "mirage/faq-section",
+      "group": "sections",
+      "kind": "faq",
+      "name": "FAQ section",
+      "de": "Fragen-Abschnitt",
+      "summary": "Zentrierter Titel und nummerierte Fragen untereinander, die beim Hereinrollen gestaffelt von links einfliegen.",
+      "aliases": [
+        "FAQ",
+        "Fragen",
+        "Häufige Fragen",
+        "Hilfe"
+      ],
+      "component": "FaqSection"
+    },
+    {
+      "id": "mirage/faq-item",
+      "group": "sections",
+      "kind": "faq",
+      "name": "FAQ item",
+      "de": "Frage",
+      "summary": "Klickbare Karte mit Nummer, Frage und Pfeilkreis; öffnet die Antwort mit Höhenanimation, der Pfeil dreht sich.",
+      "aliases": [
+        "Frage",
+        "Antwort",
+        "Aufklappen",
+        "Disclosure"
+      ],
+      "component": "FaqItem"
     }
   ]
 }

@@ -1,5 +1,4 @@
 <script>
-  import { onMount } from 'svelte';
   import { DemoKit } from '@designkatalog/demo-kit';
   import { registry, design, designVersion, anchorFor } from './registry.js';
   import { groupViews } from './groups/index.js';
@@ -8,18 +7,6 @@
     .map((group) => ({ ...group, elements: registry.elements.filter((el) => el.group === group.id) }))
     .filter((group) => group.elements.length);
 
-  // ?el=<kennung> springt zum Musterblock und hebt ihn kurz hervor (Verweise aus dem Katalog)
-  onMount(() => {
-    const id = new URLSearchParams(location.search).get('el');
-    if (!id) return;
-    const target = document.getElementById(anchorFor(id));
-    if (!target) return;
-    target.scrollIntoView({ block: 'start' });
-    target.animate(
-      [{ boxShadow: '0 0 0 3px #6aa1ff' }, { boxShadow: '0 0 0 0 transparent' }],
-      { duration: 1800, easing: 'ease-out' },
-    );
-  });
 </script>
 
 <DemoKit

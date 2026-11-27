@@ -60,6 +60,11 @@
       "id": "helpers",
       "name": "Hilfen",
       "summary": "Vorlesertext, klickbare Flächen, Kürzen, Fokusring, Anheben"
+    },
+    {
+      "id": "pages",
+      "name": "Seitenteile",
+      "summary": "Zusammengesetzte Teile der Beispielseiten, je Seite verzeichnet"
     }
   ]
 }

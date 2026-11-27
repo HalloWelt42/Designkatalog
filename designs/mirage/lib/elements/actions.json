@@ -1,4 +1,531 @@
 {
   "group": "actions",
-  "elements": []
+  "elements": [
+    {
+      "id": "mirage/button-primary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button primary",
+      "de": "Primärknopf",
+      "summary": "Dunkle Fläche zinc-800 mit weißer Schrift, dunkel Indigo 80 %, rundet 12 px; mit Symbol, Pfeil, Ladezustand und gesperrtem Zustand.",
+      "aliases": [
+        "Primary",
+        "Hauptknopf",
+        "CTA",
+        "Aktion",
+        "Button"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-contrast",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button contrast",
+      "de": "Kontrastknopf",
+      "summary": "Dunkle Fläche, im Dunkelmodus invertiert weiß mit schwarzer Schrift; für Aufrufe auf ruhigem Grund.",
+      "aliases": [
+        "Invertiert",
+        "Inverted",
+        "Schwarz-Weiß",
+        "Contrast"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-secondary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button secondary",
+      "de": "Zweitknopf",
+      "summary": "Graue Fläche gray-200 mit dunkler Schrift, dunkel slate-700 mit 30 % Deckkraft; Nebenaktion neben dem Primärknopf.",
+      "aliases": [
+        "Secondary",
+        "Nebenaktion",
+        "Grau"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-outline",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button outline",
+      "de": "Rahmenknopf",
+      "summary": "Durchsichtig mit grauem Rahmen, beim Überfahren hellgraue Fläche; dunkel Rahmen gray-600.",
+      "aliases": [
+        "Outline",
+        "Umriss",
+        "Rahmen",
+        "Bordered"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-gradient",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button gradient",
+      "de": "Verlaufsknopf",
+      "summary": "Verlauf von Lila zu Indigo mit Schatten, beim Überfahren dunklerer Verlauf und größerer Schatten.",
+      "aliases": [
+        "Gradient",
+        "Verlauf",
+        "Lila",
+        "Indigo"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-accent",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button accent",
+      "de": "Akzentknopf",
+      "summary": "Smaragdgrüne Fläche mit fetter weißer Schrift für bestätigende Aufrufe.",
+      "aliases": [
+        "Accent",
+        "Grün",
+        "Smaragd",
+        "Emerald",
+        "Bestätigen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-lime",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button lime",
+      "de": "Limettenknopf",
+      "summary": "Halbdurchsichtig weiß, dunkel leuchtendes Limettengrün mit schwarzer Schrift.",
+      "aliases": [
+        "Lime",
+        "Limette",
+        "Hellgrün"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-orchid",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button orchid",
+      "de": "Orchideenknopf",
+      "summary": "Hell dunkle Fläche, dunkel helles Orchideenviolett mit schwarzer Schrift.",
+      "aliases": [
+        "Orchid",
+        "Violett",
+        "Pink",
+        "Akzent dunkel"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-white",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button white",
+      "de": "Weißer Knopf",
+      "summary": "Weiße Fläche mit violetter fetter Schrift für Knöpfe auf farbigen Verläufen.",
+      "aliases": [
+        "White",
+        "Weiß",
+        "Auf Verlauf",
+        "Banner"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-glass",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button glass",
+      "de": "Glasknopf",
+      "summary": "Gläserne Fläche mit 20 % Schwarz, feinem weißem Ring und Hintergrundunschärfe; für Bild- und Verlaufsflächen.",
+      "aliases": [
+        "Glass",
+        "Glas",
+        "Frosted",
+        "Milchglas",
+        "Overlay"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-ghost",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button ghost",
+      "de": "Geisterknopf",
+      "summary": "Ohne Fläche, erst beim Überfahren eine leichte Tönung; für ruhige Aktionen in Werkzeugleisten.",
+      "aliases": [
+        "Ghost",
+        "Geist",
+        "Transparent",
+        "Flach"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-soft",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button soft",
+      "de": "Leiser Knopf",
+      "summary": "Leicht getönte Fläche mit 5 % Dunkel, dunkel 10 % Weiß; dezente Aktion.",
+      "aliases": [
+        "Soft",
+        "Leise",
+        "Getönt",
+        "Subtle"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-text",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button text",
+      "de": "Textknopf",
+      "summary": "Nur Schrift ohne Fläche, beim Überfahren dunkler; optional mit Pfeil, der zur Seite rückt.",
+      "aliases": [
+        "Text",
+        "Link-Knopf",
+        "Plain",
+        "Textaktion"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-danger",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button danger",
+      "de": "Gefahrknopf",
+      "summary": "Rote Fläche mit weißer Schrift und rotem Fokusring für endgültige Aktionen wie Entfernen.",
+      "aliases": [
+        "Danger",
+        "Gefahr",
+        "Löschen",
+        "Destructive",
+        "Rot"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-danger-soft",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button danger soft",
+      "de": "Leiser Gefahrknopf",
+      "summary": "Zartrote Fläche mit roter Schrift, dunkel rot getönt; für vorsichtige Aktionen.",
+      "aliases": [
+        "Danger soft",
+        "Warnung",
+        "Rot hell",
+        "Entfernen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-sizes",
+      "group": "actions",
+      "kind": "button-sizes",
+      "name": "Button sizes",
+      "de": "Knopfgrößen",
+      "summary": "Drei Größen: klein 14 px mit 8 px Rundung, mittel 14 px mit 12 px Rundung, groß 16 px mit 16 px Rundung; jede auch als Pille.",
+      "aliases": [
+        "Sizes",
+        "Größen",
+        "klein mittel groß",
+        "sm md lg"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "mirage/button-spinner",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button spinner",
+      "de": "Ladekreis im Knopf",
+      "summary": "Kleiner drehender Kreis, der beim Laden den Knopfinhalt ersetzt; steht bei reduzierter Bewegung still.",
+      "aliases": [
+        "Spinner",
+        "Loader",
+        "Laden",
+        "Ladekreis"
+      ],
+      "component": "ButtonSpinner"
+    },
+    {
+      "id": "mirage/button-glow",
+      "group": "actions",
+      "kind": "button",
+      "name": "Glow ring button",
+      "de": "Leuchtring-Knopf",
+      "summary": "Pille mit 2 px Ring, an dem ein bunter Bogen umläuft; beim Überfahren dreht er schneller, der Knopf streckt sich und ein Indigo-Schein wächst.",
+      "aliases": [
+        "Glow",
+        "Leuchtring",
+        "Conic",
+        "Rotierender Rand",
+        "Animated border"
+      ],
+      "component": "ButtonGlow"
+    },
+    {
+      "id": "mirage/icon-button-ghost",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button ghost",
+      "de": "Symbolknopf leise",
+      "summary": "Graues Symbol ohne Fläche, beim Überfahren leichte Tönung und dunklere Farbe; eckig oder rund.",
+      "aliases": [
+        "Icon button",
+        "Symbolknopf",
+        "Werkzeug",
+        "Toolbar"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "mirage/icon-button-soft",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button soft",
+      "de": "Symbolknopf getönt",
+      "summary": "Symbol auf leicht getönter Fläche, beim Überfahren kräftiger.",
+      "aliases": [
+        "Icon button",
+        "Getönt",
+        "Soft"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "mirage/icon-button-solid",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button solid",
+      "de": "Symbolknopf gefüllt",
+      "summary": "Weißes Symbol auf dunkler Fläche, dunkel Indigo 80 %, wie der Primärknopf.",
+      "aliases": [
+        "Icon button",
+        "Gefüllt",
+        "Primary"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "mirage/icon-button-danger",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button danger",
+      "de": "Symbolknopf rot",
+      "summary": "Rotes Symbol auf zartroter Fläche, rund wie die Videotaste der Vorlage.",
+      "aliases": [
+        "Icon button",
+        "Rot",
+        "Löschen",
+        "Danger"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "mirage/icon-button-glass",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button glass",
+      "de": "Glas-Symbolknopf",
+      "summary": "Gläserner Kreis mit Unschärfe und feinem Ring; beim Überfahren wächst er und das Symbol leuchtet limettengrün, dunkel violett.",
+      "aliases": [
+        "Play",
+        "Abspielen",
+        "Glas",
+        "Overlay",
+        "Video"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "mirage/button-group",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Button group",
+      "de": "Knopfgruppe",
+      "summary": "Zusammenhängende Knöpfe mit gemeinsamer Kante und gerundeten Außenecken; optional mit genau einem gedrückten Knopf.",
+      "aliases": [
+        "Button group",
+        "Gruppe",
+        "Toolbar",
+        "Werkzeugleiste",
+        "Attached"
+      ],
+      "component": "ButtonGroup"
+    },
+    {
+      "id": "mirage/toggle-button",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle button",
+      "de": "Umschaltknopf",
+      "summary": "Knopf mit gedrücktem Zustand: in Ruhe leise getönt, gedrückt violett mit Ring, dunkel nachtblau.",
+      "aliases": [
+        "Toggle",
+        "Umschalten",
+        "Pressed",
+        "An aus"
+      ],
+      "component": "ToggleButton"
+    },
+    {
+      "id": "mirage/toggle-segmented",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Segmented toggle",
+      "de": "Teilumschalter",
+      "summary": "Graue Pille mit zwei oder mehr Tasten, die gewählte weiß mit Schatten; optional mit kleiner grüner Marke; Pfeiltasten wechseln.",
+      "aliases": [
+        "Segmented",
+        "Monat Jahr",
+        "Umschalter",
+        "Switcher",
+        "Radio-Pille"
+      ],
+      "component": "ToggleSegmented"
+    },
+    {
+      "id": "mirage/link-arrow",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Arrow link",
+      "de": "Pfeil-Verweis",
+      "summary": "Kurzer Verweis mit dem eigenen Pfeil, der beim Überfahren 4 px nach rechts rückt; neutral oder in Kartenfarben.",
+      "aliases": [
+        "Arrow link",
+        "Mehr erfahren",
+        "Weiter",
+        "Pfeil"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-back",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Back link",
+      "de": "Zurück-Verweis",
+      "summary": "Gedämpfter Verweis mit gespiegeltem Pfeil, beim Überfahren voll deckend und leicht nach links.",
+      "aliases": [
+        "Back",
+        "Zurück",
+        "Breadcrumb zurück"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-icon",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Icon link",
+      "de": "Verweis mit Symbol",
+      "summary": "Indigo-Verweis mit Symbol davor, extern mit Hinweis-Symbol und Öffnen in neuem Fenster.",
+      "aliases": [
+        "Icon link",
+        "Extern",
+        "External",
+        "Symbol"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-chip",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Chip link",
+      "de": "Chip-Verweis",
+      "summary": "Halbdurchsichtige Pille mit Ring und Symbol, die beim Überfahren leicht wächst und heller wird.",
+      "aliases": [
+        "Chip",
+        "Pille",
+        "Tag-Link",
+        "Pill link"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-lift",
+      "group": "actions",
+      "kind": "link",
+      "name": "Lift link",
+      "de": "Anhebender Verweis",
+      "summary": "Betonter Verweis im Fließtext, der sich beim Überfahren 2 px anhebt.",
+      "aliases": [
+        "Lift",
+        "Inline",
+        "Hover lift"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-inline",
+      "group": "actions",
+      "kind": "link",
+      "name": "Inline link",
+      "de": "Textverweis",
+      "summary": "Unterstrichener Indigo-Verweis im Fließtext, beim Überfahren ohne Unterstrich und heller.",
+      "aliases": [
+        "Inline link",
+        "Textlink",
+        "Anchor",
+        "Hyperlink"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-underline",
+      "group": "actions",
+      "kind": "link",
+      "name": "Underline link",
+      "de": "Verweis mit Strich",
+      "summary": "Gedämpfter Verweis, unter dem beim Überfahren ein Strich von links wächst und beim Verlassen nach rechts verschwindet.",
+      "aliases": [
+        "Underline",
+        "Rechtlich",
+        "Impressum",
+        "Footer link"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "mirage/link-arrow-icon",
+      "group": "actions",
+      "kind": "icons",
+      "name": "Arrow glyph",
+      "de": "Pfeil-Zeichen",
+      "summary": "Eigener Pfeil mit Schaft und zweiteiliger Spitze im Rahmen 29 x 27, prägendes Motiv aller Pfeil-Verweise.",
+      "aliases": [
+        "Arrow",
+        "Pfeil",
+        "Chevron"
+      ],
+      "component": "ArrowIcon"
+    },
+    {
+      "id": "mirage/close-button",
+      "group": "actions",
+      "kind": "close-button",
+      "name": "Close button",
+      "de": "Schließen-Taste",
+      "summary": "Graues Kreuz, beim Überfahren hellgraue Fläche und dunkleres Kreuz; für Dialoge, Meldungen und Listen.",
+      "aliases": [
+        "Close",
+        "Schließen",
+        "X",
+        "Dismiss"
+      ],
+      "component": "CloseButton"
+    }
+  ]
 }

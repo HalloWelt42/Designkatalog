@@ -9,5 +9,6 @@ export default defineConfig({
   plugins: [tailwindcss(), svelte()],
   resolve: { dedupe: ['svelte'] },
   server: { fs: { allow: ['../../../..'] } },
-  build: { outDir: 'dist', emptyOutDir: true },
+  // Das Kitchensink enthält absichtlich alle Bauteile auf einer Seite
+  build: { outDir: 'dist', emptyOutDir: true, chunkSizeWarningLimit: 2500 },
 });
