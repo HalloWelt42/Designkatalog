@@ -26,6 +26,7 @@
   title="{design.name} · Kitchensink"
   version={designVersion}
   catalogHref="../../../"
+  viewerHref="../../../ansicht/?design={design.slug}&demo=kitchensink"
   darkClass={design.darkClass}
   elements={registry.elements}
 />

@@ -68,6 +68,28 @@ export function applyPrefs({ darkClass = 'dark' } = {}) {
   root.style.fontSize = `${Math.round(prefs.scale * 100)}%`;
 }
 
+/**
+ * Übernimmt Änderungen aus anderen Fenstern desselben Ursprungs (Ansicht und eingebettete Demos).
+ * Der Browser meldet sie über das storage-Ereignis; das eigene Fenster erhält es nicht.
+ */
+export function syncPrefsAcrossWindows() {
+  const onStorage = (event) => {
+    if (event.key !== KEY) return;
+    Object.assign(prefs, load());
+  };
+  addEventListener('storage', onStorage);
+  return () => removeEventListener('storage', onStorage);
+}
+
+/** Läuft die Seite eingebettet (in der Ansicht des Katalogs)? */
+export const isEmbedded = () => {
+  try {
+    return window.self !== window.top;
+  } catch {
+    return true;
+  }
+};
+
 export function onSystemThemeChange(callback) {
   media?.addEventListener('change', callback);
   return () => media?.removeEventListener('change', callback);

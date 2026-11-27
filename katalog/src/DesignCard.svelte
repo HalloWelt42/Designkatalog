@@ -47,8 +47,8 @@
 
     <div class="actions">
       {#each design.demos as demo (demo.slug)}
-        <a class="button primary" href={demo.path} title={demo.summary}>
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        <a class="button primary" href="./ansicht/?design={design.slug}&demo={demo.slug}" title={demo.summary}>
+          <i class="fa-solid {demo.icon}" aria-hidden="true"></i>
           {demo.title}
         </a>
       {/each}

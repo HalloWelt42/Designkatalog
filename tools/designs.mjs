@@ -30,6 +30,9 @@ export function readDesigns() {
     .sort((a, b) => a.manifest.name.localeCompare(b.manifest.name, 'de'));
 }
 
+/** Feste Beispielseiten und Geräte (tools/demo-themes.json). */
+export const readThemes = () => readJson(join(ROOT, 'tools', 'demo-themes.json'));
+
 /** Pflichtumfang aller Designs (tools/inventory.json). */
 export const readInventory = () => readJson(join(ROOT, 'tools', 'inventory.json'));
 
@@ -46,9 +49,15 @@ export const demoPath = (slug, demo) => `designs/${slug}/${demo}/`;
 export function collectCatalog() {
   const repo = readJson(join(ROOT, 'version.json'));
   const inventory = readInventory();
+  const { themes, devices } = readThemes();
+  const themeBySlug = new Map(themes.map((t) => [t.slug, t]));
+  // feste Themen in ihrer Reihenfolge zuerst, eigene Demos danach
+  const order = (slug) => (themeBySlug.has(slug) ? themes.indexOf(themeBySlug.get(slug)) : themes.length);
   return {
     version: repo.voll,
     inventory,
+    themes,
+    devices,
     designs: readDesigns().map(({ slug, base, manifest, demos }) => {
       const registryFile = join(base, 'lib', 'elements.json');
       const registry = existsSync(registryFile) ? readJson(registryFile) : { groups: [], elements: [] };
@@ -58,13 +67,17 @@ export function collectCatalog() {
         demos: demos.map((demo) => {
           const pkg = readJson(join(base, 'demos', demo, 'package.json'));
           const meta = pkg.designkatalog ?? {};
+          const theme = themeBySlug.get(demo);
           return {
             slug: demo,
-            title: meta.title ?? demo,
-            summary: meta.summary ?? pkg.description ?? '',
+            title: meta.title ?? theme?.title ?? demo,
+            summary: meta.summary ?? theme?.summary ?? pkg.description ?? '',
+            icon: theme?.icon ?? 'fa-window-maximize',
             path: demoPath(slug, demo),
           };
-        }),
+        })
+        .sort((a, b) => order(a.slug) - order(b.slug)),
+        missingThemes: themes.filter((t) => !demos.includes(t.slug)).map((t) => t.slug),
         groups: registry.groups,
         elements: registry.elements,
         coverage: coverage(registry, inventory),

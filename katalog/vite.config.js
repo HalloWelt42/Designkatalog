@@ -28,5 +28,10 @@ export default defineConfig({
   base: './',
   plugins: [svelte(), catalogData()],
   server: { fs: { allow: ['..'] } },
-  build: { outDir: 'dist', emptyOutDir: true },
+  build: {
+    outDir: 'dist',
+    emptyOutDir: true,
+    // zwei Seiten: Katalog (Startseite) und Ansicht mit Geräterahmen
+    rollupOptions: { input: { katalog: 'index.html', ansicht: 'ansicht/index.html' } },
+  },
 });

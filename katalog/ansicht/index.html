@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Katalog unabhängiger Designsysteme mit Kitchensinks, Demos und benannten Elementen" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+    <link rel="manifest" href="../manifest.webmanifest" />
+    <title>Ansicht - Designkatalog</title>
+    <script>
+      (() => {
+        try {
+          const p = JSON.parse(localStorage.getItem('designkatalog:prefs') ?? '{}');
+          const dark = p.theme === 'dark' || (p.theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', dark);
+          if (typeof p.scale === 'number') document.documentElement.style.fontSize = `${Math.round(p.scale * 100)}%`;
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="../src/ansicht/main.js"></script>
+  </body>
+</html>

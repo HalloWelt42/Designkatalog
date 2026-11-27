@@ -1,0 +1,18 @@
+{
+  "summary": "Feste Beispielseiten für jedes Design. Jede ist eine eigene Demo unter designs/<design>/demos/<slug>/ und läuft auf Telefon, Tablet und Rechner.",
+  "themes": [
+    { "slug": "kitchensink", "title": "Kitchensink", "icon": "fa-shapes", "summary": "Jedes Element mit Namen und Kennung, alle Varianten und Zustände" },
+    { "slug": "blog", "title": "Blog", "icon": "fa-feather", "summary": "Artikelliste, Artikel mit Langtext, Autorin, Schlagworte, Kommentare" },
+    { "slug": "news", "title": "Nachrichten", "icon": "fa-newspaper", "summary": "Titelseite mit Aufmacher, Ressorts, Eilmeldung, Liveticker, Meistgelesen" },
+    { "slug": "gaming", "title": "Spiele", "icon": "fa-gamepad", "summary": "Bibliothek, Spielseite, Ranglisten, Erfolge, Freunde online" },
+    { "slug": "music", "title": "Musik", "icon": "fa-headphones", "summary": "Abspieler mit Warteschlange, Alben, Wiedergabelisten, Wellenform" },
+    { "slug": "video", "title": "Video", "icon": "fa-film", "summary": "Mediathek mit Reihen, Abspielseite, Kapitel, Weiterschauen" },
+    { "slug": "social", "title": "Sozial", "icon": "fa-comments", "summary": "Verlauf mit Beiträgen, Profil, Nachrichten, Mitteilungen" },
+    { "slug": "mission", "title": "Missionskontrolle", "icon": "fa-satellite", "summary": "Leitstand einer Raumfahrtmission: Bahnen, Telemetrie, Countdown, Protokoll" }
+  ],
+  "devices": [
+    { "id": "desktop", "title": "Rechner", "icon": "fa-desktop", "width": 1440, "height": 900 },
+    { "id": "tablet", "title": "Tablet", "icon": "fa-tablet-screen-button", "width": 820, "height": 1180 },
+    { "id": "phone", "title": "Telefon", "icon": "fa-mobile-screen-button", "width": 393, "height": 852 }
+  ]
+}

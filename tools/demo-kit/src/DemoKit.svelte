@@ -1,12 +1,24 @@
 <script>
-  // Schwebende Werkzeugleiste für Katalog und Demos.
-  // Erscheinungsbild (Hell, Dunkel, System), Schriftgröße, Elementnamen ein/aus, Rückweg zum Katalog.
+  // Schwebende Werkzeugleiste für Demos, die einzeln geöffnet sind.
+  // Erscheinungsbild (Hell, Dunkel, System), Schriftgröße, Elementnamen ein/aus, Rückweg zum Katalog und zur Ansicht.
+  // Eingebettet in die Ansicht des Katalogs zeigt sie sich nicht: dort steuert die Kopfleiste,
+  // die Einstellungen kommen über den gemeinsamen Speicher herein.
   import '@fontsource/barlow/latin-400.css';
   import '@fontsource/barlow/latin-600.css';
   import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
   import '@fortawesome/fontawesome-free/css/solid.min.css';
   import { onMount } from 'svelte';
-  import { prefs, setTheme, stepScale, setNames, applyPrefs, onSystemThemeChange, SCALE } from './prefs.svelte.js';
+  import {
+    prefs,
+    setTheme,
+    stepScale,
+    setNames,
+    applyPrefs,
+    onSystemThemeChange,
+    syncPrefsAcrossWindows,
+    isEmbedded,
+    SCALE,
+  } from './prefs.svelte.js';
   import NameInspector from './NameInspector.svelte';
 
   /**
@@ -14,14 +26,24 @@
    *   title: string,
    *   version?: string,
    *   catalogHref?: string | null,
+   *   viewerHref?: string | null,
    *   darkClass?: string,
    *   elements?: Array<{ id: string, name: string, de?: string }>,
    *   showNames?: boolean
    * }}
    */
-  let { title, version = '', catalogHref = null, darkClass = 'dark', elements = [], showNames = true } = $props();
+  let {
+    title,
+    version = '',
+    catalogHref = null,
+    viewerHref = null,
+    darkClass = 'dark',
+    elements = [],
+    showNames = true,
+  } = $props();
 
   let open = $state(true);
+  const embedded = isEmbedded();
 
   const themeOptions = [
     { value: 'light', label: 'Hell', icon: 'fa-sun' },
@@ -36,7 +58,14 @@
     applyPrefs({ darkClass });
   });
 
-  onMount(() => onSystemThemeChange(() => applyPrefs({ darkClass })));
+  onMount(() => {
+    const offSystem = onSystemThemeChange(() => applyPrefs({ darkClass }));
+    const offSync = syncPrefsAcrossWindows();
+    return () => {
+      offSystem();
+      offSync();
+    };
+  });
 
   function onKey(event) {
     if (!event.altKey) return;
@@ -49,6 +78,7 @@
 
 <svelte:window onkeydown={onKey} />
 
+{#if !embedded}
 <div class="kit" class:closed={!open} data-demo-kit role="toolbar" aria-label="Darstellung">
   {#if open}
     {#if catalogHref}
@@ -56,6 +86,14 @@
         <i class="fa-solid fa-table-cells-large" aria-hidden="true"></i>
         <span class="label">Katalog</span>
       </a>
+    {/if}
+    {#if viewerHref}
+      <a class="tool" href={viewerHref} title="In der Ansicht mit Geräterahmen öffnen">
+        <i class="fa-solid fa-display" aria-hidden="true"></i>
+        <span class="label">Ansicht</span>
+      </a>
+    {/if}
+    {#if catalogHref || viewerHref}
       <span class="sep"></span>
     {/if}
 
@@ -115,6 +153,7 @@
     <span class="sr">{open ? 'Leiste einklappen' : 'Leiste ausklappen'}</span>
   </button>
 </div>
+{/if}
 
 {#if showNames && prefs.names}
   <NameInspector {elements} />

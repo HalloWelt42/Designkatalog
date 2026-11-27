@@ -80,7 +80,11 @@
                 {/if}
               </div>
               {#if row.sink}
-                <a class="show" href="{row.sink.path}?el={encodeURIComponent(el.id)}" title="Im Kitchensink zeigen">
+                <a
+                  class="show"
+                  href="./ansicht/?design={row.design.slug}&demo={row.sink.slug}&el={encodeURIComponent(el.id)}"
+                  title="Im Kitchensink zeigen"
+                >
                   <i class="fa-solid fa-eye" aria-hidden="true"></i><span class="sr">Im Kitchensink zeigen</span>
                 </a>
               {/if}
