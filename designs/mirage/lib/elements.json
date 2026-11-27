@@ -212,6 +212,202 @@
         "Transitions",
         "Übergänge"
       ]
+    },
+    {
+      "id": "mirage/container",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container",
+      "de": "Container",
+      "summary": "Seitenbreite der Vorlage: 64rem, ab xl 80rem, ab 2xl 90rem, mittig mit Seitenrand.",
+      "aliases": [
+        "Wrapper",
+        "Seitenbreite",
+        "max-width"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "mirage/container-narrow",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container narrow",
+      "de": "Schmaler Container",
+      "summary": "Schmale Breite 48rem für Formulare und Textabschnitte.",
+      "aliases": [
+        "Schmal"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "mirage/container-prose",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container prose",
+      "de": "Lesebreite",
+      "summary": "Lesebreite 42rem für Langtext.",
+      "aliases": [
+        "Textbreite"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "mirage/container-full",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container full",
+      "de": "Volle Breite",
+      "summary": "Ohne Höchstbreite, nur Seitenrand.",
+      "aliases": [
+        "Fluid",
+        "Vollbreite"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "mirage/grid",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid",
+      "de": "Raster",
+      "summary": "Raster mit bis zu 12 Spalten, Spaltenzahl je Umbruchpunkt, Spalten laufen nie über (minmax 0).",
+      "aliases": [
+        "Row",
+        "Zeile",
+        "Spaltenraster"
+      ],
+      "component": "Grid"
+    },
+    {
+      "id": "mirage/grid-col",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid column",
+      "de": "Spalte",
+      "summary": "Spalte im Raster mit Breite (span) und Beginn (start) je Umbruchpunkt.",
+      "aliases": [
+        "Col",
+        "Column"
+      ],
+      "component": "Col"
+    },
+    {
+      "id": "mirage/gutters",
+      "group": "layout",
+      "kind": "gutters",
+      "name": "Gutters",
+      "de": "Spaltenabstände",
+      "summary": "Abstände zwischen Spalten und Zeilen in den Stufen der Abstandsreihe.",
+      "aliases": [
+        "Gap",
+        "Gutter"
+      ]
+    },
+    {
+      "id": "mirage/spacer",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer",
+      "de": "Abstandshalter",
+      "summary": "Leerer Block mit fester Höhe oder Breite aus der Abstandsreihe.",
+      "aliases": [
+        "Abstand",
+        "Leerraum",
+        "Space"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "mirage/spacer-grow",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer grow",
+      "de": "Füllender Abstandshalter",
+      "summary": "Füllt in einer Zeile den Rest und schiebt Folgendes ans Ende.",
+      "aliases": [
+        "Flex spacer",
+        "ms-auto"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "mirage/stack-vertical",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack vertical",
+      "de": "Stapel senkrecht",
+      "summary": "Elemente untereinander mit gleichem Abstand.",
+      "aliases": [
+        "VStack",
+        "Spalte"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "mirage/stack-horizontal",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack horizontal",
+      "de": "Stapel waagrecht",
+      "summary": "Elemente nebeneinander mit gleichem Abstand, wahlweise umbrechend.",
+      "aliases": [
+        "HStack",
+        "Zeile",
+        "Inline"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "mirage/divider",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider",
+      "de": "Trennlinie",
+      "summary": "Feine waagrechte Linie zwischen Abschnitten.",
+      "aliases": [
+        "hr",
+        "Linie",
+        "Separator"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "mirage/divider-label",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider with label",
+      "de": "Trennlinie mit Text",
+      "summary": "Linie mit Beschriftung in der Mitte, etwa zwischen zwei Anmeldewegen.",
+      "aliases": [
+        "oder-Linie"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "mirage/divider-vertical",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider vertical",
+      "de": "Senkrechter Trenner",
+      "summary": "Senkrechte Linie zwischen Elementen einer Zeile.",
+      "aliases": [
+        "Vertical rule",
+        "vr"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "mirage/aspect-ratio",
+      "group": "layout",
+      "kind": "aspect-ratio",
+      "name": "Aspect ratio",
+      "de": "Seitenverhältnis",
+      "summary": "Fläche mit festem Verhältnis (16:9, 1:1, 4:3, 3:4, 21:9).",
+      "aliases": [
+        "Ratio",
+        "Embed"
+      ],
+      "component": "AspectRatio"
     }
   ]
 }
