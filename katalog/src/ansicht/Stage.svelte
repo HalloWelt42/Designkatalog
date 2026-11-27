@@ -8,9 +8,10 @@
   let stageWidth = $state(0);
   let stageHeight = $state(0);
 
-  const PAD = 24;
-  const GAP = 24;
-  const LABEL = 28;
+  const PAD = 24; // Innenrand der Bühne
+  const GAP = 24; // fester Abstand zwischen Geräten (wird nicht verkleinert)
+  const LABEL = 28; // Beschriftung über dem Gerät
+  const BEZEL = 8; // Geräterand (Schatten-Ring) je Seite
 
   const sized = (device) => {
     const turn = view.landscape && device.id !== 'desktop';
@@ -21,9 +22,12 @@
     if (view.device === 'desktop') return [];
     const chosen =
       view.device === 'all' ? catalog.devices.map(sized) : catalog.devices.filter((d) => d.id === view.device).map(sized);
-    const totalW = chosen.reduce((sum, d) => sum + d.w, 0) + GAP * (chosen.length - 1);
+    // Nur die Geräte selbst werden verkleinert; Innenrand, Abstände und Geräterand bleiben fest.
+    const sumW = chosen.reduce((sum, d) => sum + d.w, 0);
+    const fixedW = PAD * 2 + GAP * (chosen.length - 1) + BEZEL * 2 * chosen.length;
     const maxH = Math.max(...chosen.map((d) => d.h));
-    const scale = Math.min(1, (stageWidth - PAD * 2) / totalW, (stageHeight - PAD * 2 - LABEL) / maxH);
+    const fixedH = PAD * 2 + LABEL + BEZEL * 2;
+    const scale = Math.min(1, (stageWidth - fixedW) / sumW, (stageHeight - fixedH) / maxH);
     return chosen.map((d) => ({ ...d, scale: Math.max(0.1, scale) }));
   });
 </script>
@@ -75,7 +79,8 @@
   .frames {
     display: flex;
     align-items: flex-start;
-    justify-content: center;
+    /* safe: bei Überbreite links beginnen statt links abzuschneiden */
+    justify-content: safe center;
     min-height: 100%;
     padding: 24px;
   }
@@ -83,6 +88,7 @@
     display: grid;
     gap: 0.4rem;
     margin: 0;
+    padding: 0 8px;
   }
   figcaption {
     height: 22px;
