@@ -25,6 +25,22 @@
       <div><dt>Kennung</dt><dd class="mono">{design.slug}/…</dd></div>
     </dl>
 
+    <div class="coverage">
+      <div class="coverage-row">
+        <span>Abdeckung des Baukastens</span>
+        <strong>{design.coverage.covered} / {design.coverage.total}</strong>
+      </div>
+      <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax={design.coverage.total} aria-valuenow={design.coverage.covered}>
+        <span style:width="{(design.coverage.covered / design.coverage.total) * 100}%"></span>
+      </div>
+      {#if design.coverage.missing.length}
+        <details>
+          <summary>{design.coverage.missing.length} Arten fehlen noch</summary>
+          <p class="missing">{design.coverage.missing.map((k) => k.de).join(', ')}</p>
+        </details>
+      {/if}
+    </div>
+
     <ul class="tags" aria-label="Schlagworte">
       {#each design.tags as tag (tag)}<li>{tag}</li>{/each}
     </ul>
@@ -101,6 +117,40 @@
   .facts dd {
     margin: 0;
     font-weight: 600;
+  }
+  .coverage {
+    display: grid;
+    gap: 0.35rem;
+  }
+  .coverage-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .coverage-row strong {
+    color: var(--fg);
+  }
+  .bar {
+    height: 0.4rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--surface-2);
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  details summary {
+    cursor: pointer;
+    color: var(--muted);
+    font-size: 0.9375rem;
+  }
+  .missing {
+    margin: 0.35rem 0 0;
+    font-size: 0.9375rem;
   }
   .tags {
     display: flex;

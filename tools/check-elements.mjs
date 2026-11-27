@@ -7,7 +7,10 @@
 
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
-import { ROOT, readDesigns } from './designs.mjs';
+import { ROOT, readDesigns, readInventory, coverage } from './designs.mjs';
+
+const inventory = readInventory();
+const kinds = new Set(inventory.kinds.map((k) => k.id));
 const CODE = /\.(svelte|js|ts|html)$/;
 const SKIP = new Set(['node_modules', 'dist', '.vite']);
 
@@ -40,6 +43,7 @@ for (const { slug, base } of readDesigns()) {
     if (!pattern.test(el.id)) fail(`${slug}: Kennung ungültig: ${el.id}`);
     if (known.has(el.id)) fail(`${slug}: Kennung doppelt: ${el.id}`);
     if (!groups.has(el.group)) fail(`${slug}: Gruppe unbekannt bei ${el.id}: ${el.group}`);
+    if (!kinds.has(el.kind)) fail(`${slug}: Art (kind) unbekannt bei ${el.id}: ${el.kind}`);
     if (!el.name || !el.de || !el.summary) fail(`${slug}: ${el.id} braucht name, de und summary`);
     known.set(el.id, el);
   }
@@ -55,6 +59,8 @@ for (const { slug, base } of readDesigns()) {
   for (const [id, file] of used) if (!known.has(id)) fail(`${slug}: ${id} in ${file} fehlt im Verzeichnis`);
   for (const id of known.keys()) if (!used.has(id)) fail(`${slug}: ${id} steht im Verzeichnis, kommt aber im Code nicht vor`);
   if (!failed) console.log(`${slug}: ${known.size} Elemente, alle im Code und im Verzeichnis`);
+  const cover = coverage(registry, inventory);
+  console.log(`${slug}: Abdeckung ${cover.covered}/${cover.total} Arten` + (process.argv.includes('--missing') && cover.missing.length ? `\n  fehlt: ${cover.missing.map((k) => k.id).join(', ')}` : ''));
 }
 
 if (failed) process.exit(1);

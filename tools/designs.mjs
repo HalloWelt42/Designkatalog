@@ -30,13 +30,25 @@ export function readDesigns() {
     .sort((a, b) => a.manifest.name.localeCompare(b.manifest.name, 'de'));
 }
 
+/** Pflichtumfang aller Designs (tools/inventory.json). */
+export const readInventory = () => readJson(join(ROOT, 'tools', 'inventory.json'));
+
+/** Welche Arten des Inventars ein Design abdeckt und welche fehlen. */
+export function coverage(registry, inventory) {
+  const present = new Set(registry.elements.map((el) => el.kind));
+  const missing = inventory.kinds.filter((k) => !present.has(k.id));
+  return { covered: inventory.kinds.length - missing.length, total: inventory.kinds.length, missing };
+}
+
 /** Pfad einer Demo relativ zur Katalog-Startseite. */
 export const demoPath = (slug, demo) => `designs/${slug}/${demo}/`;
 
 export function collectCatalog() {
   const repo = readJson(join(ROOT, 'version.json'));
+  const inventory = readInventory();
   return {
     version: repo.voll,
+    inventory,
     designs: readDesigns().map(({ slug, base, manifest, demos }) => {
       const registryFile = join(base, 'lib', 'elements.json');
       const registry = existsSync(registryFile) ? readJson(registryFile) : { groups: [], elements: [] };
@@ -55,6 +67,7 @@ export function collectCatalog() {
         }),
         groups: registry.groups,
         elements: registry.elements,
+        coverage: coverage(registry, inventory),
       };
     }),
   };

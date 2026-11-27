@@ -55,12 +55,18 @@
       "id": "effects",
       "name": "Effekte",
       "summary": "Lichtlinien, Leuchtringe, Verläufe, Masken, Einblenden"
+    },
+    {
+      "id": "helpers",
+      "name": "Hilfen",
+      "summary": "Vorlesertext, klickbare Flächen, Kürzen, Fokusring, Anheben"
     }
   ],
   "elements": [
     {
       "id": "mirage/announcement-bar",
       "group": "sections",
+      "kind": "announcement",
       "name": "Announcement bar",
       "de": "Ankündigungsband",
       "summary": "Band ganz oben mit warmem Verlauf, Schimmer-Text, Hinweis-Chip und Pfeil, der beim Überfahren nach rechts rückt.",
@@ -75,6 +81,7 @@
     {
       "id": "mirage/duo-icon",
       "group": "foundations",
+      "kind": "icons",
       "name": "Duotone icon",
       "de": "Duoton-Symbol",
       "summary": "Zweifarbiges Symbol aus Fläche, Strich (1,43) und Punkt; Farben kommen aus dem Farbraum icon-duo und wechseln mit Hell und Dunkel.",
@@ -88,6 +95,7 @@
     {
       "id": "mirage/feature-marquee-vertical",
       "group": "sections",
+      "kind": "marquee",
       "name": "Feature marquee vertical",
       "de": "Funktions-Laufband senkrecht",
       "summary": "Senkrechtes Laufband mit Duoton-Symbolen, oben und unten ausgeblendet, 24 s je Umlauf, hält beim Überfahren an.",
@@ -103,6 +111,7 @@
     {
       "id": "mirage/feature-marquee-horizontal",
       "group": "sections",
+      "kind": "marquee",
       "name": "Feature marquee horizontal",
       "de": "Funktions-Laufband waagrecht",
       "summary": "Waagrechtes Laufband für schmale Breiten, links und rechts ausgeblendet, 18 s je Umlauf.",
