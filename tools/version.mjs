@@ -18,7 +18,8 @@ const designFile = (id) => join(ROOT, 'designs', id, 'design.json');
 const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
 const writeJson = (file, data) => writeFileSync(file, JSON.stringify(data, null, 2) + '\n');
 const newId = () => randomBytes(3).toString('hex');
-const git = (cmd) => execSync(`git ${cmd}`, { cwd: ROOT, encoding: 'utf8' }).trim();
+const git = (cmd) =>
+  execSync(`git ${cmd}`, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
 
 const listDesigns = () => readDesigns().map((d) => d.slug);
 
