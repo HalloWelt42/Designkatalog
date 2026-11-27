@@ -39,7 +39,7 @@
     <div class="frames" style:gap="{GAP}px">
       {#each frames as frame (frame.id)}
         <figure class="frame">
-          <figcaption>
+          <figcaption style:width="{frame.w * frame.scale}px" title="{frame.title} · {frame.w} × {frame.h}">
             <i class="fa-solid {frame.icon}" aria-hidden="true"></i>
             {frame.title} · {frame.w} × {frame.h}{#if frame.scale < 1} · {Math.round(frame.scale * 100)}%{/if}
           </figcaption>
@@ -91,6 +91,8 @@
     padding: 0 8px;
   }
   figcaption {
+    overflow: hidden;
+    text-overflow: ellipsis;
     height: 22px;
     color: var(--muted);
     font-size: 0.9375rem;

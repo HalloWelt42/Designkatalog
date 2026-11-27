@@ -30,6 +30,6 @@
   <Icon name="magnifying-glass" class="text-[0.85rem] opacity-60" />
   <span class="pr-1">{label}</span>
   {#if shortcut}
-    <kbd class="rounded-full bg-white/70 px-2 py-1 font-sans text-[11px] leading-none text-gray-500 ring-1 ring-black/5 dark:bg-white/10 dark:text-zinc-400 dark:ring-white/10">{shortcut}</kbd>
+    <kbd class="hidden pointer-fine:inline rounded-full bg-white/70 px-2 py-1 font-sans text-[11px] leading-none text-gray-500 ring-1 ring-black/5 dark:bg-white/10 dark:text-zinc-400 dark:ring-white/10">{shortcut}</kbd>
   {/if}
 </button>

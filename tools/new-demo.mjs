@@ -3,7 +3,7 @@
 //   node tools/new-demo.mjs <design> <demo>
 // Titel und Beschreibung kommen aus tools/demo-themes.json, wenn die Demo ein festes Thema ist.
 
-import { existsSync, mkdirSync, writeFileSync, copyFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readThemes } from './designs.mjs';
 
@@ -18,6 +18,7 @@ if (!existsSync(join(base, 'design.json'))) throw new Error(`Design ${design} gi
 if (existsSync(dir)) throw new Error(`Demo ${design}/${demo} gibt es schon`);
 
 const theme = readThemes().themes.find((t) => t.slug === demo);
+const designName = JSON.parse(readFileSync(join(base, 'design.json'), 'utf8')).name;
 const title = theme?.title ?? demo;
 const pkgName = `@designkatalog/${design}`;
 
@@ -80,7 +81,7 @@ write(
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>${design} - ${title}</title>
+    <title>${designName} · ${title}</title>
     <script>
       (() => {
         try {

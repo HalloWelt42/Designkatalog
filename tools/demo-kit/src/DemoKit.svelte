@@ -42,7 +42,23 @@
     showNames = true,
   } = $props();
 
-  let open = $state(true);
+  // Offen oder eingeklappt wird je Gerät gemerkt; am Telefon startet die Leiste eingeklappt,
+  // damit sie die unteren Leisten der Seiten nicht verdeckt.
+  const OPEN_KEY = 'designkatalog:kit-open';
+  const readOpen = () => {
+    try {
+      const saved = localStorage.getItem(OPEN_KEY);
+      if (saved !== null) return saved === '1';
+    } catch {}
+    return typeof matchMedia === 'function' ? matchMedia('(min-width: 48rem)').matches : true;
+  };
+  let open = $state(readOpen());
+  function setOpen(value) {
+    open = value;
+    try {
+      localStorage.setItem(OPEN_KEY, value ? '1' : '0');
+    } catch {}
+  }
   const embedded = isEmbedded();
 
   const themeOptions = [
@@ -177,7 +193,7 @@
     {/if}
   {/if}
 
-  <button type="button" class="tool" title={open ? 'Leiste einklappen' : 'Leiste ausklappen'} onclick={() => (open = !open)}>
+  <button type="button" class="tool" title={open ? 'Leiste einklappen' : 'Leiste ausklappen'} onclick={() => setOpen(!open)}>
     <i class="fa-solid {open ? 'fa-chevron-right' : 'fa-sliders'}" aria-hidden="true"></i>
     <span class="sr">{open ? 'Leiste einklappen' : 'Leiste ausklappen'}</span>
   </button>
@@ -211,6 +227,15 @@
     box-shadow: 0 0 0 1px var(--kit-line), 0 10px 30px -10px rgb(0 0 0 / 0.6);
     backdrop-filter: blur(10px);
     font: 600 1.0625rem/1.2 'Barlow', system-ui, sans-serif;
+  }
+  /* eingeklappt: kleine Lasche am rechten Rand, mittig, fern von unteren und oberen Leisten */
+  .kit.closed {
+    top: 50%;
+    right: 0;
+    bottom: auto;
+    padding: 0.2rem;
+    border-radius: 0.5rem 0 0 0.5rem;
+    transform: translateY(-50%);
   }
   .group {
     display: flex;
