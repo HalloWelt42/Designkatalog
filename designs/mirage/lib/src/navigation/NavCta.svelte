@@ -5,15 +5,21 @@
   // Größen: md (Kopfleiste), lg (Menü-Glasblatt).
   import { FOCUS_RING } from '../overlays/classes.js';
 
-  /** @type {{ href?: string, size?: 'md' | 'lg', class?: string, children: import('svelte').Snippet }} */
-  let { href = '#', size = 'md', class: className = '', children } = $props();
+  // Mit href ein Verweis, mit onclick (ohne href) ein Knopf; Aussehen gleich.
+  /** @type {{ href?: string, onclick?: (event: MouseEvent) => void, size?: 'md' | 'lg', class?: string, children: import('svelte').Snippet }} */
+  let { href, onclick, size = 'md', class: className = '', children } = $props();
+
+  const tag = $derived(href === undefined && onclick ? 'button' : 'a');
 
   const sizes = { md: 'px-4 py-2 text-sm', lg: 'px-6 py-3' };
 </script>
 
-<a
+<svelte:element
+  this={tag}
   data-el="mirage/nav-cta"
-  {href}
+  href={tag === 'a' ? (href ?? '#') : undefined}
+  type={tag === 'button' ? 'button' : undefined}
+  {onclick}
   class={[
     'group relative z-0 inline-flex items-center overflow-hidden rounded-full bg-gray-200 transition duration-200 will-change-transform hover:scale-x-105 dark:bg-slate-800',
     sizes[size],
@@ -32,4 +38,4 @@
     aria-hidden="true"
   ></div>
   <span class="relative font-medium">{@render children()}</span>
-</a>
+</svelte:element>

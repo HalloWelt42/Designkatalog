@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@import '@designkatalog/mirage/styles.css';
+@source './';
+
+/* Gefällt mir: Herz springt kurz auf (nur ohne reduzierte Bewegung, siehe motion-safe in PostActions) */
+@keyframes social-pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

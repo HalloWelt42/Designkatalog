@@ -34,7 +34,7 @@ export const PILL_SURFACE = [
 ].join(' ');
 
 /** Höhe und Zeilenhöhe eines einzeiligen Feldes. */
-export const INPUT_BOX = 'h-10 py-2 leading-[1.375rem]';
+export const INPUT_BOX = 'h-10 pointer-coarse:h-11 py-2 leading-[1.375rem]';
 export const PILL_BOX = 'py-3 leading-6';
 
 /** Innenabstand am Anfang (mit oder ohne führendes Symbol) und am Ende (Anzahl der Zusätze rechts). */

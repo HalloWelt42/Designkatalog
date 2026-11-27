@@ -1,0 +1,186 @@
+{
+  "elements": [
+    {
+      "id": "mirage/video-hero",
+      "kind": "page-part",
+      "name": "Featured hero",
+      "de": "Großer Kopf der Mediathek",
+      "summary": "Titelbild über die ganze Breite, läuft nach unten in den Seitengrund aus, mit Titel, Angaben, Abspielen und Merken.",
+      "aliases": [
+        "Hero",
+        "Billboard",
+        "Aufmacher"
+      ]
+    },
+    {
+      "id": "mirage/video-category-chips",
+      "kind": "page-part",
+      "name": "Category filter",
+      "de": "Kategorie-Filter",
+      "summary": "Umbrechende Pillen mit Symbol und Anzahl, genau eine Kategorie ist gewählt.",
+      "aliases": [
+        "Chips",
+        "Filter",
+        "Kategorien"
+      ]
+    },
+    {
+      "id": "mirage/video-row",
+      "kind": "page-part",
+      "name": "Title row",
+      "de": "Reihe der Mediathek",
+      "summary": "Abschnitt mit Titel und einem umbrechenden Raster aus Karten, am Telefon zwei, am Rechner fünf Spalten.",
+      "aliases": [
+        "Regal",
+        "Shelf",
+        "Reihe"
+      ]
+    },
+    {
+      "id": "mirage/video-card",
+      "kind": "page-part",
+      "name": "Video card",
+      "de": "Videokarte",
+      "summary": "Vorschaubild 16:9 mit Laufzeit und Fortschritt, Titel, Art; hebt sich beim Überfahren, Merken-Taste im Bild.",
+      "aliases": [
+        "Kachel",
+        "Poster",
+        "Titelkarte"
+      ]
+    },
+    {
+      "id": "mirage/video-continue-card",
+      "kind": "page-part",
+      "name": "Continue watching card",
+      "de": "Karte Weiterschauen",
+      "summary": "Vorschaubild mit Abspielknopf, Titel, laufendes Kapitel, Fortschrittsbalken und Restzeit.",
+      "aliases": [
+        "Weiterschauen",
+        "Resume card"
+      ]
+    },
+    {
+      "id": "mirage/video-thumb",
+      "kind": "page-part",
+      "name": "Video thumbnail",
+      "de": "Vorschaubild",
+      "summary": "Verlauf aus der Kennung im Verhältnis 16:9 mit Schatten unten, Laufzeit und Fortschrittslinie.",
+      "aliases": [
+        "Thumbnail",
+        "Vorschau"
+      ]
+    },
+    {
+      "id": "mirage/video-player",
+      "kind": "page-part",
+      "name": "Video player",
+      "de": "Abspieler",
+      "summary": "Videofläche 16:9 mit eigener Steuerleiste, Untertiteln, Menüs, Vollbild und Tastenkürzeln.",
+      "aliases": [
+        "Player",
+        "Videoplayer"
+      ]
+    },
+    {
+      "id": "mirage/video-seek-bar",
+      "kind": "page-part",
+      "name": "Seek bar with chapters",
+      "de": "Suchleiste mit Kapitelmarken",
+      "summary": "Eine Spur je Kapitel mit Lücke, gespielter Teil violett, Vorschau von Zeit und Kapitel beim Überfahren.",
+      "aliases": [
+        "Scrubber",
+        "Timeline",
+        "Fortschritt"
+      ]
+    },
+    {
+      "id": "mirage/video-player-menu",
+      "kind": "page-part",
+      "name": "Player menu",
+      "de": "Menü der Steuerleiste",
+      "summary": "Runde Taste mit Panel nach oben und Auswahl mit Häkchen, etwa für Untertitel und Qualität.",
+      "aliases": [
+        "Untertitel-Menü",
+        "Qualität",
+        "Einstellungen"
+      ]
+    },
+    {
+      "id": "mirage/video-chapter-list",
+      "kind": "page-part",
+      "name": "Chapter list",
+      "de": "Kapitelliste",
+      "summary": "Kapitel mit Vorschaubild, Startzeit und Titel; das laufende ist markiert, Klick springt hin.",
+      "aliases": [
+        "Kapitel",
+        "Chapters"
+      ]
+    },
+    {
+      "id": "mirage/video-up-next",
+      "kind": "page-part",
+      "name": "Up next",
+      "de": "Als Nächstes",
+      "summary": "Nächste Folgen der Reihe und Passendes als waagrechte Karten mit Vorschaubild.",
+      "aliases": [
+        "Nächste Folgen",
+        "Empfehlungen"
+      ]
+    },
+    {
+      "id": "mirage/video-search",
+      "kind": "page-part",
+      "name": "Search dialog",
+      "de": "Suche der Mediathek",
+      "summary": "Dialog mit Suchfeld, Treffern als Liste mit Vorschaubild und beliebten Suchbegriffen.",
+      "aliases": [
+        "Suche",
+        "Search"
+      ]
+    },
+    {
+      "id": "mirage/video-home",
+      "kind": "page-part",
+      "name": "Library home",
+      "de": "Startansicht der Mediathek",
+      "summary": "Großer Kopf, Kategorie-Filter und die Reihen Weiterschauen, Neu und Wissen.",
+      "aliases": [
+        "Startseite",
+        "Home"
+      ]
+    },
+    {
+      "id": "mirage/video-watch",
+      "kind": "page-part",
+      "name": "Watch page",
+      "de": "Abspielansicht",
+      "summary": "Video, Angaben mit Aktionen und Beschreibung, Kapitel rechts neben dem Video und als Nächstes.",
+      "aliases": [
+        "Abspielseite",
+        "Watch"
+      ]
+    },
+    {
+      "id": "mirage/video-my-list",
+      "kind": "page-part",
+      "name": "My list",
+      "de": "Meine Liste",
+      "summary": "Gemerkte Titel als Raster mit Sortierung, leer mit Hinweis.",
+      "aliases": [
+        "Merkliste",
+        "Watchlist"
+      ]
+    },
+    {
+      "id": "mirage/video-footer",
+      "kind": "page-part",
+      "name": "Library footer",
+      "de": "Fußleiste der Mediathek",
+      "summary": "Schmale Fußleiste mit Marke, Hinweis und Links zu Start, Meine Liste und Suche.",
+      "aliases": [
+        "Fußzeile",
+        "Footer"
+      ]
+    }
+  ]
+}

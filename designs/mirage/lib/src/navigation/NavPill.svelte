@@ -16,7 +16,8 @@
   aria-current={active ? 'page' : undefined}
   aria-disabled={disabled || undefined}
   class={[
-    'items-center rounded-full px-3 py-2 text-sm transition duration-200',
+    // Tippfläche am Telefon mindestens 44 px, ohne die sichtbare Pille zu vergrößern
+    "relative items-center rounded-full px-3 py-2 text-sm transition duration-200 pointer-coarse:after:absolute pointer-coarse:after:-inset-y-1.5 pointer-coarse:after:inset-x-0 pointer-coarse:after:content-['']",
     desktopOnly ? 'hidden lg:inline-flex' : 'inline-flex',
     disabled ? 'pointer-events-none bg-zinc-200/60 opacity-50 dark:bg-slate-950/30' : active ? PILL_OPEN : PILL_IDLE,
     PILL_RING,

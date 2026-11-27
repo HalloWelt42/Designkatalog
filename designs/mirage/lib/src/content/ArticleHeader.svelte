@@ -14,6 +14,7 @@
    *   backHref?: string,
    *   backLabel?: string,
    *   image?: boolean,
+   *   cover?: import('svelte').Snippet,
    *   imageLabel?: string,
    *   tone?: 'gray' | 'violet' | 'cyan' | 'emerald' | 'amber' | 'sky' | 'rose',
    *   class?: string
@@ -26,6 +27,7 @@
     backHref = '#',
     backLabel = 'Zurück',
     image = true,
+    cover,
     imageLabel = 'Titelbild',
     tone = 'violet',
     class: className = '',
@@ -43,7 +45,9 @@
     </div>
   </header>
   <RuleDiamond class="mt-6" />
-  {#if image}
+  {#if cover}
+    <div class="mt-2 h-56 max-h-[500px] w-full overflow-hidden rounded-2xl sm:h-80 lg:h-[420px]">{@render cover()}</div>
+  {:else if image}
     <Placeholder shape="image" {tone} label={imageLabel} class="mt-2 h-56 max-h-[500px] w-full rounded-2xl sm:h-80 lg:h-[420px]" />
   {/if}
 </div>

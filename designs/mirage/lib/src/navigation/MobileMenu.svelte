@@ -94,7 +94,7 @@
   aria-label={label}
   {ontoggle}
   onbeforetoggle={(event) => event.newState === 'open' && requestAnimationFrame(place)}
-  class="fixed inset-[unset] inset-x-3 bottom-3.5 m-0 w-auto -translate-y-3 overflow-y-scroll overscroll-contain rounded-2xl bg-gray-200/50 opacity-0 shadow-2xl ring-1 ring-gray-200/80 backdrop-blur-2xl transition-[opacity,translate,display,overlay] transition-discrete duration-300 open:translate-y-0 open:opacity-100 motion-reduce:transition-none min-[500px]:inset-x-3.5 lg:bottom-auto lg:left-auto lg:w-md dark:bg-black/50 dark:text-white dark:shadow-black/40 dark:ring-gray-700/70 starting:open:-translate-y-3 starting:open:opacity-0"
+  class="fixed inset-[unset] inset-x-3 bottom-3.5 m-0 h-auto max-h-none w-auto -translate-y-3 overflow-y-scroll overscroll-contain rounded-2xl bg-gray-200/50 opacity-0 shadow-2xl ring-1 ring-gray-200/80 backdrop-blur-2xl transition-[opacity,translate,display,overlay] transition-discrete duration-300 open:translate-y-0 open:opacity-100 motion-reduce:transition-none min-[500px]:inset-x-3.5 lg:bottom-auto lg:left-auto lg:w-md dark:bg-black/50 dark:text-white dark:shadow-black/40 dark:ring-gray-700/70 starting:open:-translate-y-3 starting:open:opacity-0"
 >
   <div class="@container flex flex-col overflow-hidden px-6 pt-4 pb-6">
     {#if links.length}

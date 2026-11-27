@@ -1,0 +1,84 @@
+{
+  "elements": [
+    {
+      "id": "mirage/gaming-player-card",
+      "kind": "page-part",
+      "name": "Player card",
+      "de": "Spielerkarte",
+      "summary": "Avatar im Erfahrungsring mit Stufe, Erfahrung als Fortschritt sowie Stunden, Spielen und Erfolgen; am Telefon als schmaler Streifen.",
+      "aliases": ["Profil", "Spielerprofil", "Stufe", "Level", "Player profile"]
+    },
+    {
+      "id": "mirage/gaming-continue",
+      "kind": "page-part",
+      "name": "Continue playing hero",
+      "de": "Weiterspielen",
+      "summary": "Großer Kopf der Startansicht mit Titelbild, Leuchtflecken und Lichtlinien, Fortschritt, Leuchtring-Knopf mit laufender Uhr und Glaskarte für das nächste Ziel.",
+      "aliases": ["Weiterspielen", "Zuletzt gespielt", "Hero", "Continue", "Resume"]
+    },
+    {
+      "id": "mirage/gaming-library",
+      "kind": "page-part",
+      "name": "Game library",
+      "de": "Bibliothek",
+      "summary": "Raster der Spielkacheln mit Suche, Genre-Filter (Pillen ab Tablet, Auswahl am Telefon), Merkliste und Sortierung.",
+      "aliases": ["Spielebibliothek", "Sammlung", "Library", "Game grid"]
+    },
+    {
+      "id": "mirage/gaming-game-tile",
+      "kind": "page-part",
+      "name": "Game tile",
+      "de": "Spielkachel",
+      "summary": "Kachel mit CSS-Titelbild, Genre als Glasmarke, Merken-Taste, Bewertung, Spielzeit und schmalem Fortschrittsbalken; führt zur Spielansicht.",
+      "aliases": ["Spielkarte", "Cover", "Game card", "Tile"]
+    },
+    {
+      "id": "mirage/gaming-friends",
+      "kind": "page-part",
+      "name": "Friends online",
+      "de": "Freunde online",
+      "summary": "Freundesliste mit Statuspunkt (online pulsierend, abwesend, offline), Tätigkeit und Einladen-Taste; am Rechner in der Seitenleiste, darunter ausklappbar.",
+      "aliases": ["Freundesliste", "Kontakte", "Online-Status", "Friends", "Presence"]
+    },
+    {
+      "id": "mirage/gaming-leaderboard",
+      "kind": "page-part",
+      "name": "Leaderboard",
+      "de": "Rangliste",
+      "summary": "Plätze mit Medaillen für die ersten drei, Avatar, Punkte und Auf- oder Abstieg, eigener Eintrag hervorgehoben, Zeitraum über Segmentwahl.",
+      "aliases": ["Bestenliste", "Highscore", "Ranking", "Leaderboard"]
+    },
+    {
+      "id": "mirage/gaming-achievements",
+      "kind": "page-part",
+      "name": "Achievement list",
+      "de": "Erfolge",
+      "summary": "Erreichte Erfolge mit Pokal im Farbton der Seltenheit, gesperrte mit Schloss, Anteil der Spielenden als Balken, optional mit Filter.",
+      "aliases": ["Trophäen", "Auszeichnungen", "Achievements", "Trophies"]
+    },
+    {
+      "id": "mirage/gaming-game-hero",
+      "kind": "page-part",
+      "name": "Game header",
+      "de": "Spielkopf",
+      "summary": "Kopf der Spielansicht mit Titelbild über die volle Breite, Lichtlinien, großem Titel, Spielen-Knopf mit Uhr, Merken, Link kopieren und Glaskarte mit Fortschritt.",
+      "aliases": ["Spieldetail", "Titelkopf", "Game hero", "Detail header"]
+    },
+    {
+      "id": "mirage/gaming-session",
+      "kind": "page-part",
+      "name": "Running session pill",
+      "de": "Laufende Sitzung",
+      "summary": "Pille in der Kopfleiste mit Lebend-Punkt, Spieltitel, laufender Uhr und Anhalten-Taste, solange ein Spiel läuft.",
+      "aliases": ["Sitzung", "Spielzeit", "Now playing", "Session"]
+    },
+    {
+      "id": "mirage/gaming-tabbar",
+      "kind": "page-part",
+      "name": "Bottom tab bar",
+      "de": "Untere Leiste",
+      "summary": "Glasleiste unten für Telefon und Tablet mit vier Zielen, aktiver Bereich folgt dem Bildlauf; darüber ein Streifen der laufenden Sitzung.",
+      "aliases": ["Tableiste", "Navigation unten", "Tab bar", "Bottom navigation"]
+    }
+  ]
+}

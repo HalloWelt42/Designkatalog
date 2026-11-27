@@ -9,3 +9,4 @@ export { default as ToggleSegmented } from './ToggleSegmented.svelte';
 export { default as Link } from './Link.svelte';
 export { default as ArrowIcon } from './ArrowIcon.svelte';
 export { default as CloseButton } from './CloseButton.svelte';
+export { default as ToggleGroup } from './ToggleGroup.svelte';

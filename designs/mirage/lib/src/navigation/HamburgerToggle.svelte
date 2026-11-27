@@ -23,7 +23,12 @@
   bind:this={element}
   type="button"
   data-el="mirage/hamburger-toggle"
-  class={['-m-1.5 grid size-9 place-items-center overflow-hidden rounded-full', FOCUS_RING, className]}
+  class={[
+    // sichtbar 36 px wie die Vorlage, Tippfläche am Telefon 44 px
+    "relative -m-1.5 grid size-9 place-items-center rounded-full pointer-coarse:before:absolute pointer-coarse:before:-inset-1 pointer-coarse:before:content-['']",
+    FOCUS_RING,
+    className,
+  ]}
   aria-expanded={open}
   aria-controls={popovertarget}
   aria-haspopup="true"
@@ -33,6 +38,8 @@
   popovertargetaction={popovertarget ? 'toggle' : undefined}
   {onclick}
 >
+  <!-- innere Fläche schneidet die gleitenden Striche ab (wie overflow-hidden der Vorlage am Knopf) -->
+  <span class="grid size-full place-items-center overflow-hidden rounded-full" aria-hidden="true">
   <div class="flex flex-col items-end gap-1 [grid-area:1/-1]" aria-hidden="true">
     <div class={['h-0.5 w-5', bar, open && 'translate-x-2 opacity-0']}></div>
     <div class={['h-0.5 w-5 delay-50', bar, open && 'translate-x-2 opacity-0']}></div>
@@ -42,4 +49,5 @@
     <div class={['h-5 w-0.5 rotate-45', bar, open ? 'scale-y-100' : '-translate-y-4 translate-x-4 scale-y-0 opacity-0']}></div>
     <div class={['-ml-2.5 h-5 w-0.5 -rotate-45', bar, open ? 'scale-y-100' : '-translate-y-4 -translate-x-4 scale-y-0 opacity-0']}></div>
   </div>
+  </span>
 </button>

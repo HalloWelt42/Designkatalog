@@ -9,7 +9,7 @@
    * @type {{
    *   label: string, icon?: string, iconVariant?: 'solid' | 'regular',
    *   variant?: 'ghost' | 'soft' | 'solid' | 'danger' | 'glass', size?: 'sm' | 'md' | 'lg', shape?: 'square' | 'round',
-   *   href?: string, type?: 'button' | 'submit' | 'reset', disabled?: boolean, loading?: boolean,
+   *   href?: string, type?: 'button' | 'submit' | 'reset', disabled?: boolean, loading?: boolean, pressed?: boolean,
    *   class?: string, children?: import('svelte').Snippet, [key: string]: any
    * }}
    */
@@ -24,6 +24,8 @@
     type = 'button',
     disabled = false,
     loading = false,
+    // pressed: Umschaltknopf (aria-pressed) mit Akzentfarbe, z. B. Zufall, Wiederholen, Gefällt mir
+    pressed,
     class: className = '',
     children,
     ...rest
@@ -49,11 +51,14 @@
   disabled={href ? undefined : inactive}
   aria-disabled={href && inactive ? 'true' : undefined}
   aria-busy={loading ? 'true' : undefined}
+  aria-pressed={pressed === undefined || href ? undefined : pressed}
   aria-label={label}
   title={label}
   class={[
-    'relative inline-grid shrink-0 place-items-center transition',
+    // Tippfläche am Telefon mindestens 44 px, sichtbare Größe unverändert
+    "relative inline-grid shrink-0 place-items-center transition pointer-coarse:after:absolute pointer-coarse:after:-inset-1.5 pointer-coarse:after:content-['']",
     ICON_BUTTON_VARIANTS[variant],
+    pressed && 'text-violet-600 dark:text-violet-300',
     s.box,
     shape === 'round' ? 'rounded-full' : s.radius,
     variant === 'danger' ? FOCUS_RING_DANGER : FOCUS_RING,

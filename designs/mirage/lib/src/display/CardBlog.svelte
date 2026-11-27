@@ -14,16 +14,22 @@
    *   datetime?: string,
    *   tone?: 'gray' | 'violet' | 'cyan' | 'emerald' | 'amber' | 'sky' | 'rose',
    *   image?: boolean,
+   *   cover?: import('svelte').Snippet,
    *   class?: string,
    *   children?: import('svelte').Snippet
    * }}
    */
-  let { href = '#', title, date = '', datetime = '', tone = 'violet', image = true, class: className = '', children } = $props();
+  // cover: eigenes Titelbild als Snippet (z. B. CSS-Fläche); ohne cover der Platzhalter im Ton.
+  let { href = '#', title, date = '', datetime = '', tone = 'violet', image = true, cover, class: className = '', children } = $props();
 </script>
 
 <a {href} data-el="mirage/card-blog" class={['block rounded-2xl', FOCUS_RING, className]}>
   <article class="group relative z-0 block overflow-hidden rounded-2xl bg-zinc-200/60 transition duration-300 hover:bg-violet-200/60 dark:bg-mirage dark:hover:bg-violet-500/10">
-    {#if image}<Placeholder shape="image" {tone} class="h-48 w-full" />{/if}
+    {#if cover}
+      <div class="h-48 w-full overflow-hidden">{@render cover()}</div>
+    {:else if image}
+      <Placeholder shape="image" {tone} class="h-48 w-full" />
+    {/if}
     <div class="p-7">
       <div class="flex items-start justify-between gap-10">
         <div>

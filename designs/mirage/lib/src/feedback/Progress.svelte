@@ -14,7 +14,8 @@
    *   class?: string
    * }}
    */
-  let { value = null, max = 100, tone = 'emerald', size = 'md', label = '', showValue = false, class: className = '' } = $props();
+  // ariaLabel: Beschriftung nur für Vorleseprogramme, wenn keine sichtbare Beschriftung gewünscht ist
+  let { value = null, max = 100, tone = 'emerald', size = 'md', label = '', ariaLabel = '', showValue = false, class: className = '' } = $props();
 
   const tones = {
     emerald: 'from-emerald-500 to-emerald-400',
@@ -38,7 +39,7 @@
   <div
     class={['relative overflow-hidden bg-gray-200 dark:bg-gray-800', tracks[size]]}
     role="progressbar"
-    aria-label={label || 'Fortschritt'}
+    aria-label={label || ariaLabel || 'Fortschritt'}
     aria-valuemin={indeterminate ? undefined : 0}
     aria-valuemax={indeterminate ? undefined : 100}
     aria-valuenow={indeterminate ? undefined : percent}

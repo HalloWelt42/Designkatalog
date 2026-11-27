@@ -1,0 +1,255 @@
+{
+  "elements": [
+    {
+      "id": "mirage/music-sidebar",
+      "kind": "page-part",
+      "name": "Music sidebar",
+      "de": "Seitenleiste der Musik-App",
+      "summary": "Marke, Hauptnavigation, eigene Wiedergabelisten mit kleinem Titelbild und die Taste für eine neue Liste.",
+      "aliases": [
+        "Seitennavigation",
+        "Sidebar",
+        "Menüleiste"
+      ]
+    },
+    {
+      "id": "mirage/music-player-bar",
+      "kind": "page-part",
+      "name": "Player bar",
+      "de": "Abspielleiste",
+      "summary": "Feste Leiste am unteren Rand mit Titel, Bedienung, Wellenform als Suchleiste, Warteschlange und Lautstärke.",
+      "aliases": [
+        "Abspieler",
+        "Now playing bar",
+        "Transportleiste"
+      ]
+    },
+    {
+      "id": "mirage/music-controls",
+      "kind": "page-part",
+      "name": "Transport controls",
+      "de": "Bedienreihe des Abspielers",
+      "summary": "Zufall, Zurück, Abspielen oder Anhalten, Weiter und Wiederholen, klein für die Leiste und groß für das Blatt.",
+      "aliases": [
+        "Steuerung",
+        "Playback controls"
+      ]
+    },
+    {
+      "id": "mirage/music-waveform",
+      "kind": "page-part",
+      "name": "Waveform seek bar",
+      "de": "Wellenform als Suchleiste",
+      "summary": "Balken aus der Wellenform des Titels, gespielter Teil im Violett, Balken am Abspielkopf schwingen mit.",
+      "aliases": [
+        "Wellenform",
+        "Waveform",
+        "Fortschritt",
+        "Suchleiste"
+      ]
+    },
+    {
+      "id": "mirage/music-playing-bars",
+      "kind": "page-part",
+      "name": "Playing indicator",
+      "de": "Zeichen für den laufenden Titel",
+      "summary": "Drei Balken, die beim Abspielen springen und angehalten ruhen.",
+      "aliases": [
+        "Equalizer",
+        "Läuft-Anzeige"
+      ]
+    },
+    {
+      "id": "mirage/music-like-button",
+      "kind": "page-part",
+      "name": "Like button",
+      "de": "Gefällt-mir-Taste",
+      "summary": "Herz zum Merken eines Titels, gemerkt gefüllt in Rosa mit kurzem Hüpfer.",
+      "aliases": [
+        "Herz",
+        "Favorit",
+        "Merken"
+      ]
+    },
+    {
+      "id": "mirage/music-cover",
+      "kind": "page-part",
+      "name": "Cover art",
+      "de": "Titelbild",
+      "summary": "Titelbild eines Albums oder einer Liste aus einem Verlauf der Designfarben, ohne Bilddatei.",
+      "aliases": [
+        "Cover",
+        "Albumbild",
+        "Artwork"
+      ]
+    },
+    {
+      "id": "mirage/music-album-card",
+      "kind": "page-part",
+      "name": "Album card",
+      "de": "Albumkarte",
+      "summary": "Karte im Alben-Raster mit quadratischem Titelbild, Titel und runder Abspieltaste beim Überfahren.",
+      "aliases": [
+        "Albumkachel",
+        "Album tile"
+      ]
+    },
+    {
+      "id": "mirage/music-recent-tile",
+      "kind": "page-part",
+      "name": "Recently played tile",
+      "de": "Kachel zuletzt gehört",
+      "summary": "Waagrechte Kachel mit kleinem Titelbild und Titel, rechts eine Abspieltaste beim Überfahren.",
+      "aliases": [
+        "Zuletzt gehört",
+        "Shortcut tile"
+      ]
+    },
+    {
+      "id": "mirage/music-track-list",
+      "kind": "page-part",
+      "name": "Track list",
+      "de": "Titelliste",
+      "summary": "Nummerierte Titel mit Dauer, Gefällt mir und Aktionen; Klick spielt ab diesem Titel, der laufende ist markiert.",
+      "aliases": [
+        "Trackliste",
+        "Songliste",
+        "Playlist rows"
+      ]
+    },
+    {
+      "id": "mirage/music-queue",
+      "kind": "page-part",
+      "name": "Play queue",
+      "de": "Warteschlange",
+      "summary": "Laufender Titel und die nächsten Titel mit Sprung per Klick, Entfernen und Leeren.",
+      "aliases": [
+        "Queue",
+        "Als Nächstes",
+        "Up next"
+      ]
+    },
+    {
+      "id": "mirage/music-mini-player",
+      "kind": "page-part",
+      "name": "Mini player",
+      "de": "Mini-Abspielleiste",
+      "summary": "Kompakte Leiste über der unteren Navigation am Telefon mit Fortschrittslinie, öffnet den großen Abspieler.",
+      "aliases": [
+        "Mini-Player",
+        "Kleiner Abspieler"
+      ]
+    },
+    {
+      "id": "mirage/music-bottom-nav",
+      "kind": "page-part",
+      "name": "Bottom navigation",
+      "de": "Untere Navigation",
+      "summary": "Vier Bereiche mit Symbol und kurzer Beschriftung am Telefon, aktiver Bereich als Pille.",
+      "aliases": [
+        "Tab bar",
+        "Untere Leiste"
+      ]
+    },
+    {
+      "id": "mirage/music-full-player",
+      "kind": "page-part",
+      "name": "Full player sheet",
+      "de": "Großer Abspieler",
+      "summary": "Blatt von unten mit großem Titelbild, Wellenform, großer Bedienung, Lautstärke und den nächsten Titeln.",
+      "aliases": [
+        "Now playing",
+        "Vollbild-Abspieler",
+        "Player sheet"
+      ]
+    },
+    {
+      "id": "mirage/music-home",
+      "kind": "page-part",
+      "name": "Music home",
+      "de": "Startansicht der Musik-App",
+      "summary": "Begrüßung, zuletzt gehört, neu erschienenes Album, Alben für dich und Wiedergabelisten.",
+      "aliases": [
+        "Startseite",
+        "Home"
+      ]
+    },
+    {
+      "id": "mirage/music-feature",
+      "kind": "page-part",
+      "name": "Featured release",
+      "de": "Hervorgehobenes Album",
+      "summary": "Panel mit Leuchtflecken, großem Titelbild, Überzeile, Text, Abspielen und Speichern.",
+      "aliases": [
+        "Neu erschienen",
+        "Feature panel"
+      ]
+    },
+    {
+      "id": "mirage/music-collection-header",
+      "kind": "page-part",
+      "name": "Collection header",
+      "de": "Kopf der Album- und Listenansicht",
+      "summary": "Großes Titelbild mit Leuchtfleck aus seinen Farben, Art, Titel, Angaben und Aktionen.",
+      "aliases": [
+        "Albumkopf",
+        "Playlist header"
+      ]
+    },
+    {
+      "id": "mirage/music-album",
+      "kind": "page-part",
+      "name": "Album page",
+      "de": "Albumansicht",
+      "summary": "Kopf mit Gesamtdauer und Aktionen, Titelliste zum Abspielen und weitere Alben.",
+      "aliases": [
+        "Albumseite",
+        "Album detail"
+      ]
+    },
+    {
+      "id": "mirage/music-playlist",
+      "kind": "page-part",
+      "name": "Playlist page",
+      "de": "Listenansicht",
+      "summary": "Wiedergabeliste mit Beschreibung, Abspielen, Zufall und Titelliste mit Album-Spalte; leere Liste mit Hinweis.",
+      "aliases": [
+        "Playlist",
+        "Wiedergabeliste"
+      ]
+    },
+    {
+      "id": "mirage/music-playlists",
+      "kind": "page-part",
+      "name": "Playlists overview",
+      "de": "Übersicht der Wiedergabelisten",
+      "summary": "Gemerkte Titel als Verlaufskachel, alle Listen und eine Kachel für eine neue Liste.",
+      "aliases": [
+        "Listen",
+        "Playlists"
+      ]
+    },
+    {
+      "id": "mirage/music-library",
+      "kind": "page-part",
+      "name": "Library",
+      "de": "Bibliothek",
+      "summary": "Umschalter zwischen Alben und gemerkten Titeln, Filter nach Richtung und nur gespeicherte Alben.",
+      "aliases": [
+        "Sammlung",
+        "Library"
+      ]
+    },
+    {
+      "id": "mirage/music-search",
+      "kind": "page-part",
+      "name": "Music search",
+      "de": "Suche der Musik-App",
+      "summary": "Suchfeld filtert Alben, Titel und Listen beim Tippen; leer zeigt es Kacheln zum Stöbern nach Richtung.",
+      "aliases": [
+        "Suche",
+        "Search"
+      ]
+    }
+  ]
+}

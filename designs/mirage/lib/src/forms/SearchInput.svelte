@@ -73,7 +73,7 @@
     aria-busy={loading ? 'true' : undefined}
     enterkeyhint="search"
     {onkeydown}
-    class={[CONTROL_SURFACE, CONTROL_TEXT, INPUT_BOX, 'rounded-full shadow-xs ps-10 disabled:shadow-none dark:shadow-none [&::-webkit-search-cancel-button]:appearance-none',
+    class={[CONTROL_SURFACE, CONTROL_TEXT, INPUT_BOX, 'pointer-coarse:h-11 rounded-full shadow-xs ps-10 disabled:shadow-none dark:shadow-none [&::-webkit-search-cancel-button]:appearance-none',
       value || loading ? 'pe-12' : shortcut ? 'pe-4 sm:pe-20' : 'pe-4',
     ]}
     {...rest}

@@ -1,4 +1,5 @@
 <script>
+  import { ToggleGroup } from '@designkatalog/mirage';
   import { Button, ButtonGlow, ButtonGroup, IconButton, ToggleButton, ToggleSegmented, Link, CloseButton } from '@designkatalog/mirage';
   import Specimen from '../Specimen.svelte';
 
@@ -254,3 +255,11 @@
   </div>
 </Specimen>
 
+
+<Specimen id="mirage/toggle-group">
+  {@const genres = [{ value: 'alle', label: 'Alle' }, { value: 'eins', label: 'Erste Wahl' }, { value: 'zwei', label: 'Zweite Wahl' }, { value: 'drei', label: 'Dritte Wahl', disabled: true }]}
+  <div class="space-y-4">
+    <ToggleGroup label="Einzelwahl" options={genres} value="alle" />
+    <ToggleGroup label="Mehrfachwahl" options={genres} multiple value={['eins']} shape="rounded" />
+  </div>
+</Specimen>

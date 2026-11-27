@@ -526,6 +526,21 @@
         "Dismiss"
       ],
       "component": "CloseButton"
+    },
+    {
+      "id": "mirage/toggle-group",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle group",
+      "de": "Auswahlgruppe",
+      "summary": "Reihe aus Umschaltknöpfen für genau eine oder mehrere Wahlen, gesteuert über value, mit Pfeiltasten bedienbar.",
+      "aliases": [
+        "Filter-Pillen",
+        "Chips-Auswahl",
+        "Radio-Knöpfe",
+        "Segment"
+      ],
+      "component": "ToggleGroup"
     }
   ]
 }

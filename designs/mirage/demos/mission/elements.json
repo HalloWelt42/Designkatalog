@@ -1,0 +1,84 @@
+{
+  "elements": [
+    {
+      "id": "mirage/mission-header",
+      "kind": "page-part",
+      "name": "Mission header",
+      "de": "Missionskopf",
+      "summary": "Missionsname, Phase mit Schrittfolge, laufende Missionszeit, Countdown zum nächsten Ereignis mit Halten und aktive Alarme auf Zeichenblatt-Raster mit Lichtlinien.",
+      "aliases": ["Missionszeit", "Countdown", "Phase", "Mission clock", "MET"]
+    },
+    {
+      "id": "mirage/mission-telemetry-tile",
+      "kind": "page-part",
+      "name": "Telemetry tile",
+      "de": "Telemetrie-Kachel",
+      "summary": "Messwert mit Einheit, Zustand als Pille, Verlauf der letzten Minute, Balken zwischen Minimum und Maximum mit Grenzwertmarke; Warnung färbt Wert und Ring.",
+      "aliases": ["Messwert", "Kennzahl", "Sensor", "Telemetry", "Gauge"]
+    },
+    {
+      "id": "mirage/mission-orbit",
+      "kind": "page-part",
+      "name": "Orbit view",
+      "de": "Bahn-Grafik",
+      "summary": "Eigene SVG mit Erde, Mond, Mondbahn und Transferellipse, die Sonde läuft als leuchtender Punkt mit Schweif nach dem Keplerschen Gesetz, darunter Höhe und Geschwindigkeit.",
+      "aliases": ["Bahn", "Umlaufbahn", "Trajektorie", "Orbit", "Trajectory"]
+    },
+    {
+      "id": "mirage/mission-systems",
+      "kind": "page-part",
+      "name": "Systems status grid",
+      "de": "Systemstatus",
+      "summary": "Raster der Bordsysteme mit Symbol, Zustandspunkt und Wort; Systeme mit Messwert übernehmen dessen Zustand live und führen zum Verlauf.",
+      "aliases": ["Systeme", "Subsysteme", "Status", "Systems", "Health"]
+    },
+    {
+      "id": "mirage/mission-stations",
+      "kind": "page-part",
+      "name": "Ground stations",
+      "de": "Bodenstationen",
+      "summary": "Stationen mit Kontakt oder Warten, Höhe über dem Horizont als Zahl und Bogen, Signalbalken und Umschalten der Hauptverbindung.",
+      "aliases": ["Stationen", "Antennen", "Funkverbindung", "Ground stations"]
+    },
+    {
+      "id": "mirage/mission-event-log",
+      "kind": "page-part",
+      "name": "Event log",
+      "de": "Ereignisprotokoll",
+      "summary": "Meldungen mit Missionszeit und Stufe, neue gleiten oben herein, Filter nach Stufe, Anhalten mit Zähler neuer Meldungen.",
+      "aliases": ["Protokoll", "Logbuch", "Meldungen", "Log", "Events"]
+    },
+    {
+      "id": "mirage/mission-crew",
+      "kind": "page-part",
+      "name": "Control room crew",
+      "de": "Besatzung",
+      "summary": "Personen im Leitstand mit Aufgabe, Pult und Dienststatus; das Raster richtet sich nach der Breite des eigenen Kastens.",
+      "aliases": ["Team", "Schicht", "Personal", "Crew"]
+    },
+    {
+      "id": "mirage/mission-telemetry-detail",
+      "kind": "page-part",
+      "name": "Telemetry detail header",
+      "de": "Messwert im Detail",
+      "summary": "Kopf der Detailansicht mit großem Live-Wert, Zustand, Grenzwert, Zeitraumwahl und dem Verlauf darunter.",
+      "aliases": ["Messwertdetail", "Sensorseite", "Telemetry detail"]
+    },
+    {
+      "id": "mirage/mission-history-chart",
+      "kind": "page-part",
+      "name": "History chart",
+      "de": "Verlaufslinie",
+      "summary": "SVG-Linie eines Messwerts in Pixelmaßen mit Gitter, getöntem Warnbereich, gestricheltem Grenzwert, Verlaufsfläche, leuchtendem Endpunkt und Zeigeranzeige.",
+      "aliases": ["Verlauf", "Liniendiagramm", "Zeitreihe", "Line chart", "Sparkline"]
+    },
+    {
+      "id": "mirage/mission-tabbar",
+      "kind": "page-part",
+      "name": "Bottom tab bar",
+      "de": "Untere Leiste",
+      "summary": "Glasleiste unten für Telefon und Tablet mit vier Bereichen des Leitstands, aktiver Bereich folgt dem Bildlauf, Warnpunkt am Bereich Werte.",
+      "aliases": ["Tableiste", "Navigation unten", "Tab bar", "Bottom navigation"]
+    }
+  ]
+}

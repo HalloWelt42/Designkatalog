@@ -25,7 +25,7 @@
     aria-expanded={open}
     aria-controls="{uid}-panel"
     onclick={() => (open = !open)}
-    class="flex w-full items-center justify-between gap-2 rounded-lg text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60"
+    class="flex w-full items-center justify-between gap-2 rounded-lg text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70"
   >
     {#if trigger}{@render trigger()}{:else}<span class="font-medium">{title}</span>{/if}
     <Icon name="chevron-down" class={['text-[0.875rem] text-gray-400 transition-transform duration-200', open ? 'rotate-180' : '']} />

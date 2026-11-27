@@ -7,7 +7,8 @@
   /**
    * @type {{
    *   pressed?: boolean, icon?: string, iconPressed?: string, size?: 'sm' | 'md', shape?: 'rounded' | 'pill',
-   *   disabled?: boolean, onchange?: (pressed: boolean) => void, class?: string, children: import('svelte').Snippet
+   *   disabled?: boolean, controlled?: boolean, role?: string,
+   *   onchange?: (pressed: boolean) => void, class?: string, children: import('svelte').Snippet
    * }}
    */
   let {
@@ -17,6 +18,10 @@
     size = 'md',
     shape = 'rounded',
     disabled = false,
+    // controlled: der Knopf ändert seinen Zustand nicht selbst, sondern meldet nur den Wunsch über onchange;
+    // der Zustand kommt allein über pressed von außen (für Auswahlgruppen und abgeleitete Werte).
+    controlled = false,
+    role,
     onchange,
     class: className = '',
     children,
@@ -28,15 +33,18 @@
   };
 
   function toggle() {
-    pressed = !pressed;
-    onchange?.(pressed);
+    const next = !pressed;
+    if (!controlled) pressed = next;
+    onchange?.(next);
   }
 </script>
 
 <button
   type="button"
   data-el="mirage/toggle-button"
-  aria-pressed={pressed}
+  {role}
+  aria-pressed={role === 'radio' ? undefined : pressed}
+  aria-checked={role === 'radio' ? pressed : undefined}
   {disabled}
   onclick={toggle}
   class={[

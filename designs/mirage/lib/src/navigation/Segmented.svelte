@@ -7,9 +7,10 @@
 
   /**
    * @typedef {{ value: string, label: string, badge?: string, disabled?: boolean }} SegmentOption
-   * @type {{ options: SegmentOption[], value?: string, onchange?: (value: string) => void, label?: string, class?: string }}
+   * @type {{ options: SegmentOption[], value?: string, onchange?: (value: string) => void, label?: string, full?: boolean, class?: string }}
    */
-  let { options, value = $bindable(), onchange, label = 'Auswahl', class: className = '' } = $props();
+  // full: füllt die ganze Breite, alle Teile gleich breit
+  let { options, value = $bindable(), onchange, label = 'Auswahl', full = false, class: className = '' } = $props();
 
   /** @type {HTMLButtonElement[]} */ const buttons = [];
 
@@ -34,7 +35,7 @@
   data-el="mirage/segmented"
   role="radiogroup"
   aria-label={label}
-  class={['inline-flex items-center gap-1 rounded-full bg-gray-100 p-1 dark:bg-mirage', className]}
+  class={[full ? 'flex w-full' : 'inline-flex', 'items-center gap-1 rounded-full bg-gray-100 p-1 dark:bg-mirage', className]}
 >
   {#each options as option, i (option.value)}
     <button
@@ -45,7 +46,8 @@
       tabindex={i === current ? 0 : -1}
       disabled={option.disabled}
       class={[
-        'relative rounded-full px-5 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50',
+        'relative rounded-full px-5 py-2 text-sm font-medium transition pointer-coarse:min-h-11 disabled:cursor-not-allowed disabled:opacity-50',
+        full && 'flex-1',
         i === current ? 'bg-white text-black shadow-sm dark:bg-zinc-700 dark:text-white' : 'text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300',
         FOCUS_RING,
       ]}

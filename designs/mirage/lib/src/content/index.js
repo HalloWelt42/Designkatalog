@@ -22,3 +22,4 @@ export { default as RuleDiamond } from './RuleDiamond.svelte';
 export { default as BlogHeader } from './BlogHeader.svelte';
 export { default as ArticleHeader } from './ArticleHeader.svelte';
 export { default as ExtensionHeader } from './ExtensionHeader.svelte';
+export { default as BackLink } from './BackLink.svelte';
