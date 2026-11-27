@@ -1,0 +1,29 @@
+/* Mirage - Grundstile: Seitengrund, Schrift, Auswahl, Bewegung reduzieren */
+@layer base {
+  body {
+    @apply min-h-screen overflow-x-clip bg-white font-poppins text-gray-900 antialiased dark:bg-night dark:text-white;
+  }
+  ::selection {
+    @apply bg-black text-lavender;
+  }
+}
+
+/* Schimmer-Text (Ankündigungsband): Verlauf läuft durch die Schrift */
+@utility text-shine {
+  background-image: linear-gradient(90deg, var(--color-black) 0%, var(--color-orange-500) 35%, var(--color-black) 70%);
+  background-size: 200% 100%;
+  background-clip: text;
+  color: transparent;
+  animation: var(--animate-shine);
+  @variant dark {
+    background-image: linear-gradient(90deg, var(--color-white) 0%, var(--color-orange-300) 35%, var(--color-white) 70%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-shine,
+  .animate-vmarquee,
+  .animate-hmarquee {
+    animation: none;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "mirage",
+  "name": "Mirage",
+  "version": "0.1.0",
+  "id": "b7e2f4",
+  "summary": "Nachtblaue Produktseite mit Leuchtgrün, Glaskarten, feinen Ringen, Lichtlinien und Laufbändern. Hell und dunkel.",
+  "font": "Poppins",
+  "themes": ["hell", "dunkel"],
+  "darkClass": "dark",
+  "tags": ["produktseite", "dunkel", "hell", "leuchteffekte", "laufband", "dokumentation"],
+  "palette": [
+    { "name": "night", "value": "#050714" },
+    { "name": "mirage", "value": "#141624" },
+    { "name": "haiti", "value": "#16182c" },
+    { "name": "cloud", "value": "#2b2e53" },
+    { "name": "violet-400", "value": "#a684ff" },
+    { "name": "cyan-400", "value": "#00d3f3" },
+    { "name": "snow-flurry-200", "value": "#a2fd00" },
+    { "name": "orange-300", "value": "#ffb86a" }
+  ]
+}

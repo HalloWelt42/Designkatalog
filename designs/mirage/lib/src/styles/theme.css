@@ -1,0 +1,84 @@
+/*
+ * Mirage - Marken (Design-Tokens).
+ * Grundlage ist die Standardpalette von Tailwind 4 (oklch). Hier stehen nur die eigenen Farben,
+ * die Schrift, die Dunkel-Variante und die Rollen (semantische Namen), auf die sich alle Bauteile stützen.
+ * Hell gilt ohne Klasse, dunkel mit der Klasse .dark am Wurzelelement.
+ */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Zusätzliche kleine Umbruchpunkte für Telefone */
+  --breakpoint-3xs: 20rem;
+  --breakpoint-2xs: 25rem;
+  --breakpoint-xs: 28rem;
+
+  --font-poppins: 'Poppins', Verdana, sans-serif;
+  --font-sans: var(--font-poppins);
+
+  /* Eigene Farben */
+  --color-night: #050714;
+  --color-mirage: #141624;
+  --color-haiti: #16182c;
+  --color-cloud: #2b2e53;
+  --color-snow-flurry-50: #e0ffcb;
+  --color-snow-flurry-100: #d1ffae;
+  --color-snow-flurry-200: #a2fd00;
+  --color-torchlight-surface: #292d3e;
+  --color-torchlight-text: #a6accd;
+  --color-lavender: #b4a9ff;
+  --color-lime-glow: #d4fd7d;
+  --color-iris: #9c90f0;
+
+  /* Duoton-Icons (Laufband, Funktionslisten): Fläche, Strich, Punkt */
+  --color-icon-bg-light: #d3edf1;
+  --color-icon-stroke-light: #4197a5;
+  --color-icon-dot-light: #f9f9f9;
+
+  /* Akzent (Knöpfe, Auswahl) - wechselt mit dem Modus */
+  --color-accent: var(--color-zinc-800);
+  --color-accent-content: var(--color-zinc-800);
+  --color-accent-foreground: var(--color-white);
+
+  /* Animationen */
+  --animate-bounce-x: bounce-x 1s infinite;
+  --animate-shine: shine 2s linear infinite;
+  --animate-vmarquee: mirage-vmarquee var(--marquee-duration, 22s) linear infinite;
+  --animate-hmarquee: mirage-hmarquee var(--marquee-duration, 18s) linear infinite;
+
+  @keyframes bounce-x {
+    0%,
+    100% {
+      transform: translateX(-0.375rem);
+      animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+    }
+    50% {
+      transform: none;
+      animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+    }
+  }
+  @keyframes shine {
+    from {
+      background-position: 200% center;
+    }
+    to {
+      background-position: 0% center;
+    }
+  }
+  @keyframes mirage-vmarquee {
+    to {
+      transform: translateY(-50%);
+    }
+  }
+  @keyframes mirage-hmarquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.dark {
+  --color-accent: var(--color-white);
+  --color-accent-content: var(--color-white);
+  --color-accent-foreground: var(--color-zinc-800);
+}

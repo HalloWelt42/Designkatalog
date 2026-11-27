@@ -1,0 +1,21 @@
+{
+  "name": "@designkatalog/demo-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Werkzeugleiste für Katalog, Kitchensinks und Demos: Erscheinungsbild, Schriftgröße, Elementnamen",
+  "svelte": "./src/index.js",
+  "exports": {
+    ".": {
+      "svelte": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "peerDependencies": {
+    "svelte": "^5.46.4"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.2.0",
+    "@fortawesome/fontawesome-free": "^7.1.0"
+  }
+}

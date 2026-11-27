@@ -1,0 +1,60 @@
+#!/usr/bin/env node
+// Prüft je Design, dass Elementverzeichnis (lib/elements.json) und Code übereinstimmen:
+// - jede Kennung hat die Form <design>/<name> (Kleinbuchstaben, Ziffern, Bindestrich)
+// - jede im Code genutzte Kennung steht im Verzeichnis
+// - jede Kennung im Verzeichnis kommt im Code vor (Bibliothek oder Demos)
+// - keine doppelten Kennungen, jede Gruppe ist definiert
+
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import { ROOT, readDesigns } from './designs.mjs';
+const CODE = /\.(svelte|js|ts|html)$/;
+const SKIP = new Set(['node_modules', 'dist', '.vite']);
+
+function* walk(dir) {
+  for (const name of readdirSync(dir)) {
+    if (SKIP.has(name)) continue;
+    const path = join(dir, name);
+    if (statSync(path).isDirectory()) yield* walk(path);
+    else if (CODE.test(name)) yield path;
+  }
+}
+
+let failed = false;
+const fail = (msg) => {
+  failed = true;
+  console.error(msg);
+};
+
+for (const { slug, base } of readDesigns()) {
+  const registryFile = join(base, 'lib', 'elements.json');
+  if (!existsSync(registryFile)) {
+    fail(`${slug}: lib/elements.json fehlt`);
+    continue;
+  }
+  const registry = JSON.parse(readFileSync(registryFile, 'utf8'));
+  const groups = new Set(registry.groups.map((g) => g.id));
+  const pattern = new RegExp(`^${slug}/[a-z0-9]+(?:-[a-z0-9]+)*$`);
+  const known = new Map();
+  for (const el of registry.elements) {
+    if (!pattern.test(el.id)) fail(`${slug}: Kennung ungültig: ${el.id}`);
+    if (known.has(el.id)) fail(`${slug}: Kennung doppelt: ${el.id}`);
+    if (!groups.has(el.group)) fail(`${slug}: Gruppe unbekannt bei ${el.id}: ${el.group}`);
+    if (!el.name || !el.de || !el.summary) fail(`${slug}: ${el.id} braucht name, de und summary`);
+    known.set(el.id, el);
+  }
+
+  const literal = new RegExp(`['"\`](${slug}/[a-z0-9-]+)['"\`]`, 'g');
+  const used = new Map();
+  for (const file of walk(base)) {
+    const text = readFileSync(file, 'utf8');
+    for (const m of text.matchAll(literal)) {
+      if (!used.has(m[1])) used.set(m[1], relative(ROOT, file));
+    }
+  }
+  for (const [id, file] of used) if (!known.has(id)) fail(`${slug}: ${id} in ${file} fehlt im Verzeichnis`);
+  for (const id of known.keys()) if (!used.has(id)) fail(`${slug}: ${id} steht im Verzeichnis, kommt aber im Code nicht vor`);
+  if (!failed) console.log(`${slug}: ${known.size} Elemente, alle im Code und im Verzeichnis`);
+}
+
+if (failed) process.exit(1);

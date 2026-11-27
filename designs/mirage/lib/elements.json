@@ -1,0 +1,27 @@
+{
+  "design": "mirage",
+  "groups": [
+    { "id": "foundations", "name": "Grundlagen", "summary": "Farben, Schrift, Abstände, Rundungen, Ringe, Schatten, Bewegung" },
+    { "id": "layout", "name": "Layout", "summary": "Container, Raster, Spalten, Abstandshalter, Stapel, Trenner" },
+    { "id": "content", "name": "Inhalt", "summary": "Überschriften, Fließtext, Prosa, Code, Tabellen, Abbildungen" },
+    { "id": "actions", "name": "Aktionen", "summary": "Knöpfe, Knopfgruppen, Links, Schließen" },
+    { "id": "forms", "name": "Formulare", "summary": "Eingaben, Auswahl, Haken, Schalter, Regler, Gruppen, Prüfung" },
+    { "id": "navigation", "name": "Navigation", "summary": "Kopfleiste, Menüs, Reiter, Brotkrumen, Seiten, Seitenleiste" },
+    { "id": "display", "name": "Anzeige", "summary": "Karten, Marken, Chips, Avatare, Listen, Akkordeon" },
+    { "id": "feedback", "name": "Rückmeldung", "summary": "Hinweise, Meldungen, Fortschritt, Lader, Platzhalter" },
+    { "id": "overlays", "name": "Überlagerungen", "summary": "Dialog, Schublade, Tooltip, Popover, Aufklappmenü" },
+    { "id": "sections", "name": "Abschnitte", "summary": "Ankündigungsband, Kopfbereich, Laufband, Funktionsraster, Stimmen, Preise, Fußzeile" },
+    { "id": "effects", "name": "Effekte", "summary": "Lichtlinien, Leuchtringe, Verläufe, Masken, Einblenden" }
+  ],
+  "elements": [
+    {
+      "id": "mirage/announcement-bar",
+      "group": "sections",
+      "name": "Announcement bar",
+      "de": "Ankündigungsband",
+      "summary": "Band ganz oben mit warmem Verlauf, Schimmer-Text, Hinweis-Chip und Pfeil, der beim Überfahren nach rechts rückt.",
+      "aliases": ["Banner", "Hinweisband", "Aktionsband", "Top bar"],
+      "component": "AnnouncementBar"
+    }
+  ]
+}

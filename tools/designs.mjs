@@ -1,0 +1,61 @@
+// Liest Designs und ihre Demos aus dem Dateibaum. Eine Wahrheit je Ebene:
+// - designs/<slug>/design.json beschreibt das Design
+// - designs/<slug>/lib/elements.json verzeichnet alle benannten Elemente
+// - designs/<slug>/demos/<demo>/package.json beschreibt die Demo (Feld "designkatalog")
+// Katalog-Oberfläche und catalog.json für Werkzeuge entstehen beide aus collectCatalog().
+
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+const readJson = (file) => JSON.parse(readFileSync(file, 'utf8'));
+
+export function readDesigns() {
+  const dir = join(ROOT, 'designs');
+  return readdirSync(dir, { withFileTypes: true })
+    .filter((e) => e.isDirectory() && existsSync(join(dir, e.name, 'design.json')))
+    .map((e) => {
+      const base = join(dir, e.name);
+      const demoDir = join(base, 'demos');
+      const demos = existsSync(demoDir)
+        ? readdirSync(demoDir, { withFileTypes: true })
+            .filter((d) => d.isDirectory() && existsSync(join(demoDir, d.name, 'package.json')))
+            .map((d) => d.name)
+            .sort()
+        : [];
+      return { slug: e.name, base, manifest: readJson(join(base, 'design.json')), demos };
+    })
+    .sort((a, b) => a.manifest.name.localeCompare(b.manifest.name, 'de'));
+}
+
+/** Pfad einer Demo relativ zur Katalog-Startseite. */
+export const demoPath = (slug, demo) => `designs/${slug}/${demo}/`;
+
+export function collectCatalog() {
+  const repo = readJson(join(ROOT, 'version.json'));
+  return {
+    version: repo.voll,
+    designs: readDesigns().map(({ slug, base, manifest, demos }) => {
+      const registryFile = join(base, 'lib', 'elements.json');
+      const registry = existsSync(registryFile) ? readJson(registryFile) : { groups: [], elements: [] };
+      return {
+        ...manifest,
+        slug,
+        demos: demos.map((demo) => {
+          const pkg = readJson(join(base, 'demos', demo, 'package.json'));
+          const meta = pkg.designkatalog ?? {};
+          return {
+            slug: demo,
+            title: meta.title ?? demo,
+            summary: meta.summary ?? pkg.description ?? '',
+            path: demoPath(slug, demo),
+          };
+        }),
+        groups: registry.groups,
+        elements: registry.elements,
+      };
+    }),
+  };
+}

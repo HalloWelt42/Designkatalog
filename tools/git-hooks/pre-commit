@@ -1,0 +1,6 @@
+#!/bin/sh
+# Zählt Repo- und Design-Versionen bei jedem Commit hoch und prüft die Elementnamen.
+set -e
+node tools/version.mjs hook
+node tools/version.mjs check
+node tools/check-elements.mjs

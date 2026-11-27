@@ -1,0 +1,14 @@
+/*
+ * Mirage - Einstieg für Demos:
+ *   @import 'tailwindcss';
+ *   @import '@designkatalog/mirage/styles.css';
+ */
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import '@fontsource/poppins/latin-700.css';
+@import './theme.css';
+@import './base.css';
+
+/* Bauteile der Bibliothek nach genutzten Klassen durchsuchen */
+@source '../';
