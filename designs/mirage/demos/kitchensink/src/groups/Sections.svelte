@@ -19,8 +19,8 @@
 </script>
 
 <Specimen id="mirage/announcement-bar" bleed>
-  <AnnouncementBar href="#" chip="Code per Mail holen">
-    <b>Winteraktion:</b> bis zu <b>50 % Rabatt</b> auf Jahrespläne
+  <AnnouncementBar href="#" chip="Aktion">
+    <b>Titel:</b> kurzer Hinweistext mit <b>Hervorhebung</b>
   </AnnouncementBar>
 </Specimen>
 
