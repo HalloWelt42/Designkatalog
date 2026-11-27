@@ -1,4 +1,5 @@
 <script>
+  import { onMount, tick } from 'svelte';
   import { DemoKit } from '@designkatalog/demo-kit';
   import { registry, design, designVersion, anchorFor } from './registry.js';
   import { groupViews } from './groups/index.js';
@@ -7,6 +8,24 @@
     .map((group) => ({ ...group, elements: registry.elements.filter((el) => el.group === group.id) }))
     .filter((group) => group.elements.length);
 
+  // Gruppen nacheinander einhängen: die erste ist sofort sichtbar, jede weitere folgt nach einem Bild,
+  // damit die Seite nie sekundenlang leer bleibt. Mit ?messen=1 steht die Dauer je Gruppe in der Konsole.
+  let mounted = $state(1);
+  const measure = new URLSearchParams(location.search).has('messen');
+
+  onMount(() => {
+    let stopped = false;
+    const step = async () => {
+      if (stopped || mounted >= groups.length) return;
+      const start = performance.now();
+      mounted += 1;
+      await tick();
+      if (measure) console.info(`Gruppe ${groups[mounted - 1].id}: ${Math.round(performance.now() - start)} ms`);
+      requestAnimationFrame(() => setTimeout(step, 0));
+    };
+    requestAnimationFrame(() => setTimeout(step, 0));
+    return () => (stopped = true);
+  });
 </script>
 
 <DemoKit
@@ -47,7 +66,7 @@
       </p>
     </header>
 
-    {#each groups as group (group.id)}
+    {#each groups.slice(0, mounted) as group (group.id)}
       <section class="space-y-12" aria-labelledby="group-{group.id}">
         <div class="border-b border-gray-200 pb-3 dark:border-white/10">
           <h2 id="group-{group.id}" class="text-2xl font-semibold text-gray-900 dark:text-white">{group.name}</h2>
@@ -59,5 +78,8 @@
         {/if}
       </section>
     {/each}
+    {#if mounted < groups.length}
+      <p class="text-sm text-gray-500 dark:text-zinc-500" role="status">Weitere Gruppen werden aufgebaut …</p>
+    {/if}
   </main>
 </div>
