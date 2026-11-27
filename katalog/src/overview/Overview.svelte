@@ -3,7 +3,7 @@
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';
-  import DesignTile from './DesignTile.svelte';
+  import DesignBlock from './DesignBlock.svelte';
 
   let query = $state('');
   let tag = $state(/** @type {string | null} */ (null));
@@ -32,8 +32,7 @@
     <h1>Designs</h1>
     <p class="muted">
       {catalog.designs.length} {catalog.designs.length === 1 ? 'Design' : 'Designs'} · {pageCount} Seiten · {elementCount}
-      benannte Elemente. Jedes Design ist ein eigener Baukasten mit Kitchensink und Beispielseiten für Telefon, Tablet und
-      Rechner.
+      benannte Elemente. Jedes Design steht für sich, mit Kitchensink und Beispielseiten für Telefon, Tablet und Rechner.
     </p>
   </section>
 
@@ -59,9 +58,9 @@
   </section>
 
   {#if designs.length}
-    <div class="grid">
+    <div class="blocks">
       {#each designs as design (design.slug)}
-        <DesignTile {design} />
+        <DesignBlock {design} />
       {/each}
     </div>
   {:else}
@@ -128,9 +127,8 @@
     margin: 0 0.3rem;
     background: var(--line);
   }
-  .grid {
+  .blocks {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
-    gap: 1.25rem;
+    gap: 1.75rem;
   }
 </style>

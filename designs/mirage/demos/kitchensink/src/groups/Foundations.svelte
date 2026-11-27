@@ -1,11 +1,67 @@
 <script>
   import { DuoIcon, Icon, DUO_ICONS, DUO_ICON_NAMES } from '@designkatalog/mirage';
-  import { TYPE_SCALE, WEIGHTS, SPACING, RADII, SHADOWS, BREAKPOINTS, LAYERS, MOTION } from '@designkatalog/mirage/tokens';
+  import {
+    TYPE_SCALE, WEIGHTS, SPACING, RADII, SHADOWS, BREAKPOINTS, LAYERS, MOTION,
+    OWN_COLORS, COLOR_ROLES, TEXT_ROLES, RINGS,
+  } from '@designkatalog/mirage/tokens';
   import Specimen from '../Specimen.svelte';
 
   const cell = 'rounded-xl bg-white p-4 ring-1 ring-zinc-200/80 dark:bg-haiti dark:ring-white/10';
   const code = 'font-mono text-xs text-gray-500 dark:text-zinc-500';
 </script>
+
+<Specimen id="mirage/color-palette">
+  <div data-el="mirage/color-palette" class="grid grid-cols-2 gap-3 xs:grid-cols-3 sm:grid-cols-4 lg:grid-cols-6">
+    {#each OWN_COLORS as color (color.token)}
+      <div class="overflow-hidden rounded-xl bg-white ring-1 ring-zinc-200/80 dark:bg-haiti dark:ring-white/10">
+        <div class="h-16 {color.bg}"></div>
+        <div class="p-3">
+          <p class="text-sm font-medium text-gray-900 dark:text-white">{color.token}</p>
+          <code class={code}>{color.hex}</code>
+          <p class="mt-1 text-xs text-gray-600 dark:text-zinc-400">{color.use}</p>
+        </div>
+      </div>
+    {/each}
+  </div>
+  <p class="mt-4 text-sm text-gray-600 dark:text-zinc-400">Dazu die Standardpalette (gray, zinc, slate, violet, indigo, cyan, emerald, orange, amber, red und weitere).</p>
+</Specimen>
+
+<Specimen id="mirage/color-modes">
+  <div data-el="mirage/color-modes" class="grid gap-4 md:grid-cols-2">
+    {#each [['Hell', 'light'], ['Dunkel', 'dark']] as [label, mode] (mode)}
+      <div class={['rounded-2xl p-5', mode === 'light' ? 'bg-white ring-1 ring-zinc-200/80' : 'bg-night ring-1 ring-white/10']}>
+        <p class={['mb-3 text-xs font-semibold tracking-wider uppercase', mode === 'light' ? 'text-gray-500' : 'text-gray-400']}>{label}</p>
+        <div class="space-y-2">
+          {#each COLOR_ROLES as item (item.role)}
+            <div class={['flex items-center justify-between rounded-lg px-3 py-2 text-sm', item[mode], mode === 'light' ? 'text-gray-800 ring-1 ring-black/5' : 'text-white ring-1 ring-white/10']}>
+              <span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code>
+            </div>
+          {/each}
+          <div class="pt-2">
+            {#each TEXT_ROLES as item (item.role)}
+              <p class={['flex justify-between text-sm', item[mode]]}><span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code></p>
+            {/each}
+          </div>
+        </div>
+      </div>
+    {/each}
+  </div>
+</Specimen>
+
+<Specimen id="mirage/ring-styles">
+  <div data-el="mirage/ring-styles" class="grid gap-4 md:grid-cols-2">
+    {#each [['Hell', 'light'], ['Dunkel', 'dark']] as [label, mode] (mode)}
+      <div class={['grid gap-3 rounded-2xl p-5 sm:grid-cols-2', mode === 'light' ? 'bg-white' : 'bg-night']}>
+        <p class={['text-xs font-semibold tracking-wider uppercase sm:col-span-2', mode === 'light' ? 'text-gray-500' : 'text-gray-400']}>{label}</p>
+        {#each RINGS as ring (ring.role)}
+          <div class={['rounded-2xl p-4 text-sm', ring[mode], mode === 'light' ? 'bg-gray-100 text-gray-800' : 'bg-mirage text-white']}>
+            {ring.role}<br /><code class="text-xs opacity-60">{ring[mode]}</code>
+          </div>
+        {/each}
+      </div>
+    {/each}
+  </div>
+</Specimen>
 
 <Specimen id="mirage/type-scale">
   <div data-el="mirage/type-scale" class="space-y-3">

@@ -1,0 +1,11 @@
+{
+  "name": "@designkatalog/demo-content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Neutrale Beispielinhalte für die Themenseiten aller Designs (Blog, Nachrichten, Spiele, Musik, Video, Sozial, Missionskontrolle) und Titelbilder aus reinem CSS",
+  "exports": {
+    ".": "./src/index.js",
+    "./*": "./src/*.js"
+  }
+}

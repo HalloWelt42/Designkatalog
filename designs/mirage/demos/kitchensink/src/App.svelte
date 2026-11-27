@@ -16,7 +16,7 @@
     if (!target) return;
     target.scrollIntoView({ block: 'start' });
     target.animate(
-      [{ boxShadow: '0 0 0 3px var(--color-snow-flurry-200)' }, { boxShadow: '0 0 0 0 transparent' }],
+      [{ boxShadow: '0 0 0 3px #6aa1ff' }, { boxShadow: '0 0 0 0 transparent' }],
       { duration: 1800, easing: 'ease-out' },
     );
   });

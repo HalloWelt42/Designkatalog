@@ -3,7 +3,7 @@
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';
-  import DemoPreview from '../shared/DemoPreview.svelte';
+  import PageCard from '../shared/PageCard.svelte';
   import ElementDirectory from '../shared/ElementDirectory.svelte';
 
   const slug = new URLSearchParams(location.search).get('d');
@@ -12,8 +12,7 @@
 
   let query = $state('');
 
-  const view = (demo, device = '') =>
-    `../ansicht/?design=${design.slug}&demo=${demo.slug}${device ? `&geraet=${device}` : ''}`;
+  const view = (demo) => `../ansicht/?design=${design.slug}&demo=${demo.slug}`;
 
   const groups = design
     ? catalog.inventory.groups.map((group) => {
@@ -54,28 +53,7 @@
       <h2 id="pages-title">Seiten</h2>
       <div class="pages">
         {#each design.demos as demo (demo.slug)}
-          <article class="page">
-            <a href={view(demo)} aria-label="{demo.title} in der Ansicht">
-              <DemoPreview src="../{demo.path}" title="Vorschau {demo.title}" />
-            </a>
-            <div class="page-body">
-              <h3><i class="fa-solid {demo.icon}" aria-hidden="true"></i> {demo.title}</h3>
-              <p class="muted">{demo.summary}</p>
-              <div class="devices">
-                {#each catalog.devices as device (device.id)}
-                  <a class="tool" href={view(demo, device.id)} title="{demo.title} im {device.title}">
-                    <i class="fa-solid {device.icon}" aria-hidden="true"></i><span class="sr">{device.title}</span>
-                  </a>
-                {/each}
-                <a class="tool" href={view(demo, 'all')} title="Alle Geräte nebeneinander">
-                  <i class="fa-solid fa-table-columns" aria-hidden="true"></i><span class="sr">Alle nebeneinander</span>
-                </a>
-                <a class="tool" href="../{demo.path}" target="_blank" rel="noopener" title="Einzeln in neuem Tab">
-                  <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="sr">Einzeln öffnen</span>
-                </a>
-              </div>
-            </div>
-          </article>
+          <PageCard root="../" {design} {demo} />
         {/each}
       </div>
     </section>
@@ -196,38 +174,6 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
     gap: 1rem;
-  }
-  .page {
-    overflow: hidden;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--surface);
-  }
-  .page > a {
-    display: block;
-    border-bottom: 1px solid var(--line);
-  }
-  .page-body {
-    display: grid;
-    gap: 0.4rem;
-    padding: 0.8rem 1rem 0.9rem;
-  }
-  h3 {
-    margin: 0;
-    font-size: 1.125rem;
-  }
-  h3 i {
-    color: var(--muted);
-  }
-  .page-body p {
-    margin: 0;
-    font-size: 0.9375rem;
-  }
-  .devices {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.15rem;
-    margin-top: 0.2rem;
   }
   .swatches {
     display: grid;

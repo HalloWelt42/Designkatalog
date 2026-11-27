@@ -2,6 +2,47 @@
   "group": "foundations",
   "elements": [
     {
+      "id": "mirage/ring-styles",
+      "group": "foundations",
+      "kind": "rings",
+      "name": "Rings and borders",
+      "de": "Ringe und Rahmen",
+      "summary": "Feine Ringe statt Schatten: Kartenring, Panel-Ring, Nav-Pille, Hover-Ring, Rahmen, hell und dunkel.",
+      "aliases": [
+        "Rahmen",
+        "Border",
+        "Outline",
+        "Ring"
+      ]
+    },
+    {
+      "id": "mirage/color-modes",
+      "group": "foundations",
+      "kind": "color-modes",
+      "name": "Color modes",
+      "de": "Hell und Dunkel",
+      "summary": "Farbrollen für Flächen und Text in Hell und Dunkel nebeneinander.",
+      "aliases": [
+        "Dark mode",
+        "Light mode",
+        "Themes",
+        "Farbrollen"
+      ]
+    },
+    {
+      "id": "mirage/color-palette",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Color palette",
+      "de": "Farbpalette",
+      "summary": "Eigene Farben des Designs mit Wert und Einsatz, dazu die Standardpalette.",
+      "aliases": [
+        "Farben",
+        "Palette",
+        "Colors"
+      ]
+    },
+    {
       "id": "mirage/duo-icon",
       "group": "foundations",
       "kind": "icons",

@@ -79,3 +79,60 @@ export const MOTION = [
   { token: 'animate-spin', use: 'Lader' },
   { token: 'animate-ping', use: 'Statuspunkt' },
 ];
+
+// Eigene Farben mit Einsatz (Vorgabe 1.2.1)
+export const OWN_COLORS = [
+  { token: 'night', hex: '#050714', bg: 'bg-night', use: 'Seitengrund dunkel' },
+  { token: 'mirage', hex: '#141624', bg: 'bg-mirage', use: 'dunkle Kartenfläche' },
+  { token: 'haiti', hex: '#16182c', bg: 'bg-haiti', use: 'dunkle Hover-Fläche' },
+  { token: 'cloud', hex: '#2b2e53', bg: 'bg-cloud', use: 'dunkler Hover-Ring, offener Menüknopf' },
+  { token: 'deep', hex: '#1a1a2e', bg: 'bg-deep', use: 'alternative dunkle Fläche' },
+  { token: 'seam', hex: '#242734', bg: 'bg-seam', use: 'dunkle Trennlinie' },
+  { token: 'snow-flurry-50', hex: '#e0ffcb', bg: 'bg-snow-flurry-50', use: 'heller Hover-Grund im Menü' },
+  { token: 'snow-flurry-100', hex: '#d1ffae', bg: 'bg-snow-flurry-100', use: 'heller Hover-Ring im Menü' },
+  { token: 'snow-flurry-200', hex: '#a2fd00', bg: 'bg-snow-flurry-200', use: 'Leuchtgrün, Icon-Kachel beim Überfahren' },
+  { token: 'mint-tile', hex: '#cbe7d8', bg: 'bg-mint-tile', use: 'helle Icon-Kachel' },
+  { token: 'sage', hex: '#99ceb2', bg: 'bg-sage', use: 'Hervorhebungswort im Titel, hell' },
+  { token: 'sage-deep', hex: '#5b9e7c', bg: 'bg-sage-deep', use: 'Überzeile, hell' },
+  { token: 'lime-glow', hex: '#d4fd7d', bg: 'bg-lime-glow', use: 'Häkchen-Kachel hell' },
+  { token: 'orchid', hex: '#d68ffe', bg: 'bg-orchid', use: 'Häkchen-Kachel und Akzentknopf dunkel' },
+  { token: 'lavender', hex: '#b4a9ff', bg: 'bg-lavender', use: 'Textauswahl' },
+  { token: 'iris', hex: '#9c90f0', bg: 'bg-iris', use: 'Hover am Abspielknopf, dunkel' },
+  { token: 'torchlight-surface', hex: '#292d3e', bg: 'bg-torchlight-surface', use: 'Codeblock' },
+  { token: 'torchlight-text', hex: '#a6accd', bg: 'bg-torchlight-text', use: 'Codetext' },
+];
+
+// Farbrollen hell und dunkel (Vorgabe 1.2.3). light/dark sind feste Klassen ohne dark:-Variante,
+// damit das Muster beide Modi nebeneinander zeigen kann.
+export const COLOR_ROLES = [
+  { role: 'Seitengrund', light: 'bg-white', dark: 'bg-night' },
+  { role: 'Standardkarte', light: 'bg-gray-100', dark: 'bg-mirage' },
+  { role: 'Startseiten-Panel', light: 'bg-gray-200/60', dark: 'bg-mirage' },
+  { role: 'Innenfläche', light: 'bg-white/50', dark: 'bg-slate-950/30' },
+  { role: 'Hover-Fläche', light: 'bg-gray-200/70', dark: 'bg-haiti' },
+  { role: 'Glas (Menü)', light: 'bg-gray-200/50', dark: 'bg-black/50' },
+  { role: 'Codeblock', light: 'bg-torchlight-surface', dark: 'bg-torchlight-surface' },
+];
+
+export const TEXT_ROLES = [
+  { role: 'Überschrift', light: 'text-gray-900', dark: 'text-white' },
+  { role: 'Fließtext', light: 'text-gray-600', dark: 'text-zinc-400' },
+  { role: 'Betont', light: 'text-gray-700', dark: 'text-zinc-300' },
+  { role: 'Gedämpft', light: 'text-gray-500', dark: 'text-gray-400' },
+  { role: 'Hervorhebungswort', light: 'text-sage', dark: 'text-indigo-500' },
+  { role: 'Überzeile', light: 'text-sage-deep', dark: 'text-indigo-400' },
+  { role: 'Verweis', light: 'text-indigo-600', dark: 'text-indigo-400' },
+  { role: 'Erfolg', light: 'text-emerald-600', dark: 'text-emerald-400' },
+  { role: 'Warnung', light: 'text-amber-600', dark: 'text-amber-400' },
+  { role: 'Fehler', light: 'text-red-500', dark: 'text-red-400' },
+];
+
+export const RINGS = [
+  { role: 'Kartenring fein', light: 'ring-1 ring-zinc-200/50', dark: 'ring-1 ring-slate-800' },
+  { role: 'Panel-Ring', light: 'ring-1 ring-zinc-200/80 shadow-xl shadow-black/5', dark: 'ring-1 ring-zinc-700/70' },
+  { role: 'Nav-Pille', light: 'ring-0', dark: 'ring-1 ring-slate-700/50 ring-inset' },
+  { role: 'Neutraler Ring', light: 'ring-1 ring-black/5', dark: 'ring-1 ring-white/10' },
+  { role: 'Hover-Ring Karte', light: 'ring-1 ring-black/10', dark: 'ring-1 ring-cloud/70' },
+  { role: 'Glas-Ring', light: 'ring-1 ring-gray-200/80', dark: 'ring-1 ring-gray-700/70' },
+  { role: 'Rahmen', light: 'border border-gray-200', dark: 'border border-gray-700' },
+];

@@ -161,11 +161,11 @@
 
 <style>
   .kit {
-    --kit-bg: rgb(17 19 32 / 0.92);
-    --kit-fg: #e9ebf5;
-    --kit-muted: #9aa0bd;
+    --kit-bg: rgb(31 31 31 / 0.94);
+    --kit-fg: #ececea;
+    --kit-muted: #a8a8a3;
     --kit-line: rgb(255 255 255 / 0.12);
-    --kit-active: #a2fd00;
+    --kit-active: #6aa1ff;
     position: fixed;
     right: 0.75rem;
     bottom: 0.75rem;
@@ -211,7 +211,7 @@
     outline-offset: 1px;
   }
   .tool.active {
-    color: #0b0d18;
+    color: #101010;
     background: var(--kit-active);
   }
   .tool:disabled {

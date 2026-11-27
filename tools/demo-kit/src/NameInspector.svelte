@@ -114,7 +114,7 @@
 
 <style>
   :global(html[data-show-names] [data-el]) {
-    outline: 1px dashed rgb(162 253 0 / 0.55);
+    outline: 1px dashed rgb(106 161 255 / 0.6);
     outline-offset: -1px;
   }
   :global(html[data-show-names]) {
@@ -128,7 +128,7 @@
     z-index: 2147482990;
     pointer-events: none;
     border-radius: 2px;
-    box-shadow: 0 0 0 2px #a2fd00, 0 0 0 9999px rgb(5 7 20 / 0.18);
+    box-shadow: 0 0 0 2px #6aa1ff, 0 0 0 9999px rgb(0 0 0 / 0.18);
     transition: all 80ms ease-out;
   }
   .tip {
@@ -140,13 +140,13 @@
     max-width: min(32rem, calc(100vw - 1rem));
     padding: 0.45rem 0.6rem;
     border-radius: 0.35rem;
-    background: #0b0d18;
-    color: #e9ebf5;
+    background: #1f1f1f;
+    color: #ececea;
     box-shadow: 0 0 0 1px rgb(255 255 255 / 0.14), 0 8px 24px -8px rgb(0 0 0 / 0.7);
     pointer-events: none;
   }
   .tip strong {
-    color: #a2fd00;
+    color: #6aa1ff;
     font-weight: 600;
     word-break: break-all;
   }
@@ -155,7 +155,7 @@
   }
   .path,
   .hint {
-    color: #9aa0bd;
+    color: #a8a8a3;
     font-size: 0.9375rem;
     word-break: break-word;
   }
@@ -167,8 +167,8 @@
     transform: translateX(-50%);
     padding: 0.6rem 0.9rem;
     border-radius: 0.4rem;
-    background: #a2fd00;
-    color: #0b0d18;
+    background: #6aa1ff;
+    color: #101010;
     font-weight: 600;
   }
 </style>

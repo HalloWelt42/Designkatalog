@@ -1,27 +1,30 @@
-/* Eigene Gestaltung des Katalogs (unabhängig von allen Designs). Barlow, hell und dunkel. */
+/*
+ * Eigene Gestaltung des Katalogs. Bewusst neutral (Graustufen, ein blauer Akzent), damit kein Design
+ * auf den Katalog abfärbt und jedes in seinem Block für sich wirkt. Barlow, hell und dunkel.
+ */
 :root {
-  --bg: #f4f5f8;
+  --bg: #f3f3f1;
   --surface: #ffffff;
-  --surface-2: #eceef3;
-  --line: #d9dce5;
-  --fg: #151827;
-  --muted: #555b72;
-  --accent: #3d4fd6;
+  --surface-2: #ebebe8;
+  --line: #d6d6d1;
+  --fg: #1c1c1a;
+  --muted: #5d5d57;
+  --accent: #1f5fd1;
   --accent-fg: #ffffff;
-  --code: #2b2e53;
+  --code: #1c1c1a;
   --radius: 0.375rem;
   color-scheme: light;
 }
 :root.dark {
-  --bg: #0b0d18;
-  --surface: #141624;
-  --surface-2: #1c1f33;
-  --line: #2b2e46;
-  --fg: #e9ebf5;
-  --muted: #a3a8c3;
-  --accent: #a2fd00;
-  --accent-fg: #0b0d18;
-  --code: #c9cdf2;
+  --bg: #161616;
+  --surface: #1f1f1f;
+  --surface-2: #2a2a2a;
+  --line: #3a3a3a;
+  --fg: #ececea;
+  --muted: #a8a8a3;
+  --accent: #6aa1ff;
+  --accent-fg: #101010;
+  --code: #ececea;
   color-scheme: dark;
 }
 
