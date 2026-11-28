@@ -127,6 +127,8 @@
     {#if offen && text.trim()}
       <ul id="schnellsuche-liste" class="liste" role="listbox" aria-label="Treffer">
         {#each treffer as el, i (el.id)}
+          <!-- Tastatur bedient das Feld (Pfeile, Enter); der Klick ist die Mausbedienung derselben Wahl -->
+          <!-- svelte-ignore a11y_click_events_have_key_events -->
           <li
             id="schnellsuche-{i}"
             role="option"
