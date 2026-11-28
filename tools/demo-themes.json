@@ -1,5 +1,5 @@
 {
-  "summary": "Feste Beispielseiten für jedes Design. Jede ist eine eigene Demo unter designs/<design>/demos/<slug>/ und läuft auf Telefon, Tablet und Rechner.",
+  "summary": "Alle Themenseiten und Geräte des Katalogs. Welche davon ein Design hat, legt sein Bereich fest (tools/bereiche.json). Jede Themenseite ist eine eigene Demo unter designs/<design>/demos/<slug>/. Geräte: fills heißt, die Ansicht zeigt die Seite in voller Breite der Bühne; rotatable heißt, das Gerät lässt sich quer stellen.",
   "themes": [
     { "slug": "kitchensink", "title": "Kitchensink", "icon": "fa-shapes", "summary": "Jedes Element mit Namen und Kennung, alle Varianten und Zustände" },
     { "slug": "blog", "title": "Blog", "icon": "fa-feather", "summary": "Artikelliste, Artikel mit Langtext, Autorin, Schlagworte, Kommentare" },
@@ -8,11 +8,19 @@
     { "slug": "music", "title": "Musik", "icon": "fa-headphones", "summary": "Abspieler mit Warteschlange, Alben, Wiedergabelisten, Wellenform" },
     { "slug": "video", "title": "Video", "icon": "fa-film", "summary": "Mediathek mit Reihen, Abspielseite, Kapitel, Weiterschauen" },
     { "slug": "social", "title": "Sozial", "icon": "fa-comments", "summary": "Verlauf mit Beiträgen, Profil, Nachrichten, Mitteilungen" },
-    { "slug": "mission", "title": "Missionskontrolle", "icon": "fa-satellite", "summary": "Leitstand einer Raumfahrtmission: Bahnen, Telemetrie, Countdown, Protokoll" }
+    { "slug": "mission", "title": "Missionskontrolle", "icon": "fa-satellite", "summary": "Leitstand einer Raumfahrtmission: Bahnen, Telemetrie, Countdown, Protokoll" },
+    { "slug": "bildbearbeitung", "title": "Bildbearbeitung", "icon": "fa-wand-magic-sparkles", "summary": "Ebenen, Werkzeuge, Eigenschaften und Arbeitsfläche mit Lineal" },
+    { "slug": "dateien", "title": "Dateiverwaltung", "icon": "fa-folder-tree", "summary": "Ordnerbaum, Spalten- und Symbolansicht, Vorschau, Kopieren mit Fortschritt" },
+    { "slug": "code", "title": "Code-Editor", "icon": "fa-code", "summary": "Dateibaum, Reiter, Editor mit Zeilennummern, Suche und Ausgabe" },
+    { "slug": "tabelle", "title": "Tabellenkalkulation", "icon": "fa-table-cells", "summary": "Zellraster, Formelzeile, Blätter und Diagramm" },
+    { "slug": "tonschnitt", "title": "Ton-Schnitt", "icon": "fa-wave-square", "summary": "Spuren mit Wellenformen, Zeitleiste, Pegel und Mischpult" },
+    { "slug": "mail", "title": "Mail", "icon": "fa-envelope", "summary": "Postfächer, Nachrichtenliste, Lesebereich und Verfassen" },
+    { "slug": "einstellungen", "title": "Systemeinstellungen", "icon": "fa-sliders", "summary": "Bereiche in der Seitenleiste, Formulare und Schalter" }
   ],
   "devices": [
-    { "id": "desktop", "title": "Rechner", "icon": "fa-desktop", "width": 1440, "height": 900 },
-    { "id": "tablet", "title": "Tablet", "icon": "fa-tablet-screen-button", "width": 820, "height": 1180 },
-    { "id": "phone", "title": "Telefon", "icon": "fa-mobile-screen-button", "width": 393, "height": 852 }
+    { "id": "desktop", "title": "Rechner", "icon": "fa-desktop", "width": 1440, "height": 900, "fills": true },
+    { "id": "tablet", "title": "Tablet", "icon": "fa-tablet-screen-button", "width": 820, "height": 1180, "rotatable": true },
+    { "id": "phone", "title": "Telefon", "icon": "fa-mobile-screen-button", "width": 393, "height": 852, "rotatable": true },
+    { "id": "monitor", "title": "Monitor", "icon": "fa-desktop", "width": 1440, "height": 900, "fills": true }
   ]
 }

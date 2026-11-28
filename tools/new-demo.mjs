@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Legt eine neue Demo für ein Design an: eigene Vite-App mit Werkzeugleiste, Bibliothek und Beispielinhalten.
 //   node tools/new-demo.mjs <design> <demo>
-// Titel und Beschreibung kommen aus tools/demo-themes.json, wenn die Demo ein festes Thema ist.
+// Titel und Beschreibung kommen aus tools/demo-themes.json, wenn die Demo ein Thema des Bereichs ist (tools/bereiche.json).
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, readThemes } from './designs.mjs';
+import { ROOT, readBereiche, bereichVon, themesVon } from './designs.mjs';
 
 const [design, demo] = process.argv.slice(2);
 if (!design || !demo) {
@@ -17,8 +17,11 @@ const dir = join(base, 'demos', demo);
 if (!existsSync(join(base, 'design.json'))) throw new Error(`Design ${design} gibt es nicht`);
 if (existsSync(dir)) throw new Error(`Demo ${design}/${demo} gibt es schon`);
 
-const theme = readThemes().themes.find((t) => t.slug === demo);
-const designName = JSON.parse(readFileSync(join(base, 'design.json'), 'utf8')).name;
+const manifest = JSON.parse(readFileSync(join(base, 'design.json'), 'utf8'));
+const bereich = bereichVon(manifest, readBereiche());
+const theme = themesVon(bereich).find((t) => t.slug === demo);
+if (!theme) console.warn(`Hinweis: ${demo} ist kein Thema des Bereichs ${bereich.id} (${bereich.themes.join(', ')}), die Demo zählt als eigene Seite`);
+const designName = manifest.name;
 const title = theme?.title ?? demo;
 const pkgName = `@designkatalog/${design}`;
 

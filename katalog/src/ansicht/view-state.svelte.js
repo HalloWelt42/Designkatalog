@@ -4,8 +4,7 @@
 import catalog from 'virtual:catalog';
 import { kontext, setzeDesign, startseiteDer } from '../shared/kontext.svelte.js';
 import { BASIS, leseAnsicht, ansichtAdresse, schreibe } from '../shared/adressen.js';
-
-export const DEVICE_IDS = [...catalog.devices.map((d) => d.id), 'all'];
+import { gueltigesGeraet, geraeteVon } from '../shared/bereich.js';
 
 function fromUrl() {
   // Pfad ansicht/<design>/<seite>/ (ältere Form ?design=&demo= wird gelesen und beim Schreiben umgeschrieben)
@@ -20,7 +19,8 @@ function fromUrl() {
   return {
     design: design?.slug ?? '',
     demo: demo?.slug ?? '',
-    device: DEVICE_IDS.includes(adresse.geraet ?? '') ? adresse.geraet : 'desktop',
+    // nur Geräte des Bereichs (tools/bereiche.json), sonst sein erstes
+    device: gueltigesGeraet(design, adresse.geraet),
     landscape: adresse.quer,
     el: adresse.el,
   };
@@ -33,16 +33,25 @@ export function currentDesign() {
   return catalog.designs.find((d) => d.slug === view.design);
 }
 
+/** Geräte des gezeigten Designs (aus seinem Bereich). */
+export const currentDevices = () => geraeteVon(currentDesign());
+
 export function currentDemo() {
   return currentDesign()?.demos.find((d) => d.slug === view.demo);
+}
+
+/** Wechselt auf ein Design; Gerät und Seite bleiben, wenn es sie dort auch gibt, sonst die ersten. */
+function wechsleDesign(design) {
+  view.design = design.slug;
+  setzeDesign(design.slug);
+  view.device = gueltigesGeraet(design, view.device);
 }
 
 /** Wechselt das Design; die Demo bleibt, wenn es sie dort auch gibt (gleiches Thema), sonst die erste. */
 export function selectDesign(slug) {
   const design = catalog.designs.find((d) => d.slug === slug);
   if (!design) return;
-  view.design = slug;
-  setzeDesign(slug);
+  wechsleDesign(design);
   if (!design.demos.some((d) => d.slug === view.demo)) view.demo = design.demos[0]?.slug ?? '';
   view.el = '';
 }
@@ -67,8 +76,7 @@ export function zeigeElement(treffer, springen) {
     springen(treffer.id);
     return;
   }
-  view.design = design.slug;
-  setzeDesign(design.slug);
+  wechsleDesign(design);
   view.demo = design.demos.some((d) => d.slug === demo) ? demo : (design.demos[0]?.slug ?? '');
   view.el = treffer.id;
 }

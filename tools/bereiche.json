@@ -1,9 +1,41 @@
 {
-  "summary": "Bereiche des Katalogs, als Reiter auf der Startseite. Jedes Design nennt seinen Bereich in design.json (Feld bereich), ohne Angabe gilt web.",
+  "summary": "Bereiche des Katalogs, als Reiter auf der Startseite. Jedes Design nennt seinen Bereich in design.json (Feld bereich), ohne Angabe gilt der erste. Jeder Bereich legt fest, welche Themenseiten seine Designs haben (themes, Kennungen aus tools/demo-themes.json), auf welchen Geräten sie laufen (devices, ebenfalls dort, das erste ist die Vorgabe der Ansicht) und welches Inventar ihren Pflichtumfang bestimmt (inventory, Datei in tools/). Ein Bereich ohne Designs darf leer bleiben.",
   "bereiche": [
-    { "id": "web", "title": "Webdesign", "icon": "fa-globe", "summary": "Designs für Webseiten und Web-Anwendungen mit Kitchensink und Themenseiten für Telefon, Tablet und Rechner" },
-    { "id": "desktop", "title": "Desktop", "icon": "fa-desktop", "summary": "Oberflächen für Anwendungen auf dem Rechner: Fenster, Menüleisten, Werkzeugleisten, Dialoge" },
-    { "id": "assets", "title": "Assets", "icon": "fa-shapes", "summary": "Bausteine zum Einsetzen: Symbole, Bilder, Schriften, Muster" },
-    { "id": "webresources", "title": "Webresources", "icon": "fa-toolbox", "summary": "Hilfsmittel für das Web: Vorlagen, Schnipsel, Werkzeuge" }
+    {
+      "id": "web",
+      "title": "Webdesign",
+      "icon": "fa-globe",
+      "summary": "Designs für Webseiten und Web-Anwendungen mit Kitchensink und Themenseiten für Telefon, Tablet und Rechner",
+      "themes": ["kitchensink", "blog", "news", "gaming", "music", "video", "social", "mission"],
+      "devices": ["desktop", "tablet", "phone"],
+      "inventory": "inventory.json"
+    },
+    {
+      "id": "desktop",
+      "title": "Desktop",
+      "icon": "fa-desktop",
+      "summary": "Oberflächen für Anwendungen auf dem Rechner: Fenster, Menüleisten, Werkzeugleisten, Dialoge",
+      "themes": ["kitchensink", "bildbearbeitung", "dateien", "code", "tabelle", "tonschnitt", "mail", "einstellungen"],
+      "devices": ["monitor"],
+      "inventory": "inventory-desktop.json"
+    },
+    {
+      "id": "assets",
+      "title": "Assets",
+      "icon": "fa-shapes",
+      "summary": "Bausteine zum Einsetzen: Symbole, Bilder, Schriften, Muster",
+      "themes": [],
+      "devices": [],
+      "inventory": null
+    },
+    {
+      "id": "webresources",
+      "title": "Webresources",
+      "icon": "fa-toolbox",
+      "summary": "Hilfsmittel für das Web: Vorlagen, Schnipsel, Werkzeuge",
+      "themes": [],
+      "devices": [],
+      "inventory": null
+    }
   ]
 }

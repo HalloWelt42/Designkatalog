@@ -6,7 +6,8 @@
   import Menu from './Menu.svelte';
   import { startAdresse } from '../shared/adressen.js';
   import PrefsControls from '../shared/PrefsControls.svelte';
-  import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc, zeigeElement } from './view-state.svelte.js';
+  import { ALLE } from '../shared/bereich.js';
+  import { view, currentDesign, currentDemo, currentDevices, selectDesign, selectDemo, stepDemo, demoSrc, zeigeElement } from './view-state.svelte.js';
 
   const design = $derived(currentDesign());
   const demo = $derived(currentDemo());
@@ -21,13 +22,16 @@
     (design?.demos ?? []).map((d) => ({ value: d.slug, title: d.title, icon: d.icon, hint: d.summary })),
   );
 
-  const devices = [
-    ...catalog.devices.map((d) => ({ id: d.id, title: d.title, icon: d.icon })),
-    { id: 'all', title: 'Alle nebeneinander', icon: 'fa-table-columns' },
-  ];
+  // Gerätewahl: die Geräte des Bereichs, bei mehreren dazu alle nebeneinander (tools/bereiche.json)
+  const devices = $derived([
+    ...currentDevices().map((d) => ({ id: d.id, title: d.title, icon: d.icon })),
+    ...(currentDevices().length > 1 ? [{ id: ALLE, title: 'Alle nebeneinander', icon: 'fa-table-columns' }] : []),
+  ]);
 
-  // Quer nur dort, wo es etwas ändert (Tablet, Telefon, alle nebeneinander)
-  const canRotate = $derived(view.device !== 'desktop');
+  // Drehen nur, wenn der Bereich drehbare Geräte hat; wirksam, wenn eins davon zu sehen ist
+  const rotatable = $derived(currentDevices().filter((d) => d.rotatable));
+  const canRotate = $derived(rotatable.some((d) => d.id === view.device) || (view.device === ALLE && rotatable.length > 0));
+  const rotateHint = $derived(`Drehen gibt es für ${rotatable.map((d) => d.title).join(' und ')}`);
   const multipleDemos = $derived((design?.demos.length ?? 0) > 1);
 
   // Suchbar ist jedes Element aller Designs: Bauteile (liegen im Kitchensink) und Seitenteile (auf ihrer Themenseite).
@@ -80,17 +84,19 @@
           <i class="fa-solid {device.icon}" aria-hidden="true"></i><span class="sr">{device.title}</span>
         </button>
       {/each}
-      <button
-        type="button"
-        class="tool"
-        class:active={view.landscape && canRotate}
-        aria-pressed={view.landscape}
-        disabled={!canRotate}
-        title={canRotate ? 'Hoch oder quer' : 'Drehen gibt es für Tablet und Telefon'}
-        onclick={() => (view.landscape = !view.landscape)}
-      >
-        <i class="fa-solid fa-rotate" aria-hidden="true"></i><span class="sr">Drehen</span>
-      </button>
+      {#if rotatable.length}
+        <button
+          type="button"
+          class="tool"
+          class:active={view.landscape && canRotate}
+          aria-pressed={view.landscape}
+          disabled={!canRotate}
+          title={canRotate ? 'Hoch oder quer' : rotateHint}
+          onclick={() => (view.landscape = !view.landscape)}
+        >
+          <i class="fa-solid fa-rotate" aria-hidden="true"></i><span class="sr">Drehen</span>
+        </button>
+      {/if}
     </div>
 
     <span class="sep"></span>

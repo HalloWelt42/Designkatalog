@@ -1,5 +1,5 @@
 <script>
-  // Lebende Vorschau einer Demo: die echte Seite in Rechnergröße, verkleinert auf die Kachel.
+  // Lebende Vorschau einer Demo: die echte Seite in Größe des ersten Geräts ihres Bereichs, verkleinert auf die Kachel.
   // Lädt erst, wenn die Kachel sichtbar wird, und nimmt keine Eingaben an (die Kachel ist der Verweis).
   /** @type {{ src: string, title: string, width?: number, height?: number }} */
   let { src, title, width = 1440, height = 900 } = $props();

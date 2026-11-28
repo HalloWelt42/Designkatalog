@@ -1,11 +1,12 @@
 <script>
-  // Vollansicht des gewählten Designs auf der Startseite: füllt den Rest des Fensters. Laptop und Telefon zeigen die
-  // echte Vorschauseite des Designs live (Gerätebühne); Hell und Dunkel folgen dem Erscheinungsbild des Katalogs und
+  // Vollansicht des gewählten Designs auf der Startseite: füllt den Rest des Fensters. Die Geräte seines Bereichs
+  // (Notebook und Telefon, Monitor) zeigen die echte Vorschauseite des Designs live (Gerätebühne); Hell und Dunkel folgen dem Erscheinungsbild des Katalogs und
   // lassen sich hier eigens umschalten. Neue Besucher sehen einmal den Hinweis, dass ein Klick auf das Gerät das Design öffnet.
   import { onMount } from 'svelte';
   import { prefs, isDark, onSystemThemeChange } from '@designkatalog/demo-kit';
   import DeviceStage from '../shared/DeviceStage.svelte';
   import { BASIS, seitenAdresse, demoAdresse, ansichtAdresse } from '../shared/adressen.js';
+  import { geraeteVon } from '../shared/bereich.js';
   import FirstVisitHint from './FirstVisitHint.svelte';
 
   /** @type {{ design: any, version: string }} */
@@ -39,7 +40,7 @@
   <a class="shot" href={detailHref} aria-label="{design.name} ansehen: alle Seiten">
     {#if previewSrc}
       {#key `${design.slug}-${chosen}`}
-        <DeviceStage src={previewSrc} theme={chosen} title={design.name} />
+        <DeviceStage src={previewSrc} geraete={geraeteVon(design)} theme={chosen} title={design.name} />
       {/key}
     {/if}
     <FirstVisitHint />

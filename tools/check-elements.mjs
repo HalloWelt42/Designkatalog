@@ -4,6 +4,7 @@
 // - jede im Code genutzte Kennung steht im Verzeichnis
 // - jede Kennung im Verzeichnis kommt im Code vor (Bibliothek oder Demos)
 // - keine doppelten Kennungen, jede Gruppe ist definiert
+// - jede Art (kind) steht im Inventar des Bereichs (tools/bereiche.json, Feld inventory)
 
 import { execSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
@@ -25,8 +26,12 @@ const stagedDesigns = process.argv.includes('--staged')
     )
   : null;
 
-const inventory = readInventory();
-const kinds = new Set(inventory.kinds.map((k) => k.id));
+// Inventar je Bereich (tools/bereiche.json), einmal gelesen
+const inventories = new Map();
+const inventoryOf = (bereich) => {
+  if (!inventories.has(bereich.inventory)) inventories.set(bereich.inventory, readInventory(bereich.inventory));
+  return inventories.get(bereich.inventory);
+};
 const CODE = /\.(svelte|js|ts|html)$/;
 const SKIP = new Set(['node_modules', 'dist', '.vite']);
 
@@ -45,7 +50,7 @@ const fail = (msg) => {
   console.error(msg);
 };
 
-for (const { slug, base } of readDesigns()) {
+for (const { slug, base, bereich, demos } of readDesigns()) {
   if (designArg && slug !== designArg) continue;
   if (stagedDesigns && !stagedDesigns.has(slug)) continue;
   if (!existsSync(join(base, 'lib', 'elements', 'groups.json'))) {
@@ -53,6 +58,8 @@ for (const { slug, base } of readDesigns()) {
     continue;
   }
   const registry = readRegistry(base);
+  const inventory = inventoryOf(bereich);
+  const kinds = new Set(inventory.kinds.map((k) => k.id));
   const groups = new Set(registry.groups.map((g) => g.id));
   const pattern = new RegExp(`^${slug}/[a-z0-9]+(?:-[a-z0-9]+)*$`);
   const known = new Map();
@@ -78,7 +85,12 @@ for (const { slug, base } of readDesigns()) {
   for (const el of checked) if (!used.has(el.id)) fail(`${slug}: ${el.id} steht im Verzeichnis, kommt aber im Code nicht vor`);
   if (!failed) console.log(`${slug}: ${known.size} Elemente, alle im Code und im Verzeichnis`);
   const cover = coverage(registry, inventory);
-  console.log(`${slug}: Abdeckung ${cover.covered}/${cover.total} Arten` + (process.argv.includes('--missing') && cover.missing.length ? `\n  fehlt: ${cover.missing.map((k) => k.id).join(', ')}` : ''));
+  const missingThemes = bereich.themes.filter((t) => !demos.includes(t));
+  console.log(`${slug}: Bereich ${bereich.id}, Abdeckung ${cover.covered}/${cover.total} Arten (tools/${bereich.inventory}), Themen ${bereich.themes.length - missingThemes.length}/${bereich.themes.length}`);
+  if (process.argv.includes('--missing')) {
+    if (cover.missing.length) console.log(`  fehlt: ${cover.missing.map((k) => k.id).join(', ')}`);
+    if (missingThemes.length) console.log(`  Themen fehlen: ${missingThemes.join(', ')}`);
+  }
 }
 
 if (failed) process.exit(1);

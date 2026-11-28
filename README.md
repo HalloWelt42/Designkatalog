@@ -48,9 +48,19 @@ npm run dev --prefix designs/mirage
 node tools/build-pages.mjs
 ```
 
+## Bereiche
+
+Jedes Design gehört zu einem Bereich (`bereich` in `design.json`, Liste in `tools/bereiche.json`). Der Bereich legt fest, was für seine Designs gilt:
+
+- `themes`: die Themenseiten, die jedes Design des Bereichs zeigen soll (Kennungen aus `tools/demo-themes.json`),
+- `devices`: die Geräte, auf denen Katalog und Ansicht die Seiten zeigen (ebenfalls aus `tools/demo-themes.json`, das erste ist die Vorgabe),
+- `inventory`: das Inventar mit dem Pflichtumfang an Bauteilarten (`tools/inventory.json` für Webdesign, `tools/inventory-desktop.json` für Desktop).
+
+Werkzeuge und Katalogseiten lesen das nur dort; ein Bereich ohne Designs darf leer bleiben.
+
 ## Gesamtansicht je Design
 
-Die Startseite zeigt je Design Laptop und Telefon in Metalloptik. Die Geräte sind ein Bauteil des Katalogs (`katalog/src/shared/DeviceStage.svelte`), in ihren Bildschirmen läuft die Vorschauseite des Designs (`preview` in `design.json`) live. Ändert sich ein Design, zeigt die Startseite sofort den neuen Stand, es muss kein Bild gebaut werden.
+Die Startseite zeigt je Design die Geräte seines Bereichs in Metalloptik: Notebook und Telefon für Webdesigns, einen freistehenden Monitor für Desktop. Die Rahmen sind Bauteile des Katalogs (`katalog/src/shared/geraete/`, zusammengestellt in `szenen.js` und gezeigt von `katalog/src/shared/DeviceStage.svelte`), in ihren Bildschirmen läuft die Vorschauseite des Designs (`preview` in `design.json`) live. Ändert sich ein Design, zeigt die Startseite sofort den neuen Stand, es muss kein Bild gebaut werden.
 
 ## Versionen
 

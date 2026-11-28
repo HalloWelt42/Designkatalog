@@ -2,10 +2,11 @@
 //   <basis>                                   Startseite (erster Bereich, erstes Design)
 //   <basis><bereich>/<design>/                Startseite mit gewähltem Bereich und Design
 //   <basis><bereich>/<design>/seiten/         Übersicht der Unterseiten eines Designs
-//   <basis>ansicht/<design>/<seite>/          Ansicht im Geräterahmen; Gerät, quer und Sprungziel als Zusatz (?geraet= usw.)
+//   <basis>ansicht/<design>/<seite>/          Ansicht im Geräterahmen; Gerät (nur Geräte des Bereichs), quer und Sprungziel als Zusatz (?geraet= usw.)
 // Der Seitenbau (tools/build-pages.mjs) legt für jede dieser Adressen eine echte Seite an. Ältere Adressen mit
 // Abfrage (?d=, ?b=, design/?d=, ansicht/?design=&demo=) werden gelesen und in die Ordnerform umgeschrieben.
 import catalog from 'virtual:catalog';
+import { erstesGeraet } from './bereich.js';
 
 /** Pfad, unter dem der Katalog liegt (aus tools/pages.json über die Vite-Basis), immer mit Schrägstrich am Ende. */
 export const BASIS = import.meta.env.BASE_URL;
@@ -24,13 +25,13 @@ export const bereichAdresse = (bereich) => `${BASIS}${bereich}/`;
 export const seitenAdresse = (design) => `${BASIS}${design.bereich}/${design.slug}/seiten/`;
 
 /**
- * Ansicht einer Seite im Geräterahmen.
+ * Ansicht einer Seite im Geräterahmen. Das erste Gerät des Bereichs ist die Vorgabe und steht nicht in der Adresse.
  * @param {string} design @param {string} seite
  * @param {{ geraet?: string, quer?: boolean, el?: string }} [zusatz]
  */
 export function ansichtAdresse(design, seite, zusatz = {}) {
   const q = new URLSearchParams();
-  if (zusatz.geraet && zusatz.geraet !== 'desktop') q.set('geraet', zusatz.geraet);
+  if (zusatz.geraet && zusatz.geraet !== erstesGeraet(designNach(design))?.id) q.set('geraet', zusatz.geraet);
   if (zusatz.quer) q.set('quer', '1');
   if (zusatz.el) q.set('el', zusatz.el);
   const rest = q.toString();

@@ -1,0 +1,618 @@
+{
+  "summary": "Pflichtumfang jedes Desktop-Designs: die Bauteilarten des Webinventars, die auf dem Rechner Sinn ergeben, ohne Werbeabschnitte und Telefonteile, dazu Fenster, Werkzeuge und Datenansichten von Desktop-Programmen.",
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Grundlagen"
+    },
+    {
+      "id": "layout",
+      "name": "Layout"
+    },
+    {
+      "id": "content",
+      "name": "Inhalt"
+    },
+    {
+      "id": "actions",
+      "name": "Aktionen"
+    },
+    {
+      "id": "forms",
+      "name": "Formulare"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation"
+    },
+    {
+      "id": "display",
+      "name": "Anzeige"
+    },
+    {
+      "id": "feedback",
+      "name": "Rückmeldung"
+    },
+    {
+      "id": "overlays",
+      "name": "Überlagerungen"
+    },
+    {
+      "id": "window",
+      "name": "Fenster"
+    },
+    {
+      "id": "tools",
+      "name": "Werkzeuge"
+    },
+    {
+      "id": "data",
+      "name": "Datenansichten"
+    },
+    {
+      "id": "helpers",
+      "name": "Hilfen"
+    },
+    {
+      "id": "pages",
+      "name": "Seitenteile"
+    }
+  ],
+  "kinds": [
+    {
+      "id": "colors",
+      "group": "foundations",
+      "de": "Farben und Rollen"
+    },
+    {
+      "id": "color-modes",
+      "group": "foundations",
+      "de": "Hell und Dunkel"
+    },
+    {
+      "id": "typography-scale",
+      "group": "foundations",
+      "de": "Schriftstufen"
+    },
+    {
+      "id": "spacing-scale",
+      "group": "foundations",
+      "de": "Abstandsstufen"
+    },
+    {
+      "id": "radius",
+      "group": "foundations",
+      "de": "Rundungen"
+    },
+    {
+      "id": "rings",
+      "group": "foundations",
+      "de": "Ringe und Rahmen"
+    },
+    {
+      "id": "shadows",
+      "group": "foundations",
+      "de": "Schatten"
+    },
+    {
+      "id": "icons",
+      "group": "foundations",
+      "de": "Symbole"
+    },
+    {
+      "id": "motion",
+      "group": "foundations",
+      "de": "Bewegung und Übergänge"
+    },
+    {
+      "id": "breakpoints",
+      "group": "foundations",
+      "de": "Umbruchpunkte"
+    },
+    {
+      "id": "z-index",
+      "group": "foundations",
+      "de": "Ebenen"
+    },
+    {
+      "id": "container",
+      "group": "layout",
+      "de": "Container"
+    },
+    {
+      "id": "grid",
+      "group": "layout",
+      "de": "Raster und Spalten"
+    },
+    {
+      "id": "gutters",
+      "group": "layout",
+      "de": "Spaltenabstände"
+    },
+    {
+      "id": "spacer",
+      "group": "layout",
+      "de": "Abstandshalter"
+    },
+    {
+      "id": "stack",
+      "group": "layout",
+      "de": "Stapel"
+    },
+    {
+      "id": "divider",
+      "group": "layout",
+      "de": "Trenner"
+    },
+    {
+      "id": "aspect-ratio",
+      "group": "layout",
+      "de": "Seitenverhältnis"
+    },
+    {
+      "id": "headings",
+      "group": "content",
+      "de": "Überschriften"
+    },
+    {
+      "id": "inline-text",
+      "group": "content",
+      "de": "Auszeichnungen im Text"
+    },
+    {
+      "id": "lists",
+      "group": "content",
+      "de": "Listen"
+    },
+    {
+      "id": "description-list",
+      "group": "content",
+      "de": "Begriffsliste"
+    },
+    {
+      "id": "prose",
+      "group": "content",
+      "de": "Langtext"
+    },
+    {
+      "id": "code-inline",
+      "group": "content",
+      "de": "Code im Text"
+    },
+    {
+      "id": "code-block",
+      "group": "content",
+      "de": "Codeblock"
+    },
+    {
+      "id": "kbd",
+      "group": "content",
+      "de": "Tasten"
+    },
+    {
+      "id": "table",
+      "group": "content",
+      "de": "Tabelle"
+    },
+    {
+      "id": "figure",
+      "group": "content",
+      "de": "Abbildung"
+    },
+    {
+      "id": "button",
+      "group": "actions",
+      "de": "Knopf"
+    },
+    {
+      "id": "button-sizes",
+      "group": "actions",
+      "de": "Knopfgrößen"
+    },
+    {
+      "id": "icon-button",
+      "group": "actions",
+      "de": "Symbolknopf"
+    },
+    {
+      "id": "button-group",
+      "group": "actions",
+      "de": "Knopfgruppe"
+    },
+    {
+      "id": "toggle-button",
+      "group": "actions",
+      "de": "Umschaltknopf"
+    },
+    {
+      "id": "link",
+      "group": "actions",
+      "de": "Verweis"
+    },
+    {
+      "id": "icon-link",
+      "group": "actions",
+      "de": "Verweis mit Symbol"
+    },
+    {
+      "id": "close-button",
+      "group": "actions",
+      "de": "Schließen"
+    },
+    {
+      "id": "field",
+      "group": "forms",
+      "de": "Feld mit Beschriftung und Hilfe"
+    },
+    {
+      "id": "text-input",
+      "group": "forms",
+      "de": "Eingabefeld"
+    },
+    {
+      "id": "textarea",
+      "group": "forms",
+      "de": "Textbereich"
+    },
+    {
+      "id": "select",
+      "group": "forms",
+      "de": "Auswahl"
+    },
+    {
+      "id": "combobox",
+      "group": "forms",
+      "de": "Auswahl mit Suche"
+    },
+    {
+      "id": "checkbox",
+      "group": "forms",
+      "de": "Haken"
+    },
+    {
+      "id": "radio",
+      "group": "forms",
+      "de": "Optionsfeld"
+    },
+    {
+      "id": "switch",
+      "group": "forms",
+      "de": "Schalter"
+    },
+    {
+      "id": "range",
+      "group": "forms",
+      "de": "Regler"
+    },
+    {
+      "id": "file-input",
+      "group": "forms",
+      "de": "Dateiauswahl"
+    },
+    {
+      "id": "input-group",
+      "group": "forms",
+      "de": "Eingabegruppe"
+    },
+    {
+      "id": "validation",
+      "group": "forms",
+      "de": "Prüfung und Fehler"
+    },
+    {
+      "id": "date-input",
+      "group": "forms",
+      "de": "Datumsfeld"
+    },
+    {
+      "id": "search-input",
+      "group": "forms",
+      "de": "Suchfeld"
+    },
+    {
+      "id": "form-layout",
+      "group": "forms",
+      "de": "Formularaufbau"
+    },
+    {
+      "id": "tabs",
+      "group": "navigation",
+      "de": "Reiter"
+    },
+    {
+      "id": "segmented",
+      "group": "navigation",
+      "de": "Segmentwahl"
+    },
+    {
+      "id": "breadcrumb",
+      "group": "navigation",
+      "de": "Brotkrumen"
+    },
+    {
+      "id": "sidebar-nav",
+      "group": "navigation",
+      "de": "Seitenleiste"
+    },
+    {
+      "id": "toc",
+      "group": "navigation",
+      "de": "Inhaltsverzeichnis"
+    },
+    {
+      "id": "stepper",
+      "group": "navigation",
+      "de": "Schrittfolge"
+    },
+    {
+      "id": "card",
+      "group": "display",
+      "de": "Karte"
+    },
+    {
+      "id": "badge",
+      "group": "display",
+      "de": "Marke"
+    },
+    {
+      "id": "chip",
+      "group": "display",
+      "de": "Chip"
+    },
+    {
+      "id": "avatar",
+      "group": "display",
+      "de": "Avatar"
+    },
+    {
+      "id": "list-group",
+      "group": "display",
+      "de": "Listengruppe"
+    },
+    {
+      "id": "accordion",
+      "group": "display",
+      "de": "Akkordeon"
+    },
+    {
+      "id": "collapse",
+      "group": "display",
+      "de": "Aufklapper"
+    },
+    {
+      "id": "stat",
+      "group": "display",
+      "de": "Kennzahl"
+    },
+    {
+      "id": "media-object",
+      "group": "display",
+      "de": "Medienzeile"
+    },
+    {
+      "id": "alert",
+      "group": "feedback",
+      "de": "Hinweis"
+    },
+    {
+      "id": "toast",
+      "group": "feedback",
+      "de": "Meldung"
+    },
+    {
+      "id": "progress",
+      "group": "feedback",
+      "de": "Fortschritt"
+    },
+    {
+      "id": "spinner",
+      "group": "feedback",
+      "de": "Lader"
+    },
+    {
+      "id": "placeholder",
+      "group": "feedback",
+      "de": "Platzhalter"
+    },
+    {
+      "id": "empty-state",
+      "group": "feedback",
+      "de": "Leerzustand"
+    },
+    {
+      "id": "dialog",
+      "group": "overlays",
+      "de": "Dialog"
+    },
+    {
+      "id": "drawer",
+      "group": "overlays",
+      "de": "Schublade"
+    },
+    {
+      "id": "menu",
+      "group": "overlays",
+      "de": "Aufklappmenü"
+    },
+    {
+      "id": "tooltip",
+      "group": "overlays",
+      "de": "Kurzinfo"
+    },
+    {
+      "id": "popover",
+      "group": "overlays",
+      "de": "Infofenster"
+    },
+    {
+      "id": "visually-hidden",
+      "group": "helpers",
+      "de": "Nur für Vorleser"
+    },
+    {
+      "id": "truncate",
+      "group": "helpers",
+      "de": "Text kürzen"
+    },
+    {
+      "id": "focus-ring",
+      "group": "helpers",
+      "de": "Fokusring"
+    },
+    {
+      "id": "window-frame",
+      "group": "window",
+      "de": "Fensterrahmen mit Titelleiste und Fensterknöpfen"
+    },
+    {
+      "id": "menu-bar",
+      "group": "window",
+      "de": "Menüleiste mit Untermenüs und Kürzeln"
+    },
+    {
+      "id": "context-menu",
+      "group": "window",
+      "de": "Kontextmenü"
+    },
+    {
+      "id": "document-tabs",
+      "group": "window",
+      "de": "Reiter offener Dokumente"
+    },
+    {
+      "id": "status-bar",
+      "group": "window",
+      "de": "Statuszeile"
+    },
+    {
+      "id": "splitter",
+      "group": "window",
+      "de": "Teiler zum Ziehen"
+    },
+    {
+      "id": "preferences-window",
+      "group": "window",
+      "de": "Einstellungsfenster mit Bereichen"
+    },
+    {
+      "id": "file-dialog",
+      "group": "window",
+      "de": "Datei öffnen und sichern"
+    },
+    {
+      "id": "sheet-dialog",
+      "group": "window",
+      "de": "Rückfrage am Fenster"
+    },
+    {
+      "id": "command-palette",
+      "group": "window",
+      "de": "Befehlssuche"
+    },
+    {
+      "id": "shortcut-list",
+      "group": "window",
+      "de": "Übersicht der Tastenkürzel"
+    },
+    {
+      "id": "toolbar",
+      "group": "tools",
+      "de": "Werkzeugleiste"
+    },
+    {
+      "id": "tool-palette",
+      "group": "tools",
+      "de": "Werkzeugpalette"
+    },
+    {
+      "id": "options-bar",
+      "group": "tools",
+      "de": "Optionsleiste des Werkzeugs"
+    },
+    {
+      "id": "panel",
+      "group": "tools",
+      "de": "Tafel mit Kopf, Reitern und Menü"
+    },
+    {
+      "id": "panel-dock",
+      "group": "tools",
+      "de": "Tafelspalte, andockbar und einklappbar"
+    },
+    {
+      "id": "inspector",
+      "group": "tools",
+      "de": "Eigenschaften-Tafel"
+    },
+    {
+      "id": "number-field",
+      "group": "tools",
+      "de": "Zahlenfeld mit Ziehen, Pfeilen und Einheit"
+    },
+    {
+      "id": "color-picker",
+      "group": "tools",
+      "de": "Farbwähler"
+    },
+    {
+      "id": "swatches",
+      "group": "tools",
+      "de": "Farbfelder"
+    },
+    {
+      "id": "ruler",
+      "group": "tools",
+      "de": "Lineal mit Hilfslinien"
+    },
+    {
+      "id": "tree-view",
+      "group": "data",
+      "de": "Baum mit Auf- und Zuklappen"
+    },
+    {
+      "id": "data-grid",
+      "group": "data",
+      "de": "Tabelle mit Spaltenbreite, Sortierung und Zellenwahl"
+    },
+    {
+      "id": "icon-view",
+      "group": "data",
+      "de": "Symbolansicht"
+    },
+    {
+      "id": "column-view",
+      "group": "data",
+      "de": "Spaltenansicht"
+    },
+    {
+      "id": "layer-list",
+      "group": "data",
+      "de": "Ebenenliste mit Sichtbarkeit und Sperre"
+    },
+    {
+      "id": "timeline",
+      "group": "data",
+      "de": "Zeitleiste mit Spuren"
+    },
+    {
+      "id": "canvas",
+      "group": "data",
+      "de": "Arbeitsfläche mit Zoom und Auswahl"
+    },
+    {
+      "id": "selection",
+      "group": "data",
+      "de": "Mehrfachauswahl und Ziehen"
+    },
+    {
+      "id": "scrollbars",
+      "group": "data",
+      "de": "Rollleisten"
+    },
+    {
+      "id": "page-part",
+      "group": "pages",
+      "de": "Teil einer Beispielseite"
+    }
+  ]
+}

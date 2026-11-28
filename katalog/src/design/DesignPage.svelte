@@ -7,6 +7,7 @@
   import PageCard from '../shared/PageCard.svelte';
   import { setzeDesign } from '../shared/kontext.svelte.js';
   import { leseSeiten, seitenAdresse, startAdresse, ansichtAdresse, schreibe } from '../shared/adressen.js';
+  import { inventarVon } from '../shared/bereich.js';
 
   // Adresse <bereich>/<design>/seiten/ (ältere Form design/?d= wird umgeschrieben)
   const slug = leseSeiten();
@@ -19,9 +20,11 @@
 
   const view = (demo) => ansichtAdresse(design.slug, demo.slug);
 
+  // Abdeckung nach dem Inventar des Bereichs (tools/bereiche.json)
+  const inventar = inventarVon(design);
   const groups = design
-    ? catalog.inventory.groups.map((group) => {
-        const kinds = catalog.inventory.kinds.filter((k) => k.group === group.id);
+    ? inventar.groups.map((group) => {
+        const kinds = inventar.kinds.filter((k) => k.group === group.id);
         const missing = design.coverage.missing.filter((k) => k.group === group.id);
         return { ...group, total: kinds.length, covered: kinds.length - missing.length, missing };
       })

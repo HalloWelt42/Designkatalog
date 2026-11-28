@@ -1,31 +1,35 @@
 <script>
   // Karte einer Unterseite (Demo) eines Designs: lebende Vorschau, Titel, Kurzbeschreibung, Gerätewahl.
-  import catalog from 'virtual:catalog';
+  // Geräte und Vorschaugröße kommen aus dem Bereich des Designs (tools/bereiche.json).
   import DemoPreview from './DemoPreview.svelte';
   import { ansichtAdresse, demoAdresse } from './adressen.js';
+  import { geraeteVon, ALLE } from './bereich.js';
 
   /** @type {{ design: any, demo: any }} */
   let { design, demo } = $props();
 
   const view = (geraet = '') => ansichtAdresse(design.slug, demo.slug, { geraet });
+  const geraete = $derived(geraeteVon(design));
 </script>
 
 <article class="page">
   <a class="shot" href={view()} aria-label="{design.name}, {demo.title} in der Ansicht">
-    <DemoPreview src={demoAdresse(demo)} title="Vorschau {design.name} {demo.title}" />
+    <DemoPreview src={demoAdresse(demo)} title="Vorschau {design.name} {demo.title}" width={geraete[0]?.width} height={geraete[0]?.height} />
   </a>
   <div class="body">
     <h3><i class="fa-solid {demo.icon}" aria-hidden="true"></i> {demo.title}</h3>
     <p class="muted">{demo.summary}</p>
     <div class="devices">
-      {#each catalog.devices as device (device.id)}
+      {#each geraete as device (device.id)}
         <a class="tool" href={view(device.id)} title="{demo.title} im {device.title}">
           <i class="fa-solid {device.icon}" aria-hidden="true"></i><span class="sr">{device.title}</span>
         </a>
       {/each}
-      <a class="tool" href={view('all')} title="Alle Geräte nebeneinander">
-        <i class="fa-solid fa-table-columns" aria-hidden="true"></i><span class="sr">Alle nebeneinander</span>
-      </a>
+      {#if geraete.length > 1}
+        <a class="tool" href={view(ALLE)} title="Alle Geräte nebeneinander">
+          <i class="fa-solid fa-table-columns" aria-hidden="true"></i><span class="sr">Alle nebeneinander</span>
+        </a>
+      {/if}
       <a class="tool" href={demoAdresse(demo)} target="_blank" rel="noopener" title="Einzeln in neuem Tab">
         <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="sr">Einzeln öffnen</span>
       </a>

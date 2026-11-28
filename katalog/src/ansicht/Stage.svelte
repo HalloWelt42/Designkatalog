@@ -1,9 +1,9 @@
 <script>
-  // Bühne der Ansicht: zeigt die Demo im gewählten Gerät.
-  // Rechner füllt die Bühne (echte Breite), Tablet und Telefon in fester Gerätegröße,
-  // verkleinert, wenn die Bühne zu klein ist. "Alle" stellt die drei nebeneinander.
-  import catalog from 'virtual:catalog';
-  import { view, demoSrc } from './view-state.svelte.js';
+  // Bühne der Ansicht: zeigt die Demo im gewählten Gerät des Bereichs (tools/bereiche.json).
+  // Ein Gerät mit fills (Rechner, Monitor) füllt die Bühne in echter Breite, die anderen stehen in fester Gerätegröße,
+  // verkleinert, wenn die Bühne zu klein ist. "Alle" stellt die Geräte des Bereichs nebeneinander.
+  import { ALLE } from '../shared/bereich.js';
+  import { view, demoSrc, currentDevices } from './view-state.svelte.js';
 
   let stageWidth = $state(0);
   let stageHeight = $state(0);
@@ -14,14 +14,18 @@
   const BEZEL = 8; // Geräterand (Schatten-Ring) je Seite
 
   const sized = (device) => {
-    const turn = view.landscape && device.id !== 'desktop';
+    const turn = view.landscape && device.rotatable;
     return { ...device, w: turn ? device.height : device.width, h: turn ? device.width : device.height };
   };
 
+  const device = $derived(currentDevices().find((d) => d.id === view.device));
+  const fills = $derived(device?.fills ?? false);
+
   const frames = $derived.by(() => {
-    if (view.device === 'desktop') return [];
-    const chosen =
-      view.device === 'all' ? catalog.devices.map(sized) : catalog.devices.filter((d) => d.id === view.device).map(sized);
+    if (fills) return [];
+    const chosen = currentDevices()
+      .filter((d) => view.device === ALLE || d.id === view.device)
+      .map(sized);
     // Nur die Geräte selbst werden verkleinert; Innenrand, Abstände und Geräterand bleiben fest.
     const sumW = chosen.reduce((sum, d) => sum + d.w, 0);
     const fixedW = PAD * 2 + GAP * (chosen.length - 1) + BEZEL * 2 * chosen.length;
@@ -33,8 +37,8 @@
 </script>
 
 <div class="stage" bind:clientWidth={stageWidth} bind:clientHeight={stageHeight}>
-  {#if view.device === 'desktop'}
-    <iframe class="full" src={demoSrc()} title="Seite im Rechner" allow="clipboard-write"></iframe>
+  {#if fills}
+    <iframe class="full" src={demoSrc()} title="Seite im {device.title}" allow="clipboard-write"></iframe>
   {:else}
     <div class="frames" style:gap="{GAP}px">
       {#each frames as frame (frame.id)}
@@ -43,7 +47,7 @@
             <i class="fa-solid {frame.icon}" aria-hidden="true"></i>
             {frame.title} · {frame.w} × {frame.h}{#if frame.scale < 1} · {Math.round(frame.scale * 100)}%{/if}
           </figcaption>
-          <div class="device {frame.id}" style:width="{frame.w * frame.scale}px" style:height="{frame.h * frame.scale}px">
+          <div class="device {frame.id}" class:fills={frame.fills} style:width="{frame.w * frame.scale}px" style:height="{frame.h * frame.scale}px">
             <iframe
               src={demoSrc()}
               title="Seite im {frame.title}"
@@ -112,7 +116,7 @@
   .device.phone {
     border-radius: 28px;
   }
-  .device.desktop {
+  .device.fills {
     border-radius: 10px;
   }
   .device iframe {
