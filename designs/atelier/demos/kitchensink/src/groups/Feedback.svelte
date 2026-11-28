@@ -73,7 +73,7 @@
 
 <Specimen id="atelier/progress">
   <Grid cols={{ base: 1, '@xl': 2 }} gap={12}>
-    <Surface class="grid content-start gap-at-l8 px-at-l8 py-at-l8">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l8 px-at-l8 py-at-l8">
       <Progress value={wert} label="Leitstelle: Hintergrund entfernen" icon="server" />
       <Progress value={3} max={4} valueText="Schritt 3 von 4" label="Varianten" tone="flieder" />
       <Progress value={100} label="Hochladen fertig" tone="gut" />
@@ -85,7 +85,7 @@
         <span class={caption}>bestimmt ohne Übergang; unbestimmt steht bei weniger Bewegung still</span>
       </div>
     </Surface>
-    <div class="grid content-start gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l8">
       <p class={HEADLINE}>Als Zeile in der Statuszeile</p>
       <div class="flex h-at-status items-center gap-at-l10 overflow-hidden bg-at-leiste px-at-l10 shadow-[0_0_0_1px_var(--at-rand)]">
         <Progress layout="zeile" value={wert} label="Leitstelle: bild_bearbeiten" icon="server" />
@@ -126,7 +126,7 @@
     <Surface>
       <EmptyState icon="magnifying-glass" title="Keine Treffer" text="Kein Filter heißt so. Anderes Wort versuchen oder die Kategorie wechseln." />
     </Surface>
-    <Surface class="grid content-start gap-at-l6 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Kompakt in der Tafel</p>
       <EmptyState compact text="Noch keine Maske. Auswahl ziehen und Maske aus Auswahl." />
       <EmptyState compact title="Verlauf leer." text="Jeder Schritt erscheint hier." />

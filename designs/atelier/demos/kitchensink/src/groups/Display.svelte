@@ -242,14 +242,14 @@
 
 <Specimen id="atelier/list-group">
   <Grid cols={{ base: 1, '@xl': 3 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Verlauf in der Tafel</p>
       <Surface class="py-at-l4">
         <ListGroup items={history} bind:selected={step} variant="tafel" label="Verlauf" />
       </Surface>
       <p class={caption}>Gewählt: {history.find((h) => h.id === step)?.label}</p>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Masken im Feld</p>
       <Surface class="px-at-l8 py-at-l6">
         <ListGroup items={masks} bind:selected={mask} label="Masken">
@@ -257,7 +257,7 @@
         </ListGroup>
       </Surface>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Nur Anzeige</p>
       <Surface class="px-at-l8 py-at-l6">
         <ListGroup label="Verbindungen" items={[
@@ -272,7 +272,7 @@
 
 <Specimen id="atelier/accordion">
   <Grid cols={{ base: 1, '@lg': 2 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <Accordion items={categories} bind:open={openCats}>
         {#snippet panel(cat)}
           {#each cat.filters as [id, name] (id)}
@@ -282,7 +282,7 @@
       </Accordion>
       <p class={caption}>Offen: {openCats.map((id) => categories.find((c) => c.id === id)?.title).join(', ') || 'keine'}</p>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <Accordion items={categories.slice(0, 3)} open={['schaerfe']} multiple={false}>
         {#snippet panel(cat)}<p class="text-at-status text-at-text-2">{cat.filters.map((f) => f[1]).join(', ')}</p>{/snippet}
       </Accordion>
@@ -292,7 +292,7 @@
 </Specimen>
 
 <Specimen id="atelier/collapse">
-  <div class="grid w-at-tafel max-w-full gap-px bg-at-rand">
+  <div class="grid grid-cols-[minmax(0,1fr)] w-at-tafel max-w-full gap-px bg-at-rand">
     <Collapse title="Navigator" bind:open={navOpen}>
       <div class="aspect-[1200/630] overflow-hidden border border-at-rand"><Bild bild={bildFuer('b3')} class="size-full object-cover" /></div>
     </Collapse>
@@ -308,7 +308,7 @@
 
 <Specimen id="atelier/media-object">
   <Grid cols={{ base: 1, '@lg': 2 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Aufträge (klein)</p>
       <div class="flex flex-col border border-at-rand bg-at-feld [&>*+*]:border-t [&>*+*]:border-at-rand">
         <MediaObject size="klein" title="Buchseiten leuchten lassen" sub="2 Varianten">
@@ -325,9 +325,9 @@
         </MediaObject>
       </div>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Schnappschuss (mittel) und Maske (groß)</p>
-      <Surface class="grid gap-at-l4 py-at-l4">
+      <Surface class="grid grid-cols-[minmax(0,1fr)] gap-at-l4 py-at-l4">
         <MediaObject title="Geöffnet aus der Bildablage" strong>
           {#snippet media()}<Bild bild={bildFuer('b3')} class="size-full object-cover" />{/snippet}
         </MediaObject>
@@ -343,15 +343,15 @@
 
 <Specimen id="atelier/histogram">
   <Grid cols={{ base: 1, '@xl': 3 }} gap={12}>
-    <Surface class="grid content-start gap-at-l4 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Luminanz</p>
       <Histogram values={hist} label="Histogramm der Luminanz" stats={{ mittel: 118.4, abweichung: 61.2, zentral: 104 }} />
     </Surface>
-    <Surface class="grid content-start gap-at-l4 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Groß, ohne Kennwerte</p>
       <Histogram values={hist.map((v, i) => v * (0.7 + 0.3 * Math.cos(i / 9)))} height="gross" label="Histogramm Rot" />
     </Surface>
-    <Surface class="grid content-start gap-at-l6 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Leer und lädt</p>
       <Histogram />
       <Histogram loading />
@@ -361,22 +361,22 @@
 
 <Specimen id="atelier/level-meter">
   <Grid cols={{ base: 1, '@xl': 2 }} gap={12}>
-    <Surface class="grid content-start gap-at-l8 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l8 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Senkrecht, Stereo</p>
       <div class="flex flex-wrap items-end gap-at-l12">
-        <div class="grid justify-items-center gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] justify-items-center gap-at-l4">
           <LevelMeter values={pegel} labels={['L', 'R']} label="Pegel Summe" scale readout bind:clipped={pegelSpitze} />
           <span class="text-at-einheit text-at-text-3">mit Skala</span>
         </div>
-        <div class="grid justify-items-center gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] justify-items-center gap-at-l4">
           <LevelMeter values={[2.4, -3.1]} labels={['L', 'R']} label="Pegel Sprecher" readout />
           <span class="text-at-einheit text-at-text-3">übersteuert</span>
         </div>
-        <div class="grid justify-items-center gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] justify-items-center gap-at-l4">
           <LevelMeter values={[-Infinity, -Infinity]} labels={['L', 'R']} label="Pegel Musik" readout />
           <span class="text-at-einheit text-at-text-3">still</span>
         </div>
-        <div class="grid justify-items-center gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] justify-items-center gap-at-l4">
           <LevelMeter values={[-22]} label="Pegel Titel" size="sm" length={80} />
           <span class="text-at-einheit text-at-text-3">klein, mono</span>
         </div>
@@ -386,7 +386,7 @@
         <span class="text-at-status text-at-text-3">{pegelSpitze.some(Boolean) ? 'Summe übersteuert: Lampe klicken löscht' : 'Spitze hält 1,5 s, dann fällt sie'}</span>
       </div>
     </Surface>
-    <Surface class="grid content-start gap-at-l8 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l8 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Waagrecht</p>
       <LevelMeter values={pegel} labels={['L', 'R']} orientation="horizontal" label="Pegel Summe waagrecht" scale readout />
       <LevelMeter values={[-6.5, -30]} labels={['L', 'R']} orientation="horizontal" size="sm" label="Pegel Vorhören" />

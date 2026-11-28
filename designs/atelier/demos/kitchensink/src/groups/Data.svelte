@@ -279,11 +279,11 @@
 
 <Specimen id="atelier/tree-view">
   <Grid cols={{ base: 1, '@xl': 2 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <TreeView nodes={orte} label="Orte" bind:selected={baumWahl} bind:expanded={baumOffen} scroll class="w-[calc(16rem*var(--at-faktor))] max-w-full" />
       <p class={caption}>Gewählt: {finde(orte, baumWahl)?.label ?? 'nichts'} · Pfeile wandern, rechts und links klappen</p>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Bündig in einer Tafel</p>
       <Surface class="w-at-tafel max-w-full px-at-l2 py-at-l4">
         <TreeView bare label="Dateien" nodes={[{ id: 'src', label: 'src', children: [{ id: 'app', label: 'App.svelte' }, { id: 'werk', label: 'werkbank.css' }, { id: 'daten', label: 'daten.json' }] }, { id: 'readme', label: 'LIESMICH.md' }]} expanded={['src']} selected="werk" />
@@ -308,8 +308,8 @@
 </Specimen>
 
 <Specimen id="atelier/data-grid">
-  <div class="grid gap-at-l12">
-    <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <p class={HEADLINE}>Zellen wählen und bearbeiten</p>
       <div class="flex flex-wrap items-center gap-at-l6">
         <Button size="sm" onclick={() => ((rasterAnker = { r: 4, c: 2 }), (rasterAktiv = { r: 4, c: 2 }))}>Gehe zu C5</Button>
@@ -346,7 +346,7 @@
       </p>
       <p class={caption}>Kopf klicken sortiert, Griff zieht die Breite, Umschalt erweitert die Wahl; Menge und Notiz: F2, Enter, Doppelklick oder Tippen bearbeitet (das Feld rollt ans Ende), Enter und Tab übernehmen, Esc verwirft; Ausrichtung je Zelle (cellAlign) über die Wahl oben</p>
     </div>
-    <div class="grid gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <p class={HEADLINE}>Zeilen wie eine Dateiliste</p>
       <DataGrid
         mode="row"
@@ -378,7 +378,7 @@
 </Specimen>
 
 <Specimen id="atelier/icon-view">
-  <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
     <div class="flex max-w-[28rem] items-center gap-at-l8">
       <span class="text-at-status text-at-text-2">Kachelgröße</span>
       <Slider label="Kachelgröße" bind:value={kachel} min={64} max={160} step={8} vorgabe={88} unit="px" class="min-w-0 flex-1" />
@@ -393,7 +393,7 @@
 </Specimen>
 
 <Specimen id="atelier/column-view">
-  <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
     <ColumnView root={spaltenWurzel} bind:path={spaltenPfad} label="Orte" class="h-[calc(12rem*var(--at-faktor))]">
       {#snippet preview(node)}
         {#if node.label.endsWith('.jpg') || node.label.endsWith('.png')}
@@ -421,7 +421,7 @@
         </LayerList>
       {/if}
     </Surface>
-    <div class="grid content-start gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6">
       <p class={caption}>Gewählt: {ebenen.filter((l) => ebenenWahl.includes(l.id)).map((l) => l.name).join(', ') || 'keine'}</p>
       <p class={caption}>Befehlstaste und Umschalt wählen mehrere, Ziehen ordnet um, Wahltaste mit Pfeil verschiebt, Entf löscht</p>
       {#if ebenenMeldung}<Toast tone="warn" title="Nicht verschoben" text={ebenenMeldung} onclose={() => (ebenenMeldung = '')} />{/if}
@@ -434,7 +434,7 @@
 </Specimen>
 
 <Specimen id="atelier/timeline">
-  <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
     <div class="flex flex-wrap items-center gap-at-l6">
       <ToggleButton bind:pressed={spielt} icon={spielt ? 'pause' : 'play'}>{spielt ? 'Anhalten' : 'Abspielen'}</ToggleButton>
       <ToggleButton bind:pressed={folgen} icon="arrows-left-right">Sicht folgt dem Kopf</ToggleButton>
@@ -460,7 +460,7 @@
 </Specimen>
 
 <Specimen id="atelier/canvas">
-  <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
     <div class="flex flex-wrap items-center gap-at-l6">
       <ToggleButton pressed={werkzeug === 'auswahl'} onchange={(v) => (werkzeug = v ? 'auswahl' : 'verschieben')} icon="crop-simple">Rechteckauswahl</ToggleButton>
       <ToggleButton bind:pressed={rasterAn} icon="border-all">Raster</ToggleButton>
@@ -511,7 +511,7 @@
 </Specimen>
 
 <Specimen id="atelier/selection">
-  <div class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
     <SelectionArea items={varianten} bind:selected={variantenWahl} label="Varianten" class="grid grid-cols-[repeat(auto-fill,minmax(calc(9rem*var(--at-faktor)),1fr))] gap-at-l8 bg-at-flaeche p-at-l12 shadow-[0_0_0_1px_var(--at-rand)]">
       {#snippet item({ item, selected })}
         <div class={['relative p-at-l3', selected ? SELECTED : 'hover:bg-at-hover']}>
@@ -526,19 +526,19 @@
 
 <Specimen id="atelier/scrollbars">
   <Grid cols={{ base: 1, '@xl': 3 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Senkrecht</p>
       <ScrollArea label="Verlauf" class="h-[calc(9rem*var(--at-faktor))] border border-at-rand bg-at-feld">
         {#each Array(16) as _, i (i)}<p class="flex h-at-zeile items-center px-at-l8 shadow-[inset_0_-1px_0_var(--at-rand)]">Schritt {i + 1}</p>{/each}
       </ScrollArea>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Beide Richtungen</p>
       <ScrollArea axis="both" label="Großes Bild" class="h-[calc(9rem*var(--at-faktor))] border border-at-rand bg-at-grund">
         <div class="h-[24rem] w-[40rem] p-at-l12"><div class="size-full overflow-hidden"><Bild bild={bildFuer('b1')} class="size-full object-cover" /></div></div>
       </ScrollArea>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Ausgeblendet (Werkzeugspalte)</p>
       <ScrollArea variant="versteckt" label="Werkzeuge" class="h-[calc(9rem*var(--at-faktor))] w-at-spalte bg-at-leiste shadow-[0_0_0_1px_var(--at-rand)]">
         <div class="flex flex-col items-center gap-px py-at-l4">

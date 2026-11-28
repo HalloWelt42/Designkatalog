@@ -34,7 +34,7 @@
 </script>
 
 <div data-el="dateiregie/carousel" role="region" aria-roledescription="Karussell" aria-label={label} class={['grid min-w-0 gap-2', className]}>
-  <div bind:this={track} {onscroll} tabindex="-1" class="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain [scrollbar-width:thin]">
+  <div bind:this={track} {onscroll} tabindex="-1" class="relative flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain [scrollbar-width:thin]">
     {#each items as item, i (i)}
       <div role="group" aria-roledescription="Folie" aria-label="{i + 1} von {items.length}" class={['min-w-0 shrink-0 snap-start', basis[perView]]}>
         {@render slide(item, i)}

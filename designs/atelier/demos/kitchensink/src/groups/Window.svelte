@@ -460,14 +460,14 @@
 </script>
 
 <Specimen id="atelier/window-frame">
-  <div class="grid gap-at-l12">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
     <WindowFrame title="Offline-Wissen Titelbild bei 62 % (Buch, RGB/8)" app="Atelier" bind:maximized={gross} onminimize={() => (rahmenText = 'Minimiert')} onclose={() => (rahmenText = 'Schließen gedrückt')} class="h-[13rem]">
       <MenuBar menus={menues.slice(0, 4)} hotkeys={false} label="Menüleiste im Rahmen" />
-      <div class="grid flex-1 place-items-center text-at-text-3">Arbeitsfläche</div>
+      <div class="grid grid-cols-[minmax(0,1fr)] flex-1 place-items-center text-at-text-3">Arbeitsfläche</div>
     </WindowFrame>
     <div class="flex flex-wrap items-start gap-at-l12">
       <WindowFrame title="Einstellungen" app="Atelier" active={false} class="h-[6rem] w-[min(26rem,100%)]">
-        <div class="grid flex-1 place-items-center text-at-text-3">inaktives Fenster</div>
+        <div class="grid grid-cols-[minmax(0,1fr)] flex-1 place-items-center text-at-text-3">inaktives Fenster</div>
       </WindowFrame>
       <p class={caption}>{gross ? 'Maximiert' : 'Normal'}{rahmenText ? ` · ${rahmenText}` : ''} · Doppelklick auf die Titelleiste maximiert</p>
     </div>
@@ -521,7 +521,7 @@
 
 <Specimen id="atelier/context-menu">
   <div class="flex flex-wrap items-start gap-8">
-    <span class="grid gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>Rechtsklick auf das Bild, mit Tastatur Umschalt+F10</span>
       <ContextMenu bind:this={flaecheMenue} items={flaecheKontext} label="Arbeitsfläche" onselect={(e) => (kontextWahl = e.label ?? '')} class="block w-[min(24rem,100%)]">
         <div class="aspect-[1200/630] overflow-hidden shadow-at-leinwand"><Bild bild={bildFuer('b3')} class="size-full object-cover" /></div>
@@ -533,7 +533,7 @@
       </span>
       <span class={caption}>Gewählt: {kontextWahl || 'noch nichts'}</span>
     </span>
-    <span class="grid gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>offen: Ebene, gesperrt mit Grund, Leitstelle, Untermenüs</span>
       <MenuList variant="kontext" items={ebenenKontext} label="Ebene" onselect={(e) => (kontextWahl = e.label ?? '')} />
     </span>
@@ -541,8 +541,8 @@
 </Specimen>
 
 <Specimen id="atelier/document-tabs" bleed>
-  <div class="grid gap-at-l12 p-6">
-    <span class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12 p-6">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>aktiv, hintere, geändert (Punkt), Schließen; schmal rollt der Überlauf waagrecht</span>
       <div class="w-[min(44rem,100%)] bg-at-grund">
         <DocumentTabs tabs={dokumente} bind:value={dokument} onclose={schliesse}>
@@ -558,7 +558,7 @@
             />
           {/snippet}
         </DocumentTabs>
-        <div class="grid h-[5rem] place-items-center text-at-text-3">
+        <div class="grid grid-cols-[minmax(0,1fr)] h-[5rem] place-items-center text-at-text-3">
           {dokumente.find((d) => d.id === dokument)?.name ?? 'Kein Dokument offen'}
         </div>
       </div>
@@ -567,10 +567,10 @@
         <span class={caption}>Pfeile wechseln, Entf schließt, Mittelklick schließt</span>
       </span>
     </span>
-    <span class="grid gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>gespiegelt als Blattreiter unter einer Tabelle (erstes Blatt ohne Schließen)</span>
       <div class="w-[min(30rem,100%)] bg-at-grund">
-        <div class="grid h-[3rem] place-items-center text-at-text-3">Tabelle</div>
+        <div class="grid grid-cols-[minmax(0,1fr)] h-[3rem] place-items-center text-at-text-3">Tabelle</div>
         <DocumentTabs tabs={blaetter} bind:value={blatt} placement="bottom" label="Blätter">
           {#snippet end()}<IconButton size="xs" label="Neues Blatt" icon="plus" />{/snippet}
         </DocumentTabs>
@@ -580,7 +580,7 @@
 </Specimen>
 
 <Specimen id="atelier/status-bar" bleed>
-  <div class="grid gap-at-l12 p-6">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12 p-6">
     <StatusBar message={meldung} messageTone={meldungTon} onmessageend={() => (meldung = '')}>
       <StatusItem><NumberField label="Zoom" showLabel={false} bind:value={zoom} unit="%" min={1} max={3200} width="b54" /></StatusItem>
       <StatusItem prio="mittel">Dokument: <span class={STATUS_VALUE}>1200 x 630 px</span></StatusItem>
@@ -597,7 +597,7 @@
       <Button size="sm" onclick={() => (meldung = MELDUNGEN[meldungTon])}>Meldung zeigen</Button>
       <span class={caption}>Ton: {MELDUNG_TOENE.find((t) => t.value === meldungTon)?.label} · die Meldung steht 6 s lang links neben den Verbindungen, normal ohne Symbol.</span>
     </span>
-    <span class="grid gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>schmale Statuszeile: erst fallen Nebensachen, dann mittlere Teile weg</span>
       <StatusBar class="w-[min(34rem,100%)]">
         <StatusItem>Zoom <span class={STATUS_VALUE}>62 %</span></StatusItem>
@@ -623,10 +623,10 @@
 </Specimen>
 
 <Specimen id="atelier/splitter" bleed>
-  <div class="grid gap-at-l4 p-6">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4 p-6">
     <div class="flex h-[18rem] min-w-0 bg-at-grund shadow-[0_0_0_1px_var(--at-rand)]">
       <div class="w-at-spalte flex-none bg-at-leiste shadow-[1px_0_0_var(--at-rand)]"></div>
-      <div class="grid min-w-0 flex-1 place-items-center text-at-text-3">Arbeitsfläche</div>
+      <div class="grid grid-cols-[minmax(0,1fr)] min-w-0 flex-1 place-items-center text-at-text-3">Arbeitsfläche</div>
       <Splitter label="Breite der Tafelspalte" bind:size={tafelBreite} min={220} max={420} vorgabe={280} reverse controls="teiler-tafeln" />
       <div id="teiler-tafeln" class="flex min-w-0 flex-none flex-col bg-at-flaeche" style:width="{tafelBreite}px">
         <div class="flex-none overflow-hidden" style:height="{gruppeHoehe}px">
@@ -645,7 +645,7 @@
 
 {#snippet bereichInhalt(/** @type {string} */ v)}
   {#if v === 'darstellung'}
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <p class={HEADLINE}>Darstellung</p>
       <FormRow label="Thema">{#snippet children()}<Segmented options={[{ value: 'hell', label: 'Hell' }, { value: 'dunkel', label: 'Dunkel' }, { value: 'system', label: 'System' }]} bind:value={einstThema} label="Thema" />{/snippet}</FormRow>
       <FormRow label="Schrift" help="Gilt für Werkbank und Seiten, ⌥⌘+ und ⌥⌘-">
@@ -662,26 +662,26 @@
       <Switch bind:checked={nutzung} label="Nutzung erfassen" state />
     </div>
   {:else if v === 'ablage'}
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <p class={HEADLINE}>Ablage</p>
       <FormRow label="Ort der Projekte">{#snippet children(f)}<TextInput id={f.id} bind:value={ablageOrt} />{/snippet}</FormRow>
       <FormRow label="Sicherung alle">{#snippet children(f)}<Select id={f.id} bind:value={sicherung} options={[{ value: '1', label: '1 Minute' }, { value: '5', label: '5 Minuten' }, { value: '15', label: '15 Minuten' }]} width="b150" />{/snippet}</FormRow>
       <Alert tone="info">Eine Änderung des Orts verschiebt keine Projekte; neue Projekte landen am neuen Ort.</Alert>
     </div>
   {:else if v === 'leitstelle'}
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <p class={HEADLINE}>Leitstelle</p>
       <FormRow label="Aufträge senden">{#snippet children()}<Switch bind:checked={leitstelle} label="Aufträge senden" hideLabel disabled reason="Nur für Besitzer des Hauses" />{/snippet}</FormRow>
       <FormRow label="Rechner">{#snippet children(f)}<Select id={f.id} value="auto" options={[{ value: 'auto', label: 'Vorgabe der Leitstelle' }]} disabled reason="Nur für Besitzer des Hauses" />{/snippet}</FormRow>
     </div>
   {:else if v === 'verlauf'}
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <p class={HEADLINE}>Verlauf</p>
       <SliderRow label="Schritte" bind:value={schritte} min={10} max={200} vorgabe={50} />
       <Checkbox label="Schnappschuss beim Öffnen" checked />
     </div>
   {:else}
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <p class={HEADLINE}>Tastatur</p>
       <p class="text-at-text-2">Die Übersicht der Kürzel öffnet ⌘/ im Menü Hilfe.</p>
     </div>
@@ -699,7 +699,7 @@
       <PreferencesWindow bind:open={einstellungen} areas={einstBereiche} bind:value={einstBereich} preview section={bereichInhalt} />
     </div>
     <PreferencesWindow bind:open={einstellungenEcht} areas={einstBereiche} bind:value={einstBereich} section={bereichInhalt} />
-    <span class="grid gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>eingebettet (embedded): ohne Dialog und Fuß, füllt den Platz einer Einstellungsseite</span>
       <div class="h-[26rem] overflow-hidden shadow-[0_0_0_1px_var(--at-rand)]">
         <PreferencesWindow embedded areas={einstBereiche} bind:value={einstBereich} section={bereichInhalt} />

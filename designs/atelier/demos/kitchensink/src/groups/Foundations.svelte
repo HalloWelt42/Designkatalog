@@ -136,7 +136,7 @@
     <Grid cols={{ base: 1, '@3xl': shownThemes.length }} gap={12}>
       {#each shownThemes as [cls, name] (cls)}
         <div class={[cls, 'h-full bg-at-grund text-at-basis shadow-[0_0_0_1px_var(--at-rand)]']}>
-          <div class="flex h-at-menue items-center gap-at-l2 bg-at-leiste px-at-l8 shadow-[0_1px_0_var(--at-rand)]">
+          <div class="flex min-h-at-menue flex-wrap items-center gap-at-l2 bg-at-leiste px-at-l8 shadow-[0_1px_0_var(--at-rand)]">
             <span class="mr-at-l6 font-at-zahl text-at-zeichen font-semibold">{name}</span>
             {#each menuWords as word, i (word)}
               <span class={['inline-flex h-at-zeile items-center rounded-at-r2 px-at-l8', i === 3 && 'bg-at-wahl']}>{word}</span>
@@ -144,14 +144,14 @@
             <Button variant="primary" icon="share-from-square" class="ml-auto">Weitergeben</Button>
           </div>
           <div class="grid grid-cols-[minmax(0,1fr)_minmax(0,14rem)]">
-            <div class="grid place-items-center p-at-l12">
+            <div class="grid grid-cols-[minmax(0,1fr)] place-items-center p-at-l12">
               <div class="aspect-[1200/630] w-full max-w-[16rem] bg-linear-to-br from-at-vordergrund to-at-violett shadow-at-leinwand"></div>
             </div>
             <div class="bg-at-flaeche shadow-[0_0_0_1px_var(--at-rand)]">
               <p class="flex h-at-reiterzeile items-center gap-at-l8 bg-at-leiste px-at-l8 shadow-[inset_0_-1px_0_var(--at-rand)]">
                 <span class="font-semibold">Ebenen</span><span class="text-at-text-3">Masken</span><span class="text-at-text-3">Verlauf</span>
               </p>
-              <div class="grid gap-at-l4 px-at-l8 py-at-l6">
+              <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4 px-at-l8 py-at-l6">
                 <p>Haupttext auf der Tafel</p>
                 <p class="text-at-text-2">Beschriftung und Symbole</p>
                 <p class="text-at-status text-at-text-3">Kürzel und Einheiten ⇧⌘N</p>

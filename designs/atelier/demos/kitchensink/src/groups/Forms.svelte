@@ -164,7 +164,7 @@
 <Specimen id="atelier/field">
   <div class="flex flex-wrap items-start gap-10 pb-6">
     <Surface class={tafel}>
-      <div class="grid gap-at-l8">
+      <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
         <Field label="Projektname" help="Steht im Dokumentreiter und in der Kellerwolke" error={nameFehler}>
           {#snippet aside()}<span class="font-at-zahl">{projektname.length} / 60</span>{/snippet}
           {#snippet children({ id, describedby, invalid })}
@@ -181,7 +181,7 @@
         </Field>
       </div>
     </Surface>
-    <div class="grid w-64 gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] w-64 gap-at-l8">
       <Field label="Ordner" help="Ordner lassen sich nur in der Kellerwolke ändern">
         {#snippet children({ id, describedby })}<TextInput {id} {describedby} value="Atelier/Projekte" disabled reason="Nicht im Profil Redaktion" />{/snippet}
       </Field>
@@ -193,7 +193,7 @@
 <Specimen id="atelier/form-row">
   <div class="flex flex-wrap items-start gap-10">
     <Surface class={tafel}>
-      <div class="grid gap-at-l4">
+      <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
         <FormRow label="Automatisch wählen">
           {#snippet children({ id })}<Select {id} bind:value={automatisch} options={[{ value: 'ebene', label: 'Ebene' }, { value: 'gruppe', label: 'Gruppe' }]} />{/snippet}
         </FormRow>
@@ -367,7 +367,7 @@
       <span class={caption}>Sichern {sichern ? 'an' : 'aus'} · Erfassen {erfahrung ? 'an' : 'aus'}</span>
     </span>
     <Surface class="w-at-tafel max-w-full px-at-l8 py-at-l6">
-      <div class="grid gap-at-l4">
+      <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
         <Switch label="Vorschau in Echtzeit" labelSide="left" bind:checked={vorschau} class="w-full justify-between" />
         <Switch label="Vorschläge der Leitstelle" labelSide="left" disabled reason="Nur mit Verbindung zur Leitstelle" class="w-full justify-between" />
       </div>
@@ -411,14 +411,14 @@
     </Surface>
     <Surface class={tafel}>
       <Section title="Farbe" icon="palette">
-        <div class="grid gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
           <SliderRow cols="farbe" label="Farbton" shortLabel="F" bind:value={farbe.f} min={0} max={359} track="farbton" />
           <SliderRow cols="farbe" label="Sättigung" shortLabel="S" bind:value={farbe.s} track="saettigung" />
           <SliderRow cols="farbe" label="Helligkeit" shortLabel="H" bind:value={farbe.h} track="helligkeit" />
         </div>
       </Section>
       <Section title="Pinselform" icon="paintbrush" line>
-        <div class="grid gap-at-l4">
+        <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
           <SliderRow cols="pinsel" label="Winkel" bind:value={pinsel.winkel} min={-180} max={180} unit="°" vorgabe={0} />
           <SliderRow cols="pinsel" label="Rundheit" bind:value={pinsel.rundheit} unit="%" vorgabe={100} />
           <SliderRow cols="pinsel" label="Abstand" bind:value={pinsel.abstand} min={1} max={1000} unit="%" vorgabe={25} />
@@ -517,7 +517,7 @@
 </Specimen>
 
 <Specimen id="atelier/field-message">
-  <div class="grid max-w-[34rem] gap-at-l6">
+  <div class="grid grid-cols-[minmax(0,1fr)] max-w-[34rem] gap-at-l6">
     <FieldMessage text="Nur Zahlen von 1 bis 8000; der Export braucht eine Breite" />
     <FieldMessage tone="warn" text="Große Bilder brauchen länger beim Weitergeben" />
     <FieldMessage tone="hinweis" text="Höhe folgt dem Seitenverhältnis" />

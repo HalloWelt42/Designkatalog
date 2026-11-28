@@ -97,7 +97,7 @@
 
 <Specimen id="atelier/tabs">
   <div class="flex flex-wrap items-start gap-8">
-    <div class="grid w-at-tafel gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] w-at-tafel gap-at-l4">
       <span class={caption}>Tafelgruppe mit Zahl, gesperrt mit Grund, Menü und Einklappen</span>
       <Surface>
         <Tabs options={tafelReiter} bind:value={tafel} label="Tafeln der Gruppe" panelClass="px-at-l8 py-at-l6 text-at-text-2">
@@ -109,7 +109,7 @@
         </Tabs>
       </Surface>
     </div>
-    <div class="grid w-[15rem] gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] w-[15rem] gap-at-l4">
       <span class={caption}>ohne Zahl · Schrift 1,4 in schmaler Tafel: die Reiter brechen um</span>
       <Surface data-at-faktor="1.4">
         <Tabs options={naviReiter} bind:value={navi} label="Navigator und Info">
@@ -141,13 +141,13 @@
 
 <Specimen id="atelier/segmented-tabs">
   <div class="flex flex-wrap items-start gap-10">
-    <span class="grid w-[18rem] gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] w-[18rem] gap-at-l4">
       <span class={caption}>mit Wort</span>
       <SegmentTabs options={ansichten} bind:value={ansicht} label="Ansicht" panelClass="border border-at-rand bg-at-feld px-at-l8 py-at-l6 text-at-text-2">
         {#snippet panel(v)}{ANSICHT[/** @type {'liste'} */ (v)]}{/snippet}
       </SegmentTabs>
     </span>
-    <span class="grid w-[14rem] gap-at-l4">
+    <span class="grid grid-cols-[minmax(0,1fr)] w-[14rem] gap-at-l4">
       <span class={caption}>nur Symbole · gesperrter Teil mit Grund</span>
       <SegmentTabs
         iconOnly
@@ -167,18 +167,18 @@
 </Specimen>
 
 <Specimen id="atelier/breadcrumb">
-  <div class="grid gap-at-l12 pb-40">
-    <span class="grid gap-at-l4"><span class={caption}>voller Pfad in der Optionsleiste</span>
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12 pb-40">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>voller Pfad in der Optionsleiste</span>
       <div class="flex min-h-at-optionen items-center bg-at-leiste px-at-l8 shadow-[0_1px_0_var(--at-rand)]">
         <Breadcrumb items={pfad} onnavigate={(item) => (ziel = item.label)} />
       </div>
     </span>
-    <span class="grid gap-at-l4"><span class={caption}>gekürzt auf vier Glieder: die Auslassung öffnet ein Menü der ausgelassenen Ordner</span>
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>gekürzt auf vier Glieder: die Auslassung öffnet ein Menü der ausgelassenen Ordner</span>
       <div class="flex min-h-at-optionen items-center bg-at-leiste px-at-l8 shadow-[0_1px_0_var(--at-rand)]">
         <Breadcrumb items={pfad} max={4} onnavigate={(item) => (ziel = item.label)} />
       </div>
     </span>
-    <span class="grid w-[16rem] gap-at-l4"><span class={caption}>schmal: bricht um statt abzuschneiden</span>
+    <span class="grid grid-cols-[minmax(0,1fr)] w-[16rem] gap-at-l4"><span class={caption}>schmal: bricht um statt abzuschneiden</span>
       <Breadcrumb items={pfad.slice(0, 4)} onnavigate={(item) => (ziel = item.label)} />
     </span>
     <p class={caption}>Gewählt: {ziel || 'noch nichts'}</p>
@@ -187,10 +187,10 @@
 
 <Specimen id="atelier/sidebar-nav">
   <div class="flex flex-wrap items-start gap-8">
-    <span class="grid gap-at-l4"><span class={caption}>Gruppen, Zahlen, gesperrt mit Grund</span>
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>Gruppen, Zahlen, gesperrt mit Grund</span>
       <Surface class="w-[15.5rem]"><SidebarNav groups={bereiche} bind:value={bereich} label="Bereiche" /></Surface>
     </span>
-    <span class="grid gap-at-l4"><span class={caption}>eingeklappt</span>
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>eingeklappt</span>
       <Surface class="w-at-symbolleiste"><SidebarNav groups={bereiche} bind:value={bereich} label="Bereiche eingeklappt" collapsed /></Surface>
     </span>
     <p class={caption}>Gewählt: {BEREICH_NAMEN[bereich]} · Pfeil hoch und runter, nur der gewählte Eintrag liegt in der Tab-Folge</p>
@@ -215,8 +215,8 @@
 </Specimen>
 
 <Specimen id="atelier/stepper">
-  <div class="grid gap-at-l12">
-    <span class="grid gap-at-l4"><span class={caption}>waagrecht · erledigte Schritte wieder aufrufbar</span>
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>waagrecht · erledigte Schritte wieder aufrufbar</span>
       <div class="flex flex-wrap items-center gap-at-l12">
         <Stepper steps={schritte} current={schritt} onselect={(i) => (schritt = i)} label="Neues Projekt" />
         <span class="flex gap-at-l4">
@@ -226,7 +226,7 @@
         <span class={caption}>Schritt <Counter value={schritt + 1} /> von <Counter value={schritte.length} />: {schritte[schritt].label}</span>
       </div>
     </span>
-    <span class="grid gap-at-l4"><span class={caption}>senkrecht mit Zusatzzeile · alle Zustände</span>
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>senkrecht mit Zusatzzeile · alle Zustände</span>
       <Surface class="w-[18rem] p-at-l8">
         <p class={[HEADLINE, 'pb-at-l6']}>Export</p>
         <Stepper

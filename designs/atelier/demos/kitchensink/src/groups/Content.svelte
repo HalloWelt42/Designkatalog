@@ -106,7 +106,7 @@ export async function sichtbareEbenen(name) {
 </script>
 
 <Specimen id="atelier/heading">
-  <div class="grid gap-at-l12">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
     <Heading level={1}>Projekte</Heading>
     <Heading level={2} icon="sliders">Darstellung und Schrift</Heading>
     <Heading level={3} icon="arrows-up-down-left-right">
@@ -135,15 +135,15 @@ export async function sichtbareEbenen(name) {
 
 <Specimen id="atelier/list">
   <Grid cols={{ base: 1, '@xl': 3 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Strich</p>
       <List items={[{ text: 'Ebenen, Masken und Verlauf je Projekt' }, { text: 'Original bleibt unverändert', sub: 'jede Fassung liegt daneben' }, { text: 'Werkzeuge nach Profil', items: [{ text: 'Profi: alle Tafeln' }, { text: 'Redaktion: Eigenschaften und Ebenen' }] }]} />
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Nummern</p>
       <List variant="nummern" items={[{ text: 'Bild aus der Bildablage öffnen' }, { text: 'Absicht wählen: Artikelbild' }, { text: 'Zuschneiden auf 1200 x 630' }, { text: 'Weitergeben als neue Fassung' }]} />
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Symbole</p>
       <List variant="symbole" items={[{ text: 'Rechnet im Browser', icon: 'microchip' }, { text: 'Über die Leitstelle', icon: 'server', sub: 'braucht eine Verbindung' }, { text: 'Gesichert in der Kellerwolke', icon: 'cloud-arrow-up' }]} />
     </div>
@@ -152,7 +152,7 @@ export async function sichtbareEbenen(name) {
 
 <Specimen id="atelier/description-list">
   <Grid cols={{ base: 1, '@xl': 3 }} gap={12}>
-    <Surface class="grid content-start gap-at-l6 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Zeilen</p>
       <DescriptionList items={[
         { term: 'Name', value: 'Offline-Wissen Titelbild.atl' },
@@ -163,7 +163,7 @@ export async function sichtbareEbenen(name) {
         { term: 'Farbprofil der Ausgabe', value: 'sRGB, eingebettet' },
       ]} />
     </Surface>
-    <Surface class="grid content-start gap-at-l6 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Info-Raster</p>
       <DescriptionList variant="raster" items={[
         { term: 'R', value: 214, title: 'Rot' },
@@ -176,7 +176,7 @@ export async function sichtbareEbenen(name) {
         { term: 'Y', value: 288, title: 'Lage Y' },
       ]} />
     </Surface>
-    <Surface class="grid content-start gap-at-l6 px-at-l8 py-at-l6">
+    <Surface class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6 px-at-l8 py-at-l6">
       <p class={HEADLINE}>Gestapelt</p>
       <DescriptionList variant="stapel" items={[
         { term: 'Absicht', value: 'Artikelbild Redaktion' },
@@ -220,18 +220,18 @@ export async function sichtbareEbenen(name) {
 </Specimen>
 
 <Specimen id="atelier/code-editor">
-  <div class="grid gap-at-l12">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
   <Grid cols={{ base: 1, '@xl': 2 }} gap={12}>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <CodeEditor bind:value={editorJs} bind:folded={editorFolded} lang="js" title="ebenen.js" label="Quelltext ebenen.js" class="h-[calc(15rem*var(--at-faktor))]" />
       <p class={caption}>{editorJs.split('\n').length} Zeilen · Bereich ab Zeile 14 gefaltet · Tab rückt ein, Esc gibt Tab frei</p>
     </div>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <CodeEditor bind:value={editorJson} lang="json" title="projekt.json" label="Quelltext projekt.json" class="h-[calc(15rem*var(--at-faktor))]" />
       <p class={caption}>Fehler am Rand: hinter "breite": 1200 fehlt das Komma; mit Komma verschwindet der Hinweis</p>
     </div>
   </Grid>
-    <div class="grid content-start gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l4">
       <p class={HEADLINE}>Suchen, springen, Stufen der Meldungen, ohne Fußzeile</p>
       <div class="flex flex-wrap items-center gap-at-l6">
         <TextInput bind:value={suche} label="Suchen" placeholder="Suchen" width="b150" oninput={() => (trefferNr = 0)} />
@@ -249,7 +249,7 @@ export async function sichtbareEbenen(name) {
 </Specimen>
 
 <Specimen id="atelier/kbd">
-  <div class="grid gap-at-l12">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
     <div class="flex flex-wrap items-center gap-at-l12">
       <span class="flex items-center gap-at-l6">Neue Ebene <Kbd keys="⇧⌘N" /></span>
       <span class="flex items-center gap-at-l6">Schrift größer <Kbd keys="⌥⌘+" /></span>
@@ -268,7 +268,7 @@ export async function sichtbareEbenen(name) {
 </Specimen>
 
 <Specimen id="atelier/table">
-  <div class="grid gap-at-l12">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
     <Table
       caption="Nutzung der Werkzeuge in den letzten 30 Tagen"
       columns={[

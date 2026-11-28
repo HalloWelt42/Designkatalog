@@ -151,11 +151,11 @@
 
 <Specimen id="atelier/menu">
   <div class="flex flex-wrap items-start gap-10">
-    <div class="grid gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l6">
       <span class={caption}>Menü Ansicht · Haken, Kopfzeile, Untermenü, gesperrt mit Grund, Darstellung als Einfachwahl</span>
       <MenuList items={ansicht} label="Ansicht" onselect={waehleAnsicht} />
     </div>
-    <div class="grid max-w-[20rem] gap-at-l6 text-at-basis text-at-text-2">
+    <div class="grid grid-cols-[minmax(0,1fr)] max-w-[20rem] gap-at-l6 text-at-basis text-at-text-2">
       <p class={HEADLINE}>Zustand</p>
       <p>Lineale {lineale ? 'an' : 'aus'} · Raster {raster ? 'an' : 'aus'} · Hilfslinien {hilfslinien ? 'an' : 'aus'}</p>
       <p>Darstellung: {THEMEN[/** @type {'hell'} */ (thema)]}</p>
@@ -202,7 +202,7 @@
     <div class="aspect-[1200/630] w-full max-w-[calc(13.75rem*var(--at-faktor))] overflow-hidden border border-at-rand bg-at-feld">
       <Bild bild={bildFuer('b3')} class="size-full object-cover" />
     </div>
-    <div class="grid content-start gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-at-l6">
       <FormRow label="Name" cols="dialog">{#snippet children(f)}<TextInput id={f.id} bind:value={name} />{/snippet}</FormRow>
       <FormRow label="Format" cols="dialog">{#snippet children(f)}<Select id={f.id} bind:value={format} options={formate} />{/snippet}</FormRow>
       <FormRow label="Größe" cols="dialog" group>
@@ -280,10 +280,10 @@
       <Tooltip text="Hintergrund entfernen" reason="Nur mit Verbindung zur Leitstelle"><Button size="sm" icon="scissors" disabled>Freistellen</Button></Tooltip>
     </div>
     <div class="flex flex-wrap items-start gap-10">
-      <span class="grid gap-at-l4"><span class={caption}>dauerhaft sichtbar unter dem Auslöser</span>
+      <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4"><span class={caption}>dauerhaft sichtbar unter dem Auslöser</span>
         <Tooltip text="Rückgängig" shortcut="⌘Z" shown><Button size="sm" icon="rotate-left">Rückgängig</Button></Tooltip>
       </span>
-      <span class="grid gap-at-l4 pl-24"><span class={caption}>mit Grund als zweite Zeile</span>
+      <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4 pl-24"><span class={caption}>mit Grund als zweite Zeile</span>
         <Tooltip text="Maske aus Auswahl" reason="Erst eine Auswahl ziehen" shown><Button size="sm" icon="mask" disabled>Maske</Button></Tooltip>
       </span>
     </div>
@@ -291,8 +291,8 @@
 </Specimen>
 
 <Specimen id="atelier/popover">
-  <div class="grid gap-at-l12">
-    <span class="grid gap-at-l4">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l12">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <span class={caption}>Knopf · Symbolknopf · eigener Auslöser · Breite nach Inhalt · gesperrt; Klick öffnet, Fokus springt hinein, Esc und Klick daneben schließen</span>
       <span class="flex flex-wrap items-center gap-at-l6">
         <Popover label="Pinselspitze" title="Pinselspitze" icon="paintbrush">{@render spitze()}</Popover>
@@ -311,7 +311,7 @@
         <Popover label="Textur" icon="wand-magic-sparkles" disabled reason="Nur mit Verbindung zur Leitstelle"><p>Textur</p></Popover>
       </span>
     </span>
-    <span class="grid gap-at-l4 pb-[8.5rem]">
+    <span class="grid grid-cols-[minmax(0,1fr)] gap-at-l4 pb-[8.5rem]">
       <span class={caption}>offen (Muster) mit Kopf und Schließen · Größe: {groesse} px</span>
       <span class="flex flex-wrap items-start gap-[18rem]">
         <Popover label="Pinselspitze" title="Pinselspitze" icon="paintbrush" open preview>{@render spitze()}</Popover>

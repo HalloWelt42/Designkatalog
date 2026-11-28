@@ -320,7 +320,7 @@
         {#snippet footer()}<ColorPair />{/snippet}
       </ToolPalette>
     </div>
-    <div class="grid max-w-[34ch] gap-at-l6 text-at-status text-at-text-2">
+    <div class="grid grid-cols-[minmax(0,1fr)] max-w-[34ch] gap-at-l6 text-at-status text-at-text-2">
       <p>Gewählt: <span class="font-semibold text-at-text">{werkzeugName[werkzeug]}</span> · Vordergrund <span class="font-at-zahl">{vorn.toUpperCase()}</span>, Hintergrund <span class="font-at-zahl">{hinten.toUpperCase()}</span> · Maskierung {maskenmodus ? 'an' : 'aus'} · erneut gewählt: <span class="font-at-zahl">{nochmal}</span> mal</p>
       <p>Klick auf das schon gewählte Werkzeug meldet sich (onreselect), etwa um seine Optionen zu zeigen.</p>
       <p>Rechtsklick, 450 ms Halten oder Pfeil rechts öffnet den Ausklapper der Gruppe (Auswahl, Form, KI). Pfeile hoch und runter wandern, Einzeltasten V, M, B, T wählen. Im Farbpaar tauscht X, D setzt Schwarz und Weiß.</p>
@@ -374,7 +374,7 @@
         {/snippet}
       </Panel>
     </div>
-    <div class="grid gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l6">
       <div class="w-[calc(16.25rem*var(--at-faktor))]">
         <p class={[HEADLINE, 'mb-2']}>schwebend</p>
         <Panel title="Farbe" floating collapsible={false} menu={tafelmenue} onmenu={(e) => (menueWahl = e.label)} onclose={() => (menueWahl = 'Farbe geschlossen')}>
@@ -391,7 +391,7 @@
         </Panel>
       </div>
     </div>
-    <div class="grid w-at-tafel max-w-full gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] w-at-tafel max-w-full gap-at-l6">
       <p class={HEADLINE}>knappe Spalte: Vorrang beim Schrumpfen</p>
       <div class="flex h-[calc(16rem*var(--at-faktor))] flex-col gap-px overflow-hidden bg-at-rand shadow-[0_0_0_1px_var(--at-rand)]">
         <Panel title="Navigator" shrink={1} collapsible={false}>
@@ -445,7 +445,7 @@
     <div class="flex h-[calc(26rem*var(--at-faktor))] justify-end bg-at-grund shadow-[0_0_0_1px_var(--at-rand)]">
       <PanelDock symbols={symbole} collapsed />
     </div>
-    <div class="grid max-w-[30ch] content-start gap-at-l6">
+    <div class="grid grid-cols-[minmax(0,1fr)] max-w-[30ch] content-start gap-at-l6">
       <Segmented options={DOCK_BREITEN} bind:value={() => String(dockBreite), (v) => (dockBreite = Number(v))} label="Breite der Tafelspalte" size="sm" />
       <p class="text-at-status text-at-text-2">Breite der Spalte <span class="font-at-zahl">{dockBreite} px</span>, schwebende Tafel <span class="font-at-zahl">{dockBreite - 20} px</span> (mal Schriftfaktor).</p>
     </div>
@@ -527,7 +527,7 @@
         <Button icon="palette" onclick={() => (farbeOffen = true)}>Farbwähler öffnen</Button>
       {/if}
     </div>
-    <div class="grid gap-at-l6 text-at-status text-at-text-2">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l6 text-at-status text-at-text-2">
       <p>Farbe: <span class="font-at-zahl text-at-text">{farbe}</span> <ColorSwatch static color={farbe} name="Gewählt" /></p>
       <p>Zu Farbfeldern: <span class="font-at-zahl">{farbeAbgelegt || 'nichts'}</span></p>
       <p class="max-w-[34ch]">Feld und Streifen folgen Zeiger und Pfeiltasten (Umschalt zehnfach); Klick auf "bisher" stellt die alte Farbe her.</p>
@@ -562,7 +562,7 @@
         {#snippet footer()}<IconButton label="Farbfeld hinzufügen" icon="plus" /><IconButton label="Farbfeld löschen" icon="trash-can" iconVariant="regular" disabled reason="Erst ein Farbfeld wählen" />{/snippet}
       </Panel>
     </div>
-    <div class="grid gap-at-l8">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l8">
       <div class="w-56"><p class={[HEADLINE, 'mb-2']}>zuletzt genutzt</p><Swatches swatches={zuletzt} size="zuletzt" bind:value={feldFarbe} label="Zuletzt genutzt" /></div>
       <div class="w-56"><p class={[HEADLINE, 'mb-2']}>leer</p><Swatches swatches={[]} /></div>
     </div>
@@ -576,7 +576,7 @@
       <span class="text-at-status text-at-text-2">Zoom</span>
       <Segmented label="Zoom" value={String(zoom)} onchange={(v) => (zoom = Number(v))} options={[{ value: '0.25', label: '25 %' }, { value: '0.62', label: '62 %' }, { value: '1', label: '100 %' }]} />
     </div>
-    <div class="grid gap-at-l4">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l4">
       <Ruler start={-200} {zoom} pointer={zeigerX} onguide={(px) => (neueLinie = px)} />
       <div class="h-[calc(14rem*var(--at-faktor))]"><Ruler orientation="vertical" start={-120} {zoom} pointer={200} /></div>
     </div>
@@ -600,7 +600,7 @@
         <Curves bind:points={kurve} bind:channel={kanal} bind:tool={pipette} histogram={histo} />
       </Inspector>
     </Surface>
-    <div class="grid max-w-[36ch] gap-at-l6 text-at-status text-at-text-2">
+    <div class="grid grid-cols-[minmax(0,1fr)] max-w-[36ch] gap-at-l6 text-at-status text-at-text-2">
       <p>Kanal {({ rgb: 'RGB', rot: 'Rot', gruen: 'Grün', blau: 'Blau' })[kanal]} · Punkte <span class="font-at-zahl">{kurve[kanal].map((p) => `${p[0]}/${p[1]}`).join(' · ')}</span></p>
       <p>Werkzeug: {pipette ? pipettenName[pipette] : 'keins'}</p>
       <p>Klick in die Fläche setzt einen Punkt, Ziehen verschiebt, aus der Fläche ziehen oder Entf entfernt ihn; Tab wandert durch die Punkte, Pfeile ±1, Umschalt ±10.</p>
@@ -615,7 +615,7 @@
         <Levels bind:value={tonwerte} histogram={histo.rgb} />
       </Inspector>
     </Surface>
-    <div class="grid max-w-[36ch] gap-at-l6 text-at-status text-at-text-2">
+    <div class="grid grid-cols-[minmax(0,1fr)] max-w-[36ch] gap-at-l6 text-at-status text-at-text-2">
       <p>Eingabe <span class="font-at-zahl">{tonwerte.schwarz} · {tonwerte.gamma.toLocaleString('de-DE', { minimumFractionDigits: 2 })} · {tonwerte.weiss}</span>, Ausgabe <span class="font-at-zahl">{tonwerte.ausSchwarz} · {tonwerte.ausWeiss}</span></p>
       <p>Griffe ziehen oder mit Pfeilen verschieben, Doppelklick setzt zurück; der Graugriff folgt Schwarz und Weiß.</p>
     </div>

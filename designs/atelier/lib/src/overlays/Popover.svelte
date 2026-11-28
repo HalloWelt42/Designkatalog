@@ -74,10 +74,10 @@
     queueMicrotask(() => ((body && focusables(body)[0]) ?? focusables(node)[0] ?? node).focus());
   }
 
-  /** Oberste Ebene und Lage am Auslöser, außer in der Musterfläche (dort steht es unter dem Auslöser im Fluss) */
+  /** Oberste Ebene und Lage am Auslöser, außer in der Musterfläche (dort steht es unter dem Auslöser und bleibt im Fenster) */
   /** @param {HTMLElement} node */
   function float(node) {
-    if (preview) return;
+    if (preview) return imFenster(node);
     const layer = topLayer(node);
     const place = keepInViewport(node, { anchor, axis: 'both', align });
     return {
@@ -86,6 +86,22 @@
         place.destroy();
       },
     };
+  }
+
+  /** Musterfläche: ragt die offene Tafel rechts aus dem Fenster, richtet sie sich am rechten Rand des Auslösers aus */
+  /** @param {HTMLElement} node */
+  function imFenster(node) {
+    const pruefe = () => {
+      node.style.left = node.style.right = '';
+      const r = node.getBoundingClientRect();
+      if (r.right > document.documentElement.clientWidth) {
+        node.style.left = 'auto';
+        node.style.right = '0';
+      }
+    };
+    pruefe();
+    window.addEventListener('resize', pruefe);
+    return { destroy: () => window.removeEventListener('resize', pruefe) };
   }
 
   const attrs = $derived({

@@ -121,7 +121,7 @@
         <AspectRatio ratio="karte">
           {#snippet cover()}<Bild bild={bildFuer(bild)} class="size-full object-cover" />{/snippet}
         </AspectRatio>
-        <div class="grid gap-at-l2 px-at-l8 py-at-l6">
+        <div class="grid grid-cols-[minmax(0,1fr)] gap-at-l2 px-at-l8 py-at-l6">
           <StretchedLink href="#el-atelier-stretched-link" class="font-semibold">{name}</StretchedLink>
           <span class="font-at-zahl text-at-status text-at-text-3">{size} px</span>
         </div>
