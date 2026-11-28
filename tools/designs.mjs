@@ -1,5 +1,5 @@
 // Liest Designs und ihre Demos aus dem Dateibaum. Eine Wahrheit je Ebene:
-// - designs/<slug>/design.json beschreibt das Design
+// - designs/<slug>/design.json beschreibt das Design (Feld bereich: Reiter der Startseite, Liste in tools/bereiche.json)
 // - designs/<slug>/lib/elements.json verzeichnet alle benannten Elemente
 // - designs/<slug>/demos/<demo>/package.json beschreibt die Demo (Feld "designkatalog")
 // Katalog-Oberfläche und catalog.json für Werkzeuge entstehen beide aus collectCatalog().
@@ -60,6 +60,9 @@ export const readThemes = () => readJson(join(ROOT, 'tools', 'demo-themes.json')
 /** Pflichtumfang aller Designs (tools/inventory.json). */
 export const readInventory = () => readJson(join(ROOT, 'tools', 'inventory.json'));
 
+/** Bereiche des Katalogs (Reiter der Startseite); ein Design ohne Angabe gehört zum ersten (web). */
+export const readBereiche = () => readJson(join(ROOT, 'tools', 'bereiche.json')).bereiche;
+
 /** Welche Arten des Inventars ein Design abdeckt und welche fehlen. */
 export function coverage(registry, inventory) {
   const present = new Set(registry.elements.map((el) => el.kind));
@@ -77,8 +80,11 @@ export function collectCatalog() {
   const themeBySlug = new Map(themes.map((t) => [t.slug, t]));
   // feste Themen in ihrer Reihenfolge zuerst, eigene Demos danach
   const order = (slug) => (themeBySlug.has(slug) ? themes.indexOf(themeBySlug.get(slug)) : themes.length);
+  const bereiche = readBereiche();
+  const bereichIds = new Set(bereiche.map((b) => b.id));
   return {
     version: repo.voll,
+    bereiche,
     inventory,
     themes,
     devices,
@@ -87,6 +93,7 @@ export function collectCatalog() {
       return {
         ...manifest,
         slug,
+        bereich: bereichIds.has(manifest.bereich) ? manifest.bereich : bereiche[0].id,
         demos: demos.map((demo) => {
           const pkg = readJson(join(base, 'demos', demo, 'package.json'));
           const meta = pkg.designkatalog ?? {};

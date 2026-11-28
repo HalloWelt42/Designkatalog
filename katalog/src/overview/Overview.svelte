@@ -1,32 +1,65 @@
 <script>
-  // Startseite wie eine App, ohne Rollen der Seite: oben die Kopfleiste, darunter die Leiste mit kleinen Bildkacheln
-  // aller Designs (rollt bei vielen Designs nur in sich), den Rest füllt die Vollansicht des gewählten Designs.
-  // Die Wahl steht in der Adresse (?d=<design>), Pfeiltasten wechseln.
+  // Startseite wie eine App, ohne Rollen der Seite: oben die Kopfleiste, darunter die Reiter der Bereiche
+  // (Webdesign, Desktop, Assets, Webresources aus tools/bereiche.json), darunter das Band mit kleinen Bildkacheln
+  // der Designs dieses Bereichs (rollt bei vielen nur in sich), den Rest füllt die Vollansicht des gewählten Designs.
+  // Bereich und Design stehen in der Adresse (?b=<bereich>&d=<design>), Pfeiltasten wechseln Reiter und Kacheln.
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import DesignThumb from './DesignThumb.svelte';
   import DesignStage from './DesignStage.svelte';
 
-  const fromUrl = () => {
-    const slug = new URLSearchParams(location.search).get('d');
-    return catalog.designs.some((d) => d.slug === slug) ? slug : catalog.designs[0]?.slug;
+  const params = new URLSearchParams(location.search);
+  const bereichAusAdresse = () => {
+    const id = params.get('b');
+    if (catalog.bereiche.some((b) => b.id === id)) return id;
+    // ohne Angabe: der Bereich des Designs aus ?d=, sonst der erste
+    return catalog.designs.find((d) => d.slug === params.get('d'))?.bereich ?? catalog.bereiche[0].id;
   };
 
-  let selected = $state(fromUrl());
+  let bereich = $state(bereichAusAdresse());
+  const imBereich = (id) => catalog.designs.filter((d) => d.bereich === id);
+  const ersteImBereich = (id) => imBereich(id)[0]?.slug;
+  let selected = $state(
+    imBereich(bereichAusAdresse()).some((d) => d.slug === params.get('d')) ? params.get('d') : ersteImBereich(bereichAusAdresse()),
+  );
+  const aktuellerBereich = $derived(catalog.bereiche.find((b) => b.id === bereich));
   let query = $state('');
   const normalize = (text) => text.toLocaleLowerCase('de');
 
   const designs = $derived(
-    catalog.designs.filter((d) => {
+    imBereich(bereich).filter((d) => {
       const q = normalize(query.trim());
       return !q || normalize([d.name, d.slug, d.summary, d.font, ...d.tags].join(' ')).includes(q);
     }),
   );
   const current = $derived(catalog.designs.find((d) => d.slug === selected));
 
+  function schreibeAdresse() {
+    history.replaceState(null, '', selected ? `?b=${bereich}&d=${selected}` : `?b=${bereich}`);
+  }
+
   function choose(slug) {
     selected = slug;
-    history.replaceState(null, '', `?d=${slug}`);
+    schreibeAdresse();
+  }
+
+  function waehleBereich(id) {
+    bereich = id;
+    query = '';
+    selected = ersteImBereich(id);
+    schreibeAdresse();
+  }
+
+  /** Pfeiltasten wandern durch die Reiter, wie bei Reiterleisten üblich */
+  function reiterTasten(event) {
+    if (!['ArrowRight', 'ArrowLeft', 'Home', 'End'].includes(event.key)) return;
+    event.preventDefault();
+    const liste = catalog.bereiche;
+    const i = liste.findIndex((b) => b.id === bereich);
+    const n =
+      event.key === 'Home' ? 0 : event.key === 'End' ? liste.length - 1 : (i + (event.key === 'ArrowRight' ? 1 : -1) + liste.length) % liste.length;
+    waehleBereich(liste[n].id);
+    /** @type {HTMLElement} */ (event.currentTarget).querySelector(`[data-bereich="${liste[n].id}"]`)?.focus();
   }
 
   function onkeydown(event) {
@@ -44,8 +77,27 @@
 
   <main class="wrap body">
     <div class="head">
-      <h1>Designs <span class="muted count">{catalog.designs.length}</span></h1>
-      {#if catalog.designs.length > 1}
+      <h1 class="sr">Designkatalog</h1>
+      <div class="tabs" role="tablist" aria-label="Bereich" tabindex="-1" onkeydown={reiterTasten}>
+        {#each catalog.bereiche as b (b.id)}
+          {@const anzahl = imBereich(b.id).length}
+          <button
+            type="button"
+            role="tab"
+            class="tab"
+            data-bereich={b.id}
+            id="reiter-{b.id}"
+            aria-selected={b.id === bereich}
+            aria-controls="bereich-inhalt"
+            tabindex={b.id === bereich ? 0 : -1}
+            title={b.summary}
+            onclick={() => waehleBereich(b.id)}
+          >
+            <i class="fa-solid {b.icon}" aria-hidden="true"></i>{b.title}<span class="tab-count">{anzahl}</span>
+          </button>
+        {/each}
+      </div>
+      {#if imBereich(bereich).length > 1}
         <label class="search">
           <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
           <span class="sr">Designs suchen</span>
@@ -54,17 +106,31 @@
       {/if}
     </div>
 
-    <div class="strip" role="radiogroup" aria-label="Design wählen" tabindex="-1" {onkeydown}>
-      {#each designs as design (design.slug)}
-        <DesignThumb {design} selected={design.slug === selected} onselect={() => choose(design.slug)} />
-      {:else}
-        <p class="muted">Kein Design passt zur Suche.</p>
-      {/each}
-    </div>
+    <div id="bereich-inhalt" class="bereich" role="tabpanel" aria-labelledby="reiter-{bereich}">
+      <!-- Band: Kontext zum Reiter, die Designs dieses Bereichs als kleine Kacheln -->
+      <div class="band">
+        <p class="band-text"><strong>{aktuellerBereich?.title}</strong> <span class="muted">{aktuellerBereich?.summary}</span></p>
+        {#if imBereich(bereich).length}
+          <div class="strip" role="radiogroup" aria-label="Design wählen" tabindex="-1" {onkeydown}>
+            {#each designs as design (design.slug)}
+              <DesignThumb {design} selected={design.slug === selected} onselect={() => choose(design.slug)} />
+            {:else}
+              <p class="muted">Kein Design passt zur Suche.</p>
+            {/each}
+          </div>
+        {/if}
+      </div>
 
-    {#if current}
-      <DesignStage design={current} version={catalog.version} />
-    {/if}
+      {#if current && current.bereich === bereich}
+        <DesignStage design={current} version={catalog.version} />
+      {:else}
+        <section class="leer" aria-label={aktuellerBereich?.title}>
+          <i class="fa-solid {aktuellerBereich?.icon}" aria-hidden="true"></i>
+          <h2>{aktuellerBereich?.title}</h2>
+          <p class="muted">{aktuellerBereich?.summary}</p>
+        </section>
+      {/if}
+    </div>
   </main>
 </div>
 
@@ -97,10 +163,6 @@
     font-size: 1.5rem;
     font-weight: 600;
   }
-  .count {
-    font-size: 1.0625rem;
-    font-weight: 400;
-  }
   .search {
     display: flex;
     align-items: center;
@@ -131,6 +193,93 @@
   }
   .search input:focus {
     outline: none;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  .tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    padding: 0 0.9rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius);
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab:hover {
+    color: inherit;
+    background: var(--surface);
+  }
+  .tab[aria-selected='true'] {
+    color: inherit;
+    border-color: var(--line);
+    background: var(--surface);
+    box-shadow: inset 0 -2px 0 var(--accent);
+  }
+  .tab:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  .tab i {
+    font-size: 0.9em;
+  }
+  .tab-count {
+    min-width: 1.4rem;
+    padding: 0 0.35rem;
+    border-radius: 999px;
+    background: var(--line);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    text-align: center;
+  }
+  .bereich {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-height: 0;
+  }
+  .band {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .band-text {
+    margin: 0;
+    font-size: 0.9375rem;
+  }
+  .leer {
+    display: grid;
+    flex: 1;
+    place-content: center;
+    justify-items: center;
+    gap: 0.5rem;
+    padding: 2rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: calc(var(--radius) * 2);
+    background: var(--surface);
+    text-align: center;
+  }
+  .leer i {
+    font-size: 2.25rem;
+    color: var(--muted);
+  }
+  .leer h2 {
+    margin: 0;
+    font-size: 1.375rem;
+  }
+  .leer p {
+    max-width: 32rem;
+    margin: 0;
   }
   /* Leiste der kleinen Kacheln: höchstens rund zwei Reihen hoch, rollt bei vielen Designs nur in sich */
   .strip {

@@ -1,9 +1,10 @@
 {
   "slug": "mirage",
   "name": "Mirage",
-  "version": "0.2.10",
-  "id": "0a36fd",
+  "version": "0.2.11",
+  "id": "731723",
   "summary": "Nachtblaue Produktseite mit Leuchtgrün, Glaskarten, feinen Ringen, Lichtlinien und Laufbändern. Hell und dunkel.",
+  "bereich": "web",
   "font": "Poppins",
   "themes": [
     "hell",

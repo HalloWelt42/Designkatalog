@@ -19,7 +19,7 @@
   let { elements, groups = [], max = 8, lage = 'oben', onspringe } = $props();
 
   // in einer Kopfleiste gehört das Feld zur umgebenden Seite und bleibt immer sichtbar
-  const embedded = lage === 'oben' && isEmbedded();
+  const embedded = $derived(lage === 'oben' && isEmbedded());
   const gruppenName = $derived(new Map(groups.map((g) => [g.id, g.name])));
 
   let text = $state('');
