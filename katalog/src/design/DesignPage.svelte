@@ -6,13 +6,18 @@
   import SiteFooter from '../shared/SiteFooter.svelte';
   import PageCard from '../shared/PageCard.svelte';
   import { setzeDesign } from '../shared/kontext.svelte.js';
+  import { leseSeiten, seitenAdresse, startAdresse, ansichtAdresse, schreibe } from '../shared/adressen.js';
 
-  const slug = new URLSearchParams(location.search).get('d');
+  // Adresse <bereich>/<design>/seiten/ (ältere Form design/?d= wird umgeschrieben)
+  const slug = leseSeiten();
   const design = catalog.designs.find((d) => d.slug === slug) ?? catalog.designs[0];
-  if (design) document.title = `${design.name} - Designkatalog`;
+  if (design) {
+    document.title = `${design.name} - Designkatalog`;
+    schreibe(seitenAdresse(design));
+  }
   setzeDesign(design?.slug);
 
-  const view = (demo) => `../ansicht/?design=${design.slug}&demo=${demo.slug}`;
+  const view = (demo) => ansichtAdresse(design.slug, demo.slug);
 
   const groups = design
     ? catalog.inventory.groups.map((group) => {
@@ -23,12 +28,12 @@
     : [];
 </script>
 
-<SiteHeader root="../" active="design" />
+<SiteHeader active="design" />
 
 {#if design}
   <main class="wrap">
     <nav class="crumb muted" aria-label="Pfad">
-      <a href="../">Designs</a> <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <span>{design.name}</span>
+      <a href={startAdresse(design)}>Designs</a> <i class="fa-solid fa-angle-right" aria-hidden="true"></i> <span>{design.name}</span>
     </nav>
 
     <header class="head">
@@ -53,7 +58,7 @@
       <h2 id="pages-title">Seiten</h2>
       <div class="pages">
         {#each design.demos as demo (demo.slug)}
-          <PageCard root="../" {design} {demo} />
+          <PageCard {design} {demo} />
         {/each}
       </div>
     </section>
@@ -92,7 +97,7 @@
   <main class="wrap"><p class="muted">Dieses Design gibt es nicht.</p></main>
 {/if}
 
-<SiteFooter root="../" />
+<SiteFooter />
 
 <style>
   .crumb {

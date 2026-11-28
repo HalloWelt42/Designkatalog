@@ -1,13 +1,11 @@
 <script>
   import catalog from 'virtual:catalog';
-
-  /** @type {{ root: string }} */
-  let { root } = $props();
+  import { BASIS } from './adressen.js';
 </script>
 
 <footer class="wrap foot">
   <span>Designkatalog {catalog.version} · © 2025-2026 HalloWelt42, alle Designs</span>
-  <a href="{root}catalog.json"><i class="fa-solid fa-code" aria-hidden="true"></i> catalog.json</a>
+  <a href="{BASIS}catalog.json"><i class="fa-solid fa-code" aria-hidden="true"></i> catalog.json</a>
 </footer>
 
 <style>

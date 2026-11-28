@@ -39,8 +39,8 @@
 <DemoKit
   title="{design.name} · Missionskontrolle"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=mission"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/mission/"
   darkClass={design.darkClass}
   {elements}
 />

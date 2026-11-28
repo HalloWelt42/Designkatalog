@@ -31,8 +31,8 @@
 <DemoKit
   title="{design.name} · Kitchensink"
   version={designVersion}
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=kitchensink"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/kitchensink/"
   darkClass={design.darkClass}
   elements={registry.elements}
 />

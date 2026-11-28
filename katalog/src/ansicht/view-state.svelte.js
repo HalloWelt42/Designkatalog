@@ -1,27 +1,28 @@
 // Zustand der Ansicht: welches Design, welche Demo, welches Gerät. Eine Wahrheit: die Adresse.
-// ansicht/?design=mirage&demo=blog&geraet=phone&quer=1&el=mirage/button-primary
+// ansicht/mirage/blog/?geraet=phone&quer=1&el=mirage/button-primary (siehe shared/adressen.js)
 
 import catalog from 'virtual:catalog';
 import { kontext, setzeDesign, startseiteDer } from '../shared/kontext.svelte.js';
+import { BASIS, leseAnsicht, ansichtAdresse, schreibe } from '../shared/adressen.js';
 
 export const DEVICE_IDS = [...catalog.devices.map((d) => d.id), 'all'];
 
 function fromUrl() {
-  const params = new URLSearchParams(location.search);
+  // Pfad ansicht/<design>/<seite>/ (ältere Form ?design=&demo= wird gelesen und beim Schreiben umgeschrieben)
+  const adresse = leseAnsicht();
   // ohne Angabe: das zuletzt gewählte Design (Zusammenhang aus den anderen Katalogseiten)
   const design =
-    catalog.designs.find((d) => d.slug === params.get('design')) ??
+    catalog.designs.find((d) => d.slug === adresse.design) ??
     catalog.designs.find((d) => d.slug === kontext.design) ??
     catalog.designs[0];
-  // ohne Angabe die Vorschauseite des Designs (wie auf der Startseite), sonst die erste
-  const demo = design?.demos.find((d) => d.slug === params.get('demo')) ?? design?.demos.find((d) => d.slug === startseiteDer(design));
-  const device = DEVICE_IDS.includes(params.get('geraet') ?? '') ? params.get('geraet') : 'desktop';
+  // ohne Angabe die Vorschauseite des Designs (wie auf der Startseite)
+  const demo = design?.demos.find((d) => d.slug === adresse.seite) ?? design?.demos.find((d) => d.slug === startseiteDer(design));
   return {
     design: design?.slug ?? '',
     demo: demo?.slug ?? '',
-    device,
-    landscape: params.get('quer') === '1',
-    el: params.get('el') ?? '',
+    device: DEVICE_IDS.includes(adresse.geraet ?? '') ? adresse.geraet : 'desktop',
+    landscape: adresse.quer,
+    el: adresse.el,
   };
 }
 
@@ -79,20 +80,14 @@ export function stepDemo(direction) {
   if (next) selectDemo(next.slug);
 }
 
-/** Adresse der Demo relativ zur Ansicht. */
+/** Adresse der Demo (absolut unter der Basis), mit Sprungziel. */
 export function demoSrc() {
   const demo = currentDemo();
   if (!demo) return '';
-  return `../${demo.path}${view.el ? `?el=${encodeURIComponent(view.el)}` : ''}`;
+  return `${BASIS}${demo.path}${view.el ? `?el=${encodeURIComponent(view.el)}` : ''}`;
 }
 
-/** Hält die Adresszeile aktuell, ohne neue Verlaufseinträge je Klick. */
+/** Hält die Adresszeile aktuell (ansicht/<design>/<seite>/ mit Zusatz), ohne neue Verlaufseinträge je Klick. */
 export function writeUrl() {
-  const params = new URLSearchParams();
-  params.set('design', view.design);
-  params.set('demo', view.demo);
-  if (view.device !== 'desktop') params.set('geraet', view.device);
-  if (view.landscape) params.set('quer', '1');
-  if (view.el) params.set('el', view.el);
-  history.replaceState(null, '', `?${params}`);
+  schreibe(ansichtAdresse(view.design, view.demo, { geraet: view.device, quer: view.landscape, el: view.el }));
 }

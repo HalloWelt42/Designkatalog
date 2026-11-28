@@ -71,8 +71,8 @@
 <DemoKit
   title="{design.name} · Spiele"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=gaming"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/gaming/"
   darkClass={design.darkClass}
   {elements}
 />

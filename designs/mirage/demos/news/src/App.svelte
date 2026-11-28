@@ -42,8 +42,8 @@
 <DemoKit
   title="{design.name} · Nachrichten"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=news"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/news/"
   darkClass={design.darkClass}
   {elements}
 />

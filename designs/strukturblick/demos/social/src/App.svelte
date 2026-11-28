@@ -100,8 +100,8 @@
 <DemoKit
   title="{design.name} · Sozial"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=social"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/social/"
   darkClass={design.darkClass}
   {elements}
 />

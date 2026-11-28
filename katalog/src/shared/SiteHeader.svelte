@@ -5,25 +5,26 @@
   import catalog from 'virtual:catalog';
   import PrefsControls from './PrefsControls.svelte';
   import { kontext, startseiteDer } from './kontext.svelte.js';
+  import { BASIS, startAdresse, ansichtAdresse } from './adressen.js';
 
-  /** @type {{ root: string, active: 'designs' | 'design', children?: import('svelte').Snippet }} */
-  let { root, active, children } = $props();
+  /** @type {{ active: 'designs' | 'design', children?: import('svelte').Snippet }} */
+  let { active, children } = $props();
 
   const design = $derived(catalog.designs.find((d) => d.slug === kontext.design));
   const sections = $derived([
-    { id: 'designs', title: 'Designs', icon: 'fa-swatchbook', href: design ? `${root}?b=${design.bereich}&d=${design.slug}` : `${root}` },
+    { id: 'designs', title: 'Designs', icon: 'fa-swatchbook', href: startAdresse(design) },
     {
       id: 'viewer',
       title: 'Ansicht',
       icon: 'fa-display',
-      href: design ? `${root}ansicht/?design=${design.slug}&demo=${startseiteDer(design)}` : `${root}ansicht/`,
+      href: design ? ansichtAdresse(design.slug, startseiteDer(design)) : `${BASIS}ansicht/`,
     },
   ]);
 </script>
 
 <header class="site-head">
   <div class="wrap row">
-    <a class="brand" href={root}>
+    <a class="brand" href={BASIS}>
       <i class="fa-solid fa-swatchbook" aria-hidden="true"></i>
       <span>Designkatalog</span>
     </a>

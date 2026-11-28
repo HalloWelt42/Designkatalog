@@ -5,6 +5,7 @@
   import { onMount } from 'svelte';
   import { prefs, isDark, onSystemThemeChange } from '@designkatalog/demo-kit';
   import DeviceStage from '../shared/DeviceStage.svelte';
+  import { BASIS, seitenAdresse, demoAdresse, ansichtAdresse } from '../shared/adressen.js';
   import FirstVisitHint from './FirstVisitHint.svelte';
 
   /** @type {{ design: any, version: string }} */
@@ -25,9 +26,9 @@
   onMount(() => onSystemThemeChange(() => (systemWechsel += 1)));
   const mode = $derived(chosen ?? (void prefs.theme, void systemWechsel, isDark() ? 'dark' : 'light'));
 
-  const detailHref = $derived(`./design/?d=${design.slug}`);
+  const detailHref = $derived(seitenAdresse(design));
   const firstDemo = $derived(design.demos.find((d) => d.slug === design.preview) ?? design.demos[0]);
-  const previewSrc = $derived(firstDemo ? `./${firstDemo.path}` : '');
+  const previewSrc = $derived(firstDemo ? demoAdresse(firstDemo) : '');
   const modes = [
     { value: 'light', title: 'Hell', icon: 'fa-sun' },
     { value: 'dark', title: 'Dunkel', icon: 'fa-moon' },
@@ -69,14 +70,14 @@
         {design.demos.length} {design.demos.length === 1 ? 'Seite' : 'Seiten'}
       </a>
       {#if firstDemo}
-        <a class="button" href="./ansicht/?design={design.slug}&demo={firstDemo.slug}">
+        <a class="button" href={ansichtAdresse(design.slug, firstDemo.slug)}>
           <i class="fa-solid fa-display" aria-hidden="true"></i> Ansicht
         </a>
       {/if}
     </div>
   </div>
   <p class="foot muted">
-    Designkatalog {version} · © 2025-2026 HalloWelt42, alle Designs · <a href="./catalog.json">catalog.json</a>
+    Designkatalog {version} · © 2025-2026 HalloWelt42, alle Designs · <a href="{BASIS}catalog.json">catalog.json</a>
   </p>
 </section>
 

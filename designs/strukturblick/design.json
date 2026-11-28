@@ -1,8 +1,8 @@
 {
   "slug": "strukturblick",
   "name": "Strukturblick",
-  "version": "0.1.0",
-  "id": "5b7e3c",
+  "version": "0.1.1",
+  "id": "3f81cc",
   "summary": "Kantiges Werkzeug für strukturierte Daten im Stil eines HiFi-Geräts aus Plastik, mit erhabenen Flächen, eingelassenen Mulden, Lichtkanten und Typfarben, im Mittelton und dunkel.",
   "bereich": "web",
   "font": "Barlow · JetBrains Mono",

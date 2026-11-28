@@ -101,8 +101,8 @@
 <DemoKit
   title="{design.name} · Musik"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=music"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/music/"
   darkClass={design.darkClass}
   {elements}
 />

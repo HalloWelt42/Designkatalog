@@ -2,27 +2,20 @@
   // Startseite wie eine App, ohne Rollen der Seite: oben die Kopfleiste, darunter die Reiter der Bereiche
   // (Webdesign, Desktop, Assets, Webresources aus tools/bereiche.json), darunter das Band mit kleinen Bildkacheln
   // der Designs dieses Bereichs (rollt bei vielen nur in sich), den Rest füllt die Vollansicht des gewählten Designs.
-  // Bereich und Design stehen in der Adresse (?b=<bereich>&d=<design>), Pfeiltasten wechseln Reiter und Kacheln.
+  // Bereich und Design stehen im Pfad (<bereich>/<design>/, siehe shared/adressen.js), Pfeiltasten wechseln Reiter
+  // und Kacheln.
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import DesignThumb from './DesignThumb.svelte';
   import DesignStage from './DesignStage.svelte';
   import { setzeDesign } from '../shared/kontext.svelte.js';
+  import { leseStart, startAdresse, bereichAdresse, schreibe, BASIS } from '../shared/adressen.js';
 
-  const params = new URLSearchParams(location.search);
-  const bereichAusAdresse = () => {
-    const id = params.get('b');
-    if (catalog.bereiche.some((b) => b.id === id)) return id;
-    // ohne Angabe: der Bereich des Designs aus ?d=, sonst der erste
-    return catalog.designs.find((d) => d.slug === params.get('d'))?.bereich ?? catalog.bereiche[0].id;
-  };
-
-  let bereich = $state(bereichAusAdresse());
+  const adresse = leseStart();
   const imBereich = (id) => catalog.designs.filter((d) => d.bereich === id);
   const ersteImBereich = (id) => imBereich(id)[0]?.slug;
-  let selected = $state(
-    imBereich(bereichAusAdresse()).some((d) => d.slug === params.get('d')) ? params.get('d') : ersteImBereich(bereichAusAdresse()),
-  );
+  let bereich = $state(adresse.bereich ?? catalog.bereiche[0].id);
+  let selected = $state(imBereich(bereich).some((d) => d.slug === adresse.design) ? adresse.design : ersteImBereich(bereich));
   const aktuellerBereich = $derived(catalog.bereiche.find((b) => b.id === bereich));
   let query = $state('');
   const normalize = (text) => text.toLocaleLowerCase('de');
@@ -38,9 +31,12 @@
   // das gewählte Design ist der Zusammenhang für Elemente und Ansicht in der Kopfleiste
   $effect(() => setzeDesign(selected));
 
+  // Ohne Angabe bleibt die Adresse die Basis; sonst steht die Wahl im Pfad (ältere Abfragen werden umgeschrieben)
   function schreibeAdresse() {
-    history.replaceState(null, '', selected ? `?b=${bereich}&d=${selected}` : `?b=${bereich}`);
+    const design = catalog.designs.find((d) => d.slug === selected);
+    schreibe(design ? startAdresse(design) : bereichAdresse(bereich));
   }
+  if (location.search || location.pathname !== BASIS) schreibeAdresse();
 
   function choose(slug) {
     selected = slug;
@@ -77,7 +73,7 @@
 </script>
 
 <div class="app">
-  <SiteHeader root="./" active="designs" />
+  <SiteHeader active="designs" />
 
   <main class="wrap body">
     <div class="head">

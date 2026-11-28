@@ -58,8 +58,8 @@
 <DemoKit
   title="{design.name} · Video"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=video"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/video/"
   darkClass={design.darkClass}
   {elements}
 />

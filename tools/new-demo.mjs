@@ -116,8 +116,8 @@ write(
 <DemoKit
   title="{design.name} · ${title}"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=${demo}"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/${demo}/"
   darkClass={design.darkClass}
   elements={registry.elements}
 />

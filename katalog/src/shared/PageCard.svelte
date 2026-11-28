@@ -2,17 +2,17 @@
   // Karte einer Unterseite (Demo) eines Designs: lebende Vorschau, Titel, Kurzbeschreibung, Gerätewahl.
   import catalog from 'virtual:catalog';
   import DemoPreview from './DemoPreview.svelte';
+  import { ansichtAdresse, demoAdresse } from './adressen.js';
 
-  /** @type {{ root: string, design: any, demo: any }} */
-  let { root, design, demo } = $props();
+  /** @type {{ design: any, demo: any }} */
+  let { design, demo } = $props();
 
-  const view = (device = '') =>
-    `${root}ansicht/?design=${design.slug}&demo=${demo.slug}${device ? `&geraet=${device}` : ''}`;
+  const view = (geraet = '') => ansichtAdresse(design.slug, demo.slug, { geraet });
 </script>
 
 <article class="page">
   <a class="shot" href={view()} aria-label="{design.name}, {demo.title} in der Ansicht">
-    <DemoPreview src="{root}{demo.path}" title="Vorschau {design.name} {demo.title}" />
+    <DemoPreview src={demoAdresse(demo)} title="Vorschau {design.name} {demo.title}" />
   </a>
   <div class="body">
     <h3><i class="fa-solid {demo.icon}" aria-hidden="true"></i> {demo.title}</h3>
@@ -26,7 +26,7 @@
       <a class="tool" href={view('all')} title="Alle Geräte nebeneinander">
         <i class="fa-solid fa-table-columns" aria-hidden="true"></i><span class="sr">Alle nebeneinander</span>
       </a>
-      <a class="tool" href="{root}{demo.path}" target="_blank" rel="noopener" title="Einzeln in neuem Tab">
+      <a class="tool" href={demoAdresse(demo)} target="_blank" rel="noopener" title="Einzeln in neuem Tab">
         <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span class="sr">Einzeln öffnen</span>
       </a>
     </div>

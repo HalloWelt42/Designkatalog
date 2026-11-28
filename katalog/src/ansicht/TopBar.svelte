@@ -4,6 +4,7 @@
   import catalog from 'virtual:catalog';
   import { prefs, setNames, Schnellsuche, springeInRahmen } from '@designkatalog/demo-kit';
   import Menu from './Menu.svelte';
+  import { startAdresse } from '../shared/adressen.js';
   import PrefsControls from '../shared/PrefsControls.svelte';
   import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc, zeigeElement } from './view-state.svelte.js';
 
@@ -44,7 +45,7 @@
 
 <header class="bar">
   <div class="row">
-    <a class="tool home" href={design ? `../?b=${design.bereich}&d=${design.slug}` : '../'} title="Zum Katalog">
+    <a class="tool home" href={startAdresse(design)} title="Zum Katalog">
       <i class="fa-solid fa-swatchbook" aria-hidden="true"></i>
       <span class="label">Katalog</span>
     </a>

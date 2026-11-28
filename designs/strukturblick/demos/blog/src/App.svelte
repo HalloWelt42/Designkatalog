@@ -91,8 +91,8 @@
 <DemoKit
   title="{design.name} · Blog"
   version="v{design.version}-{design.id}"
-  catalogHref="../../../"
-  viewerHref="../../../ansicht/?design={design.slug}&demo=blog"
+  catalogHref="../../../{design.bereich ?? 'web'}/{design.slug}/"
+  viewerHref="../../../ansicht/{design.slug}/blog/"
   darkClass={design.darkClass}
   {elements}
 />

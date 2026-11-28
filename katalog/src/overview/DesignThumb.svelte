@@ -1,6 +1,7 @@
 <script>
   // Kleine Kachel in der Leiste der Startseite: Gerätebühne verkleinert (live) und Name; gewählt mit Akzentrahmen.
   import DeviceStage from '../shared/DeviceStage.svelte';
+  import { demoAdresse } from '../shared/adressen.js';
 
   /** @type {{ design: any, selected: boolean, onselect: () => void }} */
   let { design, selected, onselect } = $props();
@@ -19,7 +20,7 @@
   onclick={onselect}
 >
   {#if demo}
-    <span class="mini"><DeviceStage src="./{demo.path}" title={design.name} lazy /></span>
+    <span class="mini"><DeviceStage src={demoAdresse(demo)} title={design.name} lazy /></span>
   {:else}
     <span class="palette" aria-hidden="true">
       {#each design.palette as color (color.name)}<span style:background={color.value}></span>{/each}
