@@ -15,4 +15,4 @@ export {
 } from './prefs.svelte.js';
 export { default as Bild } from './Bild.svelte';
 export { default as Schnellsuche } from './Schnellsuche.svelte';
-export { springeZu, hebeHervor } from './springe.js';
+export { springeZu, hebeHervor, springeInRahmen, empfangeSpruenge } from './springe.js';

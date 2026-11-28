@@ -2,6 +2,8 @@
   // Schnellsuche oben in der Mitte: Tippen zeigt sofort die passenden Elemente (Name, deutscher Name, Suchbegriffe,
   // Kennung, Beschreibung), Enter oder Klick springt zur Stelle und hebt sie hervor. Pfeiltasten wählen, Escape leert.
   // "/" sowie Strg+K bzw. Cmd+K setzen den Fokus ins Feld. Eingebettet in die Katalog-Ansicht und bei ?aufnahme verborgen.
+  // lage "oben": schwebt oben in der Mitte der Seite (Kitchensink); "leiste": steht in einer Kopfleiste (Katalog-Ansicht).
+  // onspringe: eigene Sprungart, etwa in eingebettete Seiten (springeInRahmen); ohne sie springt die Seite selbst.
   import { springeZu } from './springe.js';
   import { isEmbedded } from './prefs.svelte.js';
 
@@ -9,12 +11,15 @@
    * @type {{
    *   elements: Array<{ id: string, name: string, de?: string, aliases?: string[], summary?: string, group?: string }>,
    *   groups?: Array<{ id: string, name: string }>,
-   *   max?: number
+   *   max?: number,
+   *   lage?: 'oben' | 'leiste',
+   *   onspringe?: (kennung: string) => void
    * }}
    */
-  let { elements, groups = [], max = 8 } = $props();
+  let { elements, groups = [], max = 8, lage = 'oben', onspringe } = $props();
 
-  const embedded = isEmbedded();
+  // in einer Kopfleiste gehört das Feld zur umgebenden Seite und bleibt immer sichtbar
+  const embedded = lage === 'oben' && isEmbedded();
   const gruppenName = $derived(new Map(groups.map((g) => [g.id, g.name])));
 
   let text = $state('');
@@ -54,7 +59,8 @@
 
   function springe(el) {
     abbrechen();
-    abbrechen = springeZu(el.id);
+    if (onspringe) onspringe(el.id);
+    else abbrechen = springeZu(el.id);
     offen = false;
     text = '';
     feld?.blur();
@@ -96,7 +102,7 @@
 <svelte:window onkeydown={global} />
 
 {#if !embedded}
-  <div class="suche" data-demo-kit role="search">
+  <div class="suche" class:leiste={lage === 'leiste'} data-demo-kit role="search">
     <label class="feld">
       <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
       <span class="sr">Element suchen und hinspringen</span>
@@ -156,6 +162,28 @@
     font-family: 'Barlow', system-ui, sans-serif;
     font-size: 1rem;
     color: #f1f3f7;
+  }
+  /* in der Kopfleiste: im Fluss der Leiste, Trefferliste schwebt darunter */
+  .suche.leiste {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 30;
+    width: min(22rem, 100%);
+    transform: none;
+  }
+  .suche.leiste .feld {
+    min-height: 2.25rem;
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12);
+  }
+  .suche.leiste .feld:focus-within {
+    box-shadow: 0 0 0 2px #6aa1ff;
+  }
+  .suche.leiste .liste {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: max(100%, 24rem);
   }
   .feld {
     display: flex;

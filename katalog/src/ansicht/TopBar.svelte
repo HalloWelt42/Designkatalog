@@ -1,8 +1,8 @@
 <script>
   // Feste Kopfleiste der Ansicht: zurück zum Katalog, Design, Demo, Gerät, Ausrichtung,
-  // Erscheinungsbild, Schriftgröße, Elementnamen, Demo einzeln öffnen.
+  // Erscheinungsbild, Schriftgröße, Elementnamen, Demo einzeln öffnen, Schnellsuche für die gezeigte Seite.
   import catalog from 'virtual:catalog';
-  import { prefs, setNames } from '@designkatalog/demo-kit';
+  import { prefs, setNames, Schnellsuche, springeInRahmen } from '@designkatalog/demo-kit';
   import Menu from './Menu.svelte';
   import PrefsControls from '../shared/PrefsControls.svelte';
   import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc } from './view-state.svelte.js';
@@ -28,6 +28,12 @@
   // Quer nur dort, wo es etwas ändert (Tablet, Telefon, alle nebeneinander)
   const canRotate = $derived(view.device !== 'desktop');
   const multipleDemos = $derived((design?.demos.length ?? 0) > 1);
+
+  // Suchbar ist, was auf der gezeigten Seite steht: im Kitchensink alle Bauteile, auf Themenseiten deren Seitenteile.
+  // Der Sprung geht an alle eingebetteten Geräte zugleich.
+  const searchable = $derived(
+    (design?.elements ?? []).filter((el) => (demo?.slug === 'kitchensink' ? el.group !== 'pages' : el.demo === demo?.slug)),
+  );
 </script>
 
 <header class="bar">
@@ -49,7 +55,9 @@
       </button>
     </div>
 
-    <span class="grow"></span>
+    <div class="grow search">
+      <Schnellsuche lage="leiste" elements={searchable} groups={design?.groups ?? []} onspringe={springeInRahmen} />
+    </div>
 
     <div class="group" role="radiogroup" aria-label="Gerät">
       {#each devices as device (device.id)}
@@ -142,6 +150,11 @@
   .grow {
     flex: 1;
   }
+  .search {
+    display: flex;
+    justify-content: center;
+    min-width: 12rem;
+  }
   .group,
   .demo-nav {
     display: flex;
@@ -162,9 +175,12 @@
   }
   @media (max-width: 48rem) {
     .label,
-    .sep,
-    .grow {
+    .sep {
       display: none;
+    }
+    .search {
+      order: 10;
+      flex-basis: 100%;
     }
     .crumb .muted {
       display: none;

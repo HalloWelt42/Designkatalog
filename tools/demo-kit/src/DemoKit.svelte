@@ -20,7 +20,7 @@
     SCALE,
   } from './prefs.svelte.js';
   import NameInspector from './NameInspector.svelte';
-  import { springeZu } from './springe.js';
+  import { springeZu, empfangeSpruenge } from './springe.js';
 
   /**
    * @type {{
@@ -85,9 +85,12 @@
     requestAnimationFrame(jumpToElement);
     const offSystem = onSystemThemeChange(() => applyPrefs({ darkClass }));
     const offSync = syncPrefsAcrossWindows();
+    // eingebettet in die Katalog-Ansicht: deren Schnellsuche lässt diese Seite springen
+    const offSprung = empfangeSpruenge();
     return () => {
       offSystem();
       offSync();
+      offSprung();
     };
   });
 

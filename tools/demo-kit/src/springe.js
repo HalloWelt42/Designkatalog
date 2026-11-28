@@ -48,3 +48,35 @@ export function springeZu(kennung) {
     beobachter.disconnect();
   };
 }
+
+/** Art der Nachricht, mit der die Katalog-Ansicht eingebettete Seiten springen lässt. */
+export const SPRUNG_NACHRICHT = 'designkatalog:springe';
+
+/**
+ * Nimmt Sprünge aus der umgebenden Katalog-Ansicht an (nur von derselben Herkunft).
+ * @returns {() => void} beendet das Zuhören
+ */
+export function empfangeSpruenge() {
+  let abbrechen = () => {};
+  /** @param {MessageEvent} e */
+  const bei = (e) => {
+    if (e.origin !== location.origin || e.data?.art !== SPRUNG_NACHRICHT || typeof e.data.kennung !== 'string') return;
+    abbrechen();
+    abbrechen = springeZu(e.data.kennung);
+  };
+  window.addEventListener('message', bei);
+  return () => {
+    abbrechen();
+    window.removeEventListener('message', bei);
+  };
+}
+
+/**
+ * Lässt alle eingebetteten Seiten (iframes) dieser Seite zum Element springen.
+ * @param {string} kennung
+ */
+export function springeInRahmen(kennung) {
+  for (const rahmen of document.querySelectorAll('iframe')) {
+    rahmen.contentWindow?.postMessage({ art: SPRUNG_NACHRICHT, kennung }, location.origin);
+  }
+}
