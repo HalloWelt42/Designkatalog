@@ -100,15 +100,6 @@ const TITEL = {
     social: 'kunst-d67a0597.webp',
     mission: 'astronomie-3e84083c.webp',
   },
-  hallowelt42: {
-    blog: 'kunst-d01eeaf5.webp',
-    news: 'natur-45826123.webp',
-    gaming: 'technologie-194bb8b6.webp',
-    music: 'musikproduktion-44369aaa.webp',
-    video: 'musik-4a57dd06.webp',
-    social: 'kunst-815b295c.webp',
-    mission: 'technologie-4c2db9f0.webp',
-  },
 };
 
 /** Bild zu einem Inhalt (Kennung wie b1, n3, g7, m2, pl1, v5, s4-2, mission); null, wenn keins vorgesehen ist. */
