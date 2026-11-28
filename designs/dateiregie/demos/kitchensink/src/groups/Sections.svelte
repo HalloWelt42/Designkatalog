@@ -165,8 +165,8 @@
 {/snippet}
 
 <Specimen id="dateiregie/app-shell">
-  <div class="grid gap-4">
-    <div class="grid gap-1">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-4">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-1">
       <span class={caption}>Rechner: Seitenleiste 16,5rem links, nur die Arbeitsfläche rollt, Statuszeile unten</span>
       <div class={[frame, 'h-[46rem]']}>
         <AppShell>
@@ -191,9 +191,9 @@
         </AppShell>
       </div>
     </div>
-    <div class="grid gap-1">
+    <div class="grid grid-cols-[minmax(0,1fr)] gap-1">
       <span class={caption}>schmal (unter 60rem Breite): Seitenleiste als Band oben, Kopf nur mit Symbolen</span>
-      <div class={[frame, 'h-[34rem] w-[44rem]']}>
+      <div class={[frame, 'h-[34rem] w-[44rem] max-w-full']}>
         <AppShell>
           {#snippet header()}<Navbar name="Dateiregie" status={STATUS} {tools} />{/snippet}
           {#snippet sidebar(band)}{@render shellSidebar(band)}{/snippet}

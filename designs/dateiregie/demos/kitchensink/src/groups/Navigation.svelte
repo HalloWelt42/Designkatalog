@@ -314,7 +314,7 @@
 
 <!-- B3 Seitenleiste -->
 <Specimen id="dateiregie/sidebar">
-  <div class="grid gap-5">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-5">
     <div class="flex flex-wrap items-start gap-6">
       <div>
         <p class={caption}>Spalte (16.5rem) mit Stammordner, Ordner und Ablauf</p>
@@ -343,7 +343,7 @@
         </div>
       </div>
     </div>
-    <div>
+    <div class="min-w-0">
       <p class={caption}>Band oben (schmales Fenster oder große Schrift): Abschnitte nebeneinander, ohne Pfad, Schritte 36 px</p>
       <div class={[frame, 'w-[44rem] max-w-full']}>
         <Sidebar layout="band">
@@ -564,7 +564,7 @@
         <PhoneMore items={moreItems} status={{ tone: 'gut', label: 'Leitstelle bereit', text: 'Anweisungen werden übersetzt.' }} onselect={(id) => (morePicked = id)} />
       </Drawer>
     </div>
-    <div class="grid content-start gap-3">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-3">
       <p class={said}>Bedienbar: Ziele der unteren Leiste wählen; "Ordner" und "Mehr" öffnen ihre Tafel, Schließen schließt sie wieder. Ergebnis gesperrt: erst nach dem Umbenennen.</p>
       <p class={said} role="status">Schritt: {stepNames[phoneStep]} · Ordner: {tree[folder].name}</p>
       <div class="w-[24.375rem] max-w-full">
@@ -592,7 +592,7 @@
         />
       </Drawer>
     </div>
-    <div class="grid content-start gap-3">
+    <div class="grid grid-cols-[minmax(0,1fr)] content-start gap-3">
       <p class={said}>Vorlagen gesperrt, der Grund steht unter dem Eintrag.</p>
       <p class={said} role="status">Gewählt: {({ verlauf: 'Verlauf', einstellungen: 'Einstellungen' })[morePicked] ?? 'noch nichts'}</p>
       <Surface class="w-[24.375rem] max-w-full p-3">

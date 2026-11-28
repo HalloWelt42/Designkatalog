@@ -348,8 +348,9 @@
 
 <!-- Kurzinfo -->
 <Specimen id="dateiregie/tooltip">
-  <div class="grid gap-6">
-    <div class="grid grid-cols-3 items-start gap-8 pb-14">
+  <div class="grid grid-cols-[minmax(0,1fr)] gap-6">
+    <!-- Spalten so breit wie die längste Kurzinfo (20rem): passt keine dritte daneben, bricht sie in die nächste Reihe um, statt die mittlere zu überdecken -->
+    <div class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,20rem),1fr))] items-start gap-x-8 gap-y-14 pb-14">
       <div>
         <p class={caption}>Offen: mit Kürzel</p>
         <Tooltip text="Darstellung und Leitstelle" shortcut="⌘," open>

@@ -1,7 +1,10 @@
 // Lage im Fenster: hält ein aufgeklapptes Teil (Menü, Infofenster, Kalender, Kurzinfo) im sichtbaren Bereich,
 // im Fenster und in jedem Vorfahren, der abschneidet (overflow nicht visible). Ragt es über einen Rand, etwa bei
-// großer Schrift oder einem Auslöser nah am Rand, rückt es um genau den Überstand zurück (CSS translate,
-// zusätzlich zu einer Verschiebung aus den Klassen). Passt es, bleibt es, wo der Aufrufer es hinsetzt.
+// großer Schrift oder einem Auslöser nah am Rand, rückt es um genau den Überstand zurück. Gerückt wird über
+// gegenläufige Außenabstände (links +d, rechts -d), nicht über translate: Chrome zählt bei translate die
+// ursprüngliche Lage weiter zur Rollbreite der Seite, sie rollte dann seitlich. Die Gegenrechnung hält Breite und
+// Lage für jede Verankerung (links, rechts, beidseitig, im Fluss); eine Verschiebung aus den Klassen (translate)
+// bleibt unberührt. Passt es, bleibt es, wo der Aufrufer es hinsetzt.
 // Gemessen wird beim Einhängen, bei Größenänderung des Teils und des Fensters.
 //
 //   <div use:keepInViewport> ... </div>
@@ -39,6 +42,21 @@ function shiftInto(start, end, min, max) {
   return Math.abs(shift) >= 1 ? Math.round(shift) : 0;
 }
 
+const SIDES = /** @type {const} */ (['marginLeft', 'marginRight', 'marginTop', 'marginBottom']);
+
+/** Nimmt das Rücken zurück: es gelten wieder die Außenabstände aus den Klassen */
+function unshift(node) {
+  for (const side of SIDES) node.style[side] = '';
+}
+
+/** Rückt ein Teil um dx, dy px, zusätzlich zu den Außenabständen aus den Klassen, ohne Breite, Höhe und Rollbereich zu ändern */
+function shiftBy(node, dx, dy) {
+  const style = getComputedStyle(node);
+  const add = (side, d) => `${parseFloat(style[side]) + d}px`;
+  if (dx) [node.style.marginLeft, node.style.marginRight] = [add('marginLeft', dx), add('marginRight', -dx)];
+  if (dy) [node.style.marginTop, node.style.marginBottom] = [add('marginTop', dy), add('marginBottom', -dy)];
+}
+
 /**
  * @param {HTMLElement} node
  * @param {{ gap?: number, open?: boolean, axis?: 'x' | 'both' }} [options]
@@ -46,14 +64,12 @@ function shiftInto(start, end, min, max) {
 export function keepInViewport(node, options = {}) {
   let { gap = GAP, axis = 'x' } = options;
   const place = () => {
-    node.style.translate = '';
-    const base = getComputedStyle(node).translate;
-    const [baseX = '0px', baseY = '0px'] = base === 'none' ? [] : base.split(' ');
+    unshift(node);
     const rect = node.getBoundingClientRect();
     const box = visibleBox(node, gap);
     const dx = shiftInto(rect.left, rect.right, box.left, box.right);
     const dy = axis === 'both' ? shiftInto(rect.top, rect.bottom, box.top, box.bottom) : 0;
-    if (dx || dy) node.style.translate = `calc(${baseX} + ${dx}px) calc(${baseY} + ${dy}px)`;
+    if (dx || dy) shiftBy(node, dx, dy);
   };
   place();
   const observer = new ResizeObserver(place);

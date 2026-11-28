@@ -211,7 +211,7 @@
   <div class="space-y-5">
     <div class="space-y-2">
       <p class="m-0 sb-etikett">Ansichtswahl</p>
-      <Segmented label="Ansicht" role="tablist" bind:value={view} options={views} />
+      <Segmented label="Ansicht" role="tablist" scroll bind:value={view} options={views} />
       <p class="m-0 text-sb-marke text-sb-text-2">Gewählt: {viewLabel}</p>
     </div>
     <div class="flex flex-wrap items-start gap-x-8 gap-y-5">

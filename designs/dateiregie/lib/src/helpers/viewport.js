@@ -1,7 +1,10 @@
 // Lage im Fenster: hält ein aufgeklapptes Teil (Menü, Infofenster, Kalender, Kurzinfo) im sichtbaren Bereich,
 // im Fenster und in jedem Vorfahren, der abschneidet (overflow nicht visible). Ragt es über einen Rand, etwa bei
-// großer Schrift oder einem Auslöser nah am Rand, rückt es um genau den Überstand zurück (CSS translate,
-// zusätzlich zu einer Verschiebung aus den Klassen). Passt es, bleibt es, wo der Aufrufer es hinsetzt.
+// großer Schrift oder einem Auslöser nah am Rand, rückt es um genau den Überstand zurück. Gerückt wird über
+// gegenläufige Außenabstände (links +d, rechts -d), nicht über translate: Chrome zählt bei translate die
+// ursprüngliche Lage weiter zur Rollbreite der Seite, sie rollte dann seitlich. Die Gegenrechnung hält Breite und
+// Lage für jede Verankerung (links, rechts, beidseitig, im Fluss); eine Verschiebung aus den Klassen (translate)
+// bleibt unberührt. Passt es, bleibt es, wo der Aufrufer es hinsetzt.
 // Gemessen wird beim Einhängen, bei Größenänderung des Teils und des Fensters.
 //
 // Mit axis 'both' rückt das Teil auch senkrecht, aber nur, solange sein Auslöser (anchor, sonst der Elternknoten)
@@ -74,6 +77,21 @@ function placeAtAnchor(node, anchor, align, offset, gap) {
   node.style.left = `${Math.round(align === 'end' ? a.right - width : a.left)}px`;
 }
 
+const SIDES = /** @type {const} */ (['marginLeft', 'marginRight', 'marginTop', 'marginBottom']);
+
+/** Nimmt das Rücken zurück: es gelten wieder die Außenabstände aus den Klassen */
+function unshift(node) {
+  for (const side of SIDES) node.style[side] = '';
+}
+
+/** Rückt ein Teil um dx, dy px, zusätzlich zu den Außenabständen aus den Klassen, ohne Breite, Höhe und Rollbereich zu ändern */
+function shiftBy(node, dx, dy) {
+  const style = getComputedStyle(node);
+  const add = (side, d) => `${parseFloat(style[side]) + d}px`;
+  if (dx) [node.style.marginLeft, node.style.marginRight] = [add('marginLeft', dx), add('marginRight', -dx)];
+  if (dy) [node.style.marginTop, node.style.marginBottom] = [add('marginTop', dy), add('marginBottom', -dy)];
+}
+
 /**
  * @param {HTMLElement} node
  * @param {{ gap?: number, open?: boolean, axis?: 'x' | 'both', anchor?: HTMLElement | null, align?: 'start' | 'end',
@@ -85,11 +103,9 @@ export function keepInViewport(node, options = {}) {
   let observer;
 
   const place = () => {
-    node.style.translate = '';
+    unshift(node);
     const fixed = getComputedStyle(node).position === 'fixed';
     if (fixed && anchor) placeAtAnchor(node, anchor, align, offset, gap);
-    const base = getComputedStyle(node).translate;
-    const [baseX = '0px', baseY = '0px'] = base === 'none' ? [] : base.split(' ');
     const trigger = anchor ?? node.parentElement;
     // Auslöser hinausgerollt: nichts verschieben, das Teil bleibt beim Auslöser
     if (axis === 'both' && trigger && !inWindow(trigger.getBoundingClientRect())) return;
@@ -97,7 +113,7 @@ export function keepInViewport(node, options = {}) {
     const box = visibleBox(node, gap, fixed);
     const dx = shiftInto(rect.left, rect.right, box.left, box.right);
     const dy = axis === 'both' ? shiftInto(rect.top, rect.bottom, box.top, box.bottom) : 0;
-    if (dx || dy) node.style.translate = `calc(${baseX} + ${dx}px) calc(${baseY} + ${dy}px)`;
+    if (dx || dy) shiftBy(node, dx, dy);
   };
 
   let scrolling = false;
