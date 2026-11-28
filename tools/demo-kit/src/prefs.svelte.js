@@ -81,8 +81,12 @@ export function syncPrefsAcrossWindows() {
   return () => removeEventListener('storage', onStorage);
 }
 
-/** Läuft die Seite eingebettet (in der Ansicht des Katalogs)? */
+/**
+ * Läuft die Seite eingebettet (in der Ansicht des Katalogs) oder als Aufnahme für das Vorschaubild (?aufnahme)?
+ * Dann zeigt sich die Werkzeugleiste nicht.
+ */
 export const isEmbedded = () => {
+  if (new URLSearchParams(location.search).has('aufnahme')) return true;
   try {
     return window.self !== window.top;
   } catch {

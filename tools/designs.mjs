@@ -104,6 +104,8 @@ export function collectCatalog() {
         groups: registry.groups,
         elements: registry.elements,
         coverage: coverage(registry, inventory),
+        // Gesamtbild für die Startseite (tools/preview/build-previews.mjs), relativ zur Katalog-Startseite
+        previewImage: existsSync(join(base, 'preview.png')) ? `designs/${slug}/preview.png` : null,
       };
     }),
   };

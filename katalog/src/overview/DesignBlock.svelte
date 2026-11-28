@@ -1,7 +1,6 @@
 <script>
   // Block eines Designs auf der Startseite: für sich abgegrenzt, mit Kopf (Name, Farben, Schrift, Abdeckung)
-  // und allen Unterseiten als lebende Vorschau.
-  import PageCard from '../shared/PageCard.svelte';
+  // und genau einer Gesamtansicht (gebautes Bild: Laptop und Telefon). Die Unterseiten zeigt die Designseite.
 
   /** @type {{ design: any }} */
   let { design } = $props();
@@ -34,11 +33,12 @@
     </ul>
   </header>
 
-  <div class="pages">
-    {#each design.demos as demo (demo.slug)}
-      <PageCard root="./" {design} {demo} />
-    {/each}
-  </div>
+  <a class="shot" href={detailHref} aria-label="{design.name}: alle Seiten ansehen">
+    {#if design.previewImage}
+      <img src="./{design.previewImage}" alt="{design.name} auf Laptop und Telefon" loading="lazy" width="1600" height="833" />
+    {/if}
+    <span class="open"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> {design.demos.length} {design.demos.length === 1 ? 'Seite' : 'Seiten'} ansehen</span>
+  </a>
 </section>
 
 <style>
@@ -112,11 +112,38 @@
     color: var(--muted);
     font-size: 0.875rem;
   }
-  .pages {
+  .shot {
+    position: relative;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
-    gap: 0.9rem;
-    padding: 1rem 1.1rem 1.1rem;
+    place-items: center;
+    padding: 1.25rem 1.25rem 0.5rem;
+    text-decoration: none;
+    background: radial-gradient(70% 90% at 50% 45%, color-mix(in srgb, var(--surface) 70%, transparent), transparent);
+  }
+  .shot img {
+    display: block;
+    width: min(100%, 72rem);
+    height: auto;
+    transition: transform 300ms ease;
+  }
+  .shot:hover img {
+    transform: translateY(-4px);
+  }
+  .open {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin: 0.25rem 0 0.75rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: var(--accent-fg);
+    font-weight: 600;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .shot img {
+      transition: none;
+    }
   }
   @media (max-width: 40rem) {
     .label,

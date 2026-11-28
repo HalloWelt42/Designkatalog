@@ -48,6 +48,18 @@ npm run dev --prefix designs/mirage
 node tools/build-pages.mjs
 ```
 
+## Gesamtbild je Design
+
+Die Startseite zeigt je Design genau ein gebautes Bild: die Vorschauseite (`preview` in `design.json`) auf Laptop und Telefon in Metalloptik. Das Bild liegt als `designs/<design>/preview.png` im Repo und wird neu gebaut mit:
+
+```bash
+node tools/build-pages.mjs
+```
+
+```bash
+node tools/preview/build-previews.mjs <design>
+```
+
 ## Versionen
 
 `version.json` gilt für Katalog und Werkzeuge, `designs/<design>/design.json` für das jeweilige Design. Der Haken vor jedem Commit zählt beide Patch-Stände hoch (das Design nur, wenn es geändert wurde). Neue Funktionen: `node tools/version.mjs minor [design]`.
