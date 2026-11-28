@@ -32,7 +32,7 @@
   {#if !needle}
     <section aria-labelledby="stoebern" class="flex flex-col gap-4">
       <SectionHead id="stoebern" title="Stöbern nach Richtung" />
-      <ul class="grid grid-cols-2 gap-3 sm:gap-4 @lg:grid-cols-3 @5xl:grid-cols-6">
+      <ul class="grid grid-cols-2 gap-3 @max-[19rem]:grid-cols-1 sm:gap-4 @lg:grid-cols-3 @5xl:grid-cols-6">
         {#each genres as name (name)}
           <li>
             <button
@@ -42,7 +42,7 @@
               style:background={cover(`genre-${name}`)}
             >
               <span class="grid size-9 place-items-center rounded-lg bg-white/60 text-gray-900 backdrop-blur-sm dark:bg-black/30 dark:text-white"><Icon name={genreIcons[name]} /></span>
-              <span class="w-fit rounded-lg bg-white/70 px-2 py-0.5 text-base font-semibold text-gray-900 backdrop-blur-sm dark:bg-black/40 dark:text-white">{name}</span>
+              <span class="w-fit max-w-full rounded-lg bg-white/70 px-2 py-0.5 text-base font-semibold text-gray-900 backdrop-blur-sm dark:bg-black/40 dark:text-white">{name}</span>
             </button>
           </li>
         {/each}

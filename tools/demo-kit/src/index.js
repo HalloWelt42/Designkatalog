@@ -13,3 +13,4 @@ export {
   THEMES,
   SCALE,
 } from './prefs.svelte.js';
+export { default as Bild } from './Bild.svelte';

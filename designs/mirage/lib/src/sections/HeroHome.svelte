@@ -35,7 +35,7 @@
 
 <section data-el="mirage/hero-home" class={className} aria-labelledby={titleId}>
   <div
-    class="relative z-0 flex flex-col overflow-hidden rounded-2xl bg-gradient-to-t from-[#E0E5EB] to-[#F9F9F9] px-5 pt-8 pb-10 ring-1 ring-zinc-200/50 lg:px-10 lg:pt-10 lg:pb-17 xl:pt-13 2xl:px-15 dark:from-slate-950 dark:to-slate-900 dark:ring-slate-800"
+    class="@container relative z-0 flex flex-col overflow-hidden rounded-2xl bg-gradient-to-t from-[#E0E5EB] to-[#F9F9F9] px-5 pt-8 pb-10 ring-1 ring-zinc-200/50 lg:px-10 lg:pt-10 lg:pb-17 xl:pt-13 2xl:px-15 dark:from-slate-950 dark:to-slate-900 dark:ring-slate-800"
   >
     <div class="relative -z-16 flex flex-col-reverse gap-7">
       <HeroDeviceStage {windowTitle} {screen} />
@@ -49,7 +49,7 @@
       {/if}
     </div>
 
-    <div class="mt-12 grid place-items-center text-center text-pretty">
+    <div class="mt-12 grid grid-cols-1 place-items-center text-center text-pretty">
       <div
         data-el="mirage/hero-title"
         class="relative text-xl font-bold text-gray-700 2xs:text-2xl xs:text-3xl lg:text-4xl 2xl:text-5xl dark:text-white"

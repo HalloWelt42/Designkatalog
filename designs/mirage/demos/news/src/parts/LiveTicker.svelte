@@ -14,8 +14,8 @@
 </script>
 
 <section data-el="mirage/news-live-ticker" class="rounded-2xl bg-gray-100 p-5 dark:bg-mirage" aria-labelledby="ticker-titel">
-  <header class="flex items-start justify-between gap-3">
-    <div>
+  <header class="flex flex-wrap items-start justify-between gap-3">
+    <div class="grow basis-0">
       <h2 id="ticker-titel" class="flex items-center gap-2.5 text-lg font-semibold text-gray-900 dark:text-white">
         <LiveDot label="Live" />Liveticker
       </h2>

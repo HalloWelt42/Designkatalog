@@ -32,7 +32,7 @@
   <ol class={vertical ? 'flex flex-col' : 'flex items-start'}>
     {#each steps as step, i (i)}
       {@const s = stepState(i)}
-      <li class={['relative flex', vertical ? 'gap-4 pb-6 last:pb-0' : 'flex-1 flex-col items-center text-center']}>
+      <li class={['relative flex', vertical ? 'gap-4 pb-6 last:pb-0' : 'min-w-0 flex-1 flex-col items-center text-center']}>
         {#if i < steps.length - 1}
           <div
             class={[
@@ -57,7 +57,7 @@
             {#if s === 'done'}<Icon name="check" class="text-[0.8rem]" />{:else}{i + 1}{/if}
           </span>
         {/if}
-        <div class={vertical ? 'pt-1' : 'mt-2 hidden px-2 sm:block'}>
+        <div class={vertical ? 'pt-1' : 'mt-2 hidden max-w-full px-2 sm:block'}>
           <div class={['text-sm', s === 'upcoming' ? 'text-gray-500 dark:text-gray-400' : 'font-medium text-gray-800 dark:text-white']}>{step.label}</div>
           {#if step.description}<div class="mt-0.5 text-xs text-gray-500 dark:text-zinc-500">{step.description}</div>{/if}
         </div>

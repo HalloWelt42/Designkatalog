@@ -1,22 +1,20 @@
 <script>
-  // Seitenteil mirage/social-post-media - Medien eines Beitrags als CSS-Flächen (keine Bilddateien): breites Bild,
-  // Galerie als Raster (erstes Bild groß), Tonstück als Wellenform-Kachel. Bilder öffnen die Bildansicht.
+  // Seitenteil mirage/social-post-media - Medien eines Beitrags: breites Bild, Galerie als Raster (erstes Bild groß),
+  // Tonstück als Wellenform-Kachel. Echte Beispielbilder, wo vorhanden, sonst CSS-Flächen. Bilder öffnen die Bildansicht.
+  import { Bild } from '@designkatalog/demo-kit';
   import { personById } from '@designkatalog/demo-content';
   import AudioTile from './AudioTile.svelte';
   import { cover } from '../lib/theme.svelte.js';
   import { ui } from '../lib/ui.svelte.js';
   import { media } from '../data.js';
+  import { mediaItems } from '../lib/media.js';
   import { FOCUS } from '../lib/classes.js';
 
   /** @type {{ post: import('../lib/social.svelte.js').Post }} */
   let { post } = $props();
 
   const info = $derived(media[post.id] ?? {});
-  const items = $derived(
-    post.media === 'gallery'
-      ? (info.captions ?? ['Bild 1', 'Bild 2', 'Bild 3']).map((caption, i) => ({ seed: `${post.id}-${i}`, caption }))
-      : [{ seed: post.id, caption: info.captions?.[0] ?? 'Bild zum Beitrag' }],
-  );
+  const items = $derived(mediaItems(post));
 
   const open = (index) => (ui.lightbox = { items, index });
 </script>
@@ -34,6 +32,7 @@
           style:background={cover(item.seed)}
           onclick={() => open(i)}
         >
+          {#if item.bild}<span class="absolute inset-0" aria-hidden="true"><Bild bild={item.bild} /></span>{/if}
           {#if i === items.length - 1}
             <span class="absolute right-2.5 bottom-2.5 rounded-full bg-black/40 px-2 py-0.5 text-xs text-white backdrop-blur-sm">{items.length} Bilder</span>
           {/if}
@@ -48,6 +47,7 @@
       style:background={cover(items[0].seed)}
       onclick={() => open(0)}
     >
+      {#if items[0].bild}<span class="absolute inset-0" aria-hidden="true"><Bild bild={items[0].bild} /></span>{/if}
       <span class="absolute bottom-3 left-3 rounded-full bg-black/40 px-2.5 py-1 text-xs text-white backdrop-blur-sm">{items[0].caption}</span>
     </button>
   {/if}

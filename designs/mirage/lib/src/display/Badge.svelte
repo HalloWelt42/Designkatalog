@@ -71,7 +71,9 @@
   );
 </script>
 
-<span data-el={ids[variant]} class={[base[variant], toneClass, variant === 'tag' ? tagSizes[size] : '', className]}>
+<!-- nie breiter als der Behälter, aber auch nie schmaler als nötig (min-w-fit: Nachbarn geben zuerst nach);
+     ist der Behälter schmaler als die Beschriftung, bricht sie notfalls im Wort um -->
+<span data-el={ids[variant]} class={['max-w-full min-w-fit wrap-anywhere', base[variant], toneClass, variant === 'tag' ? tagSizes[size] : '', className]}>
   {#if variant === 'live'}
     <LiveDot />
   {/if}

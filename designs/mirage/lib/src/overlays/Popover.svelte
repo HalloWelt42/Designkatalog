@@ -7,6 +7,7 @@
   import { FOCUS_RING, PANEL, PILL_IDLE, PILL_OPEN, PILL_RING } from './classes.js';
   import { focusables, onPointerOutside } from './focus.js';
   import { dropdown, ease } from './motion.js';
+  import { keepInViewport } from './viewport.js';
 
   /**
    * @type {{
@@ -92,6 +93,7 @@
   {#if open}
     <div
       bind:this={panel}
+      use:keepInViewport
       id={panelId}
       role="dialog"
       aria-labelledby={title ? titleId : undefined}

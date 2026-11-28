@@ -64,7 +64,7 @@
 {/snippet}
 
 {#if variant === 'gradient'}
-  <header data-el="mirage/page-hero-gradient" class={['relative z-10 grid place-items-center', className]}>
+  <header data-el="mirage/page-hero-gradient" class={['relative z-10 grid grid-cols-1 place-items-center', className]}>
     {@render backdrop()}
     <h1 class="text-center font-bold" use:reveal={{ y: -10, duration: 0.7, ease: 'power2.out' }}>
       <div class="relative">
@@ -86,7 +86,7 @@
     {@render children?.()}
   </header>
 {:else}
-  <header data-el="mirage/page-hero" class={['relative isolate grid place-items-center text-center', className]}>
+  <header data-el="mirage/page-hero" class={['relative isolate grid grid-cols-1 place-items-center text-center', className]}>
     {@render backdrop()}
     {#if icon}
       <div use:reveal={{ scale: 0.9, duration: 0.5, ease: 'easeOut' }}>

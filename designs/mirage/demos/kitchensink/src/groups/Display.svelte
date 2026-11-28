@@ -67,7 +67,7 @@
 </script>
 
 <Specimen id="mirage/card">
-  <div class="grid gap-4 md:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
     <Card title="Titel">
       <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-slate-400">{text}</p>
     </Card>
@@ -83,7 +83,7 @@
 <Specimen id="mirage/card-panel">
   <div class={page}>
     <Card variant="panel" eyebrow="Überzeile" title="Abschnittstitel im Panel">
-      <div class="mt-6 grid gap-4 md:grid-cols-2">
+      <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
         <Card variant="inset"><p class="text-sm text-gray-600 dark:text-zinc-400">{text}</p></Card>
         <Card variant="inset"><p class="text-sm text-gray-600 dark:text-zinc-400">{text}</p></Card>
       </div>
@@ -100,7 +100,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-bordered">
-  <div class="grid gap-4 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
     <Card variant="bordered" title="Mit Rahmen"><p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{text}</p></Card>
     <Card variant="bordered" href="#" title="Mit Rahmen als Link"><p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Rahmen indigo und Schatten beim Überfahren.</p></Card>
   </div>
@@ -108,7 +108,7 @@
 
 <Specimen id="mirage/card-inset">
   <Card variant="panel" padding="lg">
-    <div class="grid gap-3 sm:grid-cols-3">
+    <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
       <Card variant="inset">Innenfläche</Card>
       <Card variant="inset" href="#">Als Link</Card>
       <Card variant="inset" padding="md">Größerer Abstand</Card>
@@ -117,7 +117,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-tinted">
-  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
     <CardTinted tone="yellow" icon="sun" title="Gelb" subtitle="Untertitel der Kachel" />
     <CardTinted tone="lime" icon="leaf" title="Limette" subtitle="Untertitel der Kachel" />
     <CardTinted tone="indigo" icon="layer-group" title="Indigo" subtitle="Untertitel der Kachel" />
@@ -126,7 +126,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-feature">
-  <div class="grid gap-x-8 gap-y-12 pt-6 md:grid-cols-2 lg:grid-cols-3">
+  <div class="grid grid-cols-1 gap-x-8 gap-y-12 pt-6 md:grid-cols-2 lg:grid-cols-3">
     <CardFeature icon="bolt" title="Schnell">Kurzer Text mit <Code variant="plain">befehl</Code> darin.</CardFeature>
     <CardFeature icon="shield-halved" title="Sicher">{text}</CardFeature>
     <CardFeature icon="puzzle-piece" title="Erweiterbar">{text}</CardFeature>
@@ -134,7 +134,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-gradient-border">
-  <div class="grid gap-4 lg:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
     <CardGradientBorder tone="blue" badge="Neu" badgeIcon="bolt" tags={['A', 'B']} title="Produkt Blau" subtitle="Untertitel" text={text} items={['Merkmal eins', 'Merkmal zwei']} linkLabel="Mehr erfahren" />
     <CardGradientBorder tone="emerald" badge="Live" title="Produkt Smaragd" subtitle="Untertitel" text={text} items={['Merkmal eins', 'Merkmal zwei']} linkLabel="Mehr erfahren" />
     <CardGradientBorder tone="sky" badge="Vorschau" badgeIcon="eye" title="Produkt Himmel" subtitle="Untertitel" text={text} items={['Merkmal eins', 'Merkmal zwei']} linkLabel="Mehr erfahren" />
@@ -142,7 +142,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-spotlight">
-  <div class="grid gap-4 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
     <CardSpotlight badge="Marke" title="Erste Titelzeile" highlight="Zeile im Verlauf" text="Lead-Text des Werbeblocks." action="Aktion" />
     <CardSpotlight frame badge="Mit Rahmen" title="Erste Titelzeile" highlight="Zeile im Verlauf" text="Mit gezeichnetem Verlaufsrahmen." action="Aktion" />
   </div>
@@ -153,7 +153,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-testimonial">
-  <div class="grid gap-4 md:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
     <TestimonialCard name="Alex Berg" role="Rolle, Ort" video="#">Zitat der Bewertung in zwei bis drei kurzen Sätzen. Sagt, was gefallen hat.</TestimonialCard>
     <TestimonialCard name="Kim Lorenz" role="Rolle, Ort" tone="emerald">Zitat der Bewertung in zwei bis drei kurzen Sätzen.</TestimonialCard>
     <TestimonialCard name="Robin Sommer" role="Rolle" tone="cyan">Kurzes Zitat.</TestimonialCard>
@@ -200,7 +200,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-lime">
-  <div class="grid gap-4 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
     <CardLime title="Titel des Kastens" action="Aktion">{text}</CardLime>
     <CardLime title="Ohne Taste">{text}</CardLime>
   </div>
@@ -219,14 +219,14 @@
 </Specimen>
 
 <Specimen id="mirage/card-blog">
-  <div class="grid gap-5 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
     <CardBlog title="Titel des Beitrags über zwei Zeilen hinweg" date="12.03.2026" datetime="2026-03-12" tone="violet">{text} Noch ein Satz für den Teaser.</CardBlog>
     <CardBlog title="Ohne Titelbild" date="02.02.2026" image={false}>{text}</CardBlog>
   </div>
 </Specimen>
 
 <Specimen id="mirage/card-extension">
-  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
     <CardExtension
       title="Erweiterung"
       pkg="paket/erweiterung"
@@ -276,7 +276,7 @@
 </Specimen>
 
 <Specimen id="mirage/media-object">
-  <div class="grid gap-6 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
     <MediaObject tile="mint" title="Mint klein">{text}</MediaObject>
     <MediaObject tile="lime" icon="check" title="Limette">{text}</MediaObject>
     <MediaObject tile="white" icon="envelope" size="md" title="Weißer Kreis">{text}</MediaObject>
@@ -311,7 +311,7 @@
 </Specimen>
 
 <Specimen id="mirage/stat-emerald">
-  <div class="grid gap-4 sm:grid-cols-2"><Stat variant="emerald" value="3x" label="Grüne Kennzahl" /><Stat variant="gray" value="1x" label="Gegenpart" /></div>
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2"><Stat variant="emerald" value="3x" label="Grüne Kennzahl" /><Stat variant="gray" value="1x" label="Gegenpart" /></div>
 </Specimen>
 
 <Specimen id="mirage/stat-gray">
@@ -319,7 +319,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-compare">
-  <div class="grid gap-6 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
     <CardCompare title="Mit dieser Lösung" items={['Vorteil eins', 'Vorteil zwei', 'Vorteil drei']}>{text}</CardCompare>
     <CardCompare variant="neutral" title="Ohne" items={['Punkt eins', 'Punkt zwei', 'Punkt drei']}>{text}</CardCompare>
   </div>
@@ -334,7 +334,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-tile">
-  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
     <CardTile icon="bolt" title="Merkmal">{text}</CardTile>
     <CardTile icon="lock" title="Als Link" href="#">{text}</CardTile>
     <CardTile title="Ohne Icon">{text}</CardTile>
@@ -342,7 +342,7 @@
 </Specimen>
 
 <Specimen id="mirage/bar-chart">
-  <div class="grid gap-8 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
     <BarChart
       title="Diagrammtitel"
       caption="Kleinere Werte sind besser"
@@ -357,7 +357,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-audience">
-  <div class="grid gap-6 lg:grid-cols-3">
+  <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
     <CardAudience tone="emerald" icon="user" title="Zielgruppe eins">{text}</CardAudience>
     <CardAudience tone="violet" icon="users" title="Zielgruppe zwei">{text}</CardAudience>
     <CardAudience tone="sky" icon="building" title="Zielgruppe drei">{text}</CardAudience>
@@ -369,7 +369,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-person-small">
-  <div class="grid gap-4 sm:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
     <CardPerson variant="small" name="Kim Lorenz" role="Rolle" tone="indigo" />
     <CardPerson variant="small" name="Robin Sommer" role="Rolle" tone="cyan" />
     <CardPerson variant="small" name="Sascha Winter" role="Rolle" tone="amber" />
@@ -377,7 +377,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-person-team">
-  <div class="grid gap-4 sm:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
     <CardPerson variant="team" name="Jo Hartmann" role="Rolle" tone="rose" links={[{ icon: 'envelope', label: 'E-Mail schreiben', href: '#' }, { icon: 'globe', label: 'Webseite', href: '#web' }]}>{text}</CardPerson>
     <CardPerson variant="team" name="Mika Brandt" role="Rolle" tone="slate" />
   </div>
@@ -412,7 +412,7 @@
 </Specimen>
 
 <Specimen id="mirage/card-ad-gradient">
-  <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
     <CardAd variant="gradient" tone="sky" icon="rocket" title="Himmel" action="Ansehen">Kurzer Text.</CardAd>
     <CardAd variant="gradient" tone="purple" icon="wand-magic-sparkles" title="Lila" action="Ansehen">Kurzer Text.</CardAd>
     <CardAd variant="gradient" tone="amber" icon="star" title="Bernstein" action="Ansehen">Kurzer Text.</CardAd>

@@ -2,6 +2,7 @@
   // mirage/pricing-interval - Umschalter Monat/Jahr (Vorgabe E6): Pille gray-100 (dunkel mirage) mit zwei
   // Tasten, die gewählte weiß mit Schatten (dunkel zinc-700), die andere gedämpft. An der Jahrestaste hängt
   // eine kleine grüne Spar-Marke. Bedienung als Optionsgruppe: Pfeiltasten wechseln, Tab springt hinein.
+  // Bei großer Schrift (Variante schrift-gross) brechen die Tasten in eine weitere Zeile um.
   /**
    * @type {{
    *   value?: 'month' | 'year',
@@ -41,7 +42,7 @@
 
 <div
   data-el="mirage/pricing-interval"
-  class="inline-flex items-center gap-1 rounded-full bg-gray-100 p-1 dark:bg-mirage"
+  class="inline-flex max-w-full items-center gap-1 rounded-full bg-gray-100 p-1 schrift-gross:flex-wrap schrift-gross:rounded-[1.75rem] dark:bg-mirage"
   role="radiogroup"
   aria-label={label}
   tabindex="-1"

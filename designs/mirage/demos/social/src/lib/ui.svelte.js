@@ -14,7 +14,7 @@ export const ui = $state({
   /** Entwurf aus "Als Nachricht senden", wird ins nächste geöffnete Gespräch übernommen */
   shareDraft: '',
   /** Bildansicht: Bilder eines Beitrags und gezeigtes Bild */
-  lightbox: /** @type {{ items: Array<{ seed: string, caption: string }>, index: number } | null} */ (null),
+  lightbox: /** @type {{ items: Array<{ seed: string, caption: string, bild?: object | null }>, index: number } | null} */ (null),
   /** Rückfrage vor dem Löschen eines eigenen Beitrags */
   confirmDelete: /** @type {string | null} */ (null),
 });

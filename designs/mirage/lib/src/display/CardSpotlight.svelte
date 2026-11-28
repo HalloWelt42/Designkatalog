@@ -43,13 +43,13 @@
     {#if badge}
       <Badge variant="gradient" class="mb-4"><Icon name={badgeIcon} class="text-[0.875rem]" />{badge}</Badge>
     {/if}
-    <h2 class="text-2xl font-semibold tracking-tight text-gray-800 xs:text-3xl sm:text-4xl dark:text-white">
+    <h2 class="max-w-full text-2xl font-semibold tracking-tight text-gray-800 xs:text-3xl sm:text-4xl dark:text-white">
       <span class="block">{title}</span>
       {#if highlight}
         <span class="block bg-gradient-to-r from-violet-400 via-fuchsia-400 to-orange-400 bg-clip-text pb-1 text-transparent">{highlight}</span>
       {/if}
     </h2>
-    {#if text}<p class="mx-auto mt-4 max-w-2xl text-lg text-gray-600 sm:text-xl md:mt-6 md:text-2xl dark:text-slate-300">{text}</p>{/if}
+    {#if text}<p class="mx-auto mt-4 max-w-[min(42rem,100%)] text-lg text-gray-600 sm:text-xl md:mt-6 md:text-2xl dark:text-slate-300">{text}</p>{/if}
     {#if action}
       <div class="mt-8 md:mt-10">
         <a

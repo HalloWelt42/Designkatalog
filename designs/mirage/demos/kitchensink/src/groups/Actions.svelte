@@ -121,7 +121,7 @@
 </Specimen>
 
 <Specimen id="mirage/icon-button-glass">
-  <div class="{tint} flex items-center gap-6">
+  <div class="{tint} flex flex-wrap items-center gap-6">
     <IconButton variant="glass" label="Abspielen" icon="play" shape="round" />
     <IconButton variant="glass" label="Abspielen" icon="play" shape="round" size="lg" />
     <IconButton variant="glass" label="Vollbild" icon="expand" />

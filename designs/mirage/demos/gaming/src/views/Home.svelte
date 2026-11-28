@@ -34,13 +34,13 @@
 </script>
 
 <Container class="pt-2 pb-36 lg:pb-20">
-  <div class="grid gap-5 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
+  <div class="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
     <div id="start" class="flex min-w-0 scroll-mt-24 flex-col gap-5">
       <PlayerCard compact class="lg:hidden" />
       <ContinueHero game={continueGame} />
       <FriendsPanel collapsible bind:open={friendsOpen} class="lg:hidden" />
       <Library class="mt-5" />
-      <div class="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+      <div class="mt-5 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
         <Leaderboard />
         <Achievements items={recentAchievements} title="Zuletzt erreicht" showGame>
           {#snippet footer()}

@@ -144,7 +144,7 @@
 </script>
 
 {#snippet bentoPanel()}
-  <SectionPanel kicker="Überzeile" title="Abschnittstitel" lines class="items-center sm:flex-row sm:justify-between">
+  <SectionPanel kicker="Überzeile" title="Abschnittstitel" lines class="items-center sm:flex-row sm:flex-wrap sm:justify-between">
     <p class="text-pretty text-gray-600 sm:max-w-75 dark:text-zinc-400">
       <span class="font-medium text-gray-700 dark:text-zinc-300">Betonter Begriff</span> und ein kurzer erklärender Text,
       der beschreibt, wie es funktioniert.
@@ -153,7 +153,7 @@
       zum Nutzen.
     </p>
     {#snippet aside()}
-      <DashedBorder class="grid w-60 place-items-center gap-2 px-2 pt-3.5 pb-4.5">
+      <DashedBorder class="grid w-60 max-w-full place-items-center gap-2 px-2 pt-3.5 pb-4.5">
         <div class="grid w-full place-items-center rounded-lg bg-gray-200 px-2 py-6 text-xs dark:bg-gray-800">Oberfläche</div>
         <div class="grid w-full grid-cols-2 gap-2">
           <div class="grid place-items-center rounded-lg bg-purple-200 px-3 py-7 text-xs dark:bg-violet-400/60">Teil A</div>
@@ -271,7 +271,7 @@
 </Specimen>
 
 <Specimen id="mirage/page-hero-gradient">
-  <div class="grid gap-16 py-6 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-16 py-6 lg:grid-cols-2">
     <PageHero variant="gradient" lines={['Erste Zeile', 'Zweite Zeile']} tone="blue" glow="soft-blue" lead="Kurzer Einleitungstext unter dem Verlaufstitel." />
     <PageHero variant="gradient" lines={['Erste Zeile', 'Zweite Zeile']} tone="purple" glow="soft-purple" lead="Warme Variante mit sechs Tönen in der Farbleiter." />
   </div>
@@ -288,7 +288,7 @@
 </Specimen>
 
 <Specimen id="mirage/section-panel">
-  <div class="grid gap-5 lg:grid-cols-2">
+  <div class="grid grid-cols-1 gap-5 lg:grid-cols-2">
     <SectionPanel kicker="Überzeile" title="Panel mit Raster" lines>
       <p class="text-gray-600 dark:text-zinc-400">Inhalt des Panels mit Zeichenblatt-Raster dahinter.</p>
     </SectionPanel>
@@ -299,7 +299,7 @@
 </Specimen>
 
 <Specimen id="mirage/tinted-tile">
-  <div class="grid gap-5 sm:grid-cols-2">
+  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
     <TintedTile tone="yellow" icon="bolt" title="Gelb" subtitle="Kommt von oben" />
     <TintedTile tone="lime" icon="feather" title="Limette" subtitle="Kommt von unten" />
     <TintedTile tone="indigo" title="Indigo breit" subtitle="Mit Chips">
@@ -366,14 +366,14 @@
 </Specimen>
 
 <Specimen id="mirage/pricing-tier">
-  <div class="grid gap-6 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
     <PricingCard {...tier} interval="month" />
     <PricingCard {...tier} interval="year" />
   </div>
 </Specimen>
 
 <Specimen id="mirage/pricing-card-featured">
-  <div class="grid gap-6 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
     <PricingCard {...tiers[1]} />
     <PricingCard
       {...tiers[1]}
@@ -388,7 +388,7 @@
 </Specimen>
 
 <Specimen id="mirage/promo-spotlight">
-  <div class="grid gap-6 xl:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 xl:grid-cols-2">
     <PromoSpotlight
       badge="Neu"
       title="Ein Werbetitel für"

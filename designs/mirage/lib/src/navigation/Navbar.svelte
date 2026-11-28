@@ -4,6 +4,9 @@
   // schwarz 50 %, starke Unschärfe) und eine feine Unterkante, 200 ms ease-out.
   // Links Marke und Dropdowns, rechts Hinweis, Pillen, Leuchtring-Knopf und die Menütaste mit Glasblatt.
   // scrolled setzt den Zustand fest (Muster), sonst misst die Leiste selbst am Fenster oder an scrollRoot.
+  // Die Marke weicht wie in der Vorlage unter 20rem Fensterbreite und zusätzlich unter 15rem Leistenbreite (Abfrage
+  // am Behälter in rem, bei 100 % nie erreicht): so auch bei großer Schrift auf schmalem Schirm. Reicht der Platz
+  // trotzdem nicht, brechen Marke und Start-Elemente in eine weitere Zeile um, statt über den Rand zu laufen.
   import HamburgerToggle from './HamburgerToggle.svelte';
   import { setNavbarContext } from './context.js';
 
@@ -77,11 +80,11 @@
   ]}
 >
   <div
-    class="mx-auto flex w-full max-w-5xl items-center justify-between gap-5 rounded-2xl py-4 pr-2 pl-2 3xs:pr-4 3xs:pl-3.5 xl:max-w-7xl 2xl:max-w-360"
+    class="@container mx-auto flex w-full max-w-5xl items-center justify-between gap-5 rounded-2xl py-4 pr-2 pl-2 3xs:pr-4 3xs:pl-3.5 xl:max-w-7xl 2xl:max-w-360"
   >
-    <div class="flex items-center gap-2.5">
-      {#if brand}<div class="hidden 3xs:block">{@render brand()}</div>{/if}
-      {#if start}<div class="flex items-center gap-1.5 lg:gap-2">{@render start()}</div>{/if}
+    <div class="flex min-w-0 flex-wrap items-center gap-2.5">
+      {#if brand}<div class="hidden 3xs:@min-[15rem]:block">{@render brand()}</div>{/if}
+      {#if start}<div class="flex min-w-0 flex-wrap items-center gap-1.5 lg:gap-2">{@render start()}</div>{/if}
     </div>
     <div class="flex items-center gap-2.5">
       {@render end?.()}

@@ -3,6 +3,8 @@
   // Beitragsraster mit Seitenwahl; auf dem Rechner rechts die Seitenleiste (Autorinnen, Schlagworte, Post),
   // darunter auf Tablet zweispaltig, auf dem Telefon einspaltig unter den Beiträgen.
   // Schlagwort und Autorin stehen in der Adresse (?schlagwort=...&autorin=...), die Suche gilt nur hier.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { titelbild } from '@designkatalog/demo-content';
   import { BlogHeader, Container, EmptyState, Button, Pagination, GlowBlob } from '@designkatalog/mirage';
   import TagFilter from '../parts/TagFilter.svelte';
   import FeaturedPost from '../parts/FeaturedPost.svelte';
@@ -58,6 +60,10 @@
 
 <Container class="mt-8 md:mt-14">
   <div class="relative isolate">
+    <!-- Titelbild der Seite dezent hinter dem Kopf, nach unten ausgeblendet, damit der Text lesbar bleibt -->
+    <div class="pointer-events-none absolute inset-x-0 -top-6 -z-20 h-56 overflow-hidden rounded-3xl opacity-25 mask-b-from-10% sm:h-64 dark:opacity-20" aria-hidden="true">
+      <Bild bild={titelbild('mirage', 'blog')} alt="" eager />
+    </div>
     <GlowBlob tone="violet" size={60} blur={100} class="top-0 left-1/2 -z-10 -translate-x-1/2 opacity-60" />
     <BlogHeader title={blogTitle} lead={blogTagline} />
   </div>
@@ -74,7 +80,7 @@
     />
   </div>
 
-  <div class="mt-6 grid gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
+  <div class="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
     <div id="beitraege" class="min-w-0 scroll-mt-24">
       <h2 class="sr-only">Beiträge</h2>
       {#if !featured}
@@ -97,7 +103,7 @@
       {/if}
     </div>
 
-    <aside class="grid content-start gap-5 md:grid-cols-2 lg:sticky lg:top-24 lg:grid-cols-1 lg:self-start" aria-label="Seitenleiste">
+    <aside class="grid grid-cols-1 content-start gap-5 md:grid-cols-2 lg:sticky lg:top-24 lg:grid-cols-1 lg:self-start" aria-label="Seitenleiste">
       <AuthorList {authors} active={authorId} onselect={(id) => setFilter({ autorin: id })} />
       <TagCloud tags={tagCounts} active={tag} onselect={(value) => setFilter({ schlagwort: value })} />
       <div class="md:col-span-2 lg:col-span-1"><NewsletterBox /></div>

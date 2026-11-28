@@ -24,7 +24,7 @@
   data-el="mirage/music-player-bar"
   aria-label="Abspieler"
   class={[
-    'z-40 h-24 grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)_minmax(0,1fr)] items-center gap-4 border-t border-t-gray-200/80 bg-white/75 px-4 backdrop-blur-2xl lg:px-6 dark:border-t-gray-700/70 dark:bg-black/50',
+    'z-40 h-24 grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)_minmax(0,1fr)] items-center gap-4 border-t border-t-gray-200/80 bg-white/75 px-4 backdrop-blur-2xl lg:@min-[52rem]/app:px-6 dark:border-t-gray-700/70 dark:bg-black/50',
     className,
   ]}
 >
@@ -36,7 +36,7 @@
       <p class="truncate text-sm font-semibold text-gray-900 dark:text-white">{player.track.title}</p>
       <p class="truncate text-sm text-gray-500 dark:text-zinc-400">{player.track.album.artist}</p>
     </div>
-    <span class="hidden lg:block"><LikeButton trackKey={player.key} title={player.track.title} /></span>
+    <span class="hidden lg:@min-[52rem]/app:block"><LikeButton trackKey={player.key} title={player.track.title} /></span>
   </div>
 
   <div class="flex min-w-0 flex-col gap-1.5">
@@ -62,7 +62,7 @@
     >
       <Icon name={volumeIcon} fixed />
     </button>
-    <div class="hidden w-28 lg:block">
+    <div class="hidden w-28 lg:@min-[52rem]/app:block">
       <Range bind:value={player.volume} showValue={false} aria-label="Lautstärke" oninput={() => (player.muted = false)} />
     </div>
   </div>

@@ -56,7 +56,7 @@
       Erneut abspielen
     </button>
     {#key round}
-      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {#each reveals as item (item.label)}
           <Reveal {...item.props} class="rounded-2xl bg-white p-5 text-sm text-gray-700 ring-1 ring-black/5 dark:bg-slate-950/40 dark:text-zinc-300 dark:ring-white/10">
             {item.label}
@@ -100,7 +100,7 @@
 </Specimen>
 
 <Specimen id="mirage/glow-blob">
-  <div class="grid gap-4 sm:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
     <div class="relative isolate h-48 overflow-hidden rounded-2xl bg-white dark:bg-slate-950">
       <GlowBlob tone="emerald" size={60} blur="3xl" class="top-4 left-4" />
       <span class="absolute bottom-3 left-4 text-xs text-gray-500 dark:text-zinc-400">emerald, ruhig</span>
@@ -130,8 +130,8 @@
 <Specimen id="mirage/gradient-text">
   <div class="space-y-4">
     {#each tones as tone (tone)}
-      <div class="flex items-baseline gap-4">
-        <GradientText {tone} class="text-4xl font-bold tracking-tighter sm:text-5xl">Verlauf {tone}</GradientText>
+      <div class="flex flex-wrap items-baseline gap-4">
+        <GradientText {tone} class="min-w-0 text-4xl font-bold tracking-tighter sm:text-5xl">Verlauf {tone}</GradientText>
       </div>
     {/each}
     <div class="flex flex-wrap gap-4 rounded-2xl bg-gray-900 p-5 dark:bg-haiti">
@@ -146,7 +146,7 @@
 </Specimen>
 
 <Specimen id="mirage/fade-mask">
-  <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+  <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
     {#each masks as [edge, label] (edge)}
       <div>
         <FadeMask {edge}><div class={pattern}></div></FadeMask>
@@ -185,10 +185,10 @@
 
 <Specimen id="mirage/dashed-border">
   <div class="flex flex-wrap gap-6">
-    <DashedBorder class="grid w-60 place-items-center gap-2 px-2 pt-3.5 pb-4.5">
+    <DashedBorder class="grid w-60 max-w-full place-items-center gap-2 px-2 pt-3.5 pb-4.5">
       <div class="grid w-full place-items-center rounded-lg bg-gray-200 px-2 py-6 text-xs dark:bg-gray-800">Schicht</div>
     </DashedBorder>
-    <DashedBorder class="grid w-60 place-items-center gap-2 px-3 pt-3.5 pb-4.5">
+    <DashedBorder class="grid w-60 max-w-full place-items-center gap-2 px-3 pt-3.5 pb-4.5">
       <div class="grid w-full grid-cols-2 gap-2">
         <div class="grid place-items-center rounded-lg bg-purple-200 px-3 py-7 text-xs dark:bg-violet-400/60">Teil A</div>
         <div class="grid place-items-center rounded-lg bg-[#d7f7a0] px-3 py-7 text-xs dark:bg-teal-300/70">Teil B</div>

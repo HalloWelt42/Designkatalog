@@ -35,7 +35,7 @@
 </script>
 
 <div data-el="mirage/article-header" class={['relative isolate', className]}>
-  <header class="relative grid place-items-center text-center">
+  <header class="relative grid grid-cols-1 place-items-center text-center">
     <div class="pointer-events-none absolute top-0 right-1/2 -z-30 h-60 w-60 translate-x-1/2 rounded-full blur-[150px] dark:bg-slate-500/50"></div>
     <BackLink href={backHref} label={backLabel} />
     <h1 class="mt-8 text-3xl font-bold text-pretty sm:text-4xl">{title}</h1>

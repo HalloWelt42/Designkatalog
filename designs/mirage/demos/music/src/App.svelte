@@ -29,6 +29,13 @@
   /** Takt der Wiedergabe in Sekunden */
   const TICK = 0.25;
 
+  // Gerüst (Seitenleiste, Spalten, Abspielleisten) gilt ab md, lg, xl nur, wenn der App-Behälter auch in rem breit
+  // genug ist (md 40rem, lg 52rem, xl 64rem, bei 100 % an diesen Grenzen stets erfüllt): bei großer Schrift greift so
+  // die schmalere Anordnung, statt dass Seitenleiste und Warteschlange den Inhalt verdrängen.
+  /** @type {HTMLDivElement | undefined} */ let shell = $state();
+  /** Breite des App-Behälters in rem (Grundlage der Abfragen @min-[...]/app) */
+  const shellRem = () => (shell ? shell.clientWidth / parseFloat(getComputedStyle(document.documentElement).fontSize) : 0);
+
   let queueColumn = $state(true);
   let queueDrawer = $state(false);
   let fullPlayer = $state(false);
@@ -61,7 +68,7 @@
   });
 
   function toggleQueue() {
-    if (matchMedia('(min-width: 80rem)').matches) queueColumn = !queueColumn;
+    if (matchMedia('(min-width: 80rem)').matches && shellRem() >= 64) queueColumn = !queueColumn;
     else queueDrawer = !queueDrawer;
   }
 
@@ -94,51 +101,53 @@
   {elements}
 />
 
-<div
-  class={[
-    'mx-auto min-h-dvh max-w-[120rem] md:grid md:grid-cols-[15rem_minmax(0,1fr)] md:gap-3 md:p-3 md:pb-0 lg:grid-cols-[16rem_minmax(0,1fr)]',
-    queueColumn ? 'xl:grid-cols-[17rem_minmax(0,1fr)_20rem]' : 'xl:grid-cols-[17rem_minmax(0,1fr)]',
-  ]}
->
-  <Sidebar oncreate={openCreate} class="sticky top-3 hidden h-[calc(100dvh-7.5rem)] md:flex" />
+<div bind:this={shell} class="@container/app">
+  <div
+    class={[
+      'mx-auto min-h-dvh max-w-[120rem] md:@min-[40rem]/app:grid md:@min-[40rem]/app:grid-cols-[15rem_minmax(0,1fr)] md:@min-[40rem]/app:gap-3 md:@min-[40rem]/app:p-3 md:@min-[40rem]/app:pb-0 lg:@min-[52rem]/app:grid-cols-[16rem_minmax(0,1fr)]',
+      queueColumn ? 'xl:@min-[64rem]/app:grid-cols-[17rem_minmax(0,1fr)_20rem]' : 'xl:@min-[64rem]/app:grid-cols-[17rem_minmax(0,1fr)]',
+    ]}
+  >
+    <Sidebar oncreate={openCreate} class="sticky top-3 hidden h-[calc(100dvh-7.5rem)] md:@min-[40rem]/app:flex" />
 
-  <main class="@container min-w-0 px-4 pt-6 pb-44 sm:px-6 md:px-3 md:pt-5 md:pb-32 xl:px-6">
-    {#if route.seite === 'album' || route.seite === 'liste'}
-      {@const parent = route.seite === 'album' ? 'bibliothek' : 'listen'}
-      <a
-        href={hrefFor(parent)}
-        class="-mt-2 mb-4 inline-flex min-h-11 items-center gap-2 rounded-full pr-3 text-sm font-medium text-gray-600 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-violet-400/70 md:hidden dark:text-zinc-400 dark:hover:text-white"
-      >
-        <Icon name="chevron-left" />{route.seite === 'album' ? 'Bibliothek' : 'Wiedergabelisten'}
-      </a>
+    <main class="@container min-w-0 px-4 pt-6 pb-44 sm:px-6 md:@min-[40rem]/app:px-3 md:@min-[40rem]/app:pt-5 md:@min-[40rem]/app:pb-32 xl:@min-[64rem]/app:px-6">
+      {#if route.seite === 'album' || route.seite === 'liste'}
+        {@const parent = route.seite === 'album' ? 'bibliothek' : 'listen'}
+        <a
+          href={hrefFor(parent)}
+          class="-mt-2 mb-4 inline-flex min-h-11 items-center gap-2 rounded-full pr-3 text-sm font-medium text-gray-600 hover:text-gray-900 focus-visible:outline-2 focus-visible:outline-violet-400/70 md:@min-[40rem]/app:hidden dark:text-zinc-400 dark:hover:text-white"
+        >
+          <Icon name="chevron-left" />{route.seite === 'album' ? 'Bibliothek' : 'Wiedergabelisten'}
+        </a>
+      {/if}
+      {#if route.seite === 'album'}
+        <AlbumView id={route.id} />
+      {:else if route.seite === 'liste'}
+        <PlaylistView id={route.id} />
+      {:else if route.seite === 'listen'}
+        <PlaylistsView oncreate={openCreate} />
+      {:else if route.seite === 'bibliothek'}
+        <LibraryView id={route.id} />
+      {:else if route.seite === 'suche'}
+        <SearchView />
+      {:else}
+        <HomeView />
+      {/if}
+    </main>
+
+    {#if queueColumn}
+      <div class="sticky top-3 hidden h-[calc(100dvh-7.5rem)] xl:@min-[64rem]/app:flex">
+        <QueuePanel class="w-full" />
+      </div>
     {/if}
-    {#if route.seite === 'album'}
-      <AlbumView id={route.id} />
-    {:else if route.seite === 'liste'}
-      <PlaylistView id={route.id} />
-    {:else if route.seite === 'listen'}
-      <PlaylistsView oncreate={openCreate} />
-    {:else if route.seite === 'bibliothek'}
-      <LibraryView id={route.id} />
-    {:else if route.seite === 'suche'}
-      <SearchView />
-    {:else}
-      <HomeView />
-    {/if}
-  </main>
+  </div>
 
-  {#if queueColumn}
-    <div class="sticky top-3 hidden h-[calc(100dvh-7.5rem)] xl:flex">
-      <QueuePanel class="w-full" />
-    </div>
-  {/if}
-</div>
+  <PlayerBar queueOpen={queueColumn || queueDrawer} onqueue={toggleQueue} class="fixed inset-x-0 bottom-0 hidden md:@min-[40rem]/app:grid" />
 
-<PlayerBar queueOpen={queueColumn || queueDrawer} onqueue={toggleQueue} class="fixed inset-x-0 bottom-0 hidden md:grid" />
-
-<div class="fixed inset-x-0 bottom-0 z-40 md:hidden">
-  <MiniPlayer onopen={() => (fullPlayer = true)} class="mx-2 mb-2" />
-  <BottomNav />
+  <div class="fixed inset-x-0 bottom-0 z-40 md:@min-[40rem]/app:hidden">
+    <MiniPlayer onopen={() => (fullPlayer = true)} class="mx-2 mb-2" />
+    <BottomNav />
+  </div>
 </div>
 
 <Drawer bind:open={queueDrawer} title="Warteschlange" description="{player.queue.length} Titel als Nächstes">

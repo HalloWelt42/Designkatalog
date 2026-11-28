@@ -27,7 +27,7 @@
   <article class="mx-auto max-w-5xl" aria-labelledby="artikel-titel">
     <ArticleHeader title={post.title} date={longDate(post.date)} datetime={post.date} backHref={href()} backLabel="Alle Beiträge" image={false} />
     <div class="mt-1"><PostMeta {post} /></div>
-    <PostCover {post} class="mt-6 h-56 rounded-2xl sm:h-80 lg:h-[420px]" />
+    <PostCover {post} eager class="mt-6 h-56 rounded-2xl sm:h-80 lg:h-[420px]" />
 
     <div class="mt-4 flex items-start gap-12 lg:mt-10">
       <div class="min-w-0 grow">

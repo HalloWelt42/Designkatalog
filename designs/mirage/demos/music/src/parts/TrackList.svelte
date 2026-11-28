@@ -74,7 +74,7 @@
         <span class="min-w-0">
           <span class={['block truncate font-medium', current ? 'text-violet-700 dark:text-violet-300' : 'text-gray-900 dark:text-white']}>{track.title}</span>
           <span class="block truncate text-sm text-gray-500 dark:text-zinc-400">
-            {track.album.artist}{#if showAlbum}<span class="lg:hidden"> · {track.album.title}</span>{/if}
+            {track.album.artist}{#if showAlbum}<span class="lg:@min-[52rem]/app:hidden"> · {track.album.title}</span>{/if}
           </span>
         </span>
       </button>
@@ -82,15 +82,15 @@
         {#if showAlbum}
           <a
             href={hrefFor('album', ref.album)}
-            class="hidden w-44 truncate text-sm text-gray-500 hover:text-gray-900 hover:underline lg:block dark:text-zinc-400 dark:hover:text-white"
+            class="hidden w-44 truncate text-sm text-gray-500 hover:text-gray-900 hover:underline lg:@min-[52rem]/app:block dark:text-zinc-400 dark:hover:text-white"
           >{track.album.title}</a>
         {/if}
         <span class="hidden w-12 text-right text-sm text-gray-500 tabular-nums min-[420px]:block dark:text-zinc-400">{formatTime(track.secs)}</span>
-        <LikeButton trackKey={track.key} title={track.title} size="lg" class="md:size-10" />
-        <span class="md:hidden">
+        <LikeButton trackKey={track.key} title={track.title} size="lg" class="md:@min-[40rem]/app:size-10" />
+        <span class="md:@min-[40rem]/app:hidden">
           <IconButton label="{track.title} zur Warteschlange" icon="plus" variant="ghost" shape="round" size="lg" onclick={() => enqueue(ref, track.title)} />
         </span>
-        <span class="hidden md:block">
+        <span class="hidden md:@min-[40rem]/app:block">
           <Menu label="Aktionen zu {track.title}" iconOnly placement="bottom-end" items={rowMenu(ref, track)} />
         </span>
       </div>

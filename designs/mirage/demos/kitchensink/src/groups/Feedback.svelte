@@ -129,7 +129,7 @@
 </Specimen>
 
 <Specimen id="mirage/placeholder">
-  <div class="grid gap-4 sm:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
     <div class="rounded-2xl bg-gray-100 p-6 dark:bg-mirage">
       <Placeholder class="h-32 w-full" />
       <Placeholder shape="text" lines={3} class="mt-5" />
@@ -159,7 +159,7 @@
 </Specimen>
 
 <Specimen id="mirage/empty-state">
-  <div class="grid gap-4 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
     <EmptyState icon="inbox" title="Noch keine Einträge">
       Sobald etwas angelegt ist, erscheint es hier.
       {#snippet actions()}

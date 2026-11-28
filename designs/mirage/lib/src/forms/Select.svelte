@@ -32,7 +32,7 @@
   <div
     data-el="mirage/select-inline"
     class={[
-      'inline-flex items-center gap-1 opacity-60 transition-opacity duration-200 hover:opacity-100 focus-within:rounded-xs focus-within:opacity-100 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-violet-400',
+      'inline-flex max-w-full items-center gap-1 opacity-60 transition-opacity duration-200 hover:opacity-100 focus-within:rounded-xs focus-within:opacity-100 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-violet-400',
       disabled && 'pointer-events-none opacity-40',
       className,
     ]}
@@ -43,7 +43,7 @@
       {id}
       {disabled}
       aria-describedby={describedby}
-      class="-ml-1 cursor-pointer border-0 bg-transparent py-0 pr-8 text-base whitespace-nowrap focus:ring-0 sm:text-sm dark:bg-black"
+      class="-ml-1 min-w-0 max-w-full cursor-pointer border-0 bg-transparent py-0 pr-8 text-base whitespace-nowrap focus:ring-0 sm:text-sm dark:bg-black"
       {...rest}
     >
       {#each options as option (option.value)}

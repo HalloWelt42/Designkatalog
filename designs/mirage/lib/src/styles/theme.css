@@ -7,6 +7,40 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Große Schrift: die Seite (Behälter seite, siehe base.css) ist in rem schmaler als die Untergrenze ihrer
+   Fensterstufe, abzüglich 1rem für eine Bildlaufleiste. Bei 100 % trifft das nie zu, ab etwa 115 bis 120 %
+   Schriftgröße immer; auf dem Telefon gilt die Grenze 19.75rem (320 px sind bei 100 % 20rem). */
+@custom-variant schrift-gross {
+  @container seite (width < 19.75rem) {
+    @slot;
+  }
+  @media (width >= 40rem) {
+    @container seite (width < 39rem) {
+      @slot;
+    }
+  }
+  @media (width >= 48rem) {
+    @container seite (width < 47rem) {
+      @slot;
+    }
+  }
+  @media (width >= 64rem) {
+    @container seite (width < 63rem) {
+      @slot;
+    }
+  }
+  @media (width >= 80rem) {
+    @container seite (width < 79rem) {
+      @slot;
+    }
+  }
+  @media (width >= 96rem) {
+    @container seite (width < 95rem) {
+      @slot;
+    }
+  }
+}
+
 @theme {
   /* Zusätzliche kleine Umbruchpunkte für Telefone */
   --breakpoint-3xs: 20rem;

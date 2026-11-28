@@ -7,7 +7,7 @@
   let { icon, title, class: className = '', children } = $props();
 </script>
 
-<div data-el="mirage/card-feature" class={['flex flex-col items-center rounded-2xl bg-gray-100 px-7 pb-8 text-center text-pretty will-change-transform dark:bg-mirage', className]}>
+<div data-el="mirage/card-feature" class={['h-full', 'flex flex-col items-center rounded-2xl bg-gray-100 px-7 pb-8 text-center text-pretty will-change-transform dark:bg-mirage', className]}>
   <div class="-mt-6">
     <div class="grid size-12 shrink-0 place-items-center rounded-xl bg-mint-tile text-gray-800 dark:bg-slate-800 dark:text-white">
       <Icon name={icon} class="text-[1.375rem]" />

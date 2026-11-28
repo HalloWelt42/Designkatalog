@@ -1,6 +1,8 @@
 <script>
-  // Spielkachel der Bibliothek: Titelbild als CSS-Verlauf, Genre als Glasmarke, Merken-Taste, Titel,
+  // Spielkachel der Bibliothek: Titelbild als echtes Bild (CSS-Verlauf als Ersatz), Genre als Glasmarke, Merken-Taste, Titel,
   // Spielzeit und Bewertung, schmaler Fortschrittsbalken. Die ganze Kachel führt zur Spielansicht.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { Badge, IconButton, Icon, Progress, LiveDot } from '@designkatalog/mirage';
   import { cover } from '../lib/theme.svelte.js';
   import { href } from '../lib/router.svelte.js';
@@ -23,24 +25,26 @@
       class="absolute inset-0 transition duration-500 will-change-transform motion-safe:group-hover:scale-105"
       style:background={cover(game.id)}
       aria-hidden="true"
-    ></div>
+    >
+      <Bild bild={bildFuer(game.id)} />
+    </div>
     <div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/50 to-transparent" aria-hidden="true"></div>
     <div class="absolute top-2 left-2 flex flex-wrap gap-1.5">
       <Badge variant="glass">{game.genre}</Badge>
     </div>
     {#if running}
-      <span class="absolute bottom-2 left-2 inline-flex items-center gap-1.5 rounded-full bg-black/40 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
-        <LiveDot /> Läuft
+      <span class="absolute bottom-2 left-2 inline-flex max-w-[calc(100%-1rem)] items-center gap-1.5 rounded-full bg-black/40 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+        <LiveDot /> <span class="truncate">Läuft</span>
       </span>
     {:else if game.progress === 100}
-      <span class="absolute bottom-2 left-2 inline-flex items-center gap-1.5 rounded-full bg-black/40 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
-        <Icon name="trophy" class="text-[0.7rem] text-amber-300" /> Durchgespielt
+      <span class="absolute bottom-2 left-2 inline-flex max-w-[calc(100%-1rem)] items-center gap-1.5 rounded-full bg-black/40 px-2.5 py-1 text-xs font-medium text-white backdrop-blur-sm" title="Durchgespielt">
+        <Icon name="trophy" class="shrink-0 text-[0.7rem] text-amber-300" /> <span class="truncate">Durchgespielt</span>
       </span>
     {/if}
   </div>
 
   <div class="flex grow flex-col px-1.5 pt-3 pb-1.5">
-    <h3 class="line-clamp-2 text-sm font-semibold text-gray-900 sm:text-base dark:text-white">
+    <h3 class="line-clamp-2 text-sm font-semibold wrap-anywhere text-gray-900 sm:text-base dark:text-white">
       <a href={href('spiel', game.id)} class="rounded after:absolute after:inset-0 after:rounded-2xl focus-visible:outline-none focus-visible:after:ring-2 focus-visible:after:ring-violet-400/70">
         {game.title}
       </a>

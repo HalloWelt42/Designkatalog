@@ -1,6 +1,8 @@
 <script>
   // Seitenteil mirage/social-media-grid - Medien eines Profils als Raster quadratischer Kacheln (Bilder öffnen die
   // Bildansicht, Galerien zeigen ihre Anzahl); Tonstücke stehen als spielbare Kacheln über die volle Breite.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { mediaItems } from '../lib/media.js';
   import { Icon } from '@designkatalog/mirage';
   import { personById } from '@designkatalog/demo-content';
   import AudioTile from './AudioTile.svelte';
@@ -15,19 +17,13 @@
   const images = $derived(posts.filter((p) => p.media === 'wide' || p.media === 'gallery'));
   const sounds = $derived(posts.filter((p) => p.media === 'audio'));
 
-  function itemsOf(post) {
-    const captions = media[post.id]?.captions ?? ['Bild zum Beitrag'];
-    return post.media === 'gallery'
-      ? captions.map((caption, i) => ({ seed: `${post.id}-${i}`, caption }))
-      : [{ seed: post.id, caption: captions[0] }];
-  }
 </script>
 
 <div data-el="mirage/social-media-grid" class="space-y-3">
   {#if images.length}
     <ul class="grid grid-cols-3 gap-1.5 sm:gap-2">
       {#each images as post (post.id)}
-        {@const items = itemsOf(post)}
+        {@const items = mediaItems(post)}
         <li>
           <button
             type="button"
@@ -36,6 +32,7 @@
             style:background={cover(items[0].seed)}
             onclick={() => (ui.lightbox = { items, index: 0 })}
           >
+            {#if items[0].bild}<span class="absolute inset-0" aria-hidden="true"><Bild bild={items[0].bild} /></span>{/if}
             {#if items.length > 1}
               <span class="absolute top-2 right-2 grid size-7 place-items-center rounded-full bg-black/40 text-white backdrop-blur-sm" aria-hidden="true">
                 <Icon name="images" class="text-xs" />

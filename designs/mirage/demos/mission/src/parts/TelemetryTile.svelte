@@ -51,7 +51,7 @@
   </div>
 
   <p class={['mt-3 font-mono text-2xl font-semibold tracking-tight tabular-nums sm:text-[1.7rem]', VALUE[reading.status]]}>
-    {formatValue(reading, reading.current)}<span class="ml-1 font-sans text-sm font-medium text-gray-500 dark:text-gray-400">{reading.unit}</span>
+    {formatValue(reading, reading.current)}<wbr /><span class="ml-1 font-sans text-sm font-medium text-gray-500 dark:text-gray-400">{reading.unit}</span>
   </p>
 
   <svg viewBox="0 0 {W} {H}" class="mt-2 h-8 w-full overflow-visible" preserveAspectRatio="none" aria-hidden="true">

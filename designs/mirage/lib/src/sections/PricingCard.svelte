@@ -91,7 +91,7 @@
   {/if}
 {/snippet}
 
-<div data-el={ids[variant]} class={[surfaces[variant], className]} use:revealAction={motion}>
+<div data-el={ids[variant]} class={['h-full', surfaces[variant], className]} use:revealAction={motion}>
   {#if variant === 'tier'}
     <h3 class="text-3xl font-semibold">
       <span class="rounded-full bg-zinc-300 px-4 dark:bg-zinc-600">{name}</span>

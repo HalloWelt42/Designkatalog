@@ -3,6 +3,8 @@
   // Steuerleiste mit Suchleiste und Kapitelmarken, Zeit, Lautstärke, Untertitel- und Qualitätsmenü, Vollbild.
   // Vollbild füllt das Fenster (Platzhalterwirkung, Escape beendet). Die Fläche ist immer dunkel, daher die
   // Klasse "dark" am Wurzelelement: Bauteile darin zeigen ihre dunkle Gestalt.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { HeroPlayButton, Icon, Range } from '@designkatalog/mirage';
   import { durationOf, formatClock, qualityOptions, subtitleAt, subtitleOptions } from '../data.js';
   import { hrefFor } from '../lib/router.svelte.js';
@@ -99,8 +101,10 @@
     event.preventDefault();
   }
 
+  // Unter 19rem Spielerbreite (große Schrift am Telefon) etwas kleinere Tasten, Stummtaste und Gesamtdauer
+  // weichen, damit die Leiste einzeilig bleibt und nicht über das Bild wächst
   const control =
-    'size-11 shrink-0 place-items-center rounded-full text-white transition duration-200 hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-violet-300 sm:size-10';
+    'size-11 shrink-0 place-items-center rounded-full text-white transition duration-200 hover:bg-white/15 focus-visible:outline-2 focus-visible:outline-violet-300 sm:size-10 @max-[19rem]/player:size-10';
 </script>
 
 <!-- svelte-ignore a11y_no_static_element_interactions (Tastenkürzel für die Bedienelemente darin) -->
@@ -109,10 +113,10 @@
   class={['dark text-white', full ? 'fixed inset-0 z-60 flex items-center justify-center bg-black' : 'relative z-30']}
   onkeydown={keydown}
 >
-  <div class={['group/player relative isolate mx-auto aspect-video w-full bg-black', full ? 'max-h-dvh max-w-[calc(100dvh*16/9)]' : 'sm:rounded-2xl sm:shadow-xl sm:shadow-black/20']}>
+  <div class={['group/player @container/player relative isolate mx-auto aspect-video w-full bg-black', full ? 'max-h-dvh max-w-[calc(100dvh*16/9)]' : 'sm:rounded-2xl sm:shadow-xl sm:shadow-black/20']}>
     <!-- Bildfläche -->
     <div class={['absolute inset-0 -z-10 overflow-hidden', !full && 'sm:rounded-2xl']} aria-hidden="true">
-      <div class={['absolute inset-0 transition duration-500', quality === '480p' && 'blur-[2px]', quality === '720p' && 'blur-[0.5px]']} style:background={darkCover(`${item.id}-${chapter?.at ?? 0}`)}></div>
+      <div class={['absolute inset-0 transition duration-500', quality === '480p' && 'blur-[2px]', quality === '720p' && 'blur-[0.5px]']} style:background={darkCover(`${item.id}-${chapter?.at ?? 0}`)}><Bild bild={bildFuer(item.id)} eager /></div>
       <div class={['scene absolute -inset-1/4 opacity-50 mix-blend-soft-light', playing && 'is-playing']} style:background={darkCover(`${item.id}-szene`)}></div>
       <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgb(0_0_0/0.55))]"></div>
     </div>
@@ -124,8 +128,9 @@
       {/if}
     </button>
 
-    <!-- Kopf: Titel und Kapitel -->
-    <div class={['pointer-events-none absolute inset-x-0 top-0 bg-gradient-to-b from-black/60 to-transparent px-4 pt-3 pb-10 transition duration-300 sm:px-5 sm:pt-4', !full && 'sm:rounded-t-2xl', playing ? 'opacity-0 group-hover/player:opacity-100 group-focus-within/player:opacity-100' : 'opacity-100']}>
+    <!-- Kopf: Titel und Kapitel (unter 19rem Spielerbreite ausgeblendet, sonst überdeckt ihn der Untertitel;
+         Titel und Kapitel stehen ohnehin unter dem Spieler) -->
+    <div class={['pointer-events-none absolute inset-x-0 top-0 bg-gradient-to-b @max-[19rem]/player:hidden from-black/60 to-transparent px-4 pt-3 pb-10 transition duration-300 sm:px-5 sm:pt-4', !full && 'sm:rounded-t-2xl', playing ? 'opacity-0 group-hover/player:opacity-100 group-focus-within/player:opacity-100' : 'opacity-100']}>
       <p class="truncate text-sm font-semibold sm:text-base">{item.title}{#if item.episode}<span class="font-normal text-white/70"> · {item.episode}</span>{/if}</p>
       <p class="truncate text-xs text-white/70 sm:text-sm">{chapter?.title}</p>
     </div>
@@ -162,7 +167,7 @@
       <div class="px-1 sm:px-0">
         <SeekBar {position} {duration} {chapters} onseek={seek} />
       </div>
-      <div class="flex items-center gap-0.5 sm:gap-1">
+      <div class="flex flex-wrap items-center gap-0.5 sm:gap-1">
         <button type="button" class={['grid', control]} aria-label={playing ? 'Anhalten' : 'Abspielen'} title={playing ? 'Anhalten (K)' : 'Abspielen (K)'} onclick={toggle}>
           <Icon name={playing ? 'pause' : 'play'} class="text-lg" />
         </button>
@@ -172,7 +177,7 @@
         <button type="button" class={[control, 'hidden sm:grid']} aria-label="{SKIP} Sekunden vor" title="{SKIP} Sekunden vor (L)" onclick={() => skip(SKIP)}>
           <Icon name="rotate-right" />
         </button>
-        <div class="group/vol flex items-center">
+        <div class="group/vol flex items-center @max-[19rem]/player:hidden">
           <button type="button" class={['grid', control]} aria-pressed={muted} aria-label={muted ? 'Ton an' : 'Stumm'} title={muted ? 'Ton an (M)' : 'Stumm (M)'} onclick={() => (muted = !muted)}>
             <Icon name={volumeIcon} fixed />
           </button>
@@ -181,7 +186,7 @@
           </div>
         </div>
         <p class="ml-1 text-xs whitespace-nowrap text-white/90 tabular-nums sm:text-sm">
-          {formatClock(position)}<span class="text-white/50"> / {formatClock(duration)}</span>
+          {formatClock(position)}<span class="text-white/50 @max-[19rem]/player:hidden"> / {formatClock(duration)}</span>
         </p>
         <span class="grow"></span>
         <PlayerMenu
@@ -190,7 +195,7 @@
           options={subtitleOptions}
           value={subtitles}
           active={subtitles !== 'aus'}
-          buttonClass="size-11 sm:size-10"
+          buttonClass="size-11 sm:size-10 @max-[19rem]/player:size-10"
           onchange={(value) => {
             subtitles = value;
             notice = `Untertitel: ${subtitleOptions.find((o) => o.value === value)?.label}`;
@@ -201,7 +206,7 @@
           icon="gear"
           options={qualityOptions}
           value={quality}
-          buttonClass="size-11 sm:size-10"
+          buttonClass="size-11 sm:size-10 @max-[19rem]/player:size-10"
           onchange={(value) => {
             quality = value;
             notice = `Qualität: ${value === 'auto' ? 'Automatisch (1080p)' : value}`;

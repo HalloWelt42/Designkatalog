@@ -17,7 +17,8 @@
 
 <div data-el="mirage/docs-pager" class={className}>
   <hr class="mt-8 dark:border-gray-700" />
-  <div class={['mt-5 flex flex-col-reverse items-center gap-x-6 gap-y-4 sm:flex-row', prev ? 'justify-between' : 'justify-end']}>
+  <!-- nebeneinander (ab sm) beide Karten gleich hoch -->
+  <div class={['mt-5 flex flex-col-reverse items-center gap-x-6 gap-y-4 sm:flex-row sm:items-stretch', prev ? 'justify-between' : 'justify-end']}>
     {#if prev}
       <a href={prev.href} rel="prev" class={[card, FOCUS_RING]}>
         <div class="self-center justify-self-start">

@@ -69,11 +69,11 @@
 {/snippet}
 
 {#if href}
-  <a {href} data-el={ids[variant]} class={['block', surfaces[variant], hovers[variant], pad, center ? 'text-center' : '', FOCUS_RING, className]}>
+  <a {href} data-el={ids[variant]} class={['h-full', 'block', surfaces[variant], hovers[variant], pad, center ? 'text-center' : '', FOCUS_RING, className]}>
     {@render body()}
   </a>
 {:else}
-  <svelte:element this={as} data-el={ids[variant]} class={[surfaces[variant], pad, center ? 'text-center' : '', className]}>
+  <svelte:element this={as} data-el={ids[variant]} class={['h-full', surfaces[variant], pad, center ? 'text-center' : '', className]}>
     {@render body()}
   </svelte:element>
 {/if}

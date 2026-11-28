@@ -48,14 +48,15 @@
 
 {#if item}
   <div data-el="mirage/video-watch" class="mx-auto w-full max-w-5xl pb-16 sm:px-5 sm:pt-2 lg:px-3 xl:max-w-7xl 2xl:max-w-360">
-    <div class="grid gap-x-6 gap-y-8 md:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_24rem]">
+    <div class="grid grid-cols-1 gap-x-6 gap-y-8 md:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-start xl:grid-cols-[minmax(0,1fr)_24rem]">
       <div class="min-w-0 md:col-span-2 lg:col-span-1 lg:col-start-1 lg:row-start-1">
         {#key item.id}
           <VideoPlayer {item} {chapters} bind:playing next={next[0] ?? null} />
         {/key}
       </div>
 
-      <div class="min-w-0 px-4 sm:px-0 md:col-start-1 lg:row-start-2">
+      <!-- Tablet: Beschreibung wächst bis zur Unterkante der Kapitelliste daneben, beide Kästen enden auf einer Linie -->
+      <div class="min-w-0 px-4 sm:px-0 md:col-start-1 md:max-lg:flex md:max-lg:flex-col lg:row-start-2">
         <div class="flex flex-wrap items-center gap-2">
           <Badge variant="category">{item.kind}</Badge>
           {#if item.episode}<Badge variant="neutral">{item.episode}</Badge>{/if}
@@ -72,7 +73,7 @@
           </ToggleButton>
           <Button variant="soft" shape="pill" icon="share-nodes" class="min-h-11" onclick={() => toasts.push({ tone: 'info', title: 'Link kopiert', text: item.title })}>Teilen</Button>
         </div>
-        <div class="mt-6 rounded-2xl bg-gray-100 p-5 dark:bg-mirage">
+        <div class="mt-6 rounded-2xl bg-gray-100 p-5 md:max-lg:grow dark:bg-mirage">
           <p class="text-base/relaxed text-pretty text-gray-700 dark:text-zinc-300">{info.text}</p>
           {#if more}
             <p class="mt-3 text-base/relaxed text-pretty text-gray-600 dark:text-zinc-400">{info.more}</p>

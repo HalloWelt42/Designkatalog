@@ -14,7 +14,7 @@
   let { title, items = [], class: className = '', children } = $props();
 </script>
 
-<div data-el="mirage/card-checklist" class={['rounded-2xl bg-gray-100 dark:bg-deep', items.length ? 'p-12' : 'p-8 md:p-12', className]}>
+<div data-el="mirage/card-checklist" class={['h-full', 'rounded-2xl bg-gray-100 dark:bg-deep', items.length ? 'p-12' : 'p-8 md:p-12', className]}>
   <h2 class="text-3xl font-semibold">{title}</h2>
   {#if items.length}
     <div class="mt-8 space-y-5">

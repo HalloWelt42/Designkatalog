@@ -9,7 +9,7 @@
   const surface = 'block rounded-xl bg-gray-50 p-5 ring-1 ring-gray-200 transition duration-200 hover:bg-gray-100 hover:ring-gray-300 dark:bg-gray-900 dark:ring-gray-800 dark:hover:bg-gray-800 dark:hover:ring-gray-700';
 </script>
 
-<svelte:element this={href ? 'a' : 'div'} {href} data-el="mirage/card-tile" class={[surface, href ? FOCUS_RING : '', className]}>
+<svelte:element this={href ? 'a' : 'div'} {href} data-el="mirage/card-tile" class={['h-full', surface, href ? FOCUS_RING : '', className]}>
   {#if icon}<Icon name={icon} class="text-[1.25rem] text-emerald-600 dark:text-emerald-400" />{/if}
   <h3 class={['font-semibold text-gray-900 dark:text-white', icon ? 'mt-3' : '']}>{title}</h3>
   {#if children}<p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{@render children()}</p>{/if}

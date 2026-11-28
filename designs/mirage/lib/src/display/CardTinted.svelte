@@ -33,7 +33,7 @@
 
 <div
   data-el="mirage/card-tinted"
-  class={['relative z-0 flex flex-col items-center gap-3 overflow-hidden rounded-2xl p-7 text-center 2xs:items-start 2xs:text-left 2xl:gap-4 2xl:p-8', surfaces[tone], className]}
+  class={['h-full', 'relative z-0 flex flex-col items-center gap-3 overflow-hidden rounded-2xl p-7 text-center 2xs:items-start 2xs:text-left 2xl:gap-4 2xl:p-8', surfaces[tone], className]}
 >
   {#if tone === 'olive'}
     <div class="pointer-events-none absolute -top-20 -right-20 -z-10 size-60 rounded-full bg-gradient-to-r from-[#C1D2AF]/25 to-[#E8F9EE]/0 dark:hidden"></div>

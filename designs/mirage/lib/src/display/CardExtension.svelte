@@ -60,7 +60,7 @@
 <a
   {href}
   data-el={bundle ? 'mirage/card-bundle' : 'mirage/card-extension'}
-  class={[
+  class={['h-full',
     'flex flex-col rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition duration-200 hover:shadow-md dark:border-gray-700 dark:bg-slate-800/50',
     bundle ? 'hover:border-amber-300 dark:hover:border-amber-600' : 'hover:border-indigo-300 dark:hover:border-indigo-600',
     FOCUS_RING,

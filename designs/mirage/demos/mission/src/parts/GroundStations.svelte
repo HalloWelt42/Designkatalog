@@ -34,7 +34,7 @@
       {@const point = arcPoint(station.elevation)}
       <li
         class={[
-          'flex items-center gap-3 rounded-xl p-3',
+          'flex flex-wrap items-center gap-3 rounded-xl p-3',
           main ? 'bg-cyan-50 ring-1 ring-cyan-300/70 dark:bg-cyan-500/10 dark:ring-cyan-400/30' : 'bg-white/60 dark:bg-slate-950/40',
         ]}
       >
@@ -44,7 +44,7 @@
           <line x1="4" y1="24" x2={point.x} y2={point.y} stroke-width="1" stroke-dasharray="2 2" class="stroke-gray-400 dark:stroke-white/30" />
           <circle cx={point.x} cy={point.y} r="2.6" class={station.contact ? 'fill-emerald-500' : 'fill-gray-400 dark:fill-gray-500'} />
         </svg>
-        <div class="min-w-0 grow">
+        <div class="min-w-0 grow basis-0">
           <p class="flex items-center gap-2">
             <span class="truncate text-sm font-medium text-gray-900 dark:text-white" title={station.name}>{station.name.replace('Bodenstation ', '')}</span>
             {#if main}<Icon name="star" class="text-[0.6rem] text-cyan-600 dark:text-cyan-400" label="Hauptverbindung" />{/if}
@@ -60,7 +60,7 @@
           {/each}
         </span>
         {#if station.contact && !main}
-          <Button variant="soft" size="sm" shape="pill" onclick={() => setPrimary(station.id)} class="min-h-11 sm:min-h-9" aria-label="{station.name} als Hauptverbindung">
+          <Button variant="soft" size="sm" shape="pill" onclick={() => setPrimary(station.id)} class="ml-auto min-h-11 sm:min-h-9" aria-label="{station.name} als Hauptverbindung">
             Umschalten
           </Button>
         {/if}

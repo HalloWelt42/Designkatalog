@@ -48,13 +48,13 @@
         </div>
       </div>
     {/if}
-    <div class="flex items-center gap-2">
+    <div class="flex flex-wrap items-center gap-2">
       <ToggleButton icon="bookmark" bind:pressed={() => isSaved, toggleSaved} class="min-h-11 lg:min-h-0">{isSaved ? 'Gemerkt' : 'Merken'}</ToggleButton>
       <Button variant="soft" size="sm" icon="link" onclick={share} class="min-h-11 lg:min-h-0">Link kopieren</Button>
     </div>
   </div>
   <figure class="mt-6">
-    <StoryCover {story} class="h-56 rounded-2xl sm:h-80 lg:h-[26rem]" />
+    <StoryCover {story} eager class="h-56 rounded-2xl sm:h-80 lg:h-[26rem]" />
     <figcaption class="mt-2 text-xs text-gray-500 dark:text-gray-400">Symbolbild · {story.section}</figcaption>
   </figure>
 </header>

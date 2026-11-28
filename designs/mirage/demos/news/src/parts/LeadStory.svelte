@@ -17,7 +17,7 @@
   data-el="mirage/news-lead-story"
   class="group relative z-0 overflow-hidden rounded-2xl bg-gray-100 transition duration-300 hover:bg-violet-200/50 xl:grid xl:grid-cols-12 dark:bg-mirage dark:hover:bg-violet-500/10"
 >
-  <StoryCover {story} class="h-60 sm:h-80 xl:col-span-5 xl:h-full xl:min-h-[26rem]">
+  <StoryCover {story} eager class="h-60 sm:h-80 xl:col-span-5 xl:h-full xl:min-h-[26rem]">
     <span class="absolute top-4 left-4 rounded-full bg-white/80 px-3 py-1 text-xs font-semibold text-gray-900 ring-1 ring-black/5 backdrop-blur-sm dark:bg-black/40 dark:text-white dark:ring-white/10">{label}</span>
   </StoryCover>
   <div class="flex flex-col p-6 sm:p-8 xl:col-span-7 xl:p-10">

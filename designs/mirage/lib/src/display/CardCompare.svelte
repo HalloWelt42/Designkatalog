@@ -21,7 +21,7 @@
 </script>
 
 {#if variant === 'code'}
-  <div data-el={ids.code} class={['rounded-2xl bg-emerald-50 p-6 ring-1 ring-emerald-200 dark:bg-emerald-950/20 dark:ring-emerald-800/50', className]}>
+  <div data-el={ids.code} class={['h-full', 'rounded-2xl bg-emerald-50 p-6 ring-1 ring-emerald-200 dark:bg-emerald-950/20 dark:ring-emerald-800/50', className]}>
     <h3 class="text-lg font-semibold text-emerald-700 dark:text-emerald-400">{title}</h3>
     {#if children}<p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{@render children()}</p>{/if}
     {#each commands as command (command)}
@@ -34,7 +34,7 @@
 {:else}
   <div
     data-el={ids[variant]}
-    class={[
+    class={['h-full',
       'rounded-2xl bg-gradient-to-br p-8 ring-1',
       variant === 'positive'
         ? 'from-emerald-50 to-white ring-emerald-200 dark:from-emerald-950/30 dark:to-gray-900 dark:ring-emerald-800/50'

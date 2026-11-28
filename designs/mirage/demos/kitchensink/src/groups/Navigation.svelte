@@ -288,11 +288,13 @@
 </Specimen>
 
 <Specimen id="mirage/mobile-menu-link">
-  <div class="grid max-w-md grid-cols-2 rounded-2xl bg-gray-200/50 px-6 py-4 text-xl ring-1 ring-gray-200/80 dark:bg-black/50 dark:text-white dark:ring-gray-700/70">
-    <MobileMenuLink label="Start" active icon="house" />
-    <MobileMenuLink label="Neuigkeiten" />
-    <MobileMenuLink label="Lernen" badge="Neu" />
-    <MobileMenuLink label="Hilfe" />
+  <div class="@container">
+    <div class="grid max-w-md grid-cols-2 @max-[15.25rem]:grid-cols-1 rounded-2xl bg-gray-200/50 px-6 py-4 text-xl ring-1 ring-gray-200/80 dark:bg-black/50 dark:text-white dark:ring-gray-700/70">
+      <MobileMenuLink label="Start" active icon="house" />
+      <MobileMenuLink label="Neuigkeiten" />
+      <MobileMenuLink label="Lernen" badge="Neu" />
+      <MobileMenuLink label="Hilfe" />
+    </div>
   </div>
 </Specimen>
 
@@ -459,7 +461,7 @@
         </div>
       {/snippet}
       <div class="mt-3">
-        <div class="flex flex-wrap items-center gap-x-3 gap-y-2"><h1 class="text-4xl font-semibold">Einrichten</h1></div>
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-2"><h1 class="min-w-0 text-4xl font-semibold">Einrichten</h1></div>
         <hr class="mt-4 dark:border-gray-700" />
       </div>
       <DocsToc sticky={false} items={tocItems} />
@@ -514,7 +516,7 @@
 </Specimen>
 
 <Specimen id="mirage/footer-legal-link">
-  <div class="flex items-center gap-2 text-sm">
+  <div class="flex flex-wrap items-center gap-2 text-sm">
     <FooterLegalLink>Datenschutz</FooterLegalLink>
     <div class="h-3 w-0.5 bg-gray-300 dark:bg-seam" role="presentation"></div>
     <FooterLegalLink>Nutzungsbedingungen</FooterLegalLink>

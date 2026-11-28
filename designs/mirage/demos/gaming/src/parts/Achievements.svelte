@@ -60,7 +60,7 @@
     {/if}
   </div>
 
-  <ul class="mt-4 grid gap-2">
+  <ul class="mt-4 grid grid-cols-1 gap-2">
     {#each shown as item (item.id)}
       {@const rarity = rarityLabel(item.rarity)}
       <li class={['flex items-center gap-3 rounded-xl bg-white/50 p-3 sm:gap-4 dark:bg-slate-950/30', !item.done && 'opacity-80']}>
@@ -74,7 +74,7 @@
         </span>
         <div class="min-w-0 grow">
           <p class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-            <span class={['font-medium', item.done ? 'text-gray-900 dark:text-white' : 'text-gray-600 dark:text-zinc-400']}>{item.title}</span>
+            <span class={['min-w-0 font-medium wrap-anywhere', item.done ? 'text-gray-900 dark:text-white' : 'text-gray-600 dark:text-zinc-400']}>{item.title}</span>
             {#if showGame}<span class="text-xs text-gray-500 dark:text-gray-400">{gameById(item.game).title}</span>{/if}
           </p>
           <p class="truncate text-sm text-gray-500 dark:text-gray-400">{item.text}</p>

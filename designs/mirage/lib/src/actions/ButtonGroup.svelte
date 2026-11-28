@@ -1,6 +1,7 @@
 <script>
   // mirage/button-group - zusammenhängende Knöpfe (Vorlage E10, Standard-Paginierung): gemeinsame Kante,
   // nur die äußeren Ecken gerundet. Mit value wird daraus eine Auswahl mit genau einem gedrückten Knopf.
+  // Bei großer Schrift (Variante schrift-gross) brechen die Knöpfe in eine weitere Zeile um.
   import Icon from '../icons/Icon.svelte';
 
   /**
@@ -19,7 +20,7 @@
   }
 </script>
 
-<div data-el="mirage/button-group" role="group" aria-label={label} class={['isolate inline-flex rounded-xl shadow-xs dark:shadow-none', className]}>
+<div data-el="mirage/button-group" role="group" aria-label={label} class={['isolate inline-flex max-w-full rounded-xl shadow-xs schrift-gross:flex-wrap dark:shadow-none', className]}>
   {#each items as item, i (item.value ?? i)}
     {@const pressed = selectable && item.value === value}
     <button

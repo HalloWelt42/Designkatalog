@@ -8,6 +8,7 @@
   import { FOCUS_RING, PANEL, PILL_IDLE, PILL_OPEN, PILL_RING } from './classes.js';
   import { focusItem, menuKeydown, onPointerOutside } from './focus.js';
   import { dropdown, ease } from './motion.js';
+  import { keepInViewport } from './viewport.js';
 
   /**
    * @typedef {{ label: string, icon?: string, shortcut?: string, disabled?: boolean, tone?: 'default' | 'danger', href?: string, onselect?: () => void }} MenuEntry
@@ -141,6 +142,7 @@
   {#if open}
     <div
       bind:this={panel}
+      use:keepInViewport
       id={menuId}
       role="menu"
       aria-labelledby={buttonId}

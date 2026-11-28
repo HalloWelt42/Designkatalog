@@ -19,14 +19,14 @@
 
 <Container class="mt-6 md:mt-10">
   <SectionHeader {section} count={list.length} />
-  <div class="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
+  <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
     <div class="min-w-0">
       {#if first}<LeadStory story={first} label="Neueste Meldung" />{/if}
-      <div class="mt-5 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+      <div class="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
         {#each rest as story (story.id)}<StoryCard {story} />{/each}
       </div>
     </div>
-    <aside class="grid content-start items-start gap-5 md:grid-cols-2 lg:sticky lg:top-24 lg:grid-cols-1 lg:self-start" aria-label="Aktuell">
+    <aside class="grid grid-cols-1 content-start gap-5 md:grid-cols-2 lg:sticky lg:top-24 lg:grid-cols-1 lg:self-start" aria-label="Aktuell">
       <MostRead stories={mostRead} />
       <WeatherTile weather={paper.weather} extra={weatherExtra} />
     </aside>

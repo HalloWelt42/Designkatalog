@@ -11,6 +11,7 @@
   import { focusItem, menuKeydown, onPointerOutside } from '../overlays/focus.js';
   import { dropdown, ease } from '../overlays/motion.js';
   import { DROPDOWN_OPEN_EVENT } from './context.js';
+  import { keepInViewport } from '../overlays/viewport.js';
 
   /**
    * @typedef {{ href?: string, title: string, prefix?: string, subtitle?: string, icon?: string }} DropdownEntry
@@ -145,6 +146,7 @@
   {#if open}
     <div
       bind:this={panel}
+      use:keepInViewport
       id={menuId}
       role="menu"
       aria-labelledby={buttonId}

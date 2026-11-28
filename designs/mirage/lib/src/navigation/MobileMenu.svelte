@@ -98,7 +98,9 @@
 >
   <div class="@container flex flex-col overflow-hidden px-6 pt-4 pb-6">
     {#if links.length}
-      <nav class="grid grid-cols-2 text-xl @md:grid-cols-3" aria-label={label}>
+      <!-- einspaltig erst unter 15.25rem Blattbreite: bei 100 % ist das kleinste Telefon (320 px) breiter, bei großer
+           Schrift passen lange Bezeichnungen so in die Zeile -->
+      <nav class="grid grid-cols-2 text-xl @max-[15.25rem]:grid-cols-1 @md:grid-cols-3" aria-label={label}>
         {#each links as link (link.label)}
           <MobileMenuLink {...link} onclick={navigate} />
         {/each}

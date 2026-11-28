@@ -137,7 +137,7 @@
 </script>
 
 <Specimen id="mirage/field">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Name" description="So erscheint der Name im Konto.">
       {#snippet children(f)}<Input {...f} placeholder="Vor- und Nachname" />{/snippet}
     </Field>
@@ -163,7 +163,7 @@
 </Specimen>
 
 <Specimen id="mirage/text-input">
-  <div class="grid max-w-3xl gap-4 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-4 sm:grid-cols-2">
     <Input bind:value={name} placeholder="Ruhe, Fokus mit Tab" aria-label="Name" />
     <Input icon="envelope" placeholder="Mit Symbol" aria-label="E-Mail" />
     <Input value="Falsche Eingabe" invalid aria-label="Fehler" />
@@ -175,7 +175,7 @@
 </Specimen>
 
 <Specimen id="mirage/text-input-pill">
-  <div class="grid max-w-3xl gap-4 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-4 sm:grid-cols-2">
     <Input variant="pill" type="email" placeholder="E-Mail-Adresse" aria-label="E-Mail-Adresse" />
     <Input variant="pill" icon="envelope" placeholder="Mit Symbol" aria-label="E-Mail mit Symbol" />
     <Input variant="pill" value="name@" invalid aria-label="Fehler" />
@@ -185,7 +185,7 @@
 </Specimen>
 
 <Specimen id="mirage/password-input">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Kennwort">
       {#snippet children(f)}<PasswordInput {...f} bind:value={password} placeholder="Kennwort eingeben" />{/snippet}
     </Field>
@@ -202,7 +202,7 @@
 </Specimen>
 
 <Specimen id="mirage/password-strength">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     {#each ['', 'abc', 'abcdefgh', 'Abcdefgh1', 'Abcdefgh1!', 'Abcdefgh1!xyz'] as sample (sample)}
       <div>
         <p class="mb-2 font-mono text-xs text-gray-500 dark:text-zinc-400">{sample || '(leer)'}</p>
@@ -213,9 +213,9 @@
 </Specimen>
 
 <Specimen id="mirage/textarea">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Nachricht">
-      {#snippet children(f)}<Textarea {...f} bind:value={message} maxlength={200} counter placeholder="Worum geht es?" />{/snippet}
+      {#snippet children(f)}<Textarea {...f} bind:value={message} maxlength={200} counter rows={3} placeholder="Worum geht es?" />{/snippet}
     </Field>
     <Field label="Anmerkung" error="Bitte mindestens 10 Zeichen schreiben">
       {#snippet children(f)}<Textarea {...f} value="Zu kurz" rows={3} />{/snippet}
@@ -230,7 +230,7 @@
 </Specimen>
 
 <Specimen id="mirage/select">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Bereich">
       {#snippet children(f)}<Select {...f} bind:value={area} options={areas} placeholder="Bitte wählen" />{/snippet}
     </Field>
@@ -265,7 +265,7 @@
 </Specimen>
 
 <Specimen id="mirage/combobox">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Abteilung" description="Tippen filtert, Pfeile wählen.">
       {#snippet children(f)}<Combobox {...f} bind:value={comboValue} options={areas} />{/snippet}
     </Field>
@@ -286,7 +286,7 @@
 </Specimen>
 
 <Specimen id="mirage/checkbox">
-  <div class="grid max-w-3xl gap-5 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-5 sm:grid-cols-2">
     <Checkbox bind:checked={terms} label="Angemeldet bleiben" />
     <Checkbox bind:checked={news} label="Neuigkeiten erhalten" description="Höchstens eine Nachricht im Monat." />
     <Checkbox bind:indeterminate={partial} label="Alle Einträge (teilweise gewählt)" />
@@ -306,7 +306,7 @@
 </Specimen>
 
 <Specimen id="mirage/radio-group">
-  <div class="grid max-w-3xl gap-8 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-8 sm:grid-cols-2">
     <RadioGroup
       legend="Kontaktweg"
       bind:value={contact}
@@ -345,7 +345,7 @@
 </Specimen>
 
 <Specimen id="mirage/switch">
-  <div class="grid max-w-3xl gap-5 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-5 sm:grid-cols-2">
     <Switch bind:checked={notify} label="Benachrichtigungen" description="Bei neuen Nachrichten." />
     <Switch bind:checked={dark} label="Kleiner Schalter" size="sm" />
     <Switch checked label="Beschriftung links" labelPosition="start" />
@@ -355,7 +355,7 @@
 </Specimen>
 
 <Specimen id="mirage/range">
-  <div class="grid max-w-3xl gap-8 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-8 sm:grid-cols-2">
     <Range label="Lautstärke" bind:value={volume} unit="%" />
     <Range label="Rahmen" bind:value={budget} min={0} max={5000} step={100} format={(v) => `${v.toLocaleString('de-DE')} Punkte`} />
     <Range label="Ohne Wertanzeige" value={70} showValue={false} />
@@ -364,7 +364,7 @@
 </Specimen>
 
 <Specimen id="mirage/file-input">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Anhänge">
       {#snippet children(f)}<FileInput id={f.id} describedby={f.describedby} bind:files multiple accept=".pdf,image/*" maxSize={5 * 1024 * 1024} hint="PDF oder Bild, höchstens 5 MB" />{/snippet}
     </Field>
@@ -376,7 +376,7 @@
 </Specimen>
 
 <Specimen id="mirage/floating-label">
-  <div class="grid max-w-3xl gap-4 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-4 sm:grid-cols-2">
     <FloatingLabel label="E-Mail-Adresse" type="email" bind:value={floatMail} />
     <FloatingLabel label="Ort" value="Hafenviertel" />
     <FloatingLabel label="Postleitzahl" value="12" invalid />
@@ -386,7 +386,7 @@
 </Specimen>
 
 <Specimen id="mirage/input-group">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Adresse">
       {#snippet children(f)}<InputGroup {...f} prefix="https://" bind:value={site} placeholder="beispiel.de" />{/snippet}
     </Field>
@@ -430,7 +430,7 @@
 </Specimen>
 
 <Specimen id="mirage/date-input">
-  <div class="grid max-w-3xl gap-6 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2">
     <Field label="Termin" description="Tippen oder im Kalender wählen.">
       {#snippet children(f)}<DateInput {...f} bind:value={date} />{/snippet}
     </Field>
@@ -450,7 +450,7 @@
 </Specimen>
 
 <Specimen id="mirage/search-input">
-  <div class="grid max-w-3xl gap-4 sm:grid-cols-2">
+  <div class="grid grid-cols-1 max-w-3xl gap-4 sm:grid-cols-2">
     <SearchInput bind:value={query} shortcut="k" placeholder="Suchen" loading={searching} onsearch={runSearch} />
     <SearchInput value="Gestaltung" label="Suche mit Text" />
     <SearchInput value="Laden" loading label="Suche lädt" />

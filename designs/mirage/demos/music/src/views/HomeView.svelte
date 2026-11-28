@@ -1,5 +1,7 @@
 <script>
   // Startansicht: Begrüßung, zuletzt gehört, neu erschienenes Album, Alben für dich, Wiedergabelisten.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { titelbild } from '@designkatalog/demo-content';
   import { Avatar, Button, Eyebrow, GlowBlob, ToggleButton } from '@designkatalog/mirage';
   import { albumById, albumRefs, albums, featured, greeting, listener, recent } from '../data.js';
   import { library } from '../lib/library.svelte.js';
@@ -29,13 +31,17 @@
   const featureActive = $derived(player.holds(featureRefs));
 </script>
 
-<div data-el="mirage/music-home" class="flex flex-col gap-10 md:gap-12">
-  <header class="flex items-start justify-between gap-4">
+<div data-el="mirage/music-home" class="flex flex-col gap-10 md:@min-[40rem]/app:gap-12">
+  <header class="relative isolate flex items-start justify-between gap-4">
+    <!-- Titelbild der Seite dezent hinter dem Gruß, nach unten ausgeblendet, damit der Text lesbar bleibt -->
+    <div class="pointer-events-none absolute -inset-x-2 -top-4 -z-10 h-40 overflow-hidden rounded-2xl opacity-25 mask-b-from-10% dark:opacity-20" aria-hidden="true">
+      <Bild bild={titelbild('mirage', 'music')} alt="" eager />
+    </div>
     <div>
       <p class="text-sm text-gray-500 capitalize dark:text-zinc-400">{today}</p>
       <h1 class="mt-1 text-3xl font-bold text-gray-800 sm:text-4xl dark:text-white">{hello}</h1>
     </div>
-    <Avatar name={listener.name} size="sm" tone="cyan" class="md:hidden" />
+    <Avatar name={listener.name} size="sm" tone="cyan" class="md:@min-[40rem]/app:hidden" />
   </header>
 
   <section aria-labelledby="zuletzt">

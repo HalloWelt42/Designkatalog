@@ -11,7 +11,7 @@
 <a
   {href}
   data-el="mirage/card-support"
-  class={[
+  class={['h-full',
     'group flex w-full flex-col items-center rounded-xl bg-gray-100/80 p-8 text-center transition duration-300 will-change-transform hover:bg-gray-200/80 hover:shadow-lg motion-safe:hover:-translate-y-1 dark:bg-gray-800/50 dark:hover:bg-gray-700/50 dark:hover:shadow-gray-900/30',
     FOCUS_RING,
     className,

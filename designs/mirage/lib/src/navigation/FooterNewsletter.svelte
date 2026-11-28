@@ -21,12 +21,12 @@
   {onclick}
 >
   <div class="absolute top-1/2 left-3 -z-10 size-16 -translate-y-1/2 rounded-full bg-cyan-400/60 blur-2xl" aria-hidden="true"></div>
-  <div class="flex items-center gap-5 text-sm">
+  <div class="flex flex-wrap items-center gap-5 text-sm">
     <div class="flex flex-col items-center gap-2">
       <span class="grid size-7 place-items-center" aria-hidden="true"><Icon name={icon} class="text-[1.5rem]" /></span>
       <span class="transition duration-300 will-change-transform group-hover:scale-105">{label}</span>
     </div>
-    <p class="leading-relaxed opacity-70 transition duration-300 will-change-transform group-hover:translate-x-0.5">
+    <p class="grow basis-0 leading-relaxed opacity-70 transition duration-300 will-change-transform group-hover:translate-x-0.5">
       {@render children()}
     </p>
   </div>

@@ -69,7 +69,7 @@
     {/if}
     <h2
       id={headingId}
-      class="text-2xl font-semibold tracking-tight text-gray-800 xs:text-3xl sm:text-4xl dark:text-white"
+      class="max-w-full text-2xl font-semibold tracking-tight text-gray-800 xs:text-3xl sm:text-4xl dark:text-white"
       use:reveal={{ y: 30, duration: 0.8, delay: 0.2, ease: 'power3.out' }}
     >
       <span class="block">{title}</span>
@@ -77,7 +77,7 @@
     </h2>
     {#if text}
       <p
-        class="mx-auto mt-4 max-w-2xl text-lg text-gray-600 sm:text-xl md:mt-6 md:text-2xl dark:text-slate-300"
+        class="mx-auto mt-4 max-w-[min(42rem,100%)] text-lg text-gray-600 sm:text-xl md:mt-6 md:text-2xl dark:text-slate-300"
         use:reveal={{ y: 20, duration: 0.8, delay: 0.4, ease: 'power2.out' }}
       >
         {text}

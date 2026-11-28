@@ -16,7 +16,7 @@
   data-el="mirage/blog-featured-post"
   class="group relative z-0 overflow-hidden rounded-2xl bg-zinc-200/60 transition duration-300 hover:bg-violet-200/60 md:grid md:grid-cols-2 lg:grid-cols-5 dark:bg-mirage dark:hover:bg-violet-500/10"
 >
-  <PostCover {post} class="h-56 sm:h-72 md:h-full md:min-h-80 lg:col-span-3" />
+  <PostCover {post} eager class="h-56 sm:h-72 md:h-full md:min-h-80 lg:col-span-3" />
   <div class="flex flex-col p-7 md:p-8 lg:col-span-2 xl:p-10">
     <div class="flex flex-wrap items-center gap-2">
       <Badge variant="new">Neu</Badge>

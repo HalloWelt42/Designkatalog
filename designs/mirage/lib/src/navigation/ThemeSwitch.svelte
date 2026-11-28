@@ -2,6 +2,7 @@
   // mirage/theme-switch - dreiteiliger Umschalter Hell, System, Dunkel (A10): graue Pille mit feinem Ring,
   // die gewählte Taste bekommt einen Grund, der in 300 ms einblendet. Reines Bauteil: Wert kommt von
   // außen (value), Auswahl meldet onchange. Pfeiltasten wählen die Nachbartaste.
+  // Bei großer Schrift (Variante schrift-gross) brechen die Tasten in eine weitere Zeile um.
   import { FOCUS_RING } from '../overlays/classes.js';
   import { rovingIndex } from './roving.js';
 
@@ -38,7 +39,7 @@
   data-el="mirage/theme-switch"
   role="radiogroup"
   aria-label={label}
-  class={['flex h-10 items-center rounded-full bg-gray-100/90 p-1 text-sm ring-1 ring-black/5 dark:bg-black/20 dark:ring-white/10', className]}
+  class={['flex h-10 max-w-full items-center rounded-full bg-gray-100/90 p-1 schrift-gross:h-auto schrift-gross:min-h-10 schrift-gross:flex-wrap schrift-gross:rounded-[1.25rem] text-sm ring-1 ring-black/5 dark:bg-black/20 dark:ring-white/10', className]}
 >
   {#each options as option, i (option.value)}
     <button

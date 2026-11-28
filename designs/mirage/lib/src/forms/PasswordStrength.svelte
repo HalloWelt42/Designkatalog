@@ -33,7 +33,7 @@
     Stärke: {value ? STRENGTH_LABELS[rating.score] : 'noch leer'}
   </p>
   {#if rules}
-    <ul class="grid gap-1 text-xs sm:grid-cols-2">
+    <ul class="grid grid-cols-1 gap-1 text-xs sm:grid-cols-2">
       {#each PASSWORD_RULES as rule (rule.id)}
         {@const ok = rating.passed.has(rule.id)}
         <li class={['flex items-center gap-2 transition duration-200', ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-zinc-500 dark:text-white/50']}>

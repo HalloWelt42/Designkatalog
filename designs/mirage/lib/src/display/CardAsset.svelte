@@ -10,7 +10,7 @@
   let { name, surface = 'light', action = 'Herunterladen', href = '#', class: className = '' } = $props();
 </script>
 
-<div data-el="mirage/card-asset" class={['group flex flex-col items-center gap-5', className]}>
+<div data-el="mirage/card-asset" class={['h-full', 'group flex flex-col items-center gap-5', className]}>
   <div class={['grid h-50 w-full place-items-center rounded-xl p-5 ring-1', surface === 'light' ? 'bg-gray-100 text-gray-800 ring-gray-300' : 'bg-gray-900 text-white ring-gray-800']}>
     <LogoMark label={name} class="scale-150 transition duration-200 will-change-transform motion-safe:group-hover:scale-[1.575]" />
   </div>

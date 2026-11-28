@@ -24,7 +24,7 @@
 {#if variant === 'large'}
   <div
     data-el="mirage/card-person"
-    class={['rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50 p-8 ring-1 ring-emerald-200 sm:flex sm:items-start sm:gap-8 dark:from-emerald-950/30 dark:to-teal-950/30 dark:ring-emerald-800/50', className]}
+    class={['h-full', 'rounded-2xl bg-gradient-to-br from-emerald-50 to-teal-50 p-8 ring-1 ring-emerald-200 sm:flex sm:items-start sm:gap-8 dark:from-emerald-950/30 dark:to-teal-950/30 dark:ring-emerald-800/50', className]}
   >
     <Avatar {name} {tone} size="xl" class="mx-auto sm:mx-0" />
     <div class="mt-6 text-center sm:mt-0 sm:text-left">
@@ -36,7 +36,7 @@
 {:else}
   <div
     data-el={variant === 'small' ? 'mirage/card-person-small' : 'mirage/card-person-team'}
-    class={['rounded-2xl bg-gray-100 text-center', variant === 'small' ? 'p-6 dark:bg-mirage' : 'p-8 dark:bg-deep', className]}
+    class={['h-full', 'rounded-2xl bg-gray-100 text-center', variant === 'small' ? 'p-6 dark:bg-mirage' : 'p-8 dark:bg-deep', className]}
   >
     <Avatar {name} {tone} size={variant === 'small' ? 'md' : 'lg'} class="mx-auto" />
     <h3 class="mt-4 font-semibold">{name}</h3>

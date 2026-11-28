@@ -10,7 +10,7 @@
 
 <div
   data-el="mirage/card-lime"
-  class={['flex flex-col items-center gap-5 rounded-xl bg-gradient-to-tl from-[#d7ff83] to-[#ebeeb7] p-6 sm:flex-row lg:flex-col xl:flex-row dark:from-black dark:via-gray-950 dark:to-gray-800/50', className]}
+  class={['h-full', 'flex flex-col items-center gap-5 rounded-xl bg-gradient-to-tl from-[#d7ff83] to-[#ebeeb7] p-6 sm:flex-row lg:flex-col xl:flex-row dark:from-black dark:via-gray-950 dark:to-gray-800/50', className]}
 >
   <div class="flex-1 text-center sm:text-left lg:text-center xl:text-left">
     <h3 class="text-xl font-semibold text-gray-800 2xl:text-2xl 2xl:font-bold dark:text-white">{title}</h3>

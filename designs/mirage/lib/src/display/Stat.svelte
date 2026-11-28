@@ -23,7 +23,7 @@
   };
 </script>
 
-<div data-el={ids[variant]} class={['rounded-2xl p-6 text-center', surfaces[variant], className]}>
+<div data-el={ids[variant]} class={['h-full', 'rounded-2xl p-6 text-center', surfaces[variant], className]}>
   <div class={['tabular-nums', values[variant]]}>{value}</div>
   <div class={labels[variant]}>{label}</div>
 </div>

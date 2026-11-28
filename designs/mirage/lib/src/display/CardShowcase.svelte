@@ -25,7 +25,7 @@
 
 <article
   data-el="mirage/card-showcase"
-  class={['group relative overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all hover:shadow-xl dark:border-gray-700 dark:bg-gray-800', className]}
+  class={['h-full', 'group relative overflow-hidden rounded-2xl border border-gray-200 bg-white transition-all hover:shadow-xl dark:border-gray-700 dark:bg-gray-800', className]}
 >
   {#if badge}
     <div class="absolute top-4 left-4 z-20"><Badge variant="highlight">{badge}</Badge></div>

@@ -1,6 +1,8 @@
 <script>
   // Großer Kopf der Startansicht: Titelbild aus Verläufen über die ganze Breite, läuft nach unten in den Seitengrund
   // und nach links in eine Lesefläche aus. Darauf Überzeile, Titel, Angaben, Text, Abspielen und Merken.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { Badge, Button, Progress, ToggleButton } from '@designkatalog/mirage';
   import { detailsOf, durationOf, formatClock, formatMinutes, itemById } from '../data.js';
   import { hrefFor } from '../lib/router.svelte.js';
@@ -22,7 +24,7 @@
 </script>
 
 <section data-el="mirage/video-hero" aria-labelledby="hero-titel" class={['relative isolate overflow-hidden', className]}>
-  <div class="absolute inset-0 -z-20" style:background={cover(id)} aria-hidden="true"></div>
+  <div class="absolute inset-0 -z-20" style:background={cover(id)} aria-hidden="true"><Bild bild={bildFuer(id)} eager /></div>
   <div class="hero-drift absolute -inset-[10%] -z-20 opacity-60 mix-blend-soft-light" style:background={cover(`${id}-licht`)} aria-hidden="true"></div>
   <div class="absolute inset-0 -z-10 bg-gradient-to-t from-white via-white/70 to-white/0 dark:from-night dark:via-night/70 dark:to-night/0" aria-hidden="true"></div>
   <div class="absolute inset-0 -z-10 hidden bg-gradient-to-r from-white/85 via-white/40 to-transparent md:block dark:from-night/85 dark:via-night/40" aria-hidden="true"></div>

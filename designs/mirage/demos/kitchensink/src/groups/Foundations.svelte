@@ -27,19 +27,19 @@
 </Specimen>
 
 <Specimen id="mirage/color-modes">
-  <div data-el="mirage/color-modes" class="grid gap-4 md:grid-cols-2">
+  <div data-el="mirage/color-modes" class="grid grid-cols-1 gap-4 md:grid-cols-2">
     {#each [['Hell', 'light'], ['Dunkel', 'dark']] as [label, mode] (mode)}
       <div class={['rounded-2xl p-5', mode === 'light' ? 'bg-white ring-1 ring-zinc-200/80' : 'bg-night ring-1 ring-white/10']}>
         <p class={['mb-3 text-xs font-semibold tracking-wider uppercase', mode === 'light' ? 'text-gray-500' : 'text-gray-400']}>{label}</p>
         <div class="space-y-2">
           {#each COLOR_ROLES as item (item.role)}
-            <div class={['flex items-center justify-between rounded-lg px-3 py-2 text-sm', item[mode], mode === 'light' ? 'text-gray-800 ring-1 ring-black/5' : 'text-white ring-1 ring-white/10']}>
+            <div class={['flex flex-wrap items-center justify-between rounded-lg px-3 py-2 text-sm', item[mode], mode === 'light' ? 'text-gray-800 ring-1 ring-black/5' : 'text-white ring-1 ring-white/10']}>
               <span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code>
             </div>
           {/each}
           <div class="pt-2">
             {#each TEXT_ROLES as item (item.role)}
-              <p class={['flex justify-between text-sm', item[mode]]}><span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code></p>
+              <p class={['flex flex-wrap justify-between text-sm', item[mode]]}><span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code></p>
             {/each}
           </div>
         </div>
@@ -49,9 +49,9 @@
 </Specimen>
 
 <Specimen id="mirage/ring-styles">
-  <div data-el="mirage/ring-styles" class="grid gap-4 md:grid-cols-2">
+  <div data-el="mirage/ring-styles" class="grid grid-cols-1 gap-4 md:grid-cols-2">
     {#each [['Hell', 'light'], ['Dunkel', 'dark']] as [label, mode] (mode)}
-      <div class={['grid gap-3 rounded-2xl p-5 sm:grid-cols-2', mode === 'light' ? 'bg-white' : 'bg-night']}>
+      <div class={['grid grid-cols-1 gap-3 rounded-2xl p-5 sm:grid-cols-2', mode === 'light' ? 'bg-white' : 'bg-night']}>
         <p class={['text-xs font-semibold tracking-wider uppercase sm:col-span-2', mode === 'light' ? 'text-gray-500' : 'text-gray-400']}>{label}</p>
         {#each RINGS as ring (ring.role)}
           <div class={['rounded-2xl p-4 text-sm', ring[mode], mode === 'light' ? 'bg-gray-100 text-gray-800' : 'bg-mirage text-white']}>
@@ -142,7 +142,7 @@
 </Specimen>
 
 <Specimen id="mirage/motion-tokens">
-  <div data-el="mirage/motion-tokens" class="grid gap-3 sm:grid-cols-2">
+  <div data-el="mirage/motion-tokens" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
     {#each MOTION as motion (motion.token)}
       <div class="{cell} flex items-center gap-4">
         <span class="grid size-10 shrink-0 place-items-center rounded-full bg-violet-400/30 ring-1 ring-violet-400/70">

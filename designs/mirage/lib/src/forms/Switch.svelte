@@ -28,7 +28,7 @@
 
   const sizes = {
     sm: { track: 'h-4 w-7', thumb: 'size-3 translate-x-0.5 group-aria-checked:translate-x-[0.875rem]' },
-    md: { track: 'h-5 w-8', thumb: 'size-3.5 translate-x-[3px] group-aria-checked:translate-x-[15px]' },
+    md: { track: 'h-5 w-8', thumb: 'size-3.5 translate-x-[0.1875rem] group-aria-checked:translate-x-[0.9375rem]' },
   };
 
   function toggle() {

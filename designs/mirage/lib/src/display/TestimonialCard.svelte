@@ -25,7 +25,7 @@
 {#if variant === 'card'}
   <figure
     data-el="mirage/card-testimonial"
-    class={['relative flex flex-col rounded-2xl border border-gray-200/50 bg-gradient-to-b from-white to-gray-50/50 p-5 dark:border-slate-700/50 dark:from-slate-800/50 dark:to-slate-900/50', className]}
+    class={['h-full', 'relative flex flex-col rounded-2xl border border-gray-200/50 bg-gradient-to-b from-white to-gray-50/50 p-5 dark:border-slate-700/50 dark:from-slate-800/50 dark:to-slate-900/50', className]}
   >
     <blockquote class="flex-1">
       <p class="text-sm leading-relaxed text-gray-700 dark:text-gray-300">{@render children()}</p>
@@ -50,7 +50,7 @@
 {:else}
   <figure
     data-el="mirage/card-feedback"
-    class={['mb-4 break-inside-avoid rounded-xl border border-gray-200/60 bg-white p-4 dark:border-slate-700/60 dark:bg-slate-800/50', className]}
+    class={['h-full', 'mb-4 break-inside-avoid rounded-xl border border-gray-200/60 bg-white p-4 dark:border-slate-700/60 dark:bg-slate-800/50', className]}
   >
     <blockquote class="text-sm leading-relaxed text-gray-600 dark:text-gray-300">{@render children()}</blockquote>
     <figcaption class="mt-3 flex items-center gap-2.5">

@@ -19,7 +19,7 @@
 
 <section data-el="mirage/testimonials-row" class={className} aria-labelledby={headingId}>
   <h2 id={headingId} class="sr-only">{title}</h2>
-  <div class="grid gap-4 md:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
     {#each items as item, i (item.name)}
       <QuoteCard {...item} reveal={{ y: 10, duration: 0.5, delay: i * 0.1, ease: 'power2.out' }} />
     {/each}

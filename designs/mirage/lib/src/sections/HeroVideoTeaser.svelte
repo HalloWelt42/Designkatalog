@@ -4,6 +4,8 @@
   // die Striche wandern dauerhaft: stroke-dashoffset 0 -> 20 in 1.5 s linear), Glas-Abspielknopf, daneben
   // Überzeile, Titel und Vorschau. Gleitet beim Laden von rechts oben herein (1.5 s, circ.out).
   // Steht innerhalb eines relativ gesetzten Titels; Kurve und Punkt erben dessen Schriftfarbe.
+  // Sichtbar ab lg und ab 57rem Breite des Startseiten-Kopfs (Behälter in mirage/hero-home, bei 100 % ab lg
+  // immer erfüllt); bei großer Schrift fehlt sonst der Platz rechts neben dem Titel.
   import { reveal } from '../effects/reveal.js';
   import { loop } from '../effects/loop.js';
   import HeroPlayButton from './HeroPlayButton.svelte';
@@ -22,7 +24,7 @@
 
 <div
   data-el="mirage/hero-video-teaser"
-  class={['group absolute -top-35 -right-65 hidden items-end gap-1 text-left lg:flex 2xl:-top-39', className]}
+  class={['group absolute -top-35 -right-65 hidden items-end gap-1 text-left lg:@min-[57rem]:flex 2xl:-top-39', className]}
   use:reveal={{ x: 10, y: -10, fade: false, duration: 1.5, ease: 'circ.out', trigger: 'load' }}
 >
   <div class="relative top-0.5 -mr-6 flex items-end gap-1 2xl:-top-1">

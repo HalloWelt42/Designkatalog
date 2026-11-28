@@ -23,8 +23,9 @@
   let { href = '#', title, date = '', datetime = '', tone = 'violet', image = true, cover, class: className = '', children } = $props();
 </script>
 
-<a {href} data-el="mirage/card-blog" class={['block rounded-2xl', FOCUS_RING, className]}>
-  <article class="group relative z-0 block overflow-hidden rounded-2xl bg-zinc-200/60 transition duration-300 hover:bg-violet-200/60 dark:bg-mirage dark:hover:bg-violet-500/10">
+<!-- h-full: in einer Reihe alle Karten gleich hoch, Text oben bündig (Raster streckt die Zelle, die Karte füllt sie) -->
+<a {href} data-el="mirage/card-blog" class={['block h-full rounded-2xl', FOCUS_RING, className]}>
+  <article class="group relative z-0 flex h-full flex-col overflow-hidden rounded-2xl bg-zinc-200/60 transition duration-300 hover:bg-violet-200/60 dark:bg-mirage dark:hover:bg-violet-500/10">
     {#if cover}
       <div class="h-48 w-full overflow-hidden">{@render cover()}</div>
     {:else if image}

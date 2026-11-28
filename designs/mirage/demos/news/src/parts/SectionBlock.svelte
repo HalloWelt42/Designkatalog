@@ -13,8 +13,8 @@
 </script>
 
 <section data-el="mirage/news-section-block" class="flex flex-col rounded-2xl bg-gray-100 p-5 dark:bg-mirage" aria-labelledby="ressort-{section.name}">
-  <header class="flex items-center justify-between gap-3">
-    <h3 id="ressort-{section.name}" class="flex items-center gap-2.5 text-lg font-semibold text-gray-900 dark:text-white">
+  <header class="flex flex-wrap items-center justify-between gap-3">
+    <h3 id="ressort-{section.name}" class="flex grow basis-0 items-center gap-2.5 text-lg font-semibold text-gray-900 dark:text-white">
       <span class={['grid size-8 place-items-center rounded-lg', TONE_TILE[section.tone]]} aria-hidden="true"><Icon name={section.icon} class="text-[0.85rem]" /></span>
       {section.name}
     </h3>

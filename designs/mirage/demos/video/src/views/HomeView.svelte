@@ -31,7 +31,7 @@
     {#if continuing.length}
       <section aria-labelledby="weiterschauen" data-el="mirage/video-row">
         <h2 id="weiterschauen" class="text-xl font-bold text-gray-800 lg:text-2xl dark:text-white">Weiterschauen</h2>
-        <ul class="mt-4 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
+        <ul class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3 xl:grid-cols-4">
           {#each continuing as item (item.id)}
             <li><ContinueCard {item} /></li>
           {/each}

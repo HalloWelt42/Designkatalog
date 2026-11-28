@@ -19,8 +19,8 @@
   aria-labelledby="wetter-titel"
 >
   <div class="pointer-events-none absolute -top-10 -right-10 -z-10 size-40 rounded-full bg-white/60 blur-3xl dark:bg-sky-400/15" aria-hidden="true"></div>
-  <header class="flex items-center justify-between gap-3">
-    <h2 id="wetter-titel" class="text-lg font-semibold text-gray-900 dark:text-white">Wetter in {weather.city}</h2>
+  <header class="flex flex-wrap items-center justify-between gap-3">
+    <h2 id="wetter-titel" class="grow basis-0 text-lg font-semibold text-gray-900 dark:text-white">Wetter in {weather.city}</h2>
     <Segmented bind:value={unit} label="Einheit" options={[{ value: 'c', label: '°C' }, { value: 'f', label: '°F' }]} class="shrink-0 bg-white/60 dark:bg-slate-950/40 [&_button]:px-3 [&_button]:py-1.5" />
   </header>
   <div class="mt-4 flex items-center gap-4">

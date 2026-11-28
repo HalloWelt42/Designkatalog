@@ -26,8 +26,8 @@
   const periodic = $derived(tiers.some((tier) => typeof tier.price === 'object'));
   const single = $derived(tiers.length === 1);
   const grids = {
-    2: 'mx-auto grid max-w-3xl gap-6 sm:grid-cols-2',
-    3: 'grid gap-6 sm:grid-cols-2 lg:grid-cols-3',
+    2: 'mx-auto grid grid-cols-1 max-w-3xl gap-6 sm:grid-cols-2',
+    3: 'grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3',
   };
 </script>
 

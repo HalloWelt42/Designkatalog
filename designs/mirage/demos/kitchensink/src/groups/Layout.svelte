@@ -52,7 +52,7 @@
 </Specimen>
 
 <Specimen id="mirage/spacer">
-  <div class="flex items-start gap-6">
+  <div class="flex flex-wrap items-start gap-6">
     {#each [2, 4, 8, 16] as size (size)}
       <div class="flex flex-col items-center">
         <div class={box}>oben</div>

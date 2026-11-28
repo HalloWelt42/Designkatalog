@@ -74,7 +74,7 @@
 
 {#snippet navEnd()}
   <SessionPill />
-  <NavSearch label="Spiel suchen" onclick={openSearch} hotkey class="hidden lg:inline-flex" />
+  <NavSearch label="Spiel suchen" onclick={openSearch} hotkey class="max-lg:hidden" />
   <span class="hidden items-center gap-2 lg:flex" title="Angemeldet als {player.person.name}">
     <Avatar name={player.person.name} size="sm" tone="indigo" class="ring-2 ring-violet-400/60" />
   </span>

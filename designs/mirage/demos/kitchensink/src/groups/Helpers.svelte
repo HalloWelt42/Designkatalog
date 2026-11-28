@@ -19,7 +19,7 @@
 </Specimen>
 
 <Specimen id="mirage/stretched-link">
-  <div class="grid gap-4 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-2">
     {#each ['Erste Karte', 'Zweite Karte'] as title (title)}
       <article class="relative rounded-2xl bg-white/50 p-7 transition duration-200 hover:bg-white/70 dark:bg-slate-950/30 dark:hover:bg-slate-950/80">
         <h3 class="font-medium text-gray-800 dark:text-white"><StretchedLink href="#el-mirage-stretched-link">{title}</StretchedLink></h3>
@@ -36,7 +36,7 @@
 </Specimen>
 
 <Specimen id="mirage/line-clamp">
-  <div class="grid gap-4 md:grid-cols-3">
+  <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
     {#each [2, 3, 4] as lines (lines)}
       <div class={card}>
         <p class="mb-2 text-xs opacity-50">{lines} Zeilen</p>

@@ -60,7 +60,7 @@
 
 <nav data-el={ids[variant]} aria-label={label} class={className}>
   {#if variant === 'simple'}
-    <div class="flex items-center justify-between gap-5 pt-2.5">
+    <div class="flex flex-wrap items-center justify-between gap-x-5 gap-y-3 pt-2.5">
       <button type="button" class={[pill, 'pr-4 pl-3', page <= 1 ? 'cursor-not-allowed opacity-40' : [pillLive, 'hover:-translate-x-0.5']]} disabled={page <= 1} onclick={() => go(page - 1)}>
         <NavArrow flip class="size-3 transition duration-200 group-hover:-translate-x-0.5" />
         {prevLabel}
@@ -72,7 +72,7 @@
       </button>
     </div>
   {:else}
-    <div class="flex items-center justify-between gap-3 sm:hidden">
+    <div class="flex flex-wrap items-center justify-between gap-3 sm:hidden">
       <button type="button" class={[cell, 'rounded-md', page <= 1 ? dead : live]} disabled={page <= 1} onclick={() => go(page - 1)}>{prevLabel}</button>
       <span class="text-sm text-gray-500 dark:text-gray-400">{page} / {pages}</span>
       <button type="button" class={[cell, 'rounded-md', page >= pages ? dead : live]} disabled={page >= pages} onclick={() => go(page + 1)}>{nextLabel}</button>

@@ -21,7 +21,7 @@
     <h2 id="{uid}-title" class="font-semibold text-gray-900 dark:text-white">Besatzung</h2>
     <span class="text-xs text-gray-500 tabular-nums dark:text-gray-400">{onDuty} von {crew.length} im Dienst</span>
   </div>
-  <ul class="mt-4 grid gap-2 @md:grid-cols-2 @3xl:grid-cols-3">
+  <ul class="mt-4 grid grid-cols-1 gap-2 @md:grid-cols-2 @3xl:grid-cols-3">
     {#each crew as member (member.id)}
       <li class={['flex items-center gap-3 rounded-xl bg-white/60 p-2.5 dark:bg-slate-950/40', !member.onDuty && 'opacity-60']}>
         <Avatar name={member.person.name} size="sm" tone={toneFor(member.id)} />

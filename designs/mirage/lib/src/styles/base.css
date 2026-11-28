@@ -7,6 +7,16 @@
   }
   body {
     @apply min-h-screen overflow-x-clip bg-white font-poppins text-gray-900 antialiased dark:bg-night dark:text-white;
+    /* Seitenbreite als benannter Behälter: Abfragen auf seite messen die Breite in rem und erkennen so große Schrift
+       (Variante schrift-gross in theme.css). */
+    container: seite / inline-size;
+  }
+  /* Bei großer Schrift bricht ein Wort, das allein nicht in seine Zeile passt (lange Zusammensetzungen), um,
+     statt abgeschnitten zu werden oder in die Nachbarspalte zu laufen. Bei 100 % bleibt alles wie in der Vorlage. */
+  body > * {
+    @variant schrift-gross {
+      overflow-wrap: break-word;
+    }
   }
   ::selection {
     @apply bg-black text-lavender;

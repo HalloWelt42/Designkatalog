@@ -2,6 +2,8 @@
   // Seitenteil mirage/social-profile-header - Kopf eines Profils: Titelbild als Medienfläche, großer Avatar mit Ring in
   // Kartenfarbe, Name, Kennung, Rolle und Ort, Beschreibung, Zahlen und Knöpfe (Folgen und Nachricht, beim eigenen
   // Profil "Profil bearbeiten").
+  import { Bild } from '@designkatalog/demo-kit';
+  import { titelbild } from '@designkatalog/demo-content';
   import { Avatar, Button, Icon } from '@designkatalog/mirage';
   import { social } from '../lib/social.svelte.js';
   import { navigate } from '../lib/router.svelte.js';
@@ -33,12 +35,13 @@
 </script>
 
 <section data-el="mirage/social-profile-header" aria-label="Profil von {person.name}" class={[CARD, 'overflow-hidden']}>
-  <div class="relative h-36 sm:h-48" style:background={cover(`titel-${person.id}`)} aria-hidden="true">
+  <div class="relative h-36 overflow-hidden sm:h-48" style:background={cover(`titel-${person.id}`)} aria-hidden="true">
+    <Bild bild={titelbild('mirage', 'social')} eager class="absolute inset-0" />
     <div class="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent dark:from-mirage/70"></div>
   </div>
 
   <div class="px-5 pb-6 sm:px-6">
-    <div class="flex items-end justify-between gap-3">
+    <div class="flex flex-wrap items-end justify-between gap-3">
       <Avatar name={person.name} tone={avatarTone[person.id]} size="lg" class="relative -mt-12 ring-4 ring-gray-100 sm:-mt-14 sm:size-28 sm:text-4xl dark:ring-mirage" />
       <div class="flex flex-wrap justify-end gap-2 pt-3">
         {#if isMe}
@@ -70,7 +73,7 @@
       <p class="mt-4 max-w-xl leading-relaxed text-pretty text-gray-600 dark:text-zinc-400">{profile.bio}</p>
     {/if}
 
-    <dl class="mt-5 flex gap-6 sm:gap-8">
+    <dl class="mt-5 flex flex-wrap gap-x-6 gap-y-3 sm:gap-x-8">
       {#each stats as stat (stat.label)}
         <div class="flex flex-col-reverse">
           <dt class="text-sm text-gray-500 dark:text-zinc-500">{stat.label}</dt>

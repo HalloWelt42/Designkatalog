@@ -2,7 +2,7 @@
   // Auswahlmenü in der Steuerleiste (Untertitel, Qualität): runde Taste, Panel öffnet nach oben, Einträge als
   // Auswahl mit Häkchen. Pfeiltasten wandern, Escape schließt und gibt den Fokus an die Taste zurück.
   import { tick } from 'svelte';
-  import { Icon } from '@designkatalog/mirage';
+  import { Icon, keepInViewport } from '@designkatalog/mirage';
 
   /**
    * @type {{ label: string, icon: string, options: Array<{ value: string, label: string }>, value: string,
@@ -81,6 +81,7 @@
   {#if open}
     <div
       bind:this={panel}
+      use:keepInViewport
       id="{uid}-menu"
       role="menu"
       aria-label={label}

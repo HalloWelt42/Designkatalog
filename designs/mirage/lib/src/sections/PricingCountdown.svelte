@@ -47,7 +47,8 @@
     class={['rounded-xl p-4', inset ? 'bg-white/60 dark:bg-white/5' : 'mx-auto w-full max-w-sm bg-gray-100 dark:bg-mirage', className]}
   >
     <p class="text-xs font-semibold tracking-wider text-amber-600 uppercase dark:text-amber-400">{label}</p>
-    <div class="mt-2 grid grid-cols-4 gap-2 text-center">
+    <!-- bei großer Schrift zwei Spalten, damit "Sekunden" in die Zelle passt -->
+    <div class="mt-2 grid grid-cols-4 gap-2 text-center schrift-gross:grid-cols-2">
       {#each parts as part (part.unit)}
         <div>
           <span class="block text-2xl font-bold text-gray-900 tabular-nums dark:text-white">{part.value}</span>

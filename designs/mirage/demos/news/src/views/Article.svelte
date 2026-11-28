@@ -13,7 +13,7 @@
 </script>
 
 <Container class="mt-6 md:mt-10">
-  <div class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
+  <div class="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
     <article class="min-w-0" aria-labelledby="artikel-titel">
       <ArticleHead {story} />
       <div class="mt-8 max-w-3xl"><ArticleBody blocks={bodyOf(story)} /></div>

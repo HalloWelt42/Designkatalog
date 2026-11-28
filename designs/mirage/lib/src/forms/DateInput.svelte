@@ -28,6 +28,7 @@
     inRange,
     spokenDe,
   } from './date.js';
+  import { keepInViewport } from '../overlays/viewport.js';
 
   /**
    * @type {{
@@ -225,6 +226,7 @@
   {#if open}
     <div
       bind:this={panel}
+      use:keepInViewport
       id={panelId}
       role="dialog"
       aria-modal="false"

@@ -18,7 +18,7 @@
   );
   const nominal = $derived(rows.filter((r) => r.status === 'ok').length);
   const uid = $props.id();
-  const tile = 'flex min-h-16 items-center gap-2.5 rounded-xl bg-white/60 p-2.5 dark:bg-slate-950/40';
+  const tile = 'flex h-full min-h-16 items-center gap-2.5 rounded-xl bg-white/60 p-2.5 dark:bg-slate-950/40';
 </script>
 
 <section

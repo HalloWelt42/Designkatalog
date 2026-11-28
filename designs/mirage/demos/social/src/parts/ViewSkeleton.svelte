@@ -44,7 +44,7 @@
       {/each}
     </div>
   {:else if kind === 'chat'}
-    <div class="grid gap-4 md:grid-cols-[16rem_minmax(0,1fr)] xl:grid-cols-[20rem_minmax(0,1fr)]">
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-[16rem_minmax(0,1fr)] xl:grid-cols-[20rem_minmax(0,1fr)]">
       <div class={[CARD, 'space-y-1 p-3']}>
         {#each Array(4) as _, i (i)}
           <div class="flex items-center gap-3 p-2"><Placeholder shape="circle" /><Placeholder shape="text" lines={2} class="flex-1" /></div>

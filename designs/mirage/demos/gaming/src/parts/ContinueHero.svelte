@@ -2,6 +2,8 @@
   // Weiterspielen: großer Kopf der Startansicht mit Titelbild, Leuchtflecken und Lichtlinien,
   // Fortschritt, Leuchtring-Knopf (startet und beendet die Sitzung mit laufender Uhr) und rechts
   // einer Glaskarte mit dem nächsten Erfolg und Freunden im selben Spiel.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { ButtonGlow, Button, Progress, Icon, LiveDot, GlowBlob, LightBeams, AvatarGroup } from '@designkatalog/mirage';
   import { cover } from '../lib/theme.svelte.js';
   import { href } from '../lib/router.svelte.js';
@@ -24,7 +26,7 @@
   aria-labelledby="weiterspielen-title"
   class={['relative isolate overflow-hidden rounded-2xl bg-gray-100 ring-1 ring-black/5 dark:bg-mirage dark:ring-white/10', className]}
 >
-  <div class="absolute inset-0 -z-20" style:background={cover(game.id)} aria-hidden="true"></div>
+  <div class="absolute inset-0 -z-20" style:background={cover(game.id)} aria-hidden="true"><Bild bild={bildFuer(game.id)} eager /></div>
   <div
     class="absolute inset-0 -z-10 bg-gradient-to-t from-gray-100 via-gray-100/85 to-gray-100/10 lg:bg-gradient-to-r lg:via-gray-100/70 lg:to-transparent dark:from-mirage dark:via-mirage/85 dark:to-mirage/10 dark:lg:via-mirage/70 dark:lg:to-transparent"
     aria-hidden="true"
@@ -33,7 +35,7 @@
   <GlowBlob tone="cyan" size={60} blur={100} class="-top-24 right-10 -z-10 opacity-70" drift={{ x: -30, y: 25, duration: 9 }} />
   <LightBeams corner="top-right" count={36} class="opacity-70" />
 
-  <div class="grid min-h-[22rem] items-end gap-6 p-6 sm:min-h-[24rem] sm:p-8 lg:min-h-[26rem] lg:grid-cols-[minmax(0,1fr)_17rem] lg:p-10 xl:grid-cols-[minmax(0,1fr)_19rem]">
+  <div class="grid grid-cols-1 min-h-[22rem] items-end gap-6 p-6 sm:min-h-[24rem] sm:p-8 lg:min-h-[26rem] lg:grid-cols-[minmax(0,1fr)_17rem] lg:p-10 xl:grid-cols-[minmax(0,1fr)_19rem]">
     <div class="min-w-0">
       <p class="inline-flex items-center gap-2 text-sm font-medium tracking-wider text-violet-700 uppercase dark:text-violet-300">
         {#if running}<LiveDot /> Läuft seit {formatClock(session.elapsed)}{:else}<Icon name="clock-rotate-left" class="text-[0.8rem]" /> Weiterspielen{/if}

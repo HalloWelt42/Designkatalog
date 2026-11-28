@@ -2,6 +2,7 @@
   // mirage/panel-steps - nummerierte Schrittliste in einem Panel der Startseite (Vorgabe C13): Zeilen mit
   // halbdurchsichtiger Fläche, links eine Kachel mit Duoton-Symbol in Blau, Violett oder Cyan (Farbbelegung
   // aus Vorgabe 3.4), dann Nummer und Text. Inline-Code im Text über das Feld code.
+  // Unter 12rem Listenbreite (große Schrift auf schmalem Schirm) steht der Text unter Kachel und Nummer.
   import DuoIcon from '../icons/DuoIcon.svelte';
 
   /** @type {{ items: Array<{ icon: string, text: string, code?: string, tone?: 'blue' | 'violet' | 'cyan' }>, class?: string }} */
@@ -14,14 +15,14 @@
   };
 </script>
 
-<ol data-el="mirage/panel-steps" class={['flex flex-col gap-3', className]}>
+<ol data-el="mirage/panel-steps" class={['@container flex flex-col gap-3', className]}>
   {#each items as item, i (i)}
-    <li class="flex items-center gap-3 rounded-2xl bg-white/50 py-3 pr-5 pl-3 font-medium dark:bg-slate-950/30">
+    <li class="flex items-center gap-3 rounded-2xl @max-[12rem]:flex-wrap bg-white/50 py-3 pr-5 pl-3 font-medium dark:bg-slate-950/30">
       <div class={['grid size-10 shrink-0 place-items-center rounded-xl', tiles[item.tone ?? 'blue']]}>
         <DuoIcon name={item.icon} class="size-5" />
       </div>
       <span class="text-gray-400 dark:text-zinc-400">{i + 1}.</span>
-      <span class="text-gray-800 dark:text-white">
+      <span class="text-gray-800 @max-[12rem]:basis-full @max-[12rem]:wrap-anywhere dark:text-white">
         {item.text}
         {#if item.code}<code class="rounded bg-black/5 px-1.5 py-0.5 text-sm dark:bg-white/10">{item.code}</code>{/if}
       </span>

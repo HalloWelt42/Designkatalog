@@ -7,7 +7,7 @@
   let { href = '#', label = 'Video abspielen', class: className = '' } = $props();
 </script>
 
-<div data-el="mirage/hero-video-preview" class={['mt-6 grid place-items-center lg:hidden', className]}>
+<div data-el="mirage/hero-video-preview" class={['mt-6 grid grid-cols-1 place-items-center lg:hidden', className]}>
   <a
     {href}
     class="group relative max-w-full rounded-2xl focus-visible:ring-2 focus-visible:ring-cyan-400/70 focus-visible:outline-none"

@@ -15,7 +15,7 @@
 
 <div
   data-el={variant === 'sky' ? 'mirage/card-cta-sky' : 'mirage/card-cta'}
-  class={[
+  class={['h-full',
     'rounded-2xl text-center',
     variant === 'sky' ? 'bg-gradient-to-br from-blue-50 to-cyan-50 p-8 sm:p-12 dark:from-gray-800 dark:to-gray-900' : 'bg-gray-100 p-10 dark:bg-mirage',
     className,

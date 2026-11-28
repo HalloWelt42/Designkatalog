@@ -49,7 +49,7 @@
       </div>
     </div>
 
-    <div class="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
+    <div class="mt-4 grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,1fr)_18rem] xl:grid-cols-[minmax(0,1fr)_20rem]">
       <div class="flex min-w-0 flex-col gap-5">
         <section
           data-el="mirage/mission-telemetry-detail"
@@ -59,14 +59,14 @@
           <GlowBlob tone="cyan" size={60} blur={100} class="-top-24 -left-10 -z-10 opacity-60" />
           <LightBeams corner="top-right" count={30} />
           <div class="flex flex-wrap items-end justify-between gap-5 p-5 sm:p-6">
-            <div>
+            <div class="min-w-0">
               <p class="flex items-center gap-2 text-sm text-gray-600 dark:text-zinc-400">
                 <Icon name={reading.icon} class="text-[0.8rem]" /> Telemetrie
                 <span class={['rounded-full px-2 py-0.5 text-xs font-medium', PILL[reading.status]]}>{statusText[reading.status]}</span>
               </p>
               <h1 id="detail-title" class="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl dark:text-white">{reading.label}</h1>
               <p class={['mt-3 font-mono text-5xl font-semibold tracking-tight tabular-nums sm:text-6xl', VALUE[reading.status]]}>
-                {formatValue(reading, reading.current)}<span class="ml-2 font-sans text-xl font-medium text-gray-500 dark:text-gray-400">{reading.unit}</span>
+                {formatValue(reading, reading.current)}<wbr /><span class="ml-2 font-sans text-xl font-medium text-gray-500 dark:text-gray-400">{reading.unit}</span>
               </p>
               <p class="mt-2 text-sm text-gray-500 dark:text-gray-400">{limitText(reading)} · Bereich {formatBound(reading.min)} bis {formatBound(reading.max)} {reading.unit}</p>
             </div>

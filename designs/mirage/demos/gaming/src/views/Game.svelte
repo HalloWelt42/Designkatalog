@@ -2,6 +2,8 @@
   // Spielansicht (?seite=spiel&id=g1): großer Kopf, darunter Reiter Übersicht, Erfolge, Rangliste.
   // Rechner: Seitenleiste mit Spielinfo, Freunden im Spiel und weiteren Spielen. Tablet: Seitenleiste
   // unter den Reitern zweispaltig. Der Parameter abschnitt=erfolge oder abschnitt=rangliste öffnet den passenden Reiter.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { Container, Tabs, Stat, Button, Avatar, EmptyState, Breadcrumb, LiveDot } from '@designkatalog/mirage';
   import GameHero from '../parts/GameHero.svelte';
   import Achievements from '../parts/Achievements.svelte';
@@ -34,7 +36,7 @@
     <Breadcrumb items={[{ label: 'Spielhalle', href: href() }, { label: 'Bibliothek', href: href('start', '', 'bibliothek') }, { label: game.title }]} class="mb-4 hidden sm:block" />
     <GameHero {game} />
 
-    <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
+    <div class="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem]">
       <div id={isTab(route.hash) ? route.hash : 'reiter'} class="min-w-0 scroll-mt-24">
         <Tabs tabs={TABS} bind:value={tab} label="Bereiche des Spiels" class="[&_[role=tab]]:min-h-11">
           {#snippet panel(current)}
@@ -62,7 +64,7 @@
         </Tabs>
       </div>
 
-      <aside class="grid content-start gap-5 md:grid-cols-2 lg:grid-cols-1" aria-label="Mehr zum Spiel">
+      <aside class="grid grid-cols-1 content-start gap-5 md:grid-cols-2 lg:grid-cols-1" aria-label="Mehr zum Spiel">
         <section class="rounded-2xl bg-gray-100 p-5 ring-1 ring-black/5 dark:bg-mirage dark:ring-white/10">
           <h2 class="font-semibold text-gray-900 dark:text-white">Über das Spiel</h2>
           <dl class="mt-3 divide-y divide-gray-200 text-sm dark:divide-white/10">
@@ -98,14 +100,14 @@
 
         <section class="rounded-2xl bg-gray-100 p-5 ring-1 ring-black/5 md:col-span-2 lg:col-span-1 dark:bg-mirage dark:ring-white/10">
           <h2 class="font-semibold text-gray-900 dark:text-white">Zuletzt gespielt</h2>
-          <ul class="mt-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-1">
+          <ul class="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3 lg:grid-cols-1">
             {#each more as other (other.id)}
               <li>
                 <a
                   href={href('spiel', other.id)}
                   class="flex min-h-14 items-center gap-3 rounded-xl p-2 transition duration-200 hover:bg-white/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 dark:hover:bg-slate-950/30"
                 >
-                  <span class="size-11 shrink-0 rounded-lg" style:background={cover(other.id)} aria-hidden="true"></span>
+                  <span class="size-11 shrink-0 overflow-hidden rounded-lg" style:background={cover(other.id)} aria-hidden="true"><Bild bild={bildFuer(other.id)} /></span>
                   <span class="min-w-0">
                     <span class="block truncate text-sm font-medium text-gray-900 dark:text-white">{other.title}</span>
                     <span class="block text-xs text-gray-500 dark:text-gray-400">{other.genre} · {other.progress} %</span>

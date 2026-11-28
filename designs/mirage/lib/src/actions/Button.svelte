@@ -67,7 +67,9 @@
   aria-disabled={href && inactive ? 'true' : undefined}
   aria-busy={loading ? 'true' : undefined}
   class={[
-    'group relative inline-flex items-center justify-center font-medium whitespace-nowrap transition duration-200 ease-in-out select-none',
+    // Eine Zeile, solange der Behälter die ganze Beschriftung fasst (min-w-fit: nie schmaler als nötig, Nachbarn
+    // geben zuerst nach); ist der Behälter schmaler, bricht die Beschriftung um statt über den Rand zu laufen
+    'group relative inline-flex max-w-full min-w-fit items-center justify-center text-center font-medium transition duration-200 ease-in-out select-none',
     BUTTON_VARIANTS[variant],
     isText ? TEXT_BUTTON_SIZES[size] : s.box,
     isText ? 'rounded-md' : shape === 'pill' ? 'rounded-full' : s.radius,
@@ -78,7 +80,7 @@
   ]}
   {...rest}
 >
-  <span class={['inline-flex items-center', s.gap, loading && 'opacity-0']}>
+  <span class={['inline-flex items-center wrap-anywhere', s.gap, loading && 'opacity-0']}>
     {#if icon}<Icon name={icon} class={s.icon} />{/if}
     {@render children?.()}
     {#if iconRight}<Icon name={iconRight} class={s.icon} />{/if}

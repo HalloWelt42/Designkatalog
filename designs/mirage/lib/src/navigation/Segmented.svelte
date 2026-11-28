@@ -9,7 +9,8 @@
    * @typedef {{ value: string, label: string, badge?: string, disabled?: boolean }} SegmentOption
    * @type {{ options: SegmentOption[], value?: string, onchange?: (value: string) => void, label?: string, full?: boolean, class?: string }}
    */
-  // full: füllt die ganze Breite, alle Teile gleich breit
+  // full: füllt die ganze Breite, alle Teile gleich breit. Bei großer Schrift (Variante schrift-gross)
+  // brechen die Teile in eine weitere Zeile um statt über den Rand zu laufen, der Radius bleibt rund.
   let { options, value = $bindable(), onchange, label = 'Auswahl', full = false, class: className = '' } = $props();
 
   /** @type {HTMLButtonElement[]} */ const buttons = [];
@@ -35,7 +36,7 @@
   data-el="mirage/segmented"
   role="radiogroup"
   aria-label={label}
-  class={[full ? 'flex w-full' : 'inline-flex', 'items-center gap-1 rounded-full bg-gray-100 p-1 dark:bg-mirage', className]}
+  class={[full ? 'flex w-full' : 'inline-flex', 'max-w-full items-center gap-1 rounded-full bg-gray-100 p-1 schrift-gross:flex-wrap schrift-gross:rounded-[1.75rem] dark:bg-mirage', className]}
 >
   {#each options as option, i (option.value)}
     <button

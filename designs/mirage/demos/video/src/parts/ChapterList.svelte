@@ -25,17 +25,18 @@
   </div>
   <ol class="flex flex-col gap-1">
     {#each rows as row, i (row.at)}
-      <li>
+      <!-- unter 15rem Breite (große Schrift am Telefon) steht das Bild über dem Text -->
+      <li class="@container">
         <button
           type="button"
           onclick={() => onjump(row.at)}
           aria-current={row.active ? 'true' : undefined}
           class={[
-            'flex w-full items-center gap-3 rounded-xl p-2 text-left ring-1 transition duration-200 focus-visible:outline-2 focus-visible:outline-violet-400/70',
+            'flex w-full items-center gap-3 rounded-xl p-2 text-left ring-1 @max-[15rem]:flex-col @max-[15rem]:items-stretch transition duration-200 focus-visible:outline-2 focus-visible:outline-violet-400/70',
             row.active ? 'bg-white ring-black/5 dark:bg-cloud/60 dark:ring-violet-400/30' : 'ring-transparent hover:bg-gray-200/70 dark:hover:bg-haiti',
           ]}
         >
-          <Thumb seed="{itemId}-{row.at}" badge={formatClock(row.length)} ratio={row.active ? row.fill : 0} class="w-28 shrink-0 rounded-lg" />
+          <Thumb seed="{itemId}-{row.at}" badge={formatClock(row.length)} ratio={row.active ? row.fill : 0} class="w-28 shrink-0 rounded-lg @max-[15rem]:w-full" />
           <span class="min-w-0">
             <span class={['block text-xs tabular-nums', row.active ? 'font-semibold text-violet-700 dark:text-violet-300' : 'text-gray-500 dark:text-zinc-400']}>
               {i + 1} · {formatClock(row.at)}{#if row.active} · läuft{/if}

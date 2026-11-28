@@ -24,7 +24,8 @@
   disabled={href ? undefined : disabled}
   aria-disabled={href && disabled ? 'true' : undefined}
   class={[
-    'group relative z-0 inline-flex items-center overflow-hidden rounded-full bg-gray-200 transition duration-200 will-change-transform hover:scale-x-105 dark:bg-slate-800',
+    // min-w-fit und max-w-full wie bei mirage/button: eine Zeile, solange Platz ist, sonst Umbruch im Knopf
+    'group relative z-0 inline-flex max-w-full min-w-fit items-center overflow-hidden rounded-full text-center bg-gray-200 transition duration-200 will-change-transform hover:scale-x-105 dark:bg-slate-800',
     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400/70 focus-visible:ring-offset-2 focus-visible:ring-offset-white dark:focus-visible:ring-offset-night',
     'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 motion-reduce:hover:scale-x-100',
     sizes[size],
@@ -42,5 +43,5 @@
     class="absolute bottom-0 left-1/2 h-1/3 w-4/5 -translate-x-1/2 rounded-full bg-indigo-400/15 opacity-50 blur-md transition-all duration-500 group-hover:h-2/3 group-hover:opacity-100"
     aria-hidden="true"
   ></span>
-  <span class="relative font-medium">{@render children()}</span>
+  <span class="relative font-medium wrap-anywhere">{@render children()}</span>
 </svelte:element>

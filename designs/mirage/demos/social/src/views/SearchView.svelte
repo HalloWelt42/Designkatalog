@@ -29,7 +29,7 @@
         {/each}
       </div>
     </div>
-    <div class="grid gap-4 sm:grid-cols-2 lg:hidden">
+    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:hidden">
       <TrendsPanel />
       <FollowSuggestions />
     </div>

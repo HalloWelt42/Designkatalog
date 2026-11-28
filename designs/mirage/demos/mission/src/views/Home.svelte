@@ -41,14 +41,16 @@
   <div class="console grid gap-4 xl:gap-5">
     <div id="leitstand" class="area-head scroll-mt-24"><MissionHeader /></div>
 
-    <section id="telemetrie" class="area-tele scroll-mt-24" aria-labelledby="telemetrie-title">
+    <section id="telemetrie" class="area-tele @container scroll-mt-24" aria-labelledby="telemetrie-title">
       <div class="mb-3 flex items-baseline justify-between gap-3 px-1">
         <h2 id="telemetrie-title" class="font-semibold text-gray-900 dark:text-white">Telemetrie</h2>
         <p class="text-xs text-gray-500 tabular-nums dark:text-gray-400">
           {telemetry.length} Werte, {warnings ? `${warnings} mit Warnung` : 'alle nominal'} · jede Sekunde neu
         </p>
       </div>
-      <ul class="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6 xl:gap-4">
+      <!-- drei und sechs Spalten nur, wenn der Bereich auch in rem breit genug ist (bei 100 % ab md und xl stets),
+           bei großer Schrift bleiben die Kacheln so breit genug für Bezeichnung und Zustand -->
+      <ul class="grid grid-cols-2 gap-3 md:@min-[40rem]:grid-cols-3 xl:@min-[66rem]:grid-cols-6 xl:gap-4">
         {#each telemetry as reading (reading.id)}
           <li class="flex *:w-full"><TelemetryTile {reading} /></li>
         {/each}

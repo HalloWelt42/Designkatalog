@@ -32,11 +32,13 @@
 </script>
 
 {#if variant === 'neutral'}
+  <!-- Spalte so breit wie die Skizze (12rem), auch wenn sie dafür in den rechten Innenabstand ragt (wie in der Vorlage),
+       aber nie breiter als die Karte: bei großer Schrift schrumpft die Skizze statt abgeschnitten zu werden -->
   <a
     {href}
     data-el="mirage/card-ad"
-    class={[
-      'group relative z-0 grid place-items-center overflow-hidden rounded-2xl bg-gray-100 px-4 pt-10 text-center text-pretty transition duration-200 hover:bg-gray-200/70 hover:ring-1 hover:ring-black/60 dark:bg-mirage dark:hover:bg-haiti dark:hover:ring-cloud',
+    class={['h-full',
+      'group relative z-0 grid grid-cols-[min(max(100%,12rem),calc(100%+1rem))] place-items-center overflow-hidden rounded-2xl bg-gray-100 px-4 pt-10 text-center text-pretty transition duration-200 hover:bg-gray-200/70 hover:ring-1 hover:ring-black/60 dark:bg-mirage dark:hover:bg-haiti dark:hover:ring-cloud',
       FOCUS_RING_OFFSET,
       className,
     ]}
@@ -49,17 +51,17 @@
     <SparkleStar class="absolute top-5 right-6 w-4 -rotate-7 text-white motion-safe:animate-ping dark:w-3 dark:text-slate-300" />
     <SparkleStar class="absolute top-14 left-6 w-3 rotate-5 text-white motion-safe:animate-spin dark:w-2.5 dark:text-slate-300" />
     <SparkleStar class="absolute top-28 right-10 w-2.5 text-white motion-safe:animate-pulse dark:w-2 dark:text-slate-300" />
-    <h3 class="text-lg font-semibold text-gray-800 dark:text-white">{title}</h3>
-    {#if children}<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">{@render children()}</p>{/if}
+    <h3 class="max-w-full text-lg font-semibold text-gray-800 dark:text-white">{title}</h3>
+    {#if children}<p class="mt-2 max-w-full text-sm text-gray-600 dark:text-gray-400">{@render children()}</p>{/if}
     <div class="mt-4 -mb-4 transition duration-200 will-change-transform motion-safe:group-hover:-translate-y-1">
-      <DeviceSketch class="w-48 dark:brightness-80 dark:contrast-150" />
+      <DeviceSketch class="w-48 max-w-full dark:brightness-80 dark:contrast-150" />
     </div>
   </a>
 {:else}
   <a
     {href}
     data-el="mirage/card-ad-gradient"
-    class={['group grid place-items-center rounded-2xl bg-gradient-to-br px-4 py-8 text-center text-pretty transition duration-200', gradients[tone], FOCUS_RING_OFFSET, className]}
+    class={['h-full', 'group grid grid-cols-1 place-items-center rounded-2xl bg-gradient-to-br px-4 py-8 text-center text-pretty transition duration-200', gradients[tone], FOCUS_RING_OFFSET, className]}
   >
     <div class="grid size-14 place-items-center rounded-xl bg-white/20 text-white backdrop-blur-sm"><Icon name={icon} class="text-[1.5rem]" /></div>
     <h3 class="mt-3 text-lg font-bold text-white">{title}</h3>

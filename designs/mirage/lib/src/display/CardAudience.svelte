@@ -23,7 +23,7 @@
   };
 </script>
 
-<div data-el="mirage/card-audience" class={['rounded-2xl bg-gradient-to-br p-8 ring-1', surfaces[tone], className]}>
+<div data-el="mirage/card-audience" class={['h-full', 'rounded-2xl bg-gradient-to-br p-8 ring-1', surfaces[tone], className]}>
   <div class={['flex size-12 items-center justify-center rounded-xl', tiles[tone]]}><Icon name={icon} class="text-[1.375rem]" /></div>
   <h3 class={['mt-4 text-lg font-semibold', titles[tone]]}>{title}</h3>
   {#if children}<p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">{@render children()}</p>{/if}

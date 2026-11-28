@@ -12,7 +12,7 @@
 
 <article
   data-el="mirage/music-album-card"
-  class="group relative rounded-2xl bg-gray-100 p-3 ring-1 ring-transparent transition duration-300 hover:bg-gray-200/70 hover:ring-black/10 dark:bg-mirage dark:hover:bg-haiti dark:hover:ring-cloud/70"
+  class="group relative h-full rounded-2xl bg-gray-100 p-3 ring-1 ring-transparent transition duration-300 hover:bg-gray-200/70 hover:ring-black/10 dark:bg-mirage dark:hover:bg-haiti dark:hover:ring-cloud/70"
 >
   <a {href} class="block rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-violet-400/70">
     <Cover {seed} class="aspect-square w-full rounded-xl shadow-md shadow-black/5 dark:shadow-none" />

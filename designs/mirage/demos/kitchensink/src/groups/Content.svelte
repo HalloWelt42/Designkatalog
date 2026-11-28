@@ -115,14 +115,14 @@ npm run bauen`;
 </Specimen>
 
 <Specimen id="mirage/display-heading">
-  <div class="grid gap-10 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-10 md:grid-cols-2">
     <DisplayHeading parts={['Gestaltet', 'mit Freude']} />
     <DisplayHeading parts={['Gesammelt', 'aus Momenten']} tone="purple" />
   </div>
 </Specimen>
 
 <Specimen id="mirage/display-heading-steps">
-  <div class="grid gap-10 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-10 md:grid-cols-2">
     <DisplayHeading parts={['Gestaltet', 'mit Freude']} steps />
     <DisplayHeading parts={['Gesammelt', 'aus Momenten']} tone="purple" steps />
   </div>
@@ -322,7 +322,7 @@ npm run bauen`;
 </Specimen>
 
 <Specimen id="mirage/figure">
-  <div class="grid gap-6 md:grid-cols-2">
+  <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
     <Figure label="Beispielansicht" caption="Bildunterschrift" tone="violet" />
     <Figure label="Quadratische Ansicht" ratio="square" tone="emerald" />
   </div>

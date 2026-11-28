@@ -35,14 +35,14 @@
   use:revealAction={motion}
 >
   {#if lines}<BlueprintGrid />{/if}
-  <div class={['relative z-10 flex flex-col gap-5', lines && 'pl-5']}>
-    <div class="flex flex-col items-center gap-1 text-center text-pretty 2xs:items-start 2xs:text-left">
+  <div class={['relative z-10 flex max-w-full flex-col gap-5', lines && 'pl-5']}>
+    <div class="flex flex-col items-center gap-1 text-center text-pretty *:max-w-full 2xs:items-start 2xs:text-left">
       {#if kicker}<p class="text-lg text-gray-600 lg:text-xl dark:text-zinc-400">{kicker}</p>{/if}
       <h2 class={titles[size]}>{title}</h2>
     </div>
     {@render children?.()}
   </div>
   {#if aside}
-    <div class="relative z-10">{@render aside()}</div>
+    <div class="relative z-10 max-w-full">{@render aside()}</div>
   {/if}
 </div>

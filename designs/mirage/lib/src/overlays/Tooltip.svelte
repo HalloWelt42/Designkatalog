@@ -2,6 +2,8 @@
   // mirage/tooltip - Kurzinfo: dunkle Pille (dunkel Cloud mit feinem Ring), erscheint beim Überfahren
   // nach kurzer Verzögerung und beim Tastaturfokus sofort, Escape blendet aus.
   // Übergang wie die Kopiermeldung der Vorlage: Deckkraft und scale(.95), 150 ms rein, 75 ms raus.
+  // Nie breiter als das Fenster und beim Öffnen waagrecht in den sichtbaren Bereich gerückt (große Schrift, Randnähe).
+  import { keepInViewport } from './viewport.js';
 
   /**
    * @type {{
@@ -63,8 +65,9 @@
     data-el="mirage/tooltip"
     id={tipId}
     role="tooltip"
+    use:keepInViewport={{ open }}
     class={[
-      'pointer-events-none absolute z-40 w-max max-w-64 rounded-lg bg-zinc-800 px-2.5 py-1.5 text-xs font-medium text-white shadow-xl shadow-black/5 transition motion-reduce:transition-none dark:bg-cloud dark:ring-1 dark:ring-white/10',
+      'pointer-events-none absolute z-40 w-max max-w-[min(16rem,calc(100vw-1rem))] rounded-lg bg-zinc-800 px-2.5 py-1.5 text-xs font-medium text-white shadow-xl shadow-black/5 transition motion-reduce:transition-none dark:bg-cloud dark:ring-1 dark:ring-white/10',
       placements[placement],
       open ? 'scale-100 opacity-100 duration-150 ease-out' : 'scale-95 opacity-0 duration-75 ease-in',
     ]}

@@ -38,7 +38,7 @@
   }
 </script>
 
-<section data-el="mirage/gaming-library" {id} aria-labelledby="{id}-title" class={['scroll-mt-24', className]}>
+<section data-el="mirage/gaming-library" {id} aria-labelledby="{id}-title" class={['@container scroll-mt-24', className]}>
   <div class="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
     <div class="flex flex-col gap-1">
       <p class="text-lg text-gray-600 dark:text-zinc-400">Deine Spiele</p>
@@ -77,7 +77,8 @@
   </div>
 
   {#if visible.length}
-    <ul class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 xl:grid-cols-4">
+    <!-- unter 17rem Breite (große Schrift am Telefon) eine Spalte, damit Marken und Titel in die Kachel passen -->
+    <ul class="mt-5 grid grid-cols-2 gap-3 @max-[17rem]:grid-cols-1 sm:grid-cols-3 sm:gap-4 xl:grid-cols-4">
       {#each visible as game (game.id)}
         <li class="flex *:w-full"><GameTile {game} /></li>
       {/each}

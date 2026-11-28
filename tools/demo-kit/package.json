@@ -9,7 +9,8 @@
     ".": {
       "svelte": "./src/index.js",
       "default": "./src/index.js"
-    }
+    },
+    "./vite-bilder": "./vite-bilder.js"
   },
   "peerDependencies": {
     "svelte": "^5.46.4"

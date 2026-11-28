@@ -2,6 +2,7 @@
   // mirage/toggle-segmented - Umschalter mit zwei oder mehr Teilen (Vorlage E6, Monat/Jahr): graue Pille,
   // die gewählte Taste weiß mit Schatten, dunkel zinc-700. Optional eine kleine Spar-Marke an der Taste.
   // Tastatur: Pfeile wechseln die Wahl, nur die gewählte Taste liegt in der Tab-Folge.
+  // Bei großer Schrift (Variante schrift-gross) brechen die Teile in eine weitere Zeile um.
 
   /**
    * @typedef {{ value: string, label: string, badge?: string, disabled?: boolean }} Option
@@ -36,7 +37,7 @@
   data-el="mirage/toggle-segmented"
   role="radiogroup"
   aria-label={label}
-  class={['inline-flex items-center gap-1 rounded-full bg-gray-100 p-1 dark:bg-mirage', className]}
+  class={['inline-flex max-w-full items-center gap-1 rounded-full bg-gray-100 p-1 schrift-gross:flex-wrap schrift-gross:rounded-[1.75rem] dark:bg-mirage', className]}
 >
   {#each options as option, i (option.value)}
     {@const active = option.value === value}

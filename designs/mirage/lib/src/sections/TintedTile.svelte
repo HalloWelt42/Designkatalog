@@ -40,9 +40,9 @@
   const motion = $derived(reveal === false ? { enabled: false } : { ...starts[tone], duration: 0.7, ease: 'power2.out', ...reveal });
 </script>
 
-<div data-el="mirage/tinted-tile" class={[surfaces[tone], className]} use:revealAction={motion}>
+<div data-el="mirage/tinted-tile" class={['h-full', surfaces[tone], className]} use:revealAction={motion}>
   {#if icon}<Icon name={icon} class={icons[tone]} />{/if}
-  <div class={['flex flex-col items-center text-center text-pretty 2xs:items-start 2xs:text-left', tone === 'indigo' ? 'gap-1.5' : 'gap-1']}>
+  <div class={['flex max-w-full flex-col items-center text-center text-pretty *:max-w-full 2xs:items-start 2xs:text-left', tone === 'indigo' ? 'gap-1.5' : 'gap-1']}>
     {#if kicker}<p class="text-lg text-[#9FA382] lg:text-xl dark:text-zinc-400">{kicker}</p>{/if}
     <h3 class={wide ? 'text-2xl font-bold text-gray-800 dark:text-white' : 'text-xl font-semibold text-gray-800 2xl:text-2xl dark:text-white'}>
       {title}

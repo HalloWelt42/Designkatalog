@@ -2,6 +2,8 @@
   // Kopf der Spielansicht: Titelbild über die volle Breite mit Lichtlinien und Leuchtflecken, Genre und
   // Schlagworte, großer Titel, Bewertung, Spielerzahl, Spielen-Knopf (startet und beendet die Sitzung),
   // Merken und Link kopieren; rechts (am Telefon darunter) eine Glaskarte mit Fortschritt und Zahlen.
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import { Badge, ButtonGlow, IconButton, Icon, LiveDot, Progress, GlowBlob, LightBeams } from '@designkatalog/mirage';
   import { cover } from '../lib/theme.svelte.js';
   import { href } from '../lib/router.svelte.js';
@@ -30,7 +32,7 @@
   data-el="mirage/gaming-game-hero"
   class="relative isolate overflow-hidden rounded-2xl bg-gray-100 ring-1 ring-black/5 dark:bg-mirage dark:ring-white/10"
 >
-  <div class="absolute inset-0 -z-20" style:background={cover(game.id)} aria-hidden="true"></div>
+  <div class="absolute inset-0 -z-20" style:background={cover(game.id)} aria-hidden="true"><Bild bild={bildFuer(game.id)} eager /></div>
   <div
     class="absolute inset-0 -z-10 bg-gradient-to-t from-gray-100 via-gray-100/80 to-gray-100/0 dark:from-mirage dark:via-mirage/80 dark:to-mirage/0"
     aria-hidden="true"
@@ -50,7 +52,7 @@
     </a>
   </div>
 
-  <div class="grid items-end gap-6 px-5 pt-28 pb-6 sm:px-8 sm:pt-36 sm:pb-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:px-10 lg:pt-44 lg:pb-10">
+  <div class="grid grid-cols-1 items-end gap-6 px-5 pt-28 pb-6 sm:px-8 sm:pt-36 sm:pb-8 lg:grid-cols-[minmax(0,1fr)_20rem] lg:px-10 lg:pt-44 lg:pb-10">
     <div class="min-w-0">
       <div class="flex flex-wrap items-center gap-2">
         <Badge variant="category" icon="gamepad">{game.genre}</Badge>
@@ -66,7 +68,7 @@
       </p>
 
       <div class="mt-6 flex flex-wrap items-center gap-3">
-        <ButtonGlow size="lg" onclick={() => togglePlay(game.id)} aria-pressed={running} class="min-w-44 justify-center">
+        <ButtonGlow size="lg" onclick={() => togglePlay(game.id)} aria-pressed={running} class="min-w-[min(11rem,100%)]! justify-center">
           <span class="inline-flex items-center gap-2.5 text-base text-gray-900 dark:text-white">
             {#if running}<LiveDot />{:else}<Icon name="play" class="text-[0.9rem]" />{/if}
             {running ? `Anhalten ${formatClock(session.elapsed)}` : 'Spielen'}
