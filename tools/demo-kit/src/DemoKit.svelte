@@ -21,6 +21,7 @@
   } from './prefs.svelte.js';
   import NameInspector from './NameInspector.svelte';
   import { springeZu, empfangeSpruenge } from './springe.js';
+  import { beobachteUntereLeiste } from './ausweichen.js';
 
   /**
    * @type {{
@@ -61,6 +62,8 @@
     } catch {}
   }
   const embedded = isEmbedded();
+  // Hat die Seite unten eine eigene Leiste (Abspielleiste, Reiterleiste), rückt die Werkzeugleiste darüber
+  let untereLeiste = $state(0);
 
   const themeOptions = [
     { value: 'light', label: 'Hell', icon: 'fa-sun' },
@@ -87,7 +90,9 @@
     const offSync = syncPrefsAcrossWindows();
     // eingebettet in die Katalog-Ansicht: deren Schnellsuche lässt diese Seite springen
     const offSprung = empfangeSpruenge();
+    const offLeiste = embedded ? () => {} : beobachteUntereLeiste((h) => (untereLeiste = h));
     return () => {
+      offLeiste();
       offSystem();
       offSync();
       offSprung();
@@ -106,7 +111,7 @@
 <svelte:window onkeydown={onKey} />
 
 {#if !embedded}
-<div class="kit" class:closed={!open} data-demo-kit role="toolbar" aria-label="Darstellung">
+<div class="kit" class:closed={!open} data-demo-kit role="toolbar" aria-label="Darstellung" style:--kit-ausweichen="{untereLeiste}px">
   {#if open}
     {#if catalogHref}
       <a class="tool" href={catalogHref} title="Zurück zum Katalog">
@@ -195,7 +200,9 @@
     --kit-active: #6aa1ff;
     position: fixed;
     right: 0.75rem;
-    bottom: 0.75rem;
+    /* über einer unteren Leiste der Seite, sonst 12 px über dem Rand */
+    bottom: calc(var(--kit-ausweichen, 0px) + 0.75rem);
+    transition: bottom 0.2s ease;
     z-index: 2147483000;
     display: flex;
     flex-wrap: wrap;
