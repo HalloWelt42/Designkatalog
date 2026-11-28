@@ -1,6 +1,7 @@
 <script>
-  // Kopfleiste aller Katalogseiten: Marke, Bereiche (Designs, Ansicht), Darstellung.
-  // Die Verweise folgen dem gewählten Design (kontext): Ansicht mit seiner Vorschauseite, Designs mit diesem Design gewählt.
+  // Kopfleiste aller Katalogseiten: Marke, Bereiche (Designs, Ansicht, Kitchensink), Darstellung.
+  // Die Verweise folgen dem gewählten Design (kontext): Designs mit diesem Design gewählt, Ansicht mit seiner
+  // Vorschauseite, Kitchensink mit seinem Kitchensink in der Ansicht (nur wenn das Design eins hat).
   // Elemente aller Designs findet die Schnellsuche der Ansicht.
   import catalog from 'virtual:catalog';
   import PrefsControls from './PrefsControls.svelte';
@@ -9,6 +10,9 @@
 
   /** @type {{ active: 'designs' | 'design', children?: import('svelte').Snippet }} */
   let { active, children } = $props();
+
+  /** Kennung der Kitchensink-Seite eines Designs (tools/demo-themes.json) */
+  const KITCHENSINK = 'kitchensink';
 
   const design = $derived(catalog.designs.find((d) => d.slug === kontext.design));
   const sections = $derived([
@@ -19,6 +23,9 @@
       icon: 'fa-display',
       href: design ? ansichtAdresse(design.slug, startseiteDer(design)) : `${BASIS}ansicht/`,
     },
+    ...(design?.demos.some((d) => d.slug === KITCHENSINK)
+      ? [{ id: 'kitchensink', title: 'Kitchensink', icon: 'fa-shapes', href: ansichtAdresse(design.slug, KITCHENSINK) }]
+      : []),
   ]);
 </script>
 
