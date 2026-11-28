@@ -50,7 +50,7 @@ node tools/build-pages.mjs
 
 ## Gesamtbild je Design
 
-Die Startseite zeigt je Design genau ein gebautes Bild: die Vorschauseite (`preview` in `design.json`) auf Laptop und Telefon in Metalloptik. Das Bild liegt als `designs/<design>/preview.png` im Repo und wird neu gebaut mit:
+Die Startseite zeigt je Design genau ein gebautes Bild, hell und dunkel: die Vorschauseite (`preview` in `design.json`) auf Laptop und Telefon in Metalloptik. Das Bild liegt als `designs/<design>/preview-dark.png und preview-light.png` im Repo und wird neu gebaut mit:
 
 ```bash
 node tools/build-pages.mjs

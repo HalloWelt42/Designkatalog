@@ -20,10 +20,12 @@ run('npm run build -w katalog', ROOT);
 cpSync(join(ROOT, 'katalog', 'dist'), SITE, { recursive: true });
 
 for (const { slug, base, demos } of readDesigns()) {
-  // Gesamtbild des Designs (gebaut mit tools/preview/build-previews.mjs, liegt im Repo)
-  if (existsSync(join(base, 'preview.png'))) {
+  // Gesamtbilder des Designs, hell und dunkel (gebaut mit tools/preview/build-previews.mjs, liegen im Repo)
+  for (const thema of ['dark', 'light']) {
+    const bild = join(base, `preview-${thema}.png`);
+    if (!existsSync(bild)) continue;
     mkdirSync(join(SITE, 'designs', slug), { recursive: true });
-    cpSync(join(base, 'preview.png'), join(SITE, 'designs', slug, 'preview.png'));
+    cpSync(bild, join(SITE, 'designs', slug, `preview-${thema}.png`));
   }
   for (const demo of demos) {
     console.log(`== Demo ${slug}/${demo}`);

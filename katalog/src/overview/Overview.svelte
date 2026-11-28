@@ -1,9 +1,9 @@
 <script>
-  // Startseite: oben eine Leiste mit kleinen Bildkacheln aller Designs, darunter die Vollansicht des gewählten
-  // (gebautes Gesamtbild: Laptop und Telefon). Die Wahl steht in der Adresse (?d=<design>), Pfeiltasten wechseln.
+  // Startseite wie eine App, ohne Rollen der Seite: oben die Kopfleiste, darunter die Leiste mit kleinen Bildkacheln
+  // aller Designs (rollt bei vielen Designs nur in sich), den Rest füllt die Vollansicht des gewählten Designs.
+  // Die Wahl steht in der Adresse (?d=<design>), Pfeiltasten wechseln.
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
-  import SiteFooter from '../shared/SiteFooter.svelte';
   import DesignThumb from './DesignThumb.svelte';
   import DesignStage from './DesignStage.svelte';
 
@@ -39,51 +39,66 @@
   }
 </script>
 
-<SiteHeader root="./" active="designs" />
+<div class="app">
+  <SiteHeader root="./" active="designs" />
 
-<main class="wrap">
-  <div class="head">
-    <h1>Designs <span class="muted count">{catalog.designs.length}</span></h1>
-    {#if catalog.designs.length > 1}
-      <label class="search">
-        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        <span class="sr">Designs suchen</span>
-        <input type="search" placeholder="Design, Schrift oder Schlagwort" bind:value={query} />
-      </label>
+  <main class="wrap body">
+    <div class="head">
+      <h1>Designs <span class="muted count">{catalog.designs.length}</span></h1>
+      {#if catalog.designs.length > 1}
+        <label class="search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <span class="sr">Designs suchen</span>
+          <input type="search" placeholder="Design, Schrift oder Schlagwort" bind:value={query} />
+        </label>
+      {/if}
+    </div>
+
+    <div class="strip" role="radiogroup" aria-label="Design wählen" tabindex="-1" {onkeydown}>
+      {#each designs as design (design.slug)}
+        <DesignThumb {design} selected={design.slug === selected} onselect={() => choose(design.slug)} />
+      {:else}
+        <p class="muted">Kein Design passt zur Suche.</p>
+      {/each}
+    </div>
+
+    {#if current}
+      <DesignStage design={current} version={catalog.version} />
     {/if}
-  </div>
-
-  <div class="strip" role="radiogroup" aria-label="Design wählen" tabindex="-1" {onkeydown}>
-    {#each designs as design (design.slug)}
-      <DesignThumb {design} selected={design.slug === selected} onselect={() => choose(design.slug)} />
-    {:else}
-      <p class="muted">Kein Design passt zur Suche.</p>
-    {/each}
-  </div>
-
-  {#if current}
-    <DesignStage design={current} />
-  {/if}
-</main>
-
-<SiteFooter root="./" />
+  </main>
+</div>
 
 <style>
+  :global(body) {
+    overflow: hidden;
+  }
+  .app {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+  }
+  .body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.75rem;
+    min-height: 0;
+    padding-block: 0.75rem;
+  }
   .head {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 0.75rem 1.5rem;
-    margin: 1.5rem 0 1rem;
+    gap: 0.5rem 1.5rem;
   }
   h1 {
     margin: 0;
-    font-size: 1.75rem;
+    font-size: 1.5rem;
     font-weight: 600;
   }
   .count {
-    font-size: 1.125rem;
+    font-size: 1.0625rem;
     font-weight: 400;
   }
   .search {
@@ -107,7 +122,7 @@
   .search input {
     flex: 1;
     min-width: 0;
-    min-height: 2.75rem;
+    min-height: 2.5rem;
     border: 0;
     background: transparent;
     color: inherit;
@@ -117,12 +132,15 @@
   .search input:focus {
     outline: none;
   }
-  /* Leiste der kleinen Kacheln: bricht bei vielen Designs in weitere Reihen um, rollt nie seitlich */
+  /* Leiste der kleinen Kacheln: höchstens rund zwei Reihen hoch, rollt bei vielen Designs nur in sich */
   .strip {
+    flex: none;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
-    gap: 0.75rem;
-    padding: 0.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+    gap: 0.6rem;
+    max-height: min(30vh, 16rem);
+    overflow-y: auto;
+    padding: 0.6rem;
     border: 1px solid var(--line);
     border-radius: calc(var(--radius) * 2);
     background: var(--surface);

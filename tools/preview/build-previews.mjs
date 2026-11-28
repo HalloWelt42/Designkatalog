@@ -2,7 +2,8 @@
 // Baut je Design das Gesamtbild für die Startseite des Katalogs: die Vorschauseite des Designs (design.json "preview")
 // auf dem Rechner (1440 x 900) und dem Telefon (382 x 779 unter der Statusleiste), eingesetzt in die Gerätebühne
 // (buehne.html, 2400 x 1400, aufgenommen bis 1250),
-// verkleinert auf 1600 Punkte Breite. Ergebnis: designs/<design>/preview.png (wird committet, der Bau kopiert es).
+// verkleinert auf 1600 Punkte Breite, je einmal hell und dunkel.
+// Ergebnis: designs/<design>/preview-dark.png und preview-light.png (werden committet, der Bau kopiert sie).
 //
 //   node tools/build-pages.mjs                  # vorher: alle Seiten nach _site/ bauen
 //   node tools/preview/build-previews.mjs        # alle Designs
@@ -94,53 +95,60 @@ async function geraet(breite, hoehe, telefon) {
   });
 }
 
+
+/** Ein Gesamtbild: Seite im Modus thema auf Rechner und Telefon, eingesetzt in die Bühne. */
+async function aufnehmen(slug, base, demo, thema) {
+  const url = `${BASIS}/site/designs/${slug}/${demo}/?aufnahme`;
+
+  // Einstellungen für die Aufnahme setzen (Erscheinungsbild, 100 %, keine Namen)
+  await lade(`${BASIS}/site/`, 300);
+  await seite.rufe('Runtime.evaluate', {
+    expression: `localStorage.setItem('designkatalog:prefs', JSON.stringify({ theme: '${thema}', scale: 1, names: false }))`,
+  });
+
+  await geraet(1440, 900, false);
+  await lade(url, 3500);
+  await foto(join(ARBEIT, `${slug}-${thema}-rechner.png`));
+
+  await geraet(382, 779, true);
+  await lade(url, 3500);
+  await foto(join(ARBEIT, `${slug}-${thema}-telefon.png`));
+  // Grundfarbe der Seite für die Statusleiste des Telefons
+  const { result } = await seite.rufe('Runtime.evaluate', {
+    expression: `getComputedStyle(document.body).backgroundColor`,
+    returnByValue: true,
+  });
+  const grund = result.value;
+
+  await seite.rufe('Emulation.setTouchEmulationEnabled', { enabled: false });
+  await seite.rufe('Emulation.setDeviceMetricsOverride', { width: 2400, height: 1400, deviceScaleFactor: 1, mobile: false });
+  await seite.rufe('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
+  const dunkel = thema === 'dark';
+  const buehne = new URLSearchParams({
+    rechner: `/arbeit/${slug}-${thema}-rechner.png`,
+    telefon: `/arbeit/${slug}-${thema}-telefon.png`,
+    grund,
+    schrift: dunkel ? '#ffffff' : '#111111',
+  });
+  await lade(`${BASIS}/buehne.html?${buehne}`, 300);
+  await seite.rufe('Runtime.evaluate', { expression: 'window.bereit', awaitPromise: true });
+  await warte(200);
+  const gross = join(ARBEIT, `${slug}-${thema}-buehne.png`);
+  await foto(gross, BUEHNE_AUSSCHNITT);
+  await seite.rufe('Emulation.setDefaultBackgroundColorOverride', {});
+
+  const ziel = join(base, `preview-${thema}.png`);
+  execFileSync('sips', ['--resampleWidth', String(ZIELBREITE), gross, '--out', ziel], { stdio: 'ignore' });
+  console.log(`${slug}: ${demo}, ${thema} -> designs/${slug}/preview-${thema}.png (${Math.round(statSync(ziel).size / 1024)} KB)`);
+}
+
 try {
   for (const { slug, base, manifest } of readDesigns()) {
     if (nur && slug !== nur) continue;
     const demo = manifest.preview ?? 'kitchensink';
-    const thema = manifest.previewTheme ?? 'dark';
-    const url = `${BASIS}/site/designs/${slug}/${demo}/?aufnahme`;
-
-    // Einstellungen für die Aufnahme setzen (Erscheinungsbild, 100 %, keine Namen)
-    await lade(`${BASIS}/site/`, 300);
-    await seite.rufe('Runtime.evaluate', {
-      expression: `localStorage.setItem('designkatalog:prefs', JSON.stringify({ theme: '${thema}', scale: 1, names: false }))`,
-    });
-
-    await geraet(1440, 900, false);
-    await lade(url, 3500);
-    await foto(join(ARBEIT, `${slug}-rechner.png`));
-
-    await geraet(382, 779, true);
-    await lade(url, 3500);
-    await foto(join(ARBEIT, `${slug}-telefon.png`));
-    // Grundfarbe der Seite für die Statusleiste des Telefons
-    const { result } = await seite.rufe('Runtime.evaluate', {
-      expression: `getComputedStyle(document.body).backgroundColor`,
-      returnByValue: true,
-    });
-    const grund = result.value;
-
-    await seite.rufe('Emulation.setTouchEmulationEnabled', { enabled: false });
-    await seite.rufe('Emulation.setDeviceMetricsOverride', { width: 2400, height: 1400, deviceScaleFactor: 1, mobile: false });
-    await seite.rufe('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
-    const dunkel = thema === 'dark';
-    const buehne = new URLSearchParams({
-      rechner: `/arbeit/${slug}-rechner.png`,
-      telefon: `/arbeit/${slug}-telefon.png`,
-      grund,
-      schrift: dunkel ? '#ffffff' : '#111111',
-    });
-    await lade(`${BASIS}/buehne.html?${buehne}`, 300);
-    await seite.rufe('Runtime.evaluate', { expression: 'window.bereit', awaitPromise: true });
-    await warte(200);
-    const gross = join(ARBEIT, `${slug}-buehne.png`);
-    await foto(gross, BUEHNE_AUSSCHNITT);
-    await seite.rufe('Emulation.setDefaultBackgroundColorOverride', {});
-
-    const ziel = join(base, 'preview.png');
-    execFileSync('sips', ['--resampleWidth', String(ZIELBREITE), gross, '--out', ziel], { stdio: 'ignore' });
-    console.log(`${slug}: ${demo}, ${thema} -> designs/${slug}/preview.png (${Math.round(statSync(ziel).size / 1024)} KB)`);
+    for (const thema of ['dark', 'light']) {
+      await aufnehmen(slug, base, demo, thema);
+    }
   }
   if (fehler.length) console.warn('Fehler in Seiten:\n' + [...new Set(fehler)].join('\n'));
 } finally {

@@ -5,12 +5,25 @@
 // - jede Kennung im Verzeichnis kommt im Code vor (Bibliothek oder Demos)
 // - keine doppelten Kennungen, jede Gruppe ist definiert
 
+import { execSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { ROOT, readDesigns, readInventory, readRegistry, coverage } from './designs.mjs';
 
 // --group <id>: nur Elemente dieser Gruppe prüfen (für Arbeiten an einer einzelnen Gruppe)
-const groupArg = process.argv.includes('--group') ? process.argv[process.argv.indexOf('--group') + 1] : null;
+// --design <slug>: nur dieses Design; --staged: nur Designs mit vorgemerkten Änderungen (Haken vor dem Commit),
+// damit ein halbfertiges, noch nicht vorgemerktes Design einen Commit an anderer Stelle nicht blockiert
+const argValue = (name) => (process.argv.includes(name) ? process.argv[process.argv.indexOf(name) + 1] : null);
+const groupArg = argValue('--group');
+const designArg = argValue('--design');
+const stagedDesigns = process.argv.includes('--staged')
+  ? new Set(
+      execSync('git diff --cached --name-only', { cwd: ROOT, encoding: 'utf8' })
+        .split('\n')
+        .filter((f) => f.startsWith('designs/'))
+        .map((f) => f.split('/')[1]),
+    )
+  : null;
 
 const inventory = readInventory();
 const kinds = new Set(inventory.kinds.map((k) => k.id));
@@ -33,6 +46,8 @@ const fail = (msg) => {
 };
 
 for (const { slug, base } of readDesigns()) {
+  if (designArg && slug !== designArg) continue;
+  if (stagedDesigns && !stagedDesigns.has(slug)) continue;
   if (!existsSync(join(base, 'lib', 'elements', 'groups.json'))) {
     fail(`${slug}: lib/elements/groups.json fehlt`);
     continue;

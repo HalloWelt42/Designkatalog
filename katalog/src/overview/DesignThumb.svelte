@@ -1,7 +1,16 @@
 <script>
   // Kleine Kachel in der Leiste der Startseite: Gesamtbild verkleinert und Name; gewählt mit Akzentrahmen.
+  import { prefs, isDark } from '@designkatalog/demo-kit';
+
   /** @type {{ design: any, selected: boolean, onselect: () => void }} */
   let { design, selected, onselect } = $props();
+
+  // Bild passend zum Erscheinungsbild des Katalogs
+  const image = $derived.by(() => {
+    void prefs.theme;
+    const mode = isDark() ? 'dark' : 'light';
+    return design.previewImages?.[mode] ?? design.previewImages?.dark ?? design.previewImages?.light;
+  });
 </script>
 
 <button
@@ -14,8 +23,8 @@
   data-slug={design.slug}
   onclick={onselect}
 >
-  {#if design.previewImage}
-    <img src="./{design.previewImage}" alt="" loading="lazy" width="1600" height="833" />
+  {#if image}
+    <img src="./{image}" alt="" loading="lazy" width="1600" height="833" />
   {:else}
     <span class="palette" aria-hidden="true">
       {#each design.palette as color (color.name)}<span style:background={color.value}></span>{/each}
