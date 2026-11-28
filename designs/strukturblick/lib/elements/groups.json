@@ -1,0 +1,18 @@
+{
+  "design": "strukturblick",
+  "groups": [
+    { "id": "foundations", "name": "Grundlagen", "summary": "Rohpalette, Rollenfarben, Typfarben, Schriftstufen, Abstände, Ecken, Flächenrezepte mit Licht und Tiefe, Bewegung, Symbole" },
+    { "id": "layout", "name": "Layout", "summary": "Container, Raster mit Containerabfragen, Spaltenabstände, Stapel, Haarlinien als Trenner, Seitenverhältnis" },
+    { "id": "content", "name": "Inhalt", "summary": "Überschriften, Etiketten, Langtext, Code, Tasten, Tabellen, Abbildungen" },
+    { "id": "actions", "name": "Aktionen", "summary": "Knöpfe, Symbolknöpfe, Umschalter, Segmentwahl, Knopfgruppen, Verweise, Schließen" },
+    { "id": "forms", "name": "Formulare", "summary": "Eingelassene Felder, Haken, Kernwahl, Schalter, Regler, Gruppen, Prüfung" },
+    { "id": "navigation", "name": "Navigation", "summary": "Kopfleiste, Dokumentreiter, Seitenleiste, Ansichtsreiter, Pfad, Seitenwahl" },
+    { "id": "display", "name": "Anzeige", "summary": "Format- und Typmarken, Hinweismarken, Chips, Zähler, Lampen, Karten, Kennzahlen, Listen" },
+    { "id": "feedback", "name": "Rückmeldung", "summary": "Hinweisbänder, Meldung mit Rückgängig, Fortschritt in Blöcken, Lader, Leer- und Fehlerzustände" },
+    { "id": "overlays", "name": "Überlagerungen", "summary": "Dialog, Blatt, Kontextmenü, Kurzinfo, Infofenster" },
+    { "id": "sections", "name": "Abschnitte", "summary": "Galerie, Kopfbereich, Handlungsaufruf, Fußleiste, Dokuseite" },
+    { "id": "effects", "name": "Effekte", "summary": "Lichtkanten, Leuchten, Akzentschrift mit Schein, Ausblendmaske, Punktraster und Schraffur" },
+    { "id": "helpers", "name": "Hilfen", "summary": "Fokusring, Vorlesertext, Kürzen, klickbare Flächen, Pfeiltasten, Fokusfalle, Lage im Fenster" },
+    { "id": "pages", "name": "Seitenteile", "summary": "Zusammengesetzte Teile der Beispielseiten, je Seite verzeichnet" }
+  ]
+}

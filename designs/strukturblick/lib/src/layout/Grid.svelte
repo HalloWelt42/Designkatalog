@@ -1,0 +1,32 @@
+<script>
+  // strukturblick/grid - Raster mit minmax(0, 1fr). Spaltenzahl fest, je Feldbreite (Containerabfrage) oder als
+  // Mindestbreite (so viele Spalten wie passen). Die Wurzel ist der Container, das Raster liegt darin.
+  // Einträge einer Reihe werden gleich hoch (items-stretch); Karten darin nehmen h-full.
+  import { GRID_COLS, GRID_MIN, GAP, GAP_X, GAP_Y } from './classes.js';
+  import { responsive } from './responsive.js';
+
+  /**
+   * @type {{
+   *   cols?: number | Record<string, number>, min?: 12 | 16 | 20 | 24,
+   *   gap?: number, gapX?: number, gapY?: number,
+   *   as?: string, class?: string, children: import('svelte').Snippet
+   * }}
+   */
+  let { cols = 2, min, gap = 3, gapX, gapY, as = 'div', class: className = '', children } = $props();
+</script>
+
+<div data-el="strukturblick/grid" class="@container min-w-0">
+  <svelte:element
+    this={as}
+    class={[
+      'grid items-stretch',
+      min ? GRID_MIN[min] : responsive(cols, GRID_COLS),
+      GAP[gap],
+      gapX !== undefined && GAP_X[gapX],
+      gapY !== undefined && GAP_Y[gapY],
+      className,
+    ]}
+  >
+    {@render children()}
+  </svelte:element>
+</div>

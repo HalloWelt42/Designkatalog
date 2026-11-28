@@ -1,0 +1,84 @@
+{
+  "elements": [
+    {
+      "id": "strukturblick/video-feature",
+      "kind": "page-part",
+      "name": "Featured title",
+      "de": "Im Blick",
+      "summary": "Erhabene Tafel mit dem hervorgehobenen Titel: großes Bild in der Mulde, Art, Jahr, Dauer und Freigabe, Kurztext, Stand und die Knöpfe Abspielen bzw. Weiterschauen und Merken.",
+      "aliases": ["Hervorgehoben", "Empfehlung", "Hero", "Featured", "Spotlight"]
+    },
+    {
+      "id": "strukturblick/video-row",
+      "kind": "page-part",
+      "name": "Media row",
+      "de": "Reihe",
+      "summary": "Reihe der Mediathek mit Etikett, Anzahl und Verweis, darunter Videokarten im Raster nach Feldbreite (eine bis vier Spalten).",
+      "aliases": ["Regal", "Kategorie", "Leiste", "Row", "Shelf"]
+    },
+    {
+      "id": "strukturblick/video-card",
+      "kind": "page-part",
+      "name": "Video card",
+      "de": "Videokarte",
+      "summary": "Karte mit Vorschaubild und Dauer in Mono, Titel, Art und Folge, bei angefangenen Titeln Stand als Balken mit Restzeit, im Fuß Jahr und Merken; führt zur Abspielseite.",
+      "aliases": ["Vorschau", "Kachel", "Thumbnail", "Video tile"]
+    },
+    {
+      "id": "strukturblick/video-overview",
+      "kind": "page-part",
+      "name": "Library figures",
+      "de": "Mediathek in Zahlen",
+      "summary": "Titelbild der Leinwand als Abbildung, daneben Kennzahlen (Titel, Spielzeit, angefangen, gemerkt) und die Anteile der Arten als Band mit Legende.",
+      "aliases": ["Überblick", "Statistik", "Kennzahlen", "Overview"]
+    },
+    {
+      "id": "strukturblick/video-player",
+      "kind": "page-part",
+      "name": "Video player",
+      "de": "Abspieler",
+      "summary": "Bild des Titels in 16:9 mit großem Abspielknopf und Kapitelmarke, darunter Zeitregler, Abspielen und Anhalten, 10 s zurück und vor, Zeit in Mono, Ton und Lautstärke, Untertitel und Qualität; die Uhr läuft mit, Leertaste schaltet.",
+      "aliases": ["Wiedergabe", "Videoplayer", "Player", "Playback"]
+    },
+    {
+      "id": "strukturblick/video-chapters",
+      "kind": "page-part",
+      "name": "Chapter list",
+      "de": "Kapitel",
+      "summary": "Kapitel mit Nummer, Name, Startzeit und Dauer in Mono; das laufende Kapitel ist gewählt und folgt der Uhr, ein Klick oder Enter springt dorthin.",
+      "aliases": ["Kapitelmarken", "Abschnitte", "Chapters", "Timestamps"]
+    },
+    {
+      "id": "strukturblick/video-up-next",
+      "kind": "page-part",
+      "name": "Title list",
+      "de": "Als Nächstes",
+      "summary": "Erhabene Zeilen mit Vorschaubild, Titel, Art und Dauer oder Stand; jede Zeile führt zur Abspielseite. Als Nächstes neben dem Abspieler, Weiterschauen im Inspektor.",
+      "aliases": ["Nächste Titel", "Warteschlange", "Up next", "Queue"]
+    },
+    {
+      "id": "strukturblick/video-continue",
+      "kind": "page-part",
+      "name": "Continue watching table",
+      "de": "Weiterschauen",
+      "summary": "Tabelle der angefangenen Titel mit Vorschaubild, Art, Stand als Balken und Prozent, Restzeit in Mono und Fortsetzen; ohne angefangene Titel ein Leerzustand.",
+      "aliases": ["Angefangen", "Fortsetzen", "Continue watching", "Resume"]
+    },
+    {
+      "id": "strukturblick/video-catalog",
+      "kind": "page-part",
+      "name": "Title catalog",
+      "de": "Alle Titel",
+      "summary": "Werkzeugzeile mit Suche, Sortierung und Wahl der Art samt Anzahl und Merkliste, darunter Trefferzahl und Videokarten; ohne Treffer ein Leerzustand.",
+      "aliases": ["Katalog", "Suche", "Merkliste", "Catalog", "Browse"]
+    },
+    {
+      "id": "strukturblick/video-now-playing",
+      "kind": "page-part",
+      "name": "Now playing",
+      "de": "Laufende Wiedergabe",
+      "summary": "Mulde in der Kopfleiste mit Lampe, Titel, Stelle in Mono und Anhalten bzw. Weiter; am Telefon als Streifen über der unteren Leiste außerhalb der Abspielseite.",
+      "aliases": ["Wiedergabe", "Miniplayer", "Now playing"]
+    }
+  ]
+}

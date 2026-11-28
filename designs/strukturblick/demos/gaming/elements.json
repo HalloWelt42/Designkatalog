@@ -1,0 +1,76 @@
+{
+  "elements": [
+    {
+      "id": "strukturblick/gaming-session",
+      "kind": "page-part",
+      "name": "Running session",
+      "de": "Laufende Sitzung",
+      "summary": "Mulde in der Kopfleiste mit Lampe, Spieltitel, laufender Uhr in Mono und Beenden; am Telefon als Streifen über der unteren Leiste, solange ein Spiel läuft.",
+      "aliases": ["Sitzung", "Spielzeit", "Uhr", "Now playing", "Session"]
+    },
+    {
+      "id": "strukturblick/gaming-continue",
+      "kind": "page-part",
+      "name": "Continue playing",
+      "de": "Weiterspielen",
+      "summary": "Erhabene Tafel mit dem zuletzt gespielten Spiel: großes Bild in der Mulde, Titel, Kurztext, Fortschritt als breiter Balken, Angaben in Mono und die Knöpfe Weiterspielen bzw. Beenden und Spielseite.",
+      "aliases": ["Zuletzt gespielt", "Fortsetzen", "Hero", "Continue", "Resume"]
+    },
+    {
+      "id": "strukturblick/gaming-overview",
+      "kind": "page-part",
+      "name": "Week overview",
+      "de": "Wochenüberblick",
+      "summary": "Titelbild der Spielhalle als Abbildung, daneben Kennzahlen der Woche (Spielzeit, Stufe, Erfahrung, Erfolge) und die Spielzeit je Tag als Säulen mit dem stärksten Tag im Akzent.",
+      "aliases": ["Diese Woche", "Statistik", "Spielzeit", "Week stats", "Overview"]
+    },
+    {
+      "id": "strukturblick/gaming-game-card",
+      "kind": "page-part",
+      "name": "Game card",
+      "de": "Spielkarte",
+      "summary": "Karte mit Titelbild, Titel und Bewertung, Genre-Marke, Spielerzahl, Fortschrittsbalken, Spielzeit in Mono und Merken; die ganze Karte führt zur Spielseite.",
+      "aliases": ["Spielkachel", "Cover", "Game tile", "Game card"]
+    },
+    {
+      "id": "strukturblick/gaming-library",
+      "kind": "page-part",
+      "name": "Game library",
+      "de": "Bibliothek",
+      "summary": "Werkzeugzeile mit Suche, Sortierung, Darstellung (Kacheln oder Tabelle) und Auswahl nach Merkliste und Schlagwort, darunter Trefferzahl und Spiele; ohne Treffer ein Leerzustand.",
+      "aliases": ["Spielebibliothek", "Sammlung", "Library", "Game grid"]
+    },
+    {
+      "id": "strukturblick/gaming-game-head",
+      "kind": "page-part",
+      "name": "Game header",
+      "de": "Spielkopf",
+      "summary": "Kopf der Spielseite: großes Titelbild, Genre, Titel, Kurztext, Schlagwörter, Spielen bzw. Beenden, Merken und Verweis kopieren, darunter vier Kennzahlen.",
+      "aliases": ["Spieldetail", "Titelkopf", "Game hero", "Detail header"]
+    },
+    {
+      "id": "strukturblick/gaming-leaderboard",
+      "kind": "page-part",
+      "name": "Leaderboard",
+      "de": "Rangliste",
+      "summary": "Tabelle mit Platz (Medaille für die ersten drei), Spieler mit Avatar, Punkten in Mono und Auf- oder Abstieg als Marke; der eigene Eintrag ist gewählt, der Zeitraum wechselt über die Segmentwahl.",
+      "aliases": ["Bestenliste", "Highscore", "Ranking", "Leaderboard"]
+    },
+    {
+      "id": "strukturblick/gaming-achievements",
+      "kind": "page-part",
+      "name": "Achievement list",
+      "de": "Erfolge",
+      "summary": "Zeilen mit Spielbild und Marke erreicht oder gesperrt, Titel, Beschreibung, Anteil der Spielenden in Mono mit Balken und Marke selten; optional mit Wahl Alle, Erreicht, Offen.",
+      "aliases": ["Trophäen", "Auszeichnungen", "Achievements", "Trophies"]
+    },
+    {
+      "id": "strukturblick/gaming-friends",
+      "kind": "page-part",
+      "name": "Friends online",
+      "de": "Freunde online",
+      "summary": "Freundesliste mit Lampe (online, abwesend, offline), Avatar, Name, Kennung und Tätigkeit; wer online ist, lässt sich einladen. Am Rechner im Inspektor, als Ansicht nach Zustand getrennt.",
+      "aliases": ["Freundesliste", "Kontakte", "Online-Status", "Friends", "Presence"]
+    }
+  ]
+}

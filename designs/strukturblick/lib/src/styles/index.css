@@ -1,0 +1,23 @@
+/*
+ * Strukturblick - Einstieg für Demos:
+ *   @import 'tailwindcss';
+ *   @import '@designkatalog/strukturblick/styles.css';
+ * Schriften und Symbole kommen über npm, nie über ein CDN.
+ */
+@import '@fontsource/barlow/latin-400.css';
+@import '@fontsource/barlow/latin-500.css';
+@import '@fontsource/barlow/latin-600.css';
+@import '@fontsource/jetbrains-mono/latin-400.css';
+@import '@fontsource/jetbrains-mono/latin-600.css';
+@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@import '@fortawesome/fontawesome-free/css/solid.min.css';
+@import '@fortawesome/fontawesome-free/css/regular.min.css';
+@plugin '@tailwindcss/forms' {
+  strategy: base;
+}
+@plugin '@tailwindcss/typography';
+@import './theme.css';
+@import './base.css';
+
+/* Bauteile der Bibliothek nach genutzten Klassen durchsuchen */
+@source '../';

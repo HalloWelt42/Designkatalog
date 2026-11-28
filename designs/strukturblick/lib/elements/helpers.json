@@ -1,0 +1,62 @@
+{
+  "group": "helpers",
+  "elements": [
+    {
+      "id": "strukturblick/focus-ring",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus ring",
+      "de": "Fokusring",
+      "summary": "Sichtbarer Tastaturfokus in der Akzentfläche: außen an Knöpfen, innen an Teilen in Schienen, als Rahmen um Felder in Bearbeitung.",
+      "aliases": [
+        "Fokus",
+        "Focus",
+        "Tastatur",
+        "Outline"
+      ],
+      "component": "FocusRing"
+    },
+    {
+      "id": "strukturblick/visually-hidden",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Visually hidden",
+      "de": "Nur für Vorleser",
+      "summary": "Text, der nur für Vorleser da ist, etwa die Beschriftung eines Symbols.",
+      "aliases": [
+        "Screenreader",
+        "sr-only",
+        "Vorleser"
+      ],
+      "component": "VisuallyHidden"
+    },
+    {
+      "id": "strukturblick/truncate",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Truncate",
+      "de": "Text kürzen",
+      "summary": "Kürzt Namen am Ende und Pfade vorn mit Auslassung, der volle Text steht im Hinweis.",
+      "aliases": [
+        "Kürzen",
+        "Ellipsis",
+        "Truncate"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "strukturblick/stretched-link",
+      "group": "helpers",
+      "kind": "stretched-link",
+      "name": "Stretched link",
+      "de": "Ganze Fläche klickbar",
+      "summary": "Ein Verweis macht die ganze umgebende Fläche klickbar, der Fokusring liegt am Verweis.",
+      "aliases": [
+        "Klickfläche",
+        "Stretched link",
+        "Kartenlink"
+      ],
+      "component": "StretchedLink"
+    }
+  ]
+}

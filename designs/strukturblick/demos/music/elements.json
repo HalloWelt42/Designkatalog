@@ -1,0 +1,211 @@
+{
+  "elements": [
+    {
+      "id": "strukturblick/music-player-bar",
+      "kind": "page-part",
+      "name": "Player bar",
+      "de": "Abspielleiste",
+      "summary": "Feste Leiste am unteren Rand ab Tablet mit Titelbild, Titel, Bedienreihe, Wellenform als Suchleiste, Zeiten in Mono, Warteschlange, Stumm und Lautstärke.",
+      "aliases": [
+        "Abspieler",
+        "Now playing bar",
+        "Transportleiste"
+      ]
+    },
+    {
+      "id": "strukturblick/music-controls",
+      "kind": "page-part",
+      "name": "Transport controls",
+      "de": "Bedienreihe des Abspielers",
+      "summary": "Zufall, Zurück, Abspielen oder Anhalten als Primärknopf, Weiter und Wiederholen in drei Stufen; Standardgröße für die Leiste, 44 px für das Blatt am Telefon.",
+      "aliases": [
+        "Steuerung",
+        "Playback controls"
+      ]
+    },
+    {
+      "id": "strukturblick/music-waveform",
+      "kind": "page-part",
+      "name": "Waveform seek bar",
+      "de": "Wellenform als Suchleiste",
+      "summary": "Kantige Balken in einer Mulde, gespielter Teil in der Akzentfläche mit Linie am Abspielkopf; Klick, Ziehen und Pfeiltasten springen im Titel.",
+      "aliases": [
+        "Wellenform",
+        "Waveform",
+        "Fortschritt",
+        "Suchleiste"
+      ]
+    },
+    {
+      "id": "strukturblick/music-playing-bars",
+      "kind": "page-part",
+      "name": "Playing indicator",
+      "de": "Pegelzeichen des laufenden Titels",
+      "summary": "Drei kantige Balken im Akzent, die beim Abspielen pegeln und angehalten oder bei reduzierter Bewegung ruhen.",
+      "aliases": [
+        "Equalizer",
+        "Läuft-Anzeige",
+        "Pegel"
+      ]
+    },
+    {
+      "id": "strukturblick/music-now-playing",
+      "kind": "page-part",
+      "name": "Now playing panel",
+      "de": "Tafel Läuft gerade",
+      "summary": "Tafel mit großem Titelbild, Titel, Merken, Wellenform und Restzeit; darunter der Zustand des Tons oder der Hinweis, warum kein Ton läuft.",
+      "aliases": [
+        "Läuft gerade",
+        "Now playing",
+        "Inspektor"
+      ]
+    },
+    {
+      "id": "strukturblick/music-queue",
+      "kind": "page-part",
+      "name": "Play queue",
+      "de": "Warteschlange",
+      "summary": "Die nächsten Titel mit Bild und Dauer, Klick springt dorthin, Kreuz nimmt einen heraus, Leeren mit Rückgängig; leer mit Hinweis.",
+      "aliases": [
+        "Queue",
+        "Als Nächstes",
+        "Up next"
+      ]
+    },
+    {
+      "id": "strukturblick/music-mini-player",
+      "kind": "page-part",
+      "name": "Mini player",
+      "de": "Mini-Abspieler",
+      "summary": "Leiste über den unteren Reitern am Telefon mit Fortschrittsbalken, Titel, Abspielen und Weiter; Tippen öffnet den großen Abspieler.",
+      "aliases": [
+        "Mini-Player",
+        "Kleiner Abspieler"
+      ]
+    },
+    {
+      "id": "strukturblick/music-full-player",
+      "kind": "page-part",
+      "name": "Full player sheet",
+      "de": "Großer Abspieler",
+      "summary": "Inhalt des Blatts am Telefon: großes Titelbild, Merken, Wellenform, große Bedienreihe, Lautstärke und Warteschlange.",
+      "aliases": [
+        "Now playing",
+        "Vollbild-Abspieler",
+        "Player sheet"
+      ]
+    },
+    {
+      "id": "strukturblick/music-collection-card",
+      "kind": "page-part",
+      "name": "Album or playlist card",
+      "de": "Karte für Album oder Liste",
+      "summary": "Karte mit quadratischem Titelbild, Titel als Verweis über die ganze Karte, Nebenzeile und Abspieltaste im Fuß; Karten einer Reihe enden gleich hoch.",
+      "aliases": [
+        "Albumkarte",
+        "Listenkarte",
+        "Album tile"
+      ]
+    },
+    {
+      "id": "strukturblick/music-recent-tile",
+      "kind": "page-part",
+      "name": "Recently played tile",
+      "de": "Kachel zuletzt gehört",
+      "summary": "Erhabene Zeile mit kleinem Titelbild, Titel und Art, führt zum Album oder zur Liste; rechts spielt eine Taste sofort ab.",
+      "aliases": [
+        "Zuletzt gehört",
+        "Shortcut tile"
+      ]
+    },
+    {
+      "id": "strukturblick/music-track-list",
+      "kind": "page-part",
+      "name": "Track list",
+      "de": "Titelliste",
+      "summary": "Tafel mit Kopfzeile und nummerierten Zeilen im Zebra, laufender Titel hervorgehoben; Klick spielt ab diesem Titel, rechts Merken, Dauer und Menü.",
+      "aliases": [
+        "Trackliste",
+        "Songliste",
+        "Playlist rows"
+      ]
+    },
+    {
+      "id": "strukturblick/music-collection-header",
+      "kind": "page-part",
+      "name": "Collection header",
+      "de": "Kopf der Album- und Listenansicht",
+      "summary": "Großes Titelbild in der Mulde, Überzeile mit Art, Titel, Angaben in Mono und Aktionen; ab 30rem Feldbreite stehen Bild und Text nebeneinander.",
+      "aliases": [
+        "Albumkopf",
+        "Playlist header"
+      ]
+    },
+    {
+      "id": "strukturblick/music-home",
+      "kind": "page-part",
+      "name": "Music home",
+      "de": "Startansicht der Musik-App",
+      "summary": "Kopfbereich mit Titelbild und Weiterhören, zuletzt gehört, Alben und Wiedergabelisten.",
+      "aliases": [
+        "Startseite",
+        "Home"
+      ]
+    },
+    {
+      "id": "strukturblick/music-album",
+      "kind": "page-part",
+      "name": "Album page",
+      "de": "Albumansicht",
+      "summary": "Kopf mit Gesamtdauer, Abspielen, Zufall und Speichern, Titelliste und weitere Alben.",
+      "aliases": [
+        "Albumseite",
+        "Album detail"
+      ]
+    },
+    {
+      "id": "strukturblick/music-playlist",
+      "kind": "page-part",
+      "name": "Playlist page",
+      "de": "Listenansicht",
+      "summary": "Wiedergabeliste mit Beschreibung, Abspielen, Zufall und Titelliste mit Spalte Album; eine leere Liste nennt den nächsten Schritt.",
+      "aliases": [
+        "Playlist",
+        "Wiedergabeliste"
+      ]
+    },
+    {
+      "id": "strukturblick/music-playlists",
+      "kind": "page-part",
+      "name": "Playlists overview",
+      "de": "Übersicht der Wiedergabelisten",
+      "summary": "Alle Listen als Karten, Taste für eine neue Liste und die gemerkten Titel als Titelliste.",
+      "aliases": [
+        "Listen",
+        "Playlists"
+      ]
+    },
+    {
+      "id": "strukturblick/music-library",
+      "kind": "page-part",
+      "name": "Library",
+      "de": "Bibliothek",
+      "summary": "Segmentwahl zwischen Alben und gemerkten Titeln, Filter nach Richtung und nur gespeicherte mit Trefferzahl; leer mit Zurücksetzen.",
+      "aliases": [
+        "Sammlung",
+        "Library"
+      ]
+    },
+    {
+      "id": "strukturblick/music-search",
+      "kind": "page-part",
+      "name": "Music search",
+      "de": "Suche der Musik-App",
+      "summary": "Suchfeld filtert Alben, Titel und Listen beim Tippen mit Trefferzahl; leer zeigt es Kacheln zum Stöbern nach Richtung.",
+      "aliases": [
+        "Suche",
+        "Search"
+      ]
+    }
+  ]
+}

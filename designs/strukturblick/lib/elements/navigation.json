@@ -1,0 +1,316 @@
+{
+  "group": "navigation",
+  "elements": [
+    {
+      "id": "strukturblick/navbar",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Navbar",
+      "de": "Kopfleiste",
+      "summary": "Erhabene Kopfleiste der Schale mit Marke, Dokumentreitern und Werkzeugen rechts; sie wirft als einzige Leiste einen Schatten und zeigt den Markennamen, solange Platz ist, darunter nur das Symbol.",
+      "aliases": [
+        "Kopf",
+        "Header",
+        "App-Leiste",
+        "Top bar"
+      ],
+      "component": "Navbar"
+    },
+    {
+      "id": "strukturblick/document-tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Document tabs",
+      "de": "Dokumentreiter",
+      "summary": "Reiter der geöffneten Dokumente mit Formatsymbol, Punkt beim Ablegen und Schließen; der gewählte ist erhaben wie aus dem Kopf gezogen, zu viele rollen ohne Leiste.",
+      "aliases": [
+        "Dokumente",
+        "Tabs",
+        "Datei-Reiter",
+        "Open files"
+      ],
+      "component": "DocumentTabs"
+    },
+    {
+      "id": "strukturblick/history-buttons",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "History buttons",
+      "de": "Rückgängig und Verlauf",
+      "summary": "Rückgängig und Wiederholen als Symbolknöpfe mit Vorgang und Kürzel im Hinweis, ohne Vorgang gesperrt, dazu der Verlauf mit Zähler.",
+      "aliases": [
+        "Undo",
+        "Redo",
+        "Verlauf",
+        "History"
+      ],
+      "component": "HistoryButtons"
+    },
+    {
+      "id": "strukturblick/command-field",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Command field",
+      "de": "Befehlsfeld",
+      "summary": "Eingelassenes Feld mit Lupe und Kürzel, das per Klick oder Tastenkürzel die Befehlspalette öffnet und in schmalen Kopfleisten auf Lupe und Tasten schrumpft.",
+      "aliases": [
+        "Befehlspalette öffnen",
+        "Command",
+        "Suche",
+        "Search trigger"
+      ],
+      "component": "CommandField"
+    },
+    {
+      "id": "strukturblick/nav-dropdown",
+      "group": "navigation",
+      "kind": "nav-dropdown",
+      "name": "Navbar dropdown",
+      "de": "Menü der Kopfleiste",
+      "summary": "Auswahlknopf mit Pfeil, der darunter eine Aufklappliste öffnet; Pfeiltasten wandern, Escape und Klick außerhalb schließen, der Fokus kehrt zurück.",
+      "aliases": [
+        "Dropdown",
+        "Aufklappmenü",
+        "Menu button",
+        "Auswahl"
+      ],
+      "component": "NavDropdown"
+    },
+    {
+      "id": "strukturblick/sidebar",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar",
+      "de": "Seitenleiste",
+      "summary": "Linke Leiste mit rollenden Abschnitten und Leistenfuß, die in schmalen Containern nur Symbole zeigt.",
+      "aliases": [
+        "Leiste",
+        "Sidebar",
+        "Seitennavigation",
+        "Side nav"
+      ],
+      "component": "Sidebar"
+    },
+    {
+      "id": "strukturblick/sidebar-section",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar section",
+      "de": "Leistenabschnitt",
+      "summary": "Abschnitt der Leiste mit Etikett in Großbuchstaben und optionalem stillem Knopf rechts.",
+      "aliases": [
+        "Abschnitt",
+        "Gruppe",
+        "Section title",
+        "Leistentitel"
+      ],
+      "component": "SidebarSection"
+    },
+    {
+      "id": "strukturblick/sidebar-item",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Sidebar item",
+      "de": "Leisteneintrag",
+      "summary": "Eintrag mit Symbol, gekürztem oder mit wrap umbrechendem Namen und rechts Formatmarke, Anzahl oder Lampe; gewählt erhaben mit leuchtendem Symbol, gesperrt halb durchsichtig.",
+      "aliases": [
+        "Eintrag",
+        "Nav item",
+        "Menüpunkt",
+        "Link"
+      ],
+      "component": "SidebarItem"
+    },
+    {
+      "id": "strukturblick/view-tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "View tabs",
+      "de": "Ansichtsreiter",
+      "summary": "Segmentwahl der Ansichten im Kopf des Hauptbereichs; ein offenes Werkzeug steht mit Schließen daneben, schmale Container zeigen nur den gewählten Namen oder nur Symbole.",
+      "aliases": [
+        "Ansichten",
+        "View switcher",
+        "Reiterleiste",
+        "Modi"
+      ],
+      "component": "ViewTabs"
+    },
+    {
+      "id": "strukturblick/breadcrumb",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Breadcrumb",
+      "de": "Pfad",
+      "summary": "Brotkrumen in Mono mit Winkeln, der letzte Teil im Akzent; zu lange Pfade werden vorn gekürzt, die Wurzel kann links stehen.",
+      "aliases": [
+        "Brotkrumen",
+        "Pfad",
+        "Breadcrumbs",
+        "JSON-Pfad"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "strukturblick/breadcrumb-phone",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Phone breadcrumb",
+      "de": "Pfad am Telefon",
+      "summary": "Eigene Pfadzeile auf der Zweitfläche, die waagrecht ohne Leiste rollt und beim Öffnen das Ende zeigt.",
+      "aliases": [
+        "Telefonpfad",
+        "Mobile breadcrumb",
+        "Krumen"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "strukturblick/status-bar",
+      "group": "navigation",
+      "kind": "footer",
+      "name": "Status bar",
+      "de": "Fußleiste",
+      "summary": "Leiste unter allem mit Format, Größe, Stand und Prüfergebnis links, Ablage, Diensten und Fassung rechts; bei Platzmangel rutschen ganze Teile in eine weitere Zeile.",
+      "aliases": [
+        "Fuß",
+        "Statusleiste",
+        "Footer",
+        "Zustandsleiste"
+      ],
+      "component": "StatusBar"
+    },
+    {
+      "id": "strukturblick/tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Tabs",
+      "de": "Reiter",
+      "summary": "Segmentwahl als Reiterleiste mit der Tafel des gewählten Bereichs darunter; Pfeiltasten wechseln sofort, size lg ist die Telefonform mit 44 px Trefferfläche.",
+      "aliases": [
+        "Reiter",
+        "Tabs",
+        "Bereiche",
+        "Karteikarten"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "strukturblick/pagination",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Pagination",
+      "de": "Blättern",
+      "summary": "Pfeilknöpfe mit der Lage dazwischen, an den Enden gesperrt; am Telefon mit großen Tippflächen und mittiger Lage.",
+      "aliases": [
+        "Blättern",
+        "Pager",
+        "Vor und zurück",
+        "Seiten"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "strukturblick/pagination-pages",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Page numbers",
+      "de": "Seitenwahl",
+      "summary": "Seitenzahlen in Mono als Segmentwahl zwischen den Pfeilen, Lücken als gesperrte Auslassung.",
+      "aliases": [
+        "Seitenzahlen",
+        "Pagination",
+        "Seitenwahl"
+      ],
+      "component": "PaginationPages"
+    },
+    {
+      "id": "strukturblick/stepper",
+      "group": "navigation",
+      "kind": "stepper",
+      "name": "Stepper",
+      "de": "Schrittfolge",
+      "summary": "Eingelassene Schiene mit je einem Block pro Schritt, erledigt im Akzent, aktuell erhaben mit Schein; senkrecht als nummerierte Schritte, erledigte sind anwählbar.",
+      "aliases": [
+        "Schritte",
+        "Assistent",
+        "Wizard",
+        "Steps"
+      ],
+      "component": "Stepper"
+    },
+    {
+      "id": "strukturblick/toc",
+      "group": "navigation",
+      "kind": "toc",
+      "name": "Table of contents",
+      "de": "Inhaltsverzeichnis",
+      "summary": "Abschnitte eines Artikels als Einträge der Leiste in kleiner Schrift, Unterabschnitte eingerückt, der aktuelle erhaben.",
+      "aliases": [
+        "Inhalt",
+        "TOC",
+        "Auf dieser Seite",
+        "Gliederung"
+      ],
+      "component": "Toc"
+    },
+    {
+      "id": "strukturblick/phone-header",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Phone header",
+      "de": "Kopf am Telefon",
+      "summary": "Kopf am Telefon mit Zurück, gekürztem Titel und einer Aktion rechts, Tippflächen 44 px.",
+      "aliases": [
+        "Telefonkopf",
+        "App bar",
+        "Mobile header"
+      ],
+      "component": "PhoneHeader"
+    },
+    {
+      "id": "strukturblick/phone-tab-bar",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Phone tab bar",
+      "de": "Reiterleiste am Telefon",
+      "summary": "Vier gleich breite Reiter unten mit großem Symbol; der gewählte ist erhaben und leuchtet im Akzent, lange Namen brechen um statt zu kürzen.",
+      "aliases": [
+        "Tab bar",
+        "Untere Leiste",
+        "Bottom navigation"
+      ],
+      "component": "PhoneTabBar"
+    },
+    {
+      "id": "strukturblick/phone-menu",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Phone menu",
+      "de": "Telefonmenü",
+      "summary": "Seite \"Mehr\" mit Gruppen aus Zeilen mit Pfeil oder Knopf und Einstellungen als Segmentwahl über die volle Breite; mit wrap brechen Namen und Nebenzeilen um.",
+      "aliases": [
+        "Mehr",
+        "Mobile menu",
+        "Telefonmenü",
+        "Einstellungen"
+      ],
+      "component": "PhoneMenu"
+    },
+    {
+      "id": "strukturblick/shell",
+      "group": "navigation",
+      "kind": "container",
+      "name": "App shell",
+      "de": "Schale",
+      "summary": "App-Raster aus Kopf, Leiste, Hauptbereich, Inspektor und Fuß, das nach der eigenen Breite schaltet; schmal klappt der Inspektor als Tafel über den Inhalt.",
+      "aliases": [
+        "App-Raster",
+        "Layout",
+        "Schale",
+        "Workspace"
+      ],
+      "component": "Shell"
+    }
+  ]
+}

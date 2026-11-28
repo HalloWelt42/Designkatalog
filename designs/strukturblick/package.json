@@ -1,0 +1,14 @@
+{
+  "name": "design-strukturblick",
+  "private": true,
+  "type": "module",
+  "description": "Arbeitsbereich des Designs Strukturblick: Bibliothek und unabhängige Demos",
+  "workspaces": [
+    "lib",
+    "demos/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w demos/kitchensink",
+    "build": "npm run build --workspaces --if-present"
+  }
+}

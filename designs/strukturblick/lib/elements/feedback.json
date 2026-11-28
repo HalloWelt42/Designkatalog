@@ -1,0 +1,135 @@
+{
+  "group": "feedback",
+  "elements": [
+    {
+      "id": "strukturblick/alert",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert",
+      "de": "Hinweisband",
+      "summary": "Waagrechter Hinweis ohne Ecken mit Symbol vorn und Aktion rechts in den Tönen Ausschnitt, Info, Tafel, Warnung, Fehler, Urteil und Fußnote; auch als Verweis, das Schließen auf Tippgeräten 44 px.",
+      "aliases": [
+        "Band",
+        "Hinweis",
+        "Alert",
+        "Banner"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "strukturblick/toast",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast",
+      "de": "Meldung",
+      "summary": "Schwebende Meldung mittig über Fuß und Konsole mit Symbol, Satz, Knopf Rückgängig und Schließen; Erfolg, Hinweis und Fehler.",
+      "aliases": [
+        "Meldung",
+        "Toast",
+        "Rückgängig",
+        "Snackbar"
+      ],
+      "component": "Toast"
+    },
+    {
+      "id": "strukturblick/progress-blocks",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress blocks",
+      "de": "Fortschritt in Blöcken",
+      "summary": "Schiene aus Blöcken offen, laufend und fertig mit Nummern darunter, Kopf mit Schritt und Prozent in Mono, Fuß für Restzeit und Anhalten.",
+      "aliases": [
+        "Fortschritt",
+        "Blöcke",
+        "Progress"
+      ],
+      "component": "ProgressBlocks"
+    },
+    {
+      "id": "strukturblick/progress-bar",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress bar",
+      "de": "Ladebalken",
+      "summary": "Acht Pixel hohe Mulde mit Akzentfüllung, bestimmt mit gleitender Breite oder unbestimmt laufend; ruht bei reduzierter Bewegung.",
+      "aliases": [
+        "Ladebalken",
+        "Fortschritt",
+        "Progress",
+        "Laden"
+      ],
+      "component": "ProgressBar"
+    },
+    {
+      "id": "strukturblick/spinner",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Spinner",
+      "de": "Lader",
+      "summary": "Drehendes Symbol in acht Schritten mit Satz, was gerade geschieht, im Text oder als Wartezeile; ruht bei reduzierter Bewegung.",
+      "aliases": [
+        "Lader",
+        "Warten",
+        "Spinner",
+        "Laden"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "strukturblick/placeholder",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder",
+      "de": "Platzhalter",
+      "summary": "Eingelassene Balken in Zeilenhöhe mit wechselnden Breiten und 45 % Deckkraft, als Zeilen oder Kachel; atmet nur auf Wunsch und bei erlaubter Bewegung.",
+      "aliases": [
+        "Platzhalter",
+        "Skeleton",
+        "Laden"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "strukturblick/empty-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state",
+      "de": "Leerzustand",
+      "summary": "Nennt, was fehlt, und bietet den nächsten Schritt: als Satz in der Ansicht oder mittig mit Akzentsymbol, Titel, Text und Knöpfen.",
+      "aliases": [
+        "Leer",
+        "Leerzustand",
+        "Empty"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "strukturblick/error-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Error state",
+      "de": "Fehlerzustand",
+      "summary": "Satz in Klartext mit Folge und Fehlersymbol, Einzelheiten in Mono und nächstem Schritt, in der Ansicht oder als getöntes Feld.",
+      "aliases": [
+        "Fehler",
+        "Fehlerzustand",
+        "Error"
+      ],
+      "component": "ErrorState"
+    },
+    {
+      "id": "strukturblick/error-page",
+      "group": "feedback",
+      "kind": "error-page",
+      "name": "Error page",
+      "de": "Fehlerseite",
+      "summary": "Vollfläche im Seitengrund mit mittiger Karte: Kennung, Titel mit Warndreieck, Satz mit Folge, Einzelheiten im Fehlerband und Knöpfe Neu laden und Zur Übersicht.",
+      "aliases": [
+        "Fehlerseite",
+        "404",
+        "Error page"
+      ],
+      "component": "ErrorPage"
+    }
+  ]
+}

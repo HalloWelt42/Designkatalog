@@ -1,0 +1,176 @@
+{
+  "group": "actions",
+  "elements": [
+    {
+      "id": "strukturblick/button",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button",
+      "de": "Knopf",
+      "summary": "Erhabener Knopf auf der Zweitfläche mit Symbol und Zähler; Hover hellt auf, Drücken lässt ihn einsinken, gesperrt reagiert er nicht.",
+      "aliases": [
+        "Knopf",
+        "Button",
+        "Schaltfläche"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "strukturblick/button-primary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Primary button",
+      "de": "Primärknopf",
+      "summary": "Knopf in der Akzentfläche mit Lichthof für die eine Hauptaktion; gedrückt sinkt er 1 px.",
+      "aliases": [
+        "Hauptknopf",
+        "Primary",
+        "CTA"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "strukturblick/button-danger",
+      "group": "actions",
+      "kind": "button",
+      "name": "Danger button",
+      "de": "Gefahrknopf",
+      "summary": "Knopf auf der Fehlerfläche ohne Lichthof für endgültige Aktionen wie Entfernen; Hover hellt auf, Drücken lässt ihn einsinken, gesperrt reagiert er nicht.",
+      "aliases": [
+        "Gefahr",
+        "Danger",
+        "Entfernen",
+        "Löschen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "strukturblick/button-quiet",
+      "group": "actions",
+      "kind": "button",
+      "name": "Quiet button",
+      "de": "Stiller Knopf",
+      "summary": "Knopf ohne Fläche, der beim Überfahren den weichen Akzent zeigt.",
+      "aliases": [
+        "Ghost",
+        "Textknopf",
+        "Still"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "strukturblick/button-sizes",
+      "group": "actions",
+      "kind": "button-sizes",
+      "name": "Button sizes",
+      "de": "Knopfgrößen",
+      "summary": "Knapp für Zeilen, Standard in Knopfhöhe und Telefon mit 48 px; alle wachsen mit der Schriftstufe, auch lädt und gesperrt.",
+      "aliases": [
+        "Größen",
+        "Sizes",
+        "Knopfhöhe"
+      ]
+    },
+    {
+      "id": "strukturblick/icon-button",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button",
+      "de": "Symbolknopf",
+      "summary": "Quadratischer Knopf nur mit Symbol in vier festen Größen, Beschriftung als Hinweis, mit pressed ein Umschalter.",
+      "aliases": [
+        "Icon button",
+        "Symboltaste",
+        "Nur Symbol"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "strukturblick/close-button",
+      "group": "actions",
+      "kind": "close-button",
+      "name": "Close button",
+      "de": "Schließen",
+      "summary": "Stilles Kreuz mit festen Maßen für Dialoge und Bänder oder inline über die volle Höhe von Reiter und Chip.",
+      "aliases": [
+        "Schließen",
+        "Close",
+        "Kreuz"
+      ],
+      "component": "CloseButton"
+    },
+    {
+      "id": "strukturblick/button-group",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Button group",
+      "de": "Knopfgruppe",
+      "summary": "Knopfreihe mit 8 px Abstand, die im schmalen Feld umbricht; als Werkzeugleiste mit Pfeiltasten.",
+      "aliases": [
+        "Knopfreihe",
+        "Toolbar",
+        "Button group"
+      ],
+      "component": "ButtonGroup"
+    },
+    {
+      "id": "strukturblick/toggle-button",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle button",
+      "de": "Umschaltknopf",
+      "summary": "Knopf, der gedrückt eingelassen bleibt und die Schrift im Akzent zeigt, bis er wieder gelöst wird.",
+      "aliases": [
+        "Toggle",
+        "Umschalter",
+        "Gedrückt"
+      ],
+      "component": "ToggleButton"
+    },
+    {
+      "id": "strukturblick/segmented",
+      "group": "actions",
+      "kind": "segmented",
+      "name": "Segmented control",
+      "de": "Segmentwahl",
+      "summary": "Eingelassene Schiene, in der genau ein Teil erhaben liegt und leuchtet; Pfeiltasten wechseln sofort, auch nur mit Symbolen, mit Zahl oder mit Schließen.",
+      "aliases": [
+        "Segment",
+        "Umschalter",
+        "Segmented",
+        "Ansichtswahl"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "strukturblick/link",
+      "group": "actions",
+      "kind": "link",
+      "name": "Link",
+      "de": "Verweis",
+      "summary": "Verweis im Text in Akzentschrift 600 ohne Linie, der beim Überfahren unterstrichen wird; mit Symbol vorn oder hinten, in der Farbe der Umgebung oder als neues Fenster mit Ansage.",
+      "aliases": [
+        "Verweis",
+        "Link",
+        "Textverweis",
+        "Anchor"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "strukturblick/icon-link",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Icon link",
+      "de": "Verweis mit Symbol",
+      "summary": "Akzentknopf aus weichem Akzent mit Symbol, der zu einem anderen Artikel oder einer Ansicht führt; beim Überfahren wird die Schrift dunkel, gesperrt reagiert er nicht.",
+      "aliases": [
+        "Verweisknopf",
+        "Icon link",
+        "Weiter",
+        "Siehe auch"
+      ],
+      "component": "IconLink"
+    }
+  ]
+}

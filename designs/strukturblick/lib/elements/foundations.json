@@ -1,0 +1,169 @@
+{
+  "group": "foundations",
+  "elements": [
+    {
+      "id": "strukturblick/color-palette",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Color palette",
+      "de": "Farbpalette",
+      "summary": "Rohpalette und alle Rollenfarben für Flächen, Text, Linien, Akzent, Zustand und Unterschied mit ihren Werten im Mittelton und im Dunkel.",
+      "aliases": [
+        "Farben",
+        "Palette",
+        "Colors",
+        "Rollen"
+      ]
+    },
+    {
+      "id": "strukturblick/color-modes",
+      "group": "foundations",
+      "kind": "color-modes",
+      "name": "Color modes",
+      "de": "Mittelton und Dunkel",
+      "summary": "Dieselben Rollen in beiden Themen nebeneinander; gewählt ist im Mittelton Creme, im Dunkel weicher Akzent.",
+      "aliases": [
+        "Dark mode",
+        "Light mode",
+        "Themen",
+        "Hell und Dunkel"
+      ]
+    },
+    {
+      "id": "strukturblick/type-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Type colors",
+      "de": "Typfarben",
+      "summary": "Farben für Objekt, Liste, Text, Zahl, Wahrheitswert, Null und Schlüssel in Baum, Syntax und Legenden.",
+      "aliases": [
+        "Syntaxfarben",
+        "Datentypen",
+        "Type colours"
+      ]
+    },
+    {
+      "id": "strukturblick/type-scale",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type scale",
+      "de": "Schriftstufen",
+      "summary": "Barlow und JetBrains Mono, sechs Schriftmarken und die mitwachsenden Maße in den Stufen Klein, Mittel und Groß, umschaltbar.",
+      "aliases": [
+        "Schriftgrößen",
+        "Typografie",
+        "Font sizes",
+        "Schrift"
+      ]
+    },
+    {
+      "id": "strukturblick/spacing-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Spacing scale",
+      "de": "Abstandsstufen",
+      "summary": "Sechs feste Abstände von 4 bis 32 px, die nicht mit der Schriftstufe wachsen.",
+      "aliases": [
+        "Spacing",
+        "Abstände",
+        "Gaps"
+      ]
+    },
+    {
+      "id": "strukturblick/radius-scale",
+      "group": "foundations",
+      "kind": "radius",
+      "name": "Corners",
+      "de": "Ecken",
+      "summary": "Alles ist kantig; nur Knöpfe, Segmente und Tasten haben 3 px, Teile in der Schiene 2 px, Lampen sind rund.",
+      "aliases": [
+        "Rundungen",
+        "Radius",
+        "Ecken"
+      ]
+    },
+    {
+      "id": "strukturblick/line-styles",
+      "group": "foundations",
+      "kind": "rings",
+      "name": "Hairlines and edges",
+      "de": "Haarlinien und Kanten",
+      "summary": "Linien entstehen als Schatten: Haarlinie unten, oben, links, rechts, stärkere Linie und die Lichtkante mit Rand ringsum.",
+      "aliases": [
+        "Rahmen",
+        "Border",
+        "Linien",
+        "Ringe"
+      ]
+    },
+    {
+      "id": "strukturblick/surface",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Surface recipes",
+      "de": "Flächenrezepte",
+      "summary": "Erhaben, bündig, schwebend, Mulde und beschreibbare Mulde mit Licht von oben; die Regler Glanz und Tiefe verstärken oder löschen die Plastik.",
+      "aliases": [
+        "Schatten",
+        "Plastik",
+        "Licht und Tiefe",
+        "Shadows",
+        "Fläche"
+      ],
+      "component": "Surface"
+    },
+    {
+      "id": "strukturblick/motion-tokens",
+      "group": "foundations",
+      "kind": "motion",
+      "name": "Motion",
+      "de": "Bewegung",
+      "summary": "Nur kurze Übergänge an Knöpfen, ein Laufbalken und das Warte-Symbol; Dialoge und Menüs erscheinen ohne Bewegung.",
+      "aliases": [
+        "Animation",
+        "Übergänge",
+        "Transition"
+      ]
+    },
+    {
+      "id": "strukturblick/icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Icon",
+      "de": "Symbol",
+      "summary": "Font Awesome im Stil solid, einzige Ausnahme regular für das freie Optionsfeld; erbt Größe und Farbe, mit label ein benanntes Bild.",
+      "aliases": [
+        "Icon",
+        "Symbole",
+        "Piktogramm"
+      ],
+      "component": "Icon"
+    },
+    {
+      "id": "strukturblick/breakpoints",
+      "group": "foundations",
+      "kind": "breakpoints",
+      "name": "Breakpoints",
+      "de": "Umbruchpunkte",
+      "summary": "Grenzen der Schale nach Fensterbreite und die Stufen der Containerabfragen, nach denen Bauteile in ihrem eigenen Feld umbauen.",
+      "aliases": [
+        "Breakpoints",
+        "Containerabfragen",
+        "Responsive"
+      ]
+    },
+    {
+      "id": "strukturblick/layers",
+      "group": "foundations",
+      "kind": "z-index",
+      "name": "Layers",
+      "de": "Ebenen",
+      "summary": "Stapelordnung von klebenden Zellen über Kopfleiste, Meldung und Dialog bis zum Kontextmenü.",
+      "aliases": [
+        "z-index",
+        "Stapel",
+        "Ebenen"
+      ]
+    }
+  ]
+}

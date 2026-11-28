@@ -1,0 +1,74 @@
+{
+  "group": "effects",
+  "elements": [
+    {
+      "id": "strukturblick/light-lines",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Light edges",
+      "de": "Lichtkanten",
+      "summary": "Helle Kante oben innen an erhabenen Flächen und helle Unterkante in Mulden, Stärke über den Regler Glanz.",
+      "aliases": [
+        "Lichtlinie",
+        "Kante",
+        "Highlight"
+      ]
+    },
+    {
+      "id": "strukturblick/glow",
+      "group": "effects",
+      "kind": "glow",
+      "name": "Glow",
+      "de": "Leuchten",
+      "summary": "Lichthof um Primärknopf, Lampe und Kernwahl, Schein der gewählten Schrift; im Dunkel stark, im Mittelton schwach.",
+      "aliases": [
+        "Glow",
+        "Schein",
+        "Lichthof"
+      ]
+    },
+    {
+      "id": "strukturblick/glow-text",
+      "group": "effects",
+      "kind": "gradient-text",
+      "name": "Glow text",
+      "de": "Akzentschrift mit Schein",
+      "summary": "Schrift im Akzent mit weichem Schein als stiltreuer Ersatz für Verlaufsschrift.",
+      "aliases": [
+        "Verlaufsschrift",
+        "Gradient text",
+        "Leuchtschrift"
+      ],
+      "component": "GlowText"
+    },
+    {
+      "id": "strukturblick/fade-mask",
+      "group": "effects",
+      "kind": "fade-mask",
+      "name": "Fade mask",
+      "de": "Ausblendmaske",
+      "summary": "Rollende Reihe ohne Leiste, die am Ende weich ausblendet, solange noch etwas zu rollen ist.",
+      "aliases": [
+        "Maske",
+        "Fade",
+        "Ausblenden"
+      ],
+      "component": "FadeMask"
+    },
+    {
+      "id": "strukturblick/background-pattern",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Background pattern",
+      "de": "Hintergrundmuster",
+      "summary": "Punktraster der Leinwand, Schraffur leerer Zellen und Gitter hinter Diagrammen in der Linienfarbe.",
+      "aliases": [
+        "Muster",
+        "Pattern",
+        "Punktraster",
+        "Schraffur"
+      ],
+      "component": "Pattern"
+    }
+  ]
+}

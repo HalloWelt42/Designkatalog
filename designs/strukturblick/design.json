@@ -1,0 +1,58 @@
+{
+  "slug": "strukturblick",
+  "name": "Strukturblick",
+  "version": "0.1.0",
+  "id": "5b7e3c",
+  "summary": "Kantiges Werkzeug für strukturierte Daten im Stil eines HiFi-Geräts aus Plastik, mit erhabenen Flächen, eingelassenen Mulden, Lichtkanten und Typfarben, im Mittelton und dunkel.",
+  "bereich": "web",
+  "font": "Barlow · JetBrains Mono",
+  "themes": [
+    "hell",
+    "dunkel"
+  ],
+  "darkClass": "dark",
+  "tags": [
+    "werkzeug",
+    "daten",
+    "kantig",
+    "plastik",
+    "mittelton",
+    "dunkel"
+  ],
+  "palette": [
+    {
+      "name": "seite",
+      "value": "#a6a6a6"
+    },
+    {
+      "name": "leiste",
+      "value": "#979797"
+    },
+    {
+      "name": "silber",
+      "value": "#cbcbcb"
+    },
+    {
+      "name": "anthrazit",
+      "value": "#4a4a4a"
+    },
+    {
+      "name": "creme",
+      "value": "#ffffe3"
+    },
+    {
+      "name": "akzent",
+      "value": "#3c6690"
+    },
+    {
+      "name": "blaugrau",
+      "value": "#6d8196"
+    },
+    {
+      "name": "ocker",
+      "value": "#96826d"
+    }
+  ],
+  "preview": "blog",
+  "copyright": "HalloWelt42"
+}

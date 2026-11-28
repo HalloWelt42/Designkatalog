@@ -1,0 +1,119 @@
+{
+  "group": "layout",
+  "elements": [
+    {
+      "id": "strukturblick/container",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container",
+      "de": "Container",
+      "summary": "Inhaltsbreite für Seiten (1120 px), Werkzeugflächen (1180 px), Galerie (1200 px) oder volle Breite, mittig mit 24 px Rand.",
+      "aliases": [
+        "Wrapper",
+        "Seitenbreite",
+        "Max width"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "strukturblick/grid",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid",
+      "de": "Raster",
+      "summary": "Raster mit minmax(0, 1fr), Spaltenzahl fest, je Feldbreite über Containerabfragen ab @xs (20rem) oder nach Mindestbreite; Einträge einer Reihe gleich hoch.",
+      "aliases": [
+        "Spalten",
+        "Grid",
+        "Columns",
+        "Raster"
+      ],
+      "component": "Grid"
+    },
+    {
+      "id": "strukturblick/gutters",
+      "group": "layout",
+      "kind": "gutters",
+      "name": "Gutters",
+      "de": "Spaltenabstände",
+      "summary": "Abstände zwischen Rasterspalten aus der Abstandsreihe; Raster nutzen 12 px, Seitenränder 12 bis 24 px.",
+      "aliases": [
+        "Gap",
+        "Gutter",
+        "Rinne"
+      ]
+    },
+    {
+      "id": "strukturblick/spacer",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer",
+      "de": "Abstandshalter",
+      "summary": "Leerer Abstand der Stufe 1 bis 6 ohne Fläche und Linie, oder dehnbar, um Teile an den Rand zu schieben.",
+      "aliases": [
+        "Abstand",
+        "Spacer",
+        "Leerraum"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "strukturblick/stack",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack",
+      "de": "Stapel",
+      "summary": "Teile unter- oder nebeneinander mit gleichem Abstand, Ausrichtung und Umbruch wählbar.",
+      "aliases": [
+        "Stack",
+        "Spalte",
+        "Reihe",
+        "Flex"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "strukturblick/divider",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider",
+      "de": "Trenner",
+      "summary": "Haarlinie als Trenner, waagrecht, senkrecht, stärker oder mit Etikett davor.",
+      "aliases": [
+        "Trennlinie",
+        "Divider",
+        "Separator",
+        "Linie"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "strukturblick/aspect-ratio",
+      "group": "layout",
+      "kind": "aspect-ratio",
+      "name": "Aspect ratio",
+      "de": "Seitenverhältnis",
+      "summary": "Eingelassener Rahmen mit festem Verhältnis, der ein Bild über cover füllt und sonst einen Platzhalter zeigt.",
+      "aliases": [
+        "Verhältnis",
+        "Aspect ratio",
+        "Bildrahmen"
+      ],
+      "component": "AspectRatio"
+    },
+    {
+      "id": "strukturblick/section",
+      "group": "layout",
+      "kind": "section",
+      "name": "Section",
+      "de": "Abschnitt",
+      "summary": "Abschnitt mit Etikett als Titel und optionalen Knöpfen rechts, ohne eigene Fläche.",
+      "aliases": [
+        "Abschnitt",
+        "Section",
+        "Bereich"
+      ],
+      "component": "Section"
+    }
+  ]
+}

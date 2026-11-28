@@ -1,0 +1,12 @@
+{
+  "elements": [
+    { "id": "strukturblick/mission-clock", "kind": "page-part", "name": "Mission clock", "de": "Missionsuhr", "summary": "Missionszeit T+ in Mono mit Lampe, Phase, Countdown zum nächsten Ereignis und Halten als Umschaltknopf; im Kopf oder als Leiste am Telefon.", "aliases": ["uhr", "met", "clock"] },
+    { "id": "strukturblick/mission-countdown", "kind": "page-part", "name": "Countdown", "de": "Countdown", "summary": "Nächstes Ereignis mit verbleibender Zeit groß in Mono, beim Halten im Warnton, darunter die folgenden Ereignisse.", "aliases": ["t-minus", "ablaufplan", "timer"] },
+    { "id": "strukturblick/mission-telemetry-tile", "kind": "page-part", "name": "Telemetry tile", "de": "Telemetrie-Kachel", "summary": "Messwert groß mit Einheit und Zustandsfarbe, Verlauf als Säulen, Lage im Messbereich und Zustandsmarke; führt zur Telemetrie.", "aliases": ["messwert", "kennzahl", "kpi"] },
+    { "id": "strukturblick/mission-orbit", "kind": "page-part", "name": "Orbit view", "de": "Bahnansicht", "summary": "Erde, Mond und Transferbahn auf dem Punktraster, geflogener Teil im Akzent, Sonde an ihrer Stelle; Legende mit Abständen.", "aliases": ["bahn", "orbit", "trajektorie"] },
+    { "id": "strukturblick/mission-systems", "kind": "page-part", "name": "Systems grid", "de": "Systemübersicht", "summary": "Teilsysteme mit Lampe, Name und Zustand; Warnungen der Messwerte färben ihr System mit.", "aliases": ["systeme", "subsysteme", "status"] },
+    { "id": "strukturblick/mission-log", "kind": "page-part", "name": "Event log", "de": "Protokoll", "summary": "Tabelle mit Missionszeit in Mono, Stufe als Abzeichen und Meldung, neue Einträge oben.", "aliases": ["log", "ereignisse", "protokoll"] },
+    { "id": "strukturblick/mission-stations", "kind": "page-part", "name": "Ground stations", "de": "Bodenstationen", "summary": "Stationen mit Lampe, Höhe über dem Horizont als Zahl und Balken, Hauptverbindung als Marke oder Knopf zum Umschalten.", "aliases": ["stationen", "antennen", "ground stations"] },
+    { "id": "strukturblick/mission-metric-detail", "kind": "page-part", "name": "Metric detail", "de": "Messwert im Einzelnen", "summary": "Wert groß, System und Sollbereich, kleinster, größter und mittlerer Wert der Spanne und Verlauf mit wählbarer Zeitspanne.", "aliases": ["detail", "verlauf", "chart"] }
+  ]
+}

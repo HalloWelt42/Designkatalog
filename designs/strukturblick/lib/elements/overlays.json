@@ -1,0 +1,153 @@
+{
+  "group": "overlays",
+  "elements": [
+    {
+      "id": "strukturblick/dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Dialog",
+      "de": "Dialog",
+      "summary": "Mittiges Fenster über der abgedunkelten Seite mit Kopf, rollendem Inhalt und Fuß mit Vorschau und Knöpfen; Fokus bleibt im Fenster, Escape schließt ohne Änderung.",
+      "aliases": [
+        "Modal",
+        "Fenster",
+        "Blatt",
+        "Dialog"
+      ],
+      "component": "Dialog"
+    },
+    {
+      "id": "strukturblick/confirm-dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Confirm dialog",
+      "de": "Bestätigung mit Folgenvorschau",
+      "summary": "Bestätigung vor dem Entfernen, die jedes betroffene Objekt mit Pfad und die Folge nennt; Abbrechen hat den Fokus, erst die ausdrückliche Bestätigung löst aus.",
+      "aliases": [
+        "Löschen bestätigen",
+        "Confirm",
+        "Sicherheitsabfrage",
+        "Folgenvorschau"
+      ],
+      "component": "ConfirmDialog"
+    },
+    {
+      "id": "strukturblick/backdrop",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Backdrop",
+      "de": "Abdunkeln",
+      "summary": "Fläche hinter Überlagerungen in drei Arten: Seitenfarbe 72 %, Filter auf Helligkeit und Sättigung, Schwarz 42 % am Telefon.",
+      "aliases": [
+        "Overlay",
+        "Abdunklung",
+        "Scrim",
+        "Hintergrund"
+      ],
+      "component": "Backdrop"
+    },
+    {
+      "id": "strukturblick/drawer",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Drawer",
+      "de": "Schublade",
+      "summary": "Tafel am Rand in Inspektorbreite über abgedunkeltem Inhalt mit Etikett und Schließen; Fokusfalle und Escape wie beim Dialog.",
+      "aliases": [
+        "Schublade",
+        "Seitentafel",
+        "Drawer",
+        "Inspektor als Tafel"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "strukturblick/phone-sheet",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Phone sheet",
+      "de": "Blatt am Telefon",
+      "summary": "Blatt von unten im Telefonbildschirm über Schwarz 42 % mit Titel, Inhalt und geteilter Knopfreihe; Tippen aufs Abdunkeln schließt.",
+      "aliases": [
+        "Bottom sheet",
+        "Blatt von unten",
+        "Wert ändern"
+      ],
+      "component": "PhoneSheet"
+    },
+    {
+      "id": "strukturblick/command-palette",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Command palette",
+      "de": "Befehlspalette",
+      "summary": "Fenster unter dem Kopf mit Suchfeld und gruppierten Treffern, getroffene Buchstaben unterstrichen im Akzent; Pfeile wählen, Enter führt aus, Escape schließt.",
+      "aliases": [
+        "Palette",
+        "Befehle",
+        "Command palette",
+        "Schnellsuche"
+      ],
+      "component": "CommandPalette"
+    },
+    {
+      "id": "strukturblick/menu",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu",
+      "de": "Kontextmenü",
+      "summary": "Schwebende Karte mit Etikett, Punkten mit Akzentsymbol, Kürzeln, Untermenüs, Trennern und Gefahr in Rot; Pfeile wandern rundum, das Menü bleibt im Fenster.",
+      "aliases": [
+        "Kontextmenü",
+        "Context menu",
+        "Rechtsklick",
+        "Menü"
+      ],
+      "component": "Menu"
+    },
+    {
+      "id": "strukturblick/menu-list",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Dropdown list",
+      "de": "Aufklappliste",
+      "summary": "Liste am Knopf auf der Zweitfläche mit leisem Hover, Marken rechts und Haken zum Umschalten, die offen bleiben.",
+      "aliases": [
+        "Aufklappliste",
+        "Dropdown",
+        "Spaltenwahl",
+        "Liste"
+      ],
+      "component": "Menu"
+    },
+    {
+      "id": "strukturblick/tooltip",
+      "group": "overlays",
+      "kind": "tooltip",
+      "name": "Tooltip",
+      "de": "Kurzinfo",
+      "summary": "Kleine schwebende Erklärung 4 px unter dem Auslöser mit optionalen Tasten; erscheint nach 500 ms Verweilen oder sofort beim Tastaturfokus.",
+      "aliases": [
+        "Tooltip",
+        "Hinweis",
+        "Erklärung",
+        "Tipp"
+      ],
+      "component": "Tooltip"
+    },
+    {
+      "id": "strukturblick/popover",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Popover",
+      "de": "Infofenster",
+      "summary": "Schwebende Karte am Auslöser mit Etikett und Inhalt in kleiner Schrift; Escape und Klick außerhalb schließen, sie bleibt im Fenster.",
+      "aliases": [
+        "Popover",
+        "Infokarte",
+        "Aufklappkarte"
+      ],
+      "component": "Popover"
+    }
+  ]
+}

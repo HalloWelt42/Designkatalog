@@ -1,0 +1,432 @@
+{
+  "group": "forms",
+  "elements": [
+    {
+      "id": "strukturblick/field",
+      "group": "forms",
+      "kind": "field",
+      "name": "Field",
+      "de": "Feld mit Beschriftung",
+      "summary": "Beschriftung klein und leise über dem Feld, darunter Hilfe oder Prüfmeldung; als Gruppe mit legend für Haken und Wahlgruppen, schmal, breit oder füllend.",
+      "aliases": [
+        "Angabe",
+        "Field",
+        "Label",
+        "Beschriftung"
+      ],
+      "component": "Field"
+    },
+    {
+      "id": "strukturblick/setting-row",
+      "group": "forms",
+      "kind": "field",
+      "name": "Setting row",
+      "de": "Einstellungszeile",
+      "summary": "Name fett mit Hilfe links, Wert rechts, Haarlinie unten; wird es eng, bricht der Wert unter den Text, eine volle Zeile nimmt Wahllisten auf.",
+      "aliases": [
+        "Einstellung",
+        "Setting",
+        "Optionszeile"
+      ],
+      "component": "SettingRow"
+    },
+    {
+      "id": "strukturblick/text-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input",
+      "de": "Eingabefeld",
+      "summary": "Eingelassene, beschreibbare Mulde ohne Ecken mit Symbol vorn und Platz am Ende; Fokus legt den Akzentrahmen außen an, Fehler und gültig zeigen eine innere Linie.",
+      "aliases": [
+        "Eingabe",
+        "Input",
+        "Textfeld",
+        "Feld"
+      ],
+      "component": "Input"
+    },
+    {
+      "id": "strukturblick/password-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Password input",
+      "de": "Kennwortfeld",
+      "summary": "Feld mit Schloss und Zeigen oder Verbergen am Ende; für neue Kennwörter mit der Stärke in Blöcken darunter.",
+      "aliases": [
+        "Kennwort",
+        "Passwort",
+        "Password"
+      ],
+      "component": "PasswordInput"
+    },
+    {
+      "id": "strukturblick/textarea",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Textarea",
+      "de": "Textbereich",
+      "summary": "Beschreibbare Mulde über die volle Breite, mindestens 2,4 Zeilen hoch und senkrecht ziehbar; als Frage in Titelgröße oder als Einfügefeld in Mono, mit Zeichenzähler.",
+      "aliases": [
+        "Textbereich",
+        "Textarea",
+        "Mehrzeilig",
+        "Frage"
+      ],
+      "component": "Textarea"
+    },
+    {
+      "id": "strukturblick/select",
+      "group": "forms",
+      "kind": "select",
+      "name": "Select",
+      "de": "Auswahl",
+      "summary": "Auslöser als erhabene Wahl oder Knopf mit Pfeil, der eine Liste auf der Zweitfläche öffnet; Pfeile, Anfangsbuchstabe und Enter wählen, Escape schließt, size lg ist die Telefonform mit 44 px.",
+      "aliases": [
+        "Auswahl",
+        "Select",
+        "Dropdown",
+        "Auswahlknopf"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "strukturblick/combobox",
+      "group": "forms",
+      "kind": "combobox",
+      "name": "Combobox",
+      "de": "Auswahl mit Suche",
+      "summary": "Feld mit Pfeil, das beim Tippen die Treffer als schwebende Karte zeigt; getroffene Buchstaben unterstrichen, Pfeile wählen, Enter übernimmt.",
+      "aliases": [
+        "Combobox",
+        "Autocomplete",
+        "Suche mit Liste",
+        "Typeahead"
+      ],
+      "component": "Combobox"
+    },
+    {
+      "id": "strukturblick/checkbox",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox",
+      "de": "Haken",
+      "summary": "Kästchen mit festen 20 px: aus eingelassen, an erhaben im Akzent mit Häkchen, teils mit Strich; Hover zeigt das Häkchen leise vor, Leertaste schaltet.",
+      "aliases": [
+        "Haken",
+        "Checkbox",
+        "Ankreuzen",
+        "Kontrollkästchen"
+      ],
+      "component": "Checkbox"
+    },
+    {
+      "id": "strukturblick/radio",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio mark",
+      "de": "Kernwahl",
+      "summary": "Eckiges Kästchen mit festen 20 px, gewählt mit leuchtendem Kern 5 px innen; die Marke, die Gruppen und Zielwertzeilen zeigen.",
+      "aliases": [
+        "Kernwahl",
+        "Radio",
+        "Optionsfeld"
+      ],
+      "component": "Radio"
+    },
+    {
+      "id": "strukturblick/radio-group",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio group",
+      "de": "Optionsgruppe",
+      "summary": "Kernwahlen mit Text unter- oder nebeneinander, genau eine gewählt; Pfeile wechseln sofort, gesperrte werden übersprungen.",
+      "aliases": [
+        "Optionsgruppe",
+        "Radio group",
+        "Einzelwahl"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "strukturblick/choice-list",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Choice list",
+      "de": "Wahlgruppe",
+      "summary": "Einzelwahl in einer Mulde: die gewählte Zeile liegt erhaben mit gefülltem Kreis im Akzent, jede mit Titel und Erklärung.",
+      "aliases": [
+        "Wahlgruppe",
+        "Wahlliste",
+        "Choice list",
+        "Radio list"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "strukturblick/choice-cards",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Choice cards",
+      "de": "Auswahlkarten",
+      "summary": "Erhabene Karten mit Haken in der Rolle des Optionsfelds, Name mit Info und Zustand rechts; die gewählte Karte liegt auf der Farbe gewählt.",
+      "aliases": [
+        "Auswahlkarten",
+        "Karten",
+        "Radio cards",
+        "Modellwahl"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "strukturblick/choice-method",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Method choice",
+      "de": "Verfahrenswahl",
+      "summary": "Drei Spalten, in Ruhe eingelassen und gewählt erhaben mit Abzeichen; im schmalen Feld untereinander, alle gleich hoch.",
+      "aliases": [
+        "Verfahren",
+        "Verfahrenswahl",
+        "Method",
+        "Spalten"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "strukturblick/choice-task",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Task choice",
+      "de": "Aufgabenwahl",
+      "summary": "Schiene wie die Segmentwahl mit zweizeiligen Teilen, die umbrechen; der gewählte Teil liegt erhaben und sein Titel leuchtet.",
+      "aliases": [
+        "Aufgabe",
+        "Aufgabenwahl",
+        "Task",
+        "Zweizeilig"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "strukturblick/switch",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Switch",
+      "de": "Schalter",
+      "summary": "Mulde mit festen 46 x 26 px und erhabenem Schieber; an rechts in der Akzentfläche, wirkt sofort und wächst nicht mit der Schrift.",
+      "aliases": [
+        "Schalter",
+        "Switch",
+        "Toggle",
+        "Ein aus"
+      ],
+      "component": "Switch"
+    },
+    {
+      "id": "strukturblick/range",
+      "group": "forms",
+      "kind": "range",
+      "name": "Range",
+      "de": "Regler",
+      "summary": "Eingelassene Mulde 6 px mit Akzentfüllung und erhabenem Griff 10 px, rechts der Wert in Mono; Ziehen, Klick in die Bahn und Pfeiltasten setzen ihn.",
+      "aliases": [
+        "Regler",
+        "Slider",
+        "Schieberegler"
+      ],
+      "component": "Range"
+    },
+    {
+      "id": "strukturblick/range-histogram",
+      "group": "forms",
+      "kind": "range",
+      "name": "Range histogram",
+      "de": "Bereichsregler",
+      "summary": "Häufigkeiten als Säulen in der Mulde mit zwei Griffen für die Grenzen, Säulen innerhalb der Spanne im Akzent, darunter Achse und Spanne als Felder.",
+      "aliases": [
+        "Bereichsregler",
+        "Histogramm",
+        "Spanne",
+        "Facette"
+      ],
+      "component": "RangeHistogram"
+    },
+    {
+      "id": "strukturblick/file-input",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "File input",
+      "de": "Dateiauswahl",
+      "summary": "Eingelassene Mulde mit Symbol, Satz und Knopf, in die sich Dateien ziehen lassen; beim Darüberziehen ein Akzentrahmen, gewählte Dateien als Chips.",
+      "aliases": [
+        "Datei",
+        "Upload",
+        "Ablagezone",
+        "Datei wählen"
+      ],
+      "component": "FileInput"
+    },
+    {
+      "id": "strukturblick/floating-label",
+      "group": "forms",
+      "kind": "floating-label",
+      "name": "Inline label",
+      "de": "Beschriftung im Feld",
+      "summary": "Stiltreuer Ersatz der schwebenden Beschriftung: Etikett fest innen oben links, Eingabe darunter, Feld Knopfhöhe plus 12 px, ohne Bewegung.",
+      "aliases": [
+        "Schwebende Beschriftung",
+        "Floating label",
+        "Etikett im Feld"
+      ],
+      "component": "FloatingLabel"
+    },
+    {
+      "id": "strukturblick/input-group",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Input group",
+      "de": "Eingabegruppe",
+      "summary": "Ein Feld mit Symbol, Name im Feld, Einheit, Leeren und Knöpfen am Ende in einer Mulde; der Name weicht, wenn das Feld schmal wird.",
+      "aliases": [
+        "Eingabegruppe",
+        "Input group",
+        "Filterfeld",
+        "Umbenennen"
+      ],
+      "component": "InputGroup"
+    },
+    {
+      "id": "strukturblick/span-input",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Span input",
+      "de": "Spanne",
+      "summary": "Zwei Felder mit bis dazwischen, Werte in Mono und rechtsbündig; die Felder melden ihren Wert, sobald die Eingabe fertig ist.",
+      "aliases": [
+        "Spanne",
+        "Von bis",
+        "Bereich",
+        "Range fields"
+      ],
+      "component": "SpanInput"
+    },
+    {
+      "id": "strukturblick/search-input",
+      "group": "forms",
+      "kind": "search-input",
+      "name": "Search input",
+      "de": "Suchfeld",
+      "summary": "Feld mit Lupe vorn und Leeren am Ende, sobald etwas drinsteht; Escape leert, Platz für Tastenkürzel und Zähler.",
+      "aliases": [
+        "Suche",
+        "Search",
+        "Suchfeld",
+        "Filter"
+      ],
+      "component": "SearchInput"
+    },
+    {
+      "id": "strukturblick/field-message",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Field message",
+      "de": "Prüfmeldung",
+      "summary": "Zeile unter dem Feld: Fehler in Fehlerfarbe mit Ausrufezeichen, Warnung in Warnfarbe, gültig als gutes Abzeichen mit Häkchen, Hilfe leise.",
+      "aliases": [
+        "Prüfmeldung",
+        "Fehler",
+        "Validation",
+        "Hinweis"
+      ],
+      "component": "FieldMessage"
+    },
+    {
+      "id": "strukturblick/form-error",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Form error",
+      "de": "Fehlerzeile",
+      "summary": "Band in weichem Fehlerton unter dem Formular, das nennt, was nicht ging, und die betroffenen Felder als Verweise aufführt; wird vorgelesen.",
+      "aliases": [
+        "Fehlerzeile",
+        "Formularfehler",
+        "Error summary"
+      ],
+      "component": "FormError"
+    },
+    {
+      "id": "strukturblick/otp-input",
+      "group": "forms",
+      "kind": "otp-input",
+      "name": "One-time code",
+      "de": "Einmalcode",
+      "summary": "Sechs Kästchen mit festen Maßen nebeneinander, Ziffer in Mono mittig; Tippen springt weiter, Rücktaste zurück, Einfügen verteilt den Code.",
+      "aliases": [
+        "Einmalcode",
+        "OTP",
+        "Bestätigungscode",
+        "PIN"
+      ],
+      "component": "OtpInput"
+    },
+    {
+      "id": "strukturblick/password-strength",
+      "group": "forms",
+      "kind": "password-strength",
+      "name": "Password strength",
+      "de": "Kennwortstärke",
+      "summary": "Vier Blöcke in einer Mulde, gefüllt bis zur Stufe in Fehler-, Warn- oder Gutfarbe, darunter Stufe und ein Satz, was fehlt.",
+      "aliases": [
+        "Kennwortstärke",
+        "Password strength",
+        "Stärke"
+      ],
+      "component": "PasswordStrength"
+    },
+    {
+      "id": "strukturblick/date-input",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date input",
+      "de": "Datumsfeld",
+      "summary": "Feld in Mono mit Kalendertaste, Schreibweise TT.MM.JJJJ; der Kalender schwebt darunter mit Tagen als knappen Knöpfen, heute im Akzent, gewählt als Primärknopf.",
+      "aliases": [
+        "Datum",
+        "Date",
+        "Kalender",
+        "Datumswahl"
+      ],
+      "component": "DateInput"
+    },
+    {
+      "id": "strukturblick/form-row",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form row",
+      "de": "Angabenzeile",
+      "summary": "Felder mit Beschriftung darüber nebeneinander, unten bündig, Lücke 12 und 16 px; was nicht passt, bricht um.",
+      "aliases": [
+        "Formularzeile",
+        "Angaben",
+        "Form row",
+        "Reihe"
+      ],
+      "component": "FormRow"
+    },
+    {
+      "id": "strukturblick/form-card",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form card",
+      "de": "Formularkarte",
+      "summary": "Erhabene Karte höchstens 440 px breit mit Titel in Seitentitelgröße, Feldern mit Beschriftung darüber, Fehlerzeile und Primärknopf über die volle Breite.",
+      "aliases": [
+        "Anmeldung",
+        "Formularkarte",
+        "Login",
+        "Form card"
+      ],
+      "component": "FormCard"
+    }
+  ]
+}

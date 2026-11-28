@@ -1,0 +1,571 @@
+{
+  "group": "display",
+  "elements": [
+    {
+      "id": "strukturblick/badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge",
+      "de": "Abzeichen",
+      "summary": "Deckende Marke ohne Ecken in Akzent, Zweitfarbe, gut, Warnung, Fehler oder leer; erbt die Schrift der Umgebung.",
+      "aliases": [
+        "Marke",
+        "Badge",
+        "Label",
+        "Tag"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "strukturblick/format-badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Format badge",
+      "de": "Formatmarke",
+      "summary": "Marke für das Format eines Dokuments wie JSON, CSV oder YAML, auf Wunsch mit Formatsymbol.",
+      "aliases": [
+        "Format",
+        "Dateityp",
+        "JSON",
+        "CSV"
+      ],
+      "component": "FormatBadge"
+    },
+    {
+      "id": "strukturblick/type-badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Type badge",
+      "de": "Typmarke",
+      "summary": "Eingelassene Marke für den Typ eines Werts wie Objekt oder Liste, auf Wunsch in Typfarbe mit Farbquadrat.",
+      "aliases": [
+        "Typ",
+        "Datentyp",
+        "Type"
+      ],
+      "component": "TypeBadge"
+    },
+    {
+      "id": "strukturblick/hint-badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Hint badge",
+      "de": "Hinweismarke",
+      "summary": "Marke am Zeilenende mit fester Bedeutung: erkanntes Muster, Typvorschlag, geändert, gültig, veraltet, Fehler, Zielwert.",
+      "aliases": [
+        "Hinweis",
+        "Muster",
+        "Geändert",
+        "Status"
+      ],
+      "component": "HintBadge"
+    },
+    {
+      "id": "strukturblick/chip",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip",
+      "de": "Chip",
+      "summary": "Aktiver Filter im weichen Akzent mit Feld in Mono und Wert, rechts ein Schließen über die volle Höhe; die Telefonform hat eine Trefferfläche von 44 px.",
+      "aliases": [
+        "Filter",
+        "Chip",
+        "Tag"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "strukturblick/counter",
+      "group": "display",
+      "kind": "badge",
+      "name": "Counter",
+      "de": "Zähler",
+      "summary": "Anzahl in Mono und Etikettgröße hinter Knöpfen, Ordnern und Titeln, mit deutschem Tausenderpunkt.",
+      "aliases": [
+        "Zahl",
+        "Anzahl",
+        "Count"
+      ],
+      "component": "Counter"
+    },
+    {
+      "id": "strukturblick/status-dot",
+      "group": "display",
+      "kind": "badge",
+      "name": "Status dot",
+      "de": "Lampe",
+      "summary": "Runder Punkt, der in seiner Farbe leuchtet: bereit, arbeitet, gestört oder ruhig, auch klein ohne Schein.",
+      "aliases": [
+        "Status",
+        "Punkt",
+        "Lampe",
+        "Indicator"
+      ],
+      "component": "StatusDot"
+    },
+    {
+      "id": "strukturblick/card",
+      "group": "display",
+      "kind": "card",
+      "name": "Card",
+      "de": "Karte",
+      "summary": "Erhabene Fläche mit Lichtkante, Etikett als Titel mit Teil rechts, optional Titelbild in einer Mulde, Fuß unten; als Verweis ganz klickbar.",
+      "aliases": [
+        "Karte",
+        "Card",
+        "Tafel",
+        "Inspektor"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "strukturblick/value-field",
+      "group": "display",
+      "kind": "stat",
+      "name": "Value field",
+      "de": "Wertfeld",
+      "summary": "Eingelassene beschreibbare Fläche mit einem Wert oder Pfad in Mono, bricht an jeder Stelle um; als Codeausschnitt rollt sie waagrecht.",
+      "aliases": [
+        "Wert",
+        "Wertfeld",
+        "Value"
+      ],
+      "component": "ValueField"
+    },
+    {
+      "id": "strukturblick/meter",
+      "group": "display",
+      "kind": "stat",
+      "name": "Meter",
+      "de": "Balken",
+      "summary": "Eingelassene Mulde mit gefülltem Teil nach Anteil, kantig, in vier festen Höhen von 6 bis 14 px und mehreren Füllfarben.",
+      "aliases": [
+        "Balken",
+        "Anteil",
+        "Meter",
+        "Bar"
+      ],
+      "component": "Meter"
+    },
+    {
+      "id": "strukturblick/share-bar",
+      "group": "display",
+      "kind": "stat",
+      "name": "Share bar",
+      "de": "Anteilsbalken",
+      "summary": "Teile nebeneinander in einer Mulde nach Anteil: Profilbalken im Spaltenkopf, Typband der Statistik oder Belegung der Ablage, Werte im Hinweis.",
+      "aliases": [
+        "Stapelbalken",
+        "Anteile",
+        "Profilbalken",
+        "Stacked bar"
+      ],
+      "component": "ShareBar"
+    },
+    {
+      "id": "strukturblick/column-bars",
+      "group": "display",
+      "kind": "stat",
+      "name": "Column bars",
+      "de": "Säulen",
+      "summary": "Kleine Säulen über den Wertebereich oder je Monat in einer Mulde; gewählte Spanne im Akzent, der Rest gedämpft.",
+      "aliases": [
+        "Säulen",
+        "Histogramm",
+        "Sparkline",
+        "Columns"
+      ],
+      "component": "ColumnBars"
+    },
+    {
+      "id": "strukturblick/distribution",
+      "group": "display",
+      "kind": "stat",
+      "name": "Distribution",
+      "de": "Häufigste Werte",
+      "summary": "Liste der häufigsten Werte mit Anzahl in Mono und 6 px Balken darunter, auf Wunsch wählbar, mit Satz zu den übrigen Werten.",
+      "aliases": [
+        "Häufigste",
+        "Verteilung",
+        "Top values",
+        "Distribution"
+      ],
+      "component": "Distribution"
+    },
+    {
+      "id": "strukturblick/stat",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat tile",
+      "de": "Kennzahl",
+      "summary": "Erhabene Kachel mit großem Wert in Ziffern gleicher Breite, kleiner grauer Einheit und Namen, Wert auf Wunsch in Typ- oder Zustandsfarbe.",
+      "aliases": [
+        "Kennzahl",
+        "Kachel",
+        "Zahl",
+        "Stat",
+        "KPI"
+      ],
+      "component": "StatTile"
+    },
+    {
+      "id": "strukturblick/type-distribution",
+      "group": "display",
+      "kind": "stat",
+      "name": "Type distribution",
+      "de": "Typverteilung",
+      "summary": "Stapelbalken mit erhabenen Teilen je Datentyp und Legende mit Farbquadrat, Namen, fetter Zahl und Anteil in deutscher Schreibweise.",
+      "aliases": [
+        "Typen",
+        "Typband",
+        "Legende",
+        "Types"
+      ],
+      "component": "TypeDistribution"
+    },
+    {
+      "id": "strukturblick/field-profile",
+      "group": "display",
+      "kind": "table",
+      "name": "Field profile",
+      "de": "Feld-Profil",
+      "summary": "Tabelle der Felder mit Typ, Vorkommen, verschiedenen Werten, Textlänge und Bereich; Zeilen wählbar, gewählte mit Zielzeichen, hoher Leer-Anteil als Warnung.",
+      "aliases": [
+        "Profil",
+        "Felder",
+        "Statistik",
+        "Profile"
+      ],
+      "component": "FieldProfile"
+    },
+    {
+      "id": "strukturblick/value-mark",
+      "group": "display",
+      "kind": "badge",
+      "name": "Value mark",
+      "de": "Wertmarke",
+      "summary": "Kleiner Wert als Marke: eingelassen, als Vorher- oder Nachher-Wert, Einstellung mit fettem Wert, Schreibweise mit Anzahl, durchgestrichen; Leerzeichen am Ende sichtbar.",
+      "aliases": [
+        "Wert",
+        "Vorher",
+        "Nachher",
+        "Variante",
+        "Value"
+      ],
+      "component": "ValueMark"
+    },
+    {
+      "id": "strukturblick/tree",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Tree",
+      "de": "Baum",
+      "summary": "Dokument als Zeilen mit Typmarken, Klappen, Ebenenwahl 1 bis Alle, Suche mit Treffernavigation, Hinweismarken und gewählter Zeile; mit Pfeiltasten bedienbar.",
+      "aliases": [
+        "Baum",
+        "Tree",
+        "Struktur",
+        "JSON"
+      ],
+      "component": "Tree"
+    },
+    {
+      "id": "strukturblick/tree-row",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Tree row",
+      "de": "Baumzeile",
+      "summary": "Zeile des Baums mit Einrückung je Ebene, Klappzeichen, Schlüssel oder Index, Wert in Typfarbe oder Typmarke mit Vorschau, Marken rechts; gewählt, Treffer, Hover, auf Tippgeräten 44 px hoch.",
+      "aliases": [
+        "Knoten",
+        "Zeile",
+        "Node",
+        "Row"
+      ],
+      "component": "TreeRow"
+    },
+    {
+      "id": "strukturblick/selected-card",
+      "group": "display",
+      "kind": "card",
+      "name": "Selected card",
+      "de": "Karte Gewählt",
+      "summary": "Inspektor-Karte mit Typabzeichen im Titel, Wertfeld mit dem gewählten Wert und Paaren wie Vorher, Zeile und Spalte, Knöpfe im Fuß.",
+      "aliases": [
+        "Gewählt",
+        "Inspektor",
+        "Auswahl",
+        "Selected"
+      ],
+      "component": "SelectedCard"
+    },
+    {
+      "id": "strukturblick/path-copy-card",
+      "group": "display",
+      "kind": "card",
+      "name": "Path copy card",
+      "de": "Karte Pfad kopieren",
+      "summary": "Inspektor-Karte mit den Schreibweisen eines Pfads als Knopfreihe; ein Klick wählt die Schreibweise, zeigt den Pfad im Wertfeld und kopiert ihn.",
+      "aliases": [
+        "Pfad",
+        "Kopieren",
+        "jq",
+        "JSONPath",
+        "Zeiger"
+      ],
+      "component": "PathCopyCard"
+    },
+    {
+      "id": "strukturblick/path-values-card",
+      "group": "display",
+      "kind": "card",
+      "name": "Path values card",
+      "de": "Karte Alle Werte dieses Pfads",
+      "summary": "Inspektor-Karte mit Anzahl, allgemeinem Pfad, Spanne, Fehlt und Typen sowie den häufigsten Werten mit Balken und dem Knopf Als Facette.",
+      "aliases": [
+        "Werte",
+        "Pfad",
+        "Häufigste",
+        "Facette"
+      ],
+      "component": "PathValuesCard"
+    },
+    {
+      "id": "strukturblick/table-view",
+      "group": "display",
+      "kind": "table",
+      "name": "Table view",
+      "de": "Tabellenansicht",
+      "summary": "Tabelle mit Profilköpfen aus Name, Typvorschlag, Sortierung, Profil und Balken, klebender Nummer und erster Spalte, Volltextfilter, gewählter Spalte, geänderten Zellen und Zählerfuß.",
+      "aliases": [
+        "Tabelle",
+        "CSV",
+        "Spalten",
+        "Data grid",
+        "Table"
+      ],
+      "component": "TableView"
+    },
+    {
+      "id": "strukturblick/graph",
+      "group": "display",
+      "kind": "card",
+      "name": "Graph",
+      "de": "Graph",
+      "summary": "Ausschnitt um einen Fokus auf der Leinwand mit Punktraster: Elternknoten eingelassen links, Fokus mit Lichthof, Kinder bis zur Tiefe mit 2 px Linien verbunden.",
+      "aliases": [
+        "Graph",
+        "Knoten",
+        "Fokus",
+        "Diagramm"
+      ],
+      "component": "Graph"
+    },
+    {
+      "id": "strukturblick/graph-node",
+      "group": "display",
+      "kind": "card",
+      "name": "Graph node",
+      "de": "Wertkarte",
+      "summary": "Karte im Graph mit Schlüssel, eingelassener Typmarke und Wert in Typfarbe oder Info; Zustände Ruhe, Fokus, gewählt, Kontext und Plus für mehr darunter.",
+      "aliases": [
+        "Knoten",
+        "Wertkarte",
+        "Node"
+      ],
+      "component": "GraphNode"
+    },
+    {
+      "id": "strukturblick/diff-view",
+      "group": "display",
+      "kind": "table",
+      "name": "Diff view",
+      "de": "Vergleich",
+      "summary": "Zwei Dokumente Zeile an Zeile in einem Raster mit Köpfen Vorher und Jetzt; geändert, hinzu, weg, leer schraffiert, gleiche Teile als aufklappbare Falte.",
+      "aliases": [
+        "Vergleich",
+        "Diff",
+        "Unterschied",
+        "Compare"
+      ],
+      "component": "DiffView"
+    },
+    {
+      "id": "strukturblick/diff-list",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Diff list",
+      "de": "Unterschiedsliste",
+      "summary": "Liste der Unterschiede mit Summen als Abzeichen, Artquadrat, Pfad in Mono und Vorher, Pfeil, Nachher; Einträge mit Pfeiltasten wählbar.",
+      "aliases": [
+        "Unterschiede",
+        "Änderungen",
+        "Changes"
+      ],
+      "component": "DiffList"
+    },
+    {
+      "id": "strukturblick/editor",
+      "group": "display",
+      "kind": "code-block",
+      "name": "Editor",
+      "de": "Editor",
+      "summary": "Codefläche mit klebender Rinne aus Marke, Nummer und Faltpfeil, Syntaxfarben für YAML und JSON, Faltung, gewellter Diagnose, Cursorzeile und Schreibmarke.",
+      "aliases": [
+        "Editor",
+        "Code",
+        "YAML",
+        "Quelltext"
+      ],
+      "component": "Editor"
+    },
+    {
+      "id": "strukturblick/editor-diagnostics",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Editor diagnostics",
+      "de": "Diagnose",
+      "summary": "Liste unter dem Editor mit Abzeichen je Art, Ort der Schreibmarke und Befunden aus Symbol, Sprungverweis, Behebung und Ort, höchstens fünf Zeilen hoch.",
+      "aliases": [
+        "Diagnose",
+        "Fehler",
+        "Warnung",
+        "Problems"
+      ],
+      "component": "EditorDiagnostics"
+    },
+    {
+      "id": "strukturblick/query-console",
+      "group": "display",
+      "kind": "code-block",
+      "name": "Query console",
+      "de": "Abfragekonsole",
+      "summary": "Aufgeklappte Abfrage mit Sprachwahl jq, SQL, JSONPath, Suche, Ausdruck mit Syntaxfarben, nummerierten Treffern, Zuständen gültig, aktuell, Fehler mit Blase, veraltet und Aktionen; der Kopf bricht um, die Tastenhilfe ist abschaltbar.",
+      "aliases": [
+        "Abfrage",
+        "Konsole",
+        "jq",
+        "SQL",
+        "Query"
+      ],
+      "component": "QueryConsole"
+    },
+    {
+      "id": "strukturblick/console-bar",
+      "group": "display",
+      "kind": "code-inline",
+      "name": "Console bar",
+      "de": "Konsolenleiste",
+      "summary": "Eingeklappte Abfrage unten in jeder Ansicht mit Sprachwahl, gekürztem letzten Ausdruck, Trefferzahl und dem Knopf Öffnen.",
+      "aliases": [
+        "Konsole",
+        "Abfrage",
+        "Leiste",
+        "Öffnen"
+      ],
+      "component": "ConsoleBar"
+    },
+    {
+      "id": "strukturblick/list-group",
+      "group": "display",
+      "kind": "list-group",
+      "name": "List group",
+      "de": "Listengruppe",
+      "summary": "Einträge mit Haarlinie, Symbol oder Avatar vorn, Name mit Nebenzeile und Zahl rechts; wählbar mit Pfeiltasten oder als Verweise, mit wrap umbrechend statt gekürzt.",
+      "aliases": [
+        "Liste",
+        "Einträge",
+        "List"
+      ],
+      "component": "ListGroup"
+    },
+    {
+      "id": "strukturblick/media-object",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Media object",
+      "de": "Medienzeile",
+      "summary": "Zeile aus Symbol oder Avatar, Titel und Text mit Teil rechts, erhaben wie die erkannten Muster oder mit Haarlinie wie am Telefon; als Verweis ganz klickbar.",
+      "aliases": [
+        "Medienzeile",
+        "Eintrag",
+        "Media"
+      ],
+      "component": "MediaObject"
+    },
+    {
+      "id": "strukturblick/avatar",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar",
+      "de": "Avatar",
+      "summary": "Quadrat ohne Rundung mit festen Maßen, Initialen in Mono im Akzent auf weichem Akzent oder ein Symbol für Gerät und Dienst.",
+      "aliases": [
+        "Avatar",
+        "Initialen",
+        "Kürzel",
+        "Profil"
+      ],
+      "component": "Avatar"
+    },
+    {
+      "id": "strukturblick/accordion",
+      "group": "display",
+      "kind": "accordion",
+      "name": "Accordion",
+      "de": "Akkordeon",
+      "summary": "Erhabene Köpfe mit Klappzeichen, Namen, Nebenangabe und Zahl, Inhalt ohne Bewegung darunter; mehrere offen, Pfeiltasten zwischen den Köpfen.",
+      "aliases": [
+        "Akkordeon",
+        "Klappen",
+        "Accordion"
+      ],
+      "component": "Accordion"
+    },
+    {
+      "id": "strukturblick/collapse",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Collapse",
+      "de": "Aufklappbereich",
+      "summary": "Eingelassene Falte über die volle Breite oder Verweis Mehr zeigen im Akzent; ein Klick zeigt den Inhalt ohne Bewegung.",
+      "aliases": [
+        "Aufklappen",
+        "Falte",
+        "Mehr",
+        "Collapse"
+      ],
+      "component": "Collapse"
+    },
+    {
+      "id": "strukturblick/carousel",
+      "group": "display",
+      "kind": "carousel",
+      "name": "Carousel",
+      "de": "Karussell",
+      "summary": "Karten nebeneinander im Rollfeld mit Einrasten, ohne Selbstlauf; darunter Blättern mit Pfeilknöpfen und Stelle wie 2 von 5, an den Enden gesperrt.",
+      "aliases": [
+        "Karussell",
+        "Blättern",
+        "Slider",
+        "Carousel"
+      ],
+      "component": "Carousel"
+    },
+    {
+      "id": "strukturblick/testimonial",
+      "group": "display",
+      "kind": "testimonial",
+      "name": "Testimonial",
+      "de": "Stimme",
+      "summary": "Karte mit Zitat in Titelgröße ohne Anführungszeichen-Grafik, unten Avatar mit Initialen und Rolle als Etikett; nur Initialen und Rollen, keine echten Personen.",
+      "aliases": [
+        "Stimme",
+        "Zitat",
+        "Testimonial",
+        "Rückmeldung"
+      ],
+      "component": "Testimonial"
+    }
+  ]
+}

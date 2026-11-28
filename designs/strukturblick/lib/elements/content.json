@@ -1,0 +1,265 @@
+{
+  "group": "content",
+  "elements": [
+    {
+      "id": "strukturblick/heading",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading",
+      "de": "Überschrift",
+      "summary": "Überschriften in vier Stufen: Seitentitel, Tafeltitel, Zwischentitel in Akzent und tiefe Ebene in Grundschrift 600, optional mit Akzentsymbol.",
+      "aliases": [
+        "Überschrift",
+        "Titel",
+        "Heading"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "strukturblick/display-heading",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading",
+      "de": "Schauüberschrift",
+      "summary": "Große Überschrift in anderthalbfacher Seitentitelgröße mit leuchtendem Akzentsymbol davor, ohne Verlaufsschrift.",
+      "aliases": [
+        "Schauüberschrift",
+        "Display",
+        "Hero-Titel"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "strukturblick/eyebrow",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow",
+      "de": "Etikett",
+      "summary": "Überzeile in Etikettgröße, Großbuchstaben und weitem Abstand in Grau, rechts ein Teil in normaler Schreibung wie Zahl oder Abzeichen.",
+      "aliases": [
+        "Etikett",
+        "Überzeile",
+        "Eyebrow",
+        "Label"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "strukturblick/lead",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead",
+      "de": "Einleitung",
+      "summary": "Einleitender Absatz im Nebentext mit Zeilenlänge 75ch oder in der großen Lesegröße des Lexikons.",
+      "aliases": [
+        "Einleitung",
+        "Lead",
+        "Intro"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "strukturblick/mark",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Mark",
+      "de": "Markierung",
+      "summary": "Fundstelle im Text im Warnton und 600; findet mit einem Suchbegriff jede Stelle selbst, Groß und klein egal.",
+      "aliases": [
+        "Markierung",
+        "Treffer",
+        "Mark",
+        "Highlight"
+      ],
+      "component": "Mark"
+    },
+    {
+      "id": "strukturblick/blockquote",
+      "group": "content",
+      "kind": "blockquote",
+      "name": "Blockquote",
+      "de": "Zitat",
+      "summary": "Eingelassene Fläche mit Text in Titelgröße und Quelle darunter, ohne Randlinie und ohne Anführungszeichen-Grafik.",
+      "aliases": [
+        "Zitat",
+        "Quote",
+        "Blockquote"
+      ],
+      "component": "Blockquote"
+    },
+    {
+      "id": "strukturblick/list",
+      "group": "content",
+      "kind": "lists",
+      "name": "List",
+      "de": "Liste",
+      "summary": "Merkliste mit Punkten, nummerierte Erklärung in Grundschrift oder Liste mit Symbol je Punkt für gut, Warnung und Fehler.",
+      "aliases": [
+        "Liste",
+        "Aufzählung",
+        "List"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "strukturblick/description-list",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list",
+      "de": "Begriffsliste",
+      "summary": "Raster aus Begriff in Grau und Wert, Werte brechen an Wortgrenzen um; Inspektorform oder knappe Form für Soll und Ist.",
+      "aliases": [
+        "Paare",
+        "Begriffe",
+        "Description list"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "strukturblick/prose",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose",
+      "de": "Langtext",
+      "summary": "Lexikon-Artikel in großer Lesegröße mit 64ch Zeilenlänge: Seitentitel, Zwischentitel in Akzent, Absätze, Merklisten und Code in Mulden.",
+      "aliases": [
+        "Artikel",
+        "Langtext",
+        "Lexikon",
+        "Prose"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "strukturblick/code",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Code",
+      "de": "Code im Text",
+      "summary": "Code in einer Mulde in Mono, bricht nie um; mit Sprache in den Syntaxfarben von jq, SQL, JSON, YAML und Programmcode.",
+      "aliases": [
+        "Code",
+        "Inline-Code",
+        "Ausdruck"
+      ],
+      "component": "Code"
+    },
+    {
+      "id": "strukturblick/code-block",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code block",
+      "de": "Codeblock",
+      "summary": "Eingelassener Block in Mono mit Syntaxfarben, rollt waagrecht und bricht nie um; Ergebnisform in der Mulde und Lesegröße für Artikel.",
+      "aliases": [
+        "Codeblock",
+        "Code",
+        "Pre"
+      ],
+      "component": "CodeBlock"
+    },
+    {
+      "id": "strukturblick/code-lines",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code lines",
+      "de": "Codezeilen",
+      "summary": "Code mit Zeilennummern, Zeichen plus und minus, Zeilen hinzu, weg, markiert und ruhig, gewellter Fundstelle, neuer Stelle, Anmerkung und ausgelassenen Bereichen.",
+      "aliases": [
+        "Codezeilen",
+        "Diff",
+        "Zeilennummern",
+        "Code view"
+      ],
+      "component": "CodeLines"
+    },
+    {
+      "id": "strukturblick/kbd",
+      "group": "content",
+      "kind": "kbd",
+      "name": "Keyboard key",
+      "de": "Tastenkappe",
+      "summary": "Eingelassene Taste mit Ecke 3 px in Mono; mehrteilige Kürzel als eigene Kappen mit 3 px Abstand, nie umgebrochen.",
+      "aliases": [
+        "Taste",
+        "Tastenkürzel",
+        "Kbd",
+        "Shortcut"
+      ],
+      "component": "Kbd"
+    },
+    {
+      "id": "strukturblick/table",
+      "group": "content",
+      "kind": "table",
+      "name": "Table",
+      "de": "Tabelle",
+      "summary": "Tabelle in einer Mulde mit Kopf auf der Zweitfläche, Zeilen in Zeilenhöhe mit Zebra, Zahlen rechts in Mono und wählbaren Zeilen, die auf Tippgeräten 44 px hoch sind.",
+      "aliases": [
+        "Tabelle",
+        "Table",
+        "Daten"
+      ],
+      "component": "Table"
+    },
+    {
+      "id": "strukturblick/figure",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure",
+      "de": "Abbildung",
+      "summary": "Erhabene Karte mit dem Bild in einer eingelassenen Mulde mit festem Seitenverhältnis und Unterschrift in Grau darunter.",
+      "aliases": [
+        "Abbildung",
+        "Bild",
+        "Figure",
+        "Foto"
+      ],
+      "component": "Figure"
+    },
+    {
+      "id": "strukturblick/reference-box",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Reference box",
+      "de": "Bezugskasten",
+      "summary": "Kasten im Lexikon zum gewählten Wert in Creme mit Etikett, Begriff, Wert in Mono und Kopierknopf je Zeile.",
+      "aliases": [
+        "Bezug",
+        "Gewählter Wert",
+        "Kopieren"
+      ],
+      "component": "ReferenceBox"
+    },
+    {
+      "id": "strukturblick/example-box",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Example box",
+      "de": "Beispiel",
+      "summary": "Kasten im Lexikon mit Titel und Zeilen aus Bezeichnung und Codeblock, das Ergebnis in der Mulde.",
+      "aliases": [
+        "Beispiel",
+        "Ausdruck",
+        "Ergebnis",
+        "Example"
+      ],
+      "component": "ExampleBox"
+    },
+    {
+      "id": "strukturblick/docs-layout",
+      "group": "content",
+      "kind": "docs-layout",
+      "name": "Docs layout",
+      "de": "Dokuseite",
+      "summary": "Lexikon als Seite: links Themenliste in Leistenoptik mit Suchfeld, die beim Tippen filtert, rechts der Artikel als Langtext mit Bezug und Beispielen; beide Spalten rollen für sich.",
+      "aliases": [
+        "Dokuseite",
+        "Lexikon",
+        "Dokumentation",
+        "Docs"
+      ],
+      "component": "DocsLayout"
+    }
+  ]
+}

@@ -100,6 +100,16 @@ const TITEL = {
     social: 'kunst-d67a0597.webp',
     mission: 'astronomie-3e84083c.webp',
   },
+  // Strukturblick: ruhig, sachlich, Werkzeug und Ordnung
+  strukturblick: {
+    blog: 'architektur-650f0e44.webp', // Bibliothek mit Lichtstreifen
+    news: 'urban-landscape-eab2bbf6.webp', // Stadt von oben
+    gaming: 'technologie-12353e54.webp', // leuchtende Linien auf dunklem Grund
+    music: 'musik-637e4121.webp', // Mischpult mit VU-Metern
+    video: 'musik-7a1e0aba.webp', // Aufnahmestudio
+    social: 'innenarchitektur-4876b8a8.webp', // ruhiger Raum
+    mission: 'wissenschaft-23cf165d.webp', // Saturn
+  },
 };
 
 /** Bild zu einem Inhalt (Kennung wie b1, n3, g7, m2, pl1, v5, s4-2, mission); null, wenn keins vorgesehen ist. */

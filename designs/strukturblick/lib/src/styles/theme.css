@@ -1,0 +1,308 @@
+/*
+ * Strukturblick - Marken (Design-Tokens), Vorgabe Abschnitt 1.
+ * Vorsilbe überall: sb. Rohe Marken heißen --sb-<name>, als Tailwind-Klassen bg-sb-<name>, text-sb-<name> usw.
+ * Mittelton (im Katalog "hell") gilt ohne Klasse, Dunkel mit .dark am Wurzelelement.
+ * .sb-mittelton und .sb-dunkel setzen ein Thema für einen Teilbaum (Musterflächen, Vergleich beider Themen).
+ * Schriftstufen: .sb-schrift-klein, .sb-schrift-mittel (Vorgabe), .sb-schrift-gross oder data-schrift="klein|mittel|gross".
+ * Alle Maße in rem (16 px = 1rem), damit die Schriftvergrößerung des Katalogs alles mitnimmt.
+ */
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- 1.2 Rohpalette und Bestand in beiden Themen ---------- */
+:root {
+  --sb-roh-anthrazit: #4a4a4a;
+  --sb-roh-silber: #cbcbcb;
+  --sb-roh-creme: #ffffe3;
+  --sb-roh-blaugrau: #6d8196;
+  --sb-roh-ocker: #96826d;
+  --sb-roh-lavendel: #e3e3ff;
+
+  --sb-schrift: 'Barlow', system-ui, sans-serif;
+  --sb-schrift-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* 1.15 Abstände (wachsen nicht mit der Schriftstufe) */
+  --sb-a1: 0.25rem;
+  --sb-a2: 0.5rem;
+  --sb-a3: 0.75rem;
+  --sb-a4: 1rem;
+  --sb-a5: 1.5rem;
+  --sb-a6: 2rem;
+
+  /* 1.16 Ecken: nur Knöpfe, Segmente, Tasten */
+  --sb-r-knopf: 3px;
+  --sb-r-teil: 2px;
+
+  /* 1.17 Bewegung */
+  --sb-schnell: 0.12s ease;
+
+  /* 1.11 Regler der Plastik (Vorgabe 1) */
+  --sb-glanz: 1;
+  --sb-tiefe: 1;
+}
+
+/* ---------- 1.3 bis 1.12 Mittelton ---------- */
+:root,
+.sb-mittelton {
+  --sb-seite: #a6a6a6;
+  --sb-leiste: #979797;
+  --sb-panel: var(--sb-roh-silber);
+  --sb-panel-2: #bdbdbd;
+  --sb-eingabe: #d8d8d1;
+  --sb-hervor: var(--sb-roh-creme);
+  --sb-wechsel: rgba(0, 0, 0, 0.03);
+  --sb-mulde: #b3b3b0;
+  /* 1.10 gewählt: Mittelton Creme, Dunkel weicher Akzent */
+  --sb-gewaehlt: var(--sb-hervor);
+
+  --sb-text-1: #222222;
+  --sb-text-2: #3e3e3e;
+  --sb-text-3: #575757;
+  --sb-text-invers: #ececec;
+
+  --sb-rand-1: rgba(20, 20, 20, 0.22);
+  --sb-rand-2: rgba(20, 20, 20, 0.38);
+
+  --sb-akzent: #2f5478;
+  --sb-akzent-flaeche: #3c6690;
+  --sb-akzent-weich: #b8cbe0;
+  --sb-auf-akzent: #f2f4f6;
+  --sb-zweit: #5e4728;
+  --sb-zweit-weich: #dccaa9;
+
+  --sb-gut: #1d5a30;
+  --sb-gut-weich: #b5d9bd;
+  --sb-warn: #5e4205;
+  --sb-warn-weich: #ecd391;
+  --sb-fehler: #82291f;
+  --sb-fehler-weich: #e6b7b1;
+  /* Fehlerfläche für gefährliche Aktionen (Knopf danger), Schrift --sb-auf-akzent, Ergänzung */
+  --sb-fehler-flaeche: #9a3328;
+
+  --sb-typ-objekt: #2f5478;
+  --sb-typ-liste: #563c88;
+  --sb-typ-text: #285c20;
+  --sb-typ-zahl: #77480f;
+  --sb-typ-bool: #84285a;
+  --sb-typ-null: #5c5c5c;
+  --sb-typ-schluessel: #222222;
+
+  --sb-diff-hinzu: rgba(60, 150, 90, 0.38);
+  --sb-diff-weg: rgba(200, 80, 70, 0.36);
+  --sb-diff-geaendert: rgba(214, 160, 40, 0.4);
+
+  --sb-schatten-ruhig: 0 1px 2px rgba(20, 20, 20, 0.16), 0 8px 18px -6px rgba(20, 20, 20, 0.22);
+  --sb-schatten-schwebend: 0 18px 50px -10px rgba(20, 20, 20, 0.45);
+  --sb-leuchten: 0.35;
+  --sb-abdunkeln: color-mix(in srgb, var(--sb-seite) 72%, transparent);
+
+  --sb-kante-licht: 0.14;
+  --sb-mulde-schatten: 0.28;
+  --sb-mulde-rand: 0.14;
+  --sb-mulde-licht: 0.1;
+}
+
+/* ---------- Dunkel ---------- */
+.dark,
+.sb-dunkel {
+  --sb-seite: #232323;
+  --sb-leiste: #2b2b2b;
+  --sb-panel: #353535;
+  --sb-panel-2: #404040;
+  --sb-eingabe: #2a2a2a;
+  --sb-hervor: rgba(255, 255, 227, 0.14);
+  --sb-wechsel: rgba(255, 255, 255, 0.025);
+  --sb-mulde: #1c1c1c;
+  --sb-gewaehlt: var(--sb-akzent-weich);
+
+  --sb-text-1: #e8e8e8;
+  --sb-text-2: #cbcbcb;
+  --sb-text-3: #a3a3a3;
+  --sb-text-invers: #232323;
+
+  --sb-rand-1: rgba(255, 255, 255, 0.12);
+  --sb-rand-2: rgba(255, 255, 255, 0.24);
+
+  --sb-akzent: #9fc4ea;
+  --sb-akzent-flaeche: #5b85b0;
+  --sb-akzent-weich: #33475e;
+  --sb-auf-akzent: #f2f4f6;
+  --sb-zweit: #e0c08f;
+  --sb-zweit-weich: #4b4131;
+
+  --sb-gut: #7fd69a;
+  --sb-gut-weich: #2c4a35;
+  --sb-warn: #f0c46a;
+  --sb-warn-weich: #4f4124;
+  --sb-fehler: #f08f86;
+  --sb-fehler-weich: #563330;
+  --sb-fehler-flaeche: #a8473d;
+
+  --sb-typ-objekt: #9fc4ea;
+  --sb-typ-liste: #c3a6ef;
+  --sb-typ-text: #9fd88a;
+  --sb-typ-zahl: #ebba7c;
+  --sb-typ-bool: #ee9cc4;
+  --sb-typ-null: #969696;
+  --sb-typ-schluessel: #e8e8e8;
+
+  --sb-diff-hinzu: rgba(80, 180, 110, 0.32);
+  --sb-diff-weg: rgba(220, 100, 90, 0.34);
+  --sb-diff-geaendert: rgba(230, 175, 60, 0.3);
+
+  --sb-schatten-ruhig: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 18px -6px rgba(0, 0, 0, 0.5);
+  --sb-schatten-schwebend: 0 18px 50px -10px rgba(0, 0, 0, 0.7);
+  --sb-leuchten: 1;
+  --sb-abdunkeln: color-mix(in srgb, var(--sb-seite) 72%, transparent);
+
+  --sb-kante-licht: 0.07;
+  --sb-mulde-schatten: 0.55;
+  --sb-mulde-rand: 0.25;
+  --sb-mulde-licht: 0.07;
+}
+
+/* ---------- 1.12 Plastik, abgeleitet aus Reglern und Themenwerten ----------
+   Wird an jedem Thema neu ausgerechnet; .sb-regler rechnet sie an einem Teilbaum neu,
+   damit --sb-glanz und --sb-tiefe dort einzeln wirken. */
+:root,
+.sb-mittelton,
+.dark,
+.sb-dunkel,
+.sb-regler {
+  --sb-erhaben: linear-gradient(180deg, rgb(255 255 255 / calc(0.1 * var(--sb-glanz))), rgb(0 0 0 / calc(0.08 * var(--sb-tiefe))));
+  --sb-kante: inset 0 1px 0 rgb(255 255 255 / calc(var(--sb-kante-licht) * var(--sb-glanz))), 0 0 0 1px var(--sb-rand-1);
+  --sb-vertieft: inset 0 calc(2px * var(--sb-tiefe)) 5px rgb(0 0 0 / calc(var(--sb-mulde-schatten) * var(--sb-tiefe))),
+    inset 0 -1px 0 rgb(255 255 255 / calc(var(--sb-mulde-licht) * var(--sb-glanz))), inset 0 0 0 1px rgb(0 0 0 / var(--sb-mulde-rand));
+}
+
+/* ---------- 1.14 Schriftstufen ---------- */
+:root,
+.sb-schrift-mittel,
+[data-schrift='mittel'] {
+  --sb-gross: 1.0625rem; /* 17 px Grundschrift */
+  --sb-klein: 0.9375rem; /* 15 px */
+  --sb-marke: 0.9375rem; /* 15 px */
+  --sb-titel: 1.3125rem; /* 21 px */
+  --sb-seitentitel: 1.625rem; /* 26 px */
+  --sb-kennzahl: 1.6875rem; /* 27 px */
+  --sb-zeile: 2.125rem; /* 34 px */
+  --sb-knopf-hoehe: 2.375rem; /* 38 px */
+  --sb-kopf-hoehe: 3.5rem; /* 56 px */
+  --sb-leiste-breite: 16.5rem; /* 264 px */
+  --sb-inspektor-breite: 21.25rem; /* 340 px */
+  --sb-fuss-hoehe: 2.25rem; /* 36 px */
+}
+.sb-schrift-klein,
+[data-schrift='klein'] {
+  --sb-gross: 1rem;
+  --sb-klein: 0.875rem;
+  --sb-marke: 0.8125rem;
+  --sb-titel: 1.1875rem;
+  --sb-seitentitel: 1.5rem;
+  --sb-kennzahl: 1.5rem;
+  --sb-zeile: 1.9375rem;
+  --sb-knopf-hoehe: 2.125rem;
+  --sb-kopf-hoehe: 3.25rem;
+  --sb-leiste-breite: 15rem;
+  --sb-inspektor-breite: 20rem;
+  --sb-fuss-hoehe: 2rem;
+}
+.sb-schrift-gross,
+[data-schrift='gross'] {
+  --sb-gross: 1.125rem;
+  --sb-klein: 1rem;
+  --sb-marke: 0.9375rem;
+  --sb-titel: 1.375rem;
+  --sb-seitentitel: 1.75rem;
+  --sb-kennzahl: 1.875rem;
+  --sb-zeile: 2.3125rem;
+  --sb-knopf-hoehe: 2.625rem;
+  --sb-kopf-hoehe: 3.75rem;
+  --sb-leiste-breite: 17.75rem;
+  --sb-inspektor-breite: 23rem;
+  --sb-fuss-hoehe: 2.5rem;
+}
+
+/* ---------- Tailwind-Klassen aus den Marken (Vorgabe 0.3) ---------- */
+@theme inline {
+  --font-sans: var(--sb-schrift);
+  --font-mono: var(--sb-schrift-mono);
+  --font-sb: var(--sb-schrift);
+  --font-sb-mono: var(--sb-schrift-mono);
+
+  --color-sb-roh-anthrazit: var(--sb-roh-anthrazit);
+  --color-sb-roh-silber: var(--sb-roh-silber);
+  --color-sb-roh-creme: var(--sb-roh-creme);
+  --color-sb-roh-blaugrau: var(--sb-roh-blaugrau);
+  --color-sb-roh-ocker: var(--sb-roh-ocker);
+  --color-sb-roh-lavendel: var(--sb-roh-lavendel);
+
+  --color-sb-seite: var(--sb-seite);
+  --color-sb-leiste: var(--sb-leiste);
+  --color-sb-panel: var(--sb-panel);
+  --color-sb-panel-2: var(--sb-panel-2);
+  --color-sb-eingabe: var(--sb-eingabe);
+  --color-sb-hervor: var(--sb-hervor);
+  --color-sb-wechsel: var(--sb-wechsel);
+  --color-sb-mulde: var(--sb-mulde);
+  --color-sb-gewaehlt: var(--sb-gewaehlt);
+
+  --color-sb-text-1: var(--sb-text-1);
+  --color-sb-text-2: var(--sb-text-2);
+  --color-sb-text-3: var(--sb-text-3);
+  --color-sb-text-invers: var(--sb-text-invers);
+
+  --color-sb-rand-1: var(--sb-rand-1);
+  --color-sb-rand-2: var(--sb-rand-2);
+
+  --color-sb-akzent: var(--sb-akzent);
+  --color-sb-akzent-flaeche: var(--sb-akzent-flaeche);
+  --color-sb-akzent-weich: var(--sb-akzent-weich);
+  --color-sb-auf-akzent: var(--sb-auf-akzent);
+  --color-sb-zweit: var(--sb-zweit);
+  --color-sb-zweit-weich: var(--sb-zweit-weich);
+
+  --color-sb-gut: var(--sb-gut);
+  --color-sb-gut-weich: var(--sb-gut-weich);
+  --color-sb-warn: var(--sb-warn);
+  --color-sb-warn-weich: var(--sb-warn-weich);
+  --color-sb-fehler: var(--sb-fehler);
+  --color-sb-fehler-weich: var(--sb-fehler-weich);
+  --color-sb-fehler-flaeche: var(--sb-fehler-flaeche);
+
+  --color-sb-typ-objekt: var(--sb-typ-objekt);
+  --color-sb-typ-liste: var(--sb-typ-liste);
+  --color-sb-typ-text: var(--sb-typ-text);
+  --color-sb-typ-zahl: var(--sb-typ-zahl);
+  --color-sb-typ-bool: var(--sb-typ-bool);
+  --color-sb-typ-null: var(--sb-typ-null);
+  --color-sb-typ-schluessel: var(--sb-typ-schluessel);
+
+  --color-sb-diff-hinzu: var(--sb-diff-hinzu);
+  --color-sb-diff-weg: var(--sb-diff-weg);
+  --color-sb-diff-geaendert: var(--sb-diff-geaendert);
+
+  --text-sb-gross: var(--sb-gross);
+  --text-sb-klein: var(--sb-klein);
+  --text-sb-marke: var(--sb-marke);
+  --text-sb-titel: var(--sb-titel);
+  --text-sb-seitentitel: var(--sb-seitentitel);
+  --text-sb-kennzahl: var(--sb-kennzahl);
+
+  --radius-sb-knopf: var(--sb-r-knopf);
+  --radius-sb-teil: var(--sb-r-teil);
+
+  --shadow-sb-ruhig: var(--sb-schatten-ruhig);
+  --shadow-sb-schwebend: var(--sb-schatten-schwebend);
+
+  --animate-sb-laufen: sb-laufen 1.4s ease-in-out infinite;
+}
+
+@keyframes sb-laufen {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(340%);
+  }
+}

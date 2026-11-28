@@ -1,0 +1,148 @@
+{
+  "group": "sections",
+  "elements": [
+    {
+      "id": "strukturblick/announcement",
+      "group": "sections",
+      "kind": "announcement",
+      "name": "Announcement",
+      "de": "Ankündigungsband",
+      "summary": "Band in Zeilenhöhe über der Kopfleiste auf weichem Akzent, Creme oder Warnton, mit Symbol, Verweis und stillem Schließen; gebaut aus dem Hinweisband.",
+      "aliases": [
+        "Ankündigung",
+        "Banner",
+        "Hinweisleiste",
+        "Announcement",
+        "Top bar"
+      ],
+      "component": "Announcement"
+    },
+    {
+      "id": "strukturblick/hero",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero",
+      "de": "Kopfbereich",
+      "summary": "Erhabene Fläche im Ton der Leisten mit Schauüberschrift, Einleitung und Knöpfen; mit Bild steht rechts ein Bildschirmfoto in einer Mulde, unter 48rem Feldbreite darunter.",
+      "aliases": [
+        "Kopfbereich",
+        "Startbereich",
+        "Bühne",
+        "Hero",
+        "Header"
+      ],
+      "component": "Hero"
+    },
+    {
+      "id": "strukturblick/marquee",
+      "group": "sections",
+      "kind": "marquee",
+      "name": "Marquee",
+      "de": "Laufband",
+      "summary": "Reihe von Abzeichen in einer eingelassenen Schiene, die langsam durchläuft und beim Überfahren oder per Umschalter anhält; bei reduzierter Bewegung steht sie still und rollt von Hand.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Marquee",
+        "Scroller"
+      ],
+      "component": "Marquee"
+    },
+    {
+      "id": "strukturblick/feature-grid",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Feature grid",
+      "de": "Funktionsraster",
+      "summary": "Galerie aus gleich hohen Karten mit Titel, Akzentsymbol und Beschreibung, so viele Spalten wie das Feld fasst; Karten auf Wunsch mit Titelbild oder als ganzer Verweis.",
+      "aliases": [
+        "Funktionen",
+        "Galerie",
+        "Merkmale",
+        "Features",
+        "Feature grid"
+      ],
+      "component": "FeatureGrid"
+    },
+    {
+      "id": "strukturblick/logo-cloud",
+      "group": "sections",
+      "kind": "logo-cloud",
+      "name": "Logo cloud",
+      "de": "Logoband",
+      "summary": "Eingelassene Kacheln gleicher Höhe mit einfarbigen Zeichen im leisen Text, beim Überfahren im Haupttext; neutrale Platzhalter aus Symbol und Name, Spalten nach Feldbreite.",
+      "aliases": [
+        "Logos",
+        "Partner",
+        "Zeichen",
+        "Logo cloud",
+        "Logo wall"
+      ],
+      "component": "LogoCloud"
+    },
+    {
+      "id": "strukturblick/testimonials",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Testimonials",
+      "de": "Stimmen",
+      "summary": "Raster gleich hoher Karten mit Zitat in Titelgröße, Avatar mit Initialen und Rolle als Etikett, ohne echte Personen und ohne Anführungszeichen-Grafik.",
+      "aliases": [
+        "Stimmen",
+        "Zitate",
+        "Rückmeldungen",
+        "Testimonials",
+        "Reviews"
+      ],
+      "component": "Testimonials"
+    },
+    {
+      "id": "strukturblick/pricing",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing",
+      "de": "Preise",
+      "summary": "Stufen als gleich hohe Karten mit Wert in Mono, Merkmalen mit Haken und Knopf unten; die empfohlene Stufe trägt Akzentrahmen, Marke und Primärknopf, gesperrte Stufen einen Hinweis.",
+      "aliases": [
+        "Preise",
+        "Stufen",
+        "Tarife",
+        "Pricing",
+        "Plans"
+      ],
+      "component": "Pricing"
+    },
+    {
+      "id": "strukturblick/cta",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Call to action",
+      "de": "Handlungsaufruf",
+      "summary": "Erhabene Leiste auf der Zweitfläche mit Satz in Titelgröße links und Knöpfen rechts, in schmalen Feldern untereinander.",
+      "aliases": [
+        "Handlungsaufruf",
+        "Aufruf",
+        "Aktionsleiste",
+        "CTA",
+        "Call to action"
+      ],
+      "component": "CallToAction"
+    },
+    {
+      "id": "strukturblick/faq",
+      "group": "sections",
+      "kind": "faq",
+      "name": "FAQ",
+      "de": "Häufige Fragen",
+      "summary": "Fragen als Akkordeon in einer Tafel: Kopf je Frage, Antwort klein im Nebentext darunter, ohne Bewegung, mehrere offen erlaubt.",
+      "aliases": [
+        "Fragen",
+        "Häufige Fragen",
+        "Hilfe",
+        "FAQ",
+        "Questions"
+      ],
+      "component": "Faq"
+    }
+  ]
+}
