@@ -1,5 +1,10 @@
 /* Mirage - Grundstile: Seitengrund, Schrift, Auswahl, Bewegung reduzieren */
 @layer base {
+  /* Zierflächen (Leuchtflecken, Lichtstrahlen) dürfen über den Rand ragen, ohne die Seite zu verbreitern,
+     auch bei großer Schrift. Inhalt muss trotzdem selbst umbrechen. */
+  html {
+    overflow-x: clip;
+  }
   body {
     @apply min-h-screen overflow-x-clip bg-white font-poppins text-gray-900 antialiased dark:bg-night dark:text-white;
   }

@@ -39,7 +39,7 @@
   ]);
 </script>
 
-<div data-el="mirage/social-post-actions" class="mt-4 flex items-center gap-2">
+<div data-el="mirage/social-post-actions" class="mt-4 flex flex-wrap items-center gap-2">
   <button
     type="button"
     aria-pressed={post.liked}
