@@ -1,0 +1,231 @@
+{
+  "group": "foundations",
+  "elements": [
+    {
+      "id": "atelier/color-palette",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Color palette",
+      "de": "Farben und Rollen",
+      "summary": "Neutral graue Flächen in sechs Stufen, drei Textstufen, zwei Linien und der Bernstein als einziger Akzent mit Wahl daraus gemischt, je mit den Werten in Hell und Dunkel.",
+      "aliases": [
+        "Farben",
+        "Palette",
+        "Colors",
+        "Rollen"
+      ]
+    },
+    {
+      "id": "atelier/color-modes",
+      "group": "foundations",
+      "kind": "color-modes",
+      "name": "Color modes",
+      "de": "Hell und Dunkel",
+      "summary": "Dieselben Rollen in beiden Themen nebeneinander: helles Grau mit weißen Feldern und das dunkle Grau der Werkbank, das das Bild nicht verfälscht.",
+      "aliases": [
+        "Dark mode",
+        "Light mode",
+        "Themen",
+        "Farbschema"
+      ]
+    },
+    {
+      "id": "atelier/state-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "State colors",
+      "de": "Bedeutungsfarben",
+      "summary": "Gut, Warnung, Gefahr und Hinweis je als volle Farbe für Schrift und Symbol und als weiche Fläche dazu, dazu die Gefahrfläche für Löschen.",
+      "aliases": [
+        "Zustandsfarben",
+        "Semantic colors",
+        "Status",
+        "Ampel"
+      ]
+    },
+    {
+      "id": "atelier/sign-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Sign colors",
+      "de": "Zeichenfarben und Bildfarben",
+      "summary": "Flieder für alles über die Leitstelle, Cyan und Magenta für Hilfslinien, Koralle und Violett im Zeichen der App, dazu die festen Farben im Bild und an Anfassern.",
+      "aliases": [
+        "Leitstelle",
+        "Hilfslinien",
+        "Bildfarben",
+        "Accent colors"
+      ]
+    },
+    {
+      "id": "atelier/type-scale",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type scale",
+      "de": "Schriften und Schriftstufen",
+      "summary": "Barlow für Texte, Chakra Petch für Zahlen und Kürzel; zehn Stufen von 8 bis 18 px mit Grundschrift 12,5 px und die typografischen Muster Zahl, Kürzel, Kopfzeile, Beschriftung, leise und Einheit.",
+      "aliases": [
+        "Typografie",
+        "Schrift",
+        "Fonts",
+        "Typography"
+      ]
+    },
+    {
+      "id": "atelier/font-factor",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Font factor",
+      "de": "Schriftgröße der Werkbank",
+      "summary": "Eine Stellschraube --at-faktor mit den Stufen 1, 1,2 und 1,4: Schrift, Zeilen, Felder und Leisten wachsen zusammen, nichts wird abgeschnitten.",
+      "aliases": [
+        "Schriftgröße",
+        "Faktor",
+        "Zoom",
+        "Font size"
+      ]
+    },
+    {
+      "id": "atelier/spacing-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Spacing scale",
+      "de": "Feste Lücken",
+      "summary": "Neun feste Lücken von 1 bis 12 px, mal Schriftfaktor; ungerade Werte nur an Symbol und Wort in sehr kleinen Teilen.",
+      "aliases": [
+        "Abstände",
+        "Lücken",
+        "Spacing",
+        "Gap"
+      ]
+    },
+    {
+      "id": "atelier/size-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Size scale",
+      "de": "Maße der Werkbank",
+      "summary": "Höhen von Leisten, Reiterzeilen, Ebenenzeilen, Knöpfen und Feldern und die festen Breiten von Werkzeugspalte, Tafelspalte und Menüs, alle mal Schriftfaktor.",
+      "aliases": [
+        "Höhen",
+        "Maße",
+        "Sizes",
+        "Heights"
+      ]
+    },
+    {
+      "id": "atelier/radius-scale",
+      "group": "foundations",
+      "kind": "radius",
+      "name": "Radius scale",
+      "de": "Ecken",
+      "summary": "Kantig: 0 an allen kleinen Bedienelementen und Tafeln, 2 px an Feld und Symbolknopf, 3 px an Knopf und Menü, 4 px am Dialog.",
+      "aliases": [
+        "Rundung",
+        "Ecken",
+        "Radius",
+        "Corners"
+      ]
+    },
+    {
+      "id": "atelier/line-styles",
+      "group": "foundations",
+      "kind": "rings",
+      "name": "Line styles",
+      "de": "Linien statt Ringe",
+      "summary": "Linien entstehen als 1 px Schatten unter Leisten und an Reiterzeilen; echte Ränder haben nur Felder, Knöpfe und Listen; Ringe an Bedienelementen gibt es nicht.",
+      "aliases": [
+        "Linien",
+        "Rahmen",
+        "Borders",
+        "Rings"
+      ]
+    },
+    {
+      "id": "atelier/shadows",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Shadows",
+      "de": "Schatten",
+      "summary": "Schatten nur für Schwebendes: Menüs und Kurzinfo, Dialog, schwebende Tafel und Leinwand; im Hell weicher; dazu der Schleier hinter dem Dialog.",
+      "aliases": [
+        "Schatten",
+        "Elevation",
+        "Shadow",
+        "Tiefe"
+      ]
+    },
+    {
+      "id": "atelier/surface",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Surface",
+      "de": "Fläche",
+      "summary": "Flächen der Werkbank: Tafel, Leiste, Feld, Menü, Dialog, schwebende Tafel und Grund, flach und kantig, ohne eigene Breite.",
+      "aliases": [
+        "Fläche",
+        "Tafel",
+        "Panel",
+        "Surface"
+      ],
+      "component": "Surface"
+    },
+    {
+      "id": "atelier/icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Icon",
+      "de": "Symbol",
+      "summary": "Symbol aus Font Awesome Free, Stil solid, regular nur für wenige Umrisse; erbt Größe und Farbe und dreht nur beim laufenden Auftrag.",
+      "aliases": [
+        "Symbol",
+        "Icon",
+        "Font Awesome",
+        "Piktogramm"
+      ],
+      "component": "Icon"
+    },
+    {
+      "id": "atelier/motion-tokens",
+      "group": "foundations",
+      "kind": "motion",
+      "name": "Motion",
+      "de": "Bewegung",
+      "summary": "Überfahren, Wahl und Aufklappen wechseln sofort; nur Auswahlameisen und der laufende Auftrag bewegen sich, bei weniger Bewegung stehen beide still.",
+      "aliases": [
+        "Bewegung",
+        "Animation",
+        "Motion",
+        "Übergang"
+      ]
+    },
+    {
+      "id": "atelier/breakpoints",
+      "group": "foundations",
+      "kind": "breakpoints",
+      "name": "Breakpoints",
+      "de": "Fenstergrößen",
+      "summary": "Monitor 1440 x 900 und 1280 x 800 mit voller Anordnung, die Grenzen 1279, 999 und 799 px und der Schriftfaktor als eigener Umbruchgrund.",
+      "aliases": [
+        "Umbruchpunkte",
+        "Breakpoints",
+        "Fenster",
+        "Monitor"
+      ]
+    },
+    {
+      "id": "atelier/layers",
+      "group": "foundations",
+      "kind": "z-index",
+      "name": "Layers",
+      "de": "Ebenen",
+      "summary": "Feste Ebenen von der Menüleiste über schwebende Tafel, Menü, Dialog und Meldung bis zur Kurzinfo ganz oben.",
+      "aliases": [
+        "z-index",
+        "Ebenen",
+        "Layers",
+        "Stapelung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+/*
+ * Atelier - Marken (Design-Tokens), Vorgabe Abschnitt 1, Werte 1:1 aus der Werkbank.
+ * Vorsilbe überall: at. Rohe Marken heißen --at-<name>, als Tailwind-Klassen bg-at-<name>, text-at-<name> usw.
+ * Hell gilt immer auf :root, Dunkel überschreibt mit .dark (Katalog) oder data-schema="dunkel" (App) am Wurzelelement.
+ * .at-hell und .at-dunkel setzen ein Thema für einen Teilbaum (Vergleich beider Themen in einem Muster).
+ * Schriftgröße: eine Stellschraube --at-faktor (1, 1,2, 1,4; Vorschlag 1.9). Alle Maße der Werkbank stehen in rem
+ * (16 px = 1rem, die Schriftgröße am html nimmt sie mit) und mal --at-faktor. data-at-faktor setzt den Faktor
+ * für einen Teilbaum, die Maße rechnen dort neu.
+ */
+
+@custom-variant dark (&:where(.dark, .dark *, [data-schema='dunkel'], [data-schema='dunkel'] *, .at-dunkel, .at-dunkel *));
+
+/* ---------- 1.8 Schriften, 1.12 Ecken (fest, in beiden Themen gleich) ---------- */
+:root {
+  --at-schrift: 'Barlow', system-ui, sans-serif;
+  --at-schrift-zahl: 'Chakra Petch', 'Barlow', ui-monospace, monospace;
+  --at-schrift-code: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* 1.12 Ecken: 0 an allen Bedienelementen be-*, 2 px Feld und Symbolknopf, 3 px Knopf, Menü, Werkzeug, 4 px Dialog */
+  --at-r1: 2px;
+  --at-r2: 3px;
+  --at-r3: 4px;
+
+  --at-faktor: 1;
+}
+
+/* 1.9 Stufen der Schriftgröße */
+[data-at-faktor='1'] {
+  --at-faktor: 1;
+}
+[data-at-faktor='1.2'] {
+  --at-faktor: 1.2;
+}
+[data-at-faktor='1.4'] {
+  --at-faktor: 1.4;
+}
+
+/* ---------- 1.9 Schriftstufen und 1.11 Maße der Werkbank, mal --at-faktor ----------
+   Auf jedem Element mit data-at-faktor neu gerechnet, damit ein Teilbaum mit eigenem Faktor eigene Maße hat. */
+:root,
+[data-at-faktor] {
+  /* 1.9 Schriftstufen (px bei Faktor 1) */
+  --at-zeichen: calc(0.8125rem * var(--at-faktor)); /* 13: Zeichen der App */
+  --at-basis: calc(0.78125rem * var(--at-faktor)); /* 12,5: Grundschrift */
+  --at-zahl: calc(0.75rem * var(--at-faktor)); /* 12: Zahlen, kleine Knöpfe, Symbole */
+  --at-status: calc(0.71875rem * var(--at-faktor)); /* 11,5: Statuszeile, Kürzel, Leer-Texte */
+  --at-einheit: calc(0.6875rem * var(--at-faktor)); /* 11: Einheiten, Zusätze, Kopfzeilen */
+  --at-mass: calc(0.65625rem * var(--at-faktor)); /* 10,5: Abstandsmaß, Maskenname */
+  --at-reiter: calc(0.625rem * var(--at-faktor)); /* 10: Symbole in Dokumentreitern */
+  --at-skala: calc(0.59375rem * var(--at-faktor)); /* 9,5: Zahlen der Lineale */
+  --at-winzig: calc(0.5rem * var(--at-faktor)); /* 8: Griffe, Haken im Kasten */
+  --at-kennzahl: calc(1.125rem * var(--at-faktor)); /* 18: Kennzahl (G8) */
+
+  /* 1.11 Leisten und Spalten */
+  --at-h-menue: calc(1.875rem * var(--at-faktor)); /* 30: Menüleiste */
+  --at-h-optionen: calc(2.25rem * var(--at-faktor)); /* 36: Optionsleiste */
+  --at-h-status: calc(1.5rem * var(--at-faktor)); /* 24: Statuszeile */
+  --at-b-spalte: calc(2.25rem * var(--at-faktor)); /* 36: Werkzeugspalte */
+  --at-b-werkzeug: calc(1.875rem * var(--at-faktor)); /* 30: Werkzeug breit */
+  --at-h-werkzeug: calc(1.75rem * var(--at-faktor)); /* 28: Werkzeug hoch */
+  --at-h-reiterzeile: calc(1.625rem * var(--at-faktor)); /* 26: Dokument- und Tafelreiterzeile */
+  --at-h-reiter: calc(1.5rem * var(--at-faktor)); /* 24: Dokumentreiter */
+  --at-lineal: calc(1.125rem * var(--at-faktor)); /* 18: Lineal und Linealecke */
+  --at-b-symbolleiste: calc(2.125rem * var(--at-faktor)); /* 34: Symbolleiste eingeklappter Tafeln */
+  --at-b-tafel: calc(17.5rem * var(--at-faktor)); /* 280: Tafelspalte */
+  --at-h-ebene: calc(2rem * var(--at-faktor)); /* 32: Ebenenzeile */
+  --at-h-zeile: calc(1.5rem * var(--at-faktor)); /* 24: Verlaufszeile, Menüpunkt der Menüleiste */
+  --at-h-dialogkopf: calc(1.875rem * var(--at-faktor)); /* 30: Dialogkopf */
+  --at-b-dialog: calc(40rem * var(--at-faktor)); /* 640: Dialog höchstens */
+  --at-b-menue: calc(15.625rem * var(--at-faktor)); /* 250: Menü mindestens */
+  --at-b-kontext: calc(14.375rem * var(--at-faktor)); /* 230: Kontextmenü mindestens */
+  --at-b-kurzinfo: calc(17.5rem * var(--at-faktor)); /* 280: Kurzinfo höchstens */
+
+  /* 1.11 Bedienelemente */
+  --at-h-feld: calc(1.375rem * var(--at-faktor)); /* 22: select, input */
+  --at-h-knopf: calc(1.375rem * var(--at-faktor)); /* 22: Knopf knopf-w */
+  --at-h-klein: calc(1.25rem * var(--at-faktor)); /* 20: kleiner Knopf be-knopf, Zahlfeld, Auswahlfeld */
+  --at-b-klein-symbol: calc(1.375rem * var(--at-faktor)); /* 22: kleiner Knopf nur Symbol */
+  --at-b-ikon: calc(1.5rem * var(--at-faktor)); /* 24: Symbolknopf breit */
+  --at-h-ikon: calc(1.375rem * var(--at-faktor)); /* 22: Symbolknopf hoch */
+  --at-haken: calc(0.6875rem * var(--at-faktor)); /* 11: Haken-Kasten */
+  --at-farbfeld: calc(1.125rem * var(--at-faktor)); /* 18: Farbfeld */
+  --at-h-schieber: calc(1rem * var(--at-faktor)); /* 16: Schieber */
+  --at-h-marke: calc(1rem * var(--at-faktor)); /* 16: Marke (Ergänzung) */
+  --at-punkt: calc(0.4375rem * var(--at-faktor)); /* 7: Verbindungspunkt */
+  --at-b-bez: calc(4.875rem * var(--at-faktor)); /* 78: Beschriftung der Reglerzeile */
+  --at-b-wert: calc(3rem * var(--at-faktor)); /* 48: Zahlfeld in der Reglerzeile */
+
+  /* 1.11 feste Lücken 1, 2, 3, 4, 5, 6, 8, 10, 12 px */
+  --at-l1: calc(0.0625rem * var(--at-faktor));
+  --at-l2: calc(0.125rem * var(--at-faktor));
+  --at-l3: calc(0.1875rem * var(--at-faktor));
+  --at-l4: calc(0.25rem * var(--at-faktor));
+  --at-l5: calc(0.3125rem * var(--at-faktor));
+  --at-l6: calc(0.375rem * var(--at-faktor));
+  --at-l8: calc(0.5rem * var(--at-faktor));
+  --at-l10: calc(0.625rem * var(--at-faktor));
+  --at-l12: calc(0.75rem * var(--at-faktor));
+}
+
+/* ---------- 1.2 bis 1.7 Hell (Entwurf, vervollständigt nach 7.3 und 7.4) ---------- */
+:root,
+.at-hell {
+  color-scheme: light;
+
+  /* 1.2 Flächen */
+  --at-grund: #c9c9cd;
+  --at-flaeche: #ececee;
+  --at-flaeche-2: #f6f6f8;
+  --at-leiste: #dedee2;
+  --at-feld: #ffffff;
+  --at-hover: #d2d2d7;
+  --at-lineal-grund: #e4e4e8;
+  --at-raster: rgba(0, 0, 0, 0.18);
+
+  /* 1.3 Text */
+  --at-text: #1f1f22;
+  --at-text-2: #4d4d55;
+  --at-text-3: #7b7b84;
+
+  /* 1.4 Linien; --at-rand-stark hell kräftiger als --at-rand (Festlegung zu 7.4) */
+  --at-rand: #b9b9be;
+  --at-rand-stark: #a4a4aa;
+
+  /* 1.5 Akzent: Bernstein der Werkbank; Hauptknopf und Haken an auf der Fläche #ffa400 (Vorschlag 7.3, 9 : 1) */
+  --at-akzent: #a85a00;
+  --at-akzent-flaeche: #ffa400;
+  /* Wahl aus dem Akzent gemischt (1.2, Festlegung: ein Akzent) */
+  --at-wahl: color-mix(in srgb, var(--at-akzent) 22%, var(--at-flaeche));
+  --at-wahl-fokus: color-mix(in srgb, var(--at-akzent) 34%, var(--at-flaeche));
+
+  /* 1.5 Zeichenfarben: Hilfslinien auch hell gesetzt (7.4) */
+  --at-hilfslinie: #2ec4d6;
+  --at-schlau: #e64980;
+  --at-griff: #5a5a62;
+  --at-flieder: #5b45e6;
+  --at-koralle: #bc3e16;
+  --at-violett: #8e2fe0;
+
+  /* 1.6 Bedeutung */
+  --at-gut: #0b7a52;
+  --at-gut-weich: rgba(15, 155, 106, 0.14);
+  --at-warn: #b54708;
+  --at-warn-weich: rgba(217, 83, 15, 0.13);
+  --at-gefahr: #c8243f;
+  --at-gefahr-weich: rgba(224, 30, 69, 0.12);
+  --at-gefahr-flaeche: #c8243f;
+  --at-info: #1f55d6;
+
+  /* 1.7 Schatten: Menüs und Dialog hell weicher (Vorschlag 1.7) */
+  --at-schatten-menue: 0 8px 24px rgba(0, 0, 0, 0.18);
+  --at-schatten-dialog: 0 16px 48px rgba(0, 0, 0, 0.25);
+  --at-schleier: rgba(0, 0, 0, 0.3);
+
+  /* Farben der Dateiarten (Ergänzung für die Seite Dateiverwaltung): nur Symbole und Schildchen, nie große Flächen */
+  --at-datei-ordner: #4f6584;
+  --at-datei-bild: #8a3f8f;
+  --at-datei-video: #a8344f;
+  --at-datei-audio: #2f7a4a;
+  --at-datei-dokument: #3a58b0;
+  --at-datei-tabelle: #5a7a1c;
+  --at-datei-praesentation: #8f5a2b;
+  --at-datei-archiv: #6f6457;
+  --at-datei-code: #2a6c7c;
+  --at-datei-sonst: #64646c;
+
+  /* Editor (Codeblock, Code-Editor): Grund wie das Feld, Rinne wie das Lineal, Syntaxfarben gedämpft, ohne Flieder */
+  --at-ed-grund: #ffffff;
+  --at-ed-text: #1f1f22;
+  --at-ed-rinne: #e4e4e8;
+  --at-ed-nr: #8a8a93;
+  --at-ed-nr-aktiv: #1f1f22;
+  --at-ed-zeile: #f1f1f4;
+  --at-ed-auswahl: color-mix(in srgb, var(--at-akzent) 28%, transparent);
+  --at-ed-schluessel: #9b2f78;
+  --at-ed-zeichenkette: #3b7a1f;
+  --at-ed-zahl: #9a5a00;
+  --at-ed-kommentar: #7b7b84;
+  --at-ed-funktion: #2556a6;
+  --at-ed-typ: #127569;
+  --at-ed-fehler: #c8243f;
+}
+
+/* ---------- Dunkel (Werkbank) ---------- */
+:root.dark,
+:root[data-schema='dunkel'],
+.at-dunkel {
+  color-scheme: dark;
+
+  --at-grund: #1c1c1e;
+  --at-flaeche: #2c2c2f;
+  --at-flaeche-2: #34343a;
+  --at-leiste: #252528;
+  --at-feld: #1a1a1c;
+  --at-hover: #38383d;
+  --at-lineal-grund: #232326;
+  --at-raster: rgba(255, 255, 255, 0.16);
+
+  /* --at-text-3 dunkel #86868e (Vorschlag 7.3, Kontrast der Kürzel und Einheiten) */
+  --at-text: #dcdce0;
+  --at-text-2: #a3a3aa;
+  --at-text-3: #86868e;
+
+  --at-rand: #121214;
+  --at-rand-stark: #3b3b40;
+
+  --at-akzent: #f0a34a;
+  --at-akzent-flaeche: #f0a34a;
+  --at-wahl: color-mix(in srgb, var(--at-akzent) 30%, var(--at-flaeche));
+  --at-wahl-fokus: color-mix(in srgb, var(--at-akzent) 44%, var(--at-flaeche));
+
+  --at-hilfslinie: #2ec4d6;
+  --at-schlau: #e64980;
+  --at-griff: #b9b9bf;
+  --at-flieder: #8f7bff;
+  --at-koralle: #ff6a3d;
+  --at-violett: #c45cff;
+
+  --at-gut: #22e39a;
+  --at-gut-weich: rgba(34, 227, 154, 0.14);
+  --at-warn: #ff9a62;
+  --at-warn-weich: rgba(255, 122, 31, 0.16);
+  --at-gefahr: #ff5c74;
+  --at-gefahr-weich: rgba(255, 59, 92, 0.16);
+  --at-gefahr-flaeche: #d92847;
+  --at-info: #3a7dff;
+
+  --at-schatten-menue: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --at-schatten-dialog: 0 16px 48px rgba(0, 0, 0, 0.55);
+  --at-schleier: rgba(0, 0, 0, 0.5);
+
+  --at-datei-ordner: #8fa3c2;
+  --at-datei-bild: #d18fd6;
+  --at-datei-video: #ee8aa2;
+  --at-datei-audio: #7fcb98;
+  --at-datei-dokument: #8ea8ec;
+  --at-datei-tabelle: #a9c96a;
+  --at-datei-praesentation: #d9a77a;
+  --at-datei-archiv: #bfb3a3;
+  --at-datei-code: #7cbccb;
+  --at-datei-sonst: #9a9aa2;
+
+  --at-ed-grund: #1a1a1c;
+  --at-ed-text: #dcdce0;
+  --at-ed-rinne: #232326;
+  --at-ed-nr: #6e6e76;
+  --at-ed-nr-aktiv: #dcdce0;
+  --at-ed-zeile: #232326;
+  --at-ed-auswahl: color-mix(in srgb, var(--at-akzent) 38%, transparent);
+  --at-ed-schluessel: #d283da;
+  --at-ed-zeichenkette: #a2d18c;
+  --at-ed-zahl: #f0b46a;
+  --at-ed-kommentar: #7d7d85;
+  --at-ed-funktion: #86b6ee;
+  --at-ed-typ: #72cfc2;
+  --at-ed-fehler: #ff5c74;
+}
+
+/* ---------- Feste Farben der Quelle als Marken (7.11) und abgeleitete Flächen, in beiden Themen ---------- */
+:root,
+.at-hell,
+:root.dark,
+:root[data-schema='dunkel'],
+.at-dunkel {
+  /* Schrift auf Akzent und auf satter Farbe */
+  --at-auf-akzent: #1a1206;
+  --at-auf-farbe: #ffffff;
+  /* Bild und Anfasser (1.5): gelten bewusst in beiden Themen */
+  --at-vordergrund: #e8590c;
+  --at-hintergrund: #ffffff;
+  --at-sichtrahmen: #e03131;
+  --at-griff-hover: #ffffff;
+  --at-schachbrett-a: #bdbdbd;
+  --at-schachbrett-b: #ffffff;
+  --at-anfasser: #ffffff;
+  --at-anfasser-rand: #333333;
+  --at-ameise-a: #ffffff;
+  --at-ameise-b: #000000;
+  --at-maske: rgba(255, 30, 60, 0.45);
+  --at-ki-markierung: rgba(255, 40, 80, 0.42);
+  /* 1.7 Schatten, die in beiden Themen gleich sind */
+  --at-schatten-tafel: 0 0 0 1px var(--at-rand), 0 10px 30px rgba(0, 0, 0, 0.5);
+  --at-schatten-leinwand: 0 0 0 1px rgba(0, 0, 0, 0.5), 0 6px 24px rgba(0, 0, 0, 0.45);
+
+  /* Ergänzung: Flächenwechsel für Fokus und Überfahren der Akzent- und Gefahrknöpfe (kein Ring, Festlegung 0.4) */
+  --at-akzent-fokus: color-mix(in srgb, var(--at-akzent-flaeche) 78%, var(--at-text));
+  --at-gefahr-hover: color-mix(in srgb, var(--at-gefahr) 22%, var(--at-flaeche));
+  --at-gefahr-fokus: color-mix(in srgb, var(--at-gefahr) 34%, var(--at-flaeche));
+  --at-gefahr-flaeche-fokus: color-mix(in srgb, var(--at-gefahr-flaeche) 78%, var(--at-text));
+  /* 1.6 Hinweisfläche: 10 % --at-info auf der Fläche */
+  --at-info-weich: color-mix(in srgb, var(--at-info) 10%, var(--at-flaeche));
+  /* Fehler im Feld (G7): getönter Grund statt farbigem Rand */
+  --at-feld-fehler: color-mix(in srgb, var(--at-gefahr) 14%, var(--at-feld));
+}
+
+/* ---------- Tailwind-Klassen aus den Marken (Vorgabe 0.3) ---------- */
+@theme inline {
+  --font-sans: var(--at-schrift);
+  --font-mono: var(--at-schrift-code);
+  --font-at: var(--at-schrift);
+  --font-at-zahl: var(--at-schrift-zahl);
+  --font-at-code: var(--at-schrift-code);
+
+  /* 1.2 Flächen */
+  --color-at-grund: var(--at-grund);
+  --color-at-flaeche: var(--at-flaeche);
+  --color-at-flaeche-2: var(--at-flaeche-2);
+  --color-at-leiste: var(--at-leiste);
+  --color-at-feld: var(--at-feld);
+  --color-at-hover: var(--at-hover);
+  --color-at-wahl: var(--at-wahl);
+  --color-at-wahl-fokus: var(--at-wahl-fokus);
+  --color-at-lineal-grund: var(--at-lineal-grund);
+  --color-at-raster: var(--at-raster);
+  /* 1.3 Text */
+  --color-at-text: var(--at-text);
+  --color-at-text-2: var(--at-text-2);
+  --color-at-text-3: var(--at-text-3);
+  --color-at-auf-akzent: var(--at-auf-akzent);
+  --color-at-auf-farbe: var(--at-auf-farbe);
+  /* 1.4 Linien */
+  --color-at-rand: var(--at-rand);
+  --color-at-rand-stark: var(--at-rand-stark);
+  /* 1.5 Akzent und Zeichenfarben */
+  --color-at-akzent: var(--at-akzent);
+  --color-at-akzent-flaeche: var(--at-akzent-flaeche);
+  --color-at-akzent-fokus: var(--at-akzent-fokus);
+  --color-at-hilfslinie: var(--at-hilfslinie);
+  --color-at-schlau: var(--at-schlau);
+  --color-at-griff: var(--at-griff);
+  --color-at-griff-hover: var(--at-griff-hover);
+  --color-at-flieder: var(--at-flieder);
+  --color-at-koralle: var(--at-koralle);
+  --color-at-violett: var(--at-violett);
+  /* 1.6 Bedeutung */
+  --color-at-gut: var(--at-gut);
+  --color-at-gut-weich: var(--at-gut-weich);
+  --color-at-warn: var(--at-warn);
+  --color-at-warn-weich: var(--at-warn-weich);
+  --color-at-gefahr: var(--at-gefahr);
+  --color-at-gefahr-weich: var(--at-gefahr-weich);
+  --color-at-gefahr-flaeche: var(--at-gefahr-flaeche);
+  --color-at-gefahr-hover: var(--at-gefahr-hover);
+  --color-at-gefahr-fokus: var(--at-gefahr-fokus);
+  --color-at-info: var(--at-info);
+  --color-at-info-weich: var(--at-info-weich);
+  --color-at-feld-fehler: var(--at-feld-fehler);
+  /* 7.11 feste Farben im Bild */
+  --color-at-vordergrund: var(--at-vordergrund);
+  --color-at-hintergrund: var(--at-hintergrund);
+  --color-at-sichtrahmen: var(--at-sichtrahmen);
+  --color-at-schachbrett-a: var(--at-schachbrett-a);
+  --color-at-schachbrett-b: var(--at-schachbrett-b);
+  --color-at-anfasser: var(--at-anfasser);
+  --color-at-anfasser-rand: var(--at-anfasser-rand);
+  --color-at-maske: var(--at-maske);
+  --color-at-ki-markierung: var(--at-ki-markierung);
+  --color-at-schleier: var(--at-schleier);
+  /* Farben der Dateiarten (nur Symbole und Schildchen) */
+  --color-at-datei-ordner: var(--at-datei-ordner);
+  --color-at-datei-bild: var(--at-datei-bild);
+  --color-at-datei-video: var(--at-datei-video);
+  --color-at-datei-audio: var(--at-datei-audio);
+  --color-at-datei-dokument: var(--at-datei-dokument);
+  --color-at-datei-tabelle: var(--at-datei-tabelle);
+  --color-at-datei-praesentation: var(--at-datei-praesentation);
+  --color-at-datei-archiv: var(--at-datei-archiv);
+  --color-at-datei-code: var(--at-datei-code);
+  --color-at-datei-sonst: var(--at-datei-sonst);
+  /* Editor */
+  --color-at-ed-grund: var(--at-ed-grund);
+  --color-at-ed-text: var(--at-ed-text);
+  --color-at-ed-rinne: var(--at-ed-rinne);
+  --color-at-ed-nr: var(--at-ed-nr);
+  --color-at-ed-nr-aktiv: var(--at-ed-nr-aktiv);
+  --color-at-ed-zeile: var(--at-ed-zeile);
+  --color-at-ed-auswahl: var(--at-ed-auswahl);
+  --color-at-ed-schluessel: var(--at-ed-schluessel);
+  --color-at-ed-zeichenkette: var(--at-ed-zeichenkette);
+  --color-at-ed-zahl: var(--at-ed-zahl);
+  --color-at-ed-kommentar: var(--at-ed-kommentar);
+  --color-at-ed-funktion: var(--at-ed-funktion);
+  --color-at-ed-typ: var(--at-ed-typ);
+  --color-at-ed-fehler: var(--at-ed-fehler);
+
+  /* 1.9 Schriftstufen: text-at-basis, text-at-zahl ... */
+  --text-at-zeichen: var(--at-zeichen);
+  --text-at-basis: var(--at-basis);
+  --text-at-zahl: var(--at-zahl);
+  --text-at-status: var(--at-status);
+  --text-at-einheit: var(--at-einheit);
+  --text-at-mass: var(--at-mass);
+  --text-at-reiter: var(--at-reiter);
+  --text-at-skala: var(--at-skala);
+  --text-at-winzig: var(--at-winzig);
+  --text-at-kennzahl: var(--at-kennzahl);
+
+  /* 1.11 Maße als Spacing: h-at-knopf, w-at-tafel, min-w-at-menue, gap-at-l6 ... */
+  --spacing-at-menue: var(--at-h-menue);
+  --spacing-at-optionen: var(--at-h-optionen);
+  --spacing-at-status: var(--at-h-status);
+  --spacing-at-spalte: var(--at-b-spalte);
+  --spacing-at-werkzeug-b: var(--at-b-werkzeug);
+  --spacing-at-werkzeug-h: var(--at-h-werkzeug);
+  --spacing-at-reiterzeile: var(--at-h-reiterzeile);
+  --spacing-at-reiter: var(--at-h-reiter);
+  --spacing-at-lineal: var(--at-lineal);
+  --spacing-at-symbolleiste: var(--at-b-symbolleiste);
+  --spacing-at-tafel: var(--at-b-tafel);
+  --spacing-at-ebene: var(--at-h-ebene);
+  --spacing-at-zeile: var(--at-h-zeile);
+  --spacing-at-dialogkopf: var(--at-h-dialogkopf);
+  --spacing-at-dialog: var(--at-b-dialog);
+  --spacing-at-menue-b: var(--at-b-menue);
+  --spacing-at-kontext-b: var(--at-b-kontext);
+  --spacing-at-kurzinfo: var(--at-b-kurzinfo);
+  --spacing-at-feld: var(--at-h-feld);
+  --spacing-at-knopf: var(--at-h-knopf);
+  --spacing-at-klein: var(--at-h-klein);
+  --spacing-at-klein-symbol: var(--at-b-klein-symbol);
+  --spacing-at-ikon-b: var(--at-b-ikon);
+  --spacing-at-ikon-h: var(--at-h-ikon);
+  --spacing-at-haken: var(--at-haken);
+  --spacing-at-farbfeld: var(--at-farbfeld);
+  --spacing-at-schieber: var(--at-h-schieber);
+  --spacing-at-marke: var(--at-h-marke);
+  --spacing-at-punkt: var(--at-punkt);
+  --spacing-at-bez: var(--at-b-bez);
+  --spacing-at-wert: var(--at-b-wert);
+  --spacing-at-l1: var(--at-l1);
+  --spacing-at-l2: var(--at-l2);
+  --spacing-at-l3: var(--at-l3);
+  --spacing-at-l4: var(--at-l4);
+  --spacing-at-l5: var(--at-l5);
+  --spacing-at-l6: var(--at-l6);
+  --spacing-at-l8: var(--at-l8);
+  --spacing-at-l10: var(--at-l10);
+  --spacing-at-l12: var(--at-l12);
+
+  /* 1.12 Ecken */
+  --radius-at-r1: var(--at-r1);
+  --radius-at-r2: var(--at-r2);
+  --radius-at-r3: var(--at-r3);
+
+  /* 1.7 Schatten */
+  --shadow-at-menue: var(--at-schatten-menue);
+  --shadow-at-dialog: var(--at-schatten-dialog);
+  --shadow-at-tafel: var(--at-schatten-tafel);
+  --shadow-at-leinwand: var(--at-schatten-leinwand);
+
+}
+

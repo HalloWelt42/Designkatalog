@@ -1,0 +1,139 @@
+{
+  "group": "layout",
+  "elements": [
+    {
+      "id": "atelier/container",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container",
+      "de": "Fensterbreite",
+      "summary": "Höchstbreiten für Befehlssuche, Dialog, Einstellungsfenster und Dateidialog, mal Schriftfaktor, mittig ohne eigenen Rand.",
+      "aliases": [
+        "Container",
+        "Breite",
+        "Dialogbreite",
+        "Width"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "atelier/grid",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid",
+      "de": "Raster",
+      "summary": "Raster mit gleich breiten Spalten, die nach der Breite des eigenen Felds schalten, oder so viele Spalten, wie mit einer Mindestbreite passen; Reihen werden gleich hoch.",
+      "aliases": [
+        "Raster",
+        "Spalten",
+        "Grid",
+        "Columns"
+      ],
+      "component": "Grid"
+    },
+    {
+      "id": "atelier/raster",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Whole-part grid",
+      "de": "Raster in ganzen Teilen",
+      "summary": "Zwei, drei oder vier gleich breite Spalten, die bei zu wenig Platz nur auf ganze Teilungen springen, nie 3 + 1.",
+      "aliases": [
+        "Raster",
+        "Teilung",
+        "Kacheln",
+        "Even grid"
+      ],
+      "component": "Raster"
+    },
+    {
+      "id": "atelier/gutters",
+      "group": "layout",
+      "kind": "gutters",
+      "name": "Gutters",
+      "de": "Spaltenabstände",
+      "summary": "Lücken zwischen Spalten und Zeilen aus den festen Lücken der Werkbank, getrennt einstellbar.",
+      "aliases": [
+        "Spaltenabstand",
+        "Gutter",
+        "Gap",
+        "Rinne"
+      ]
+    },
+    {
+      "id": "atelier/stack",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack",
+      "de": "Stapel",
+      "summary": "Teile unter- oder nebeneinander mit fester Lücke, etwa der Tafelinhalt mit 4 px oder Felder im Dialog mit 6 px.",
+      "aliases": [
+        "Stapel",
+        "Stack",
+        "Spalte",
+        "Reihe"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "atelier/spacer",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer",
+      "de": "Abstandshalter",
+      "summary": "Leerer Abstand aus den festen Lücken oder eine wachsende Lücke, die folgende Teile an den Rand schiebt.",
+      "aliases": [
+        "Abstand",
+        "Spacer",
+        "Lücke",
+        "Schieber"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "atelier/divider",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider",
+      "de": "Trenner",
+      "summary": "1 px Linie in --at-rand-stark: senkrecht in Leisten, waagrecht in Menüs und als Abschnittslinie in Tafeln.",
+      "aliases": [
+        "Trenner",
+        "Linie",
+        "Divider",
+        "Separator"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "atelier/aspect-ratio",
+      "group": "layout",
+      "kind": "aspect-ratio",
+      "name": "Aspect ratio",
+      "de": "Seitenverhältnis",
+      "summary": "Rahmen mit festem Verhältnis für Leinwand, Variante, Projektkarte und Kachel; das Bild kommt von außen, ohne Bild bleibt ein Platzhalter.",
+      "aliases": [
+        "Seitenverhältnis",
+        "Aspect ratio",
+        "Bildrahmen",
+        "Format"
+      ],
+      "component": "AspectRatio"
+    },
+    {
+      "id": "atelier/section",
+      "group": "layout",
+      "kind": "container",
+      "name": "Panel section",
+      "de": "Tafelabschnitt",
+      "summary": "Abschnitt einer Tafel mit Tafeltitel aus Symbol und Wort 600, rechts leise ein Zusatz wie der Rechenort, wahlweise mit Abschnittslinie.",
+      "aliases": [
+        "Abschnitt",
+        "Tafeltitel",
+        "Section",
+        "Gruppe"
+      ],
+      "component": "Section"
+    }
+  ]
+}

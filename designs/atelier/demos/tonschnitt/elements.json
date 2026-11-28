@@ -1,0 +1,53 @@
+{
+  "elements": [
+    {
+      "id": "atelier/tonschnitt-zeit",
+      "kind": "page-part",
+      "name": "Transport time",
+      "de": "Zeitanzeige",
+      "summary": "Zeit des Abspielkopfs als große Zahl in Chakra Petch 18 px mit Zehnteln auf der Feldfläche, daneben Takt und Schlag; feste Ziffernbreiten, nichts springt beim Abspielen.",
+      "aliases": [
+        "Zeit",
+        "Zähler",
+        "Time display",
+        "Counter"
+      ]
+    },
+    {
+      "id": "atelier/tonschnitt-kanalzug",
+      "kind": "page-part",
+      "name": "Channel strip",
+      "de": "Kanalzug",
+      "summary": "Eine Spur im Mischpult: Name, Stumm und Solo als kleine Umschalter, Panorama als Zahlfeld, Pegel und senkrechter Fader, darunter die Spitze als Zahl (Klick setzt zurück) und der Wert des Faders in dB.",
+      "aliases": [
+        "Kanal",
+        "Channel",
+        "Fader"
+      ]
+    },
+    {
+      "id": "atelier/tonschnitt-mischpult",
+      "kind": "page-part",
+      "name": "Mixer",
+      "de": "Mischpult",
+      "summary": "Kanalzüge aller Spuren nebeneinander, rechts fest die Summe mit Linie davor; zu viele Spuren oder große Schrift lassen die Spurkanäle waagrecht rollen, die Summe bleibt stehen.",
+      "aliases": [
+        "Mixer",
+        "Mischer",
+        "Mixing console"
+      ]
+    },
+    {
+      "id": "atelier/tonschnitt-clipansicht",
+      "kind": "page-part",
+      "name": "Clip editor",
+      "de": "Clipansicht",
+      "summary": "Der gewählte Clip groß: Kopf mit Name, Spur, Lage und Bereichsbefehlen, darunter die Wellenform auf der Feldfläche mit eigener Zeitskala, gewähltem Bereich, Ein- und Ausblenden und Abspielkopf; Klick setzt den Kopf, Ziehen wählt, Pfeile und Umschalt bedienen per Tastatur.",
+      "aliases": [
+        "Wellenform",
+        "Sample editor",
+        "Waveform editor"
+      ]
+    }
+  ]
+}

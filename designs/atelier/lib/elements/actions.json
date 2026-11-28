@@ -1,0 +1,227 @@
+{
+  "group": "actions",
+  "elements": [
+    {
+      "id": "atelier/button",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button",
+      "de": "Knopf",
+      "summary": "Knopf der Werkbank: 22 px, Fläche --at-flaeche mit Rand --at-rand-stark, Ecke 3 px, Überfahren und Fokus --at-hover; mit Symbol links oder rechts, als Verweis, gedrückt, lädt oder gesperrt mit Grund.",
+      "aliases": [
+        "Knopf",
+        "Button",
+        "Taste",
+        "Schaltfläche"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "atelier/button-primary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Primary button",
+      "de": "Hauptknopf",
+      "summary": "Hauptknopf auf der Akzentfläche mit dunkler Schrift 600, höchstens einer je Leiste; Überfahren heller, Fokus eine Stufe zur Schrift hin.",
+      "aliases": [
+        "Hauptknopf",
+        "Primär",
+        "Primary",
+        "Übernehmen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "atelier/button-quiet",
+      "group": "actions",
+      "kind": "button",
+      "name": "Quiet button",
+      "de": "Stiller Knopf",
+      "summary": "Knopf ohne Fläche und Rand in Nebenschrift; Überfahren und Fokus zeigen --at-hover.",
+      "aliases": [
+        "Still",
+        "Ghost",
+        "Quiet",
+        "Textknopf"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "atelier/button-danger",
+      "group": "actions",
+      "kind": "button",
+      "name": "Danger button",
+      "de": "Gefahrknopf",
+      "summary": "Weicher Gefahrknopf: Schrift in Gefahrfarbe auf weicher Fläche, Rand neutral, für Entfernen mit Folgen.",
+      "aliases": [
+        "Gefahr",
+        "Löschen",
+        "Danger",
+        "Entfernen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "atelier/button-danger-solid",
+      "group": "actions",
+      "kind": "button",
+      "name": "Solid danger button",
+      "de": "Gefahrknopf voll",
+      "summary": "Volle Gefahrfläche mit weißer Schrift für das endgültige Löschen in der Rückfrage.",
+      "aliases": [
+        "Endgültig löschen",
+        "Danger solid",
+        "Löschen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "atelier/button-sizes",
+      "group": "actions",
+      "kind": "button-sizes",
+      "name": "Button sizes",
+      "de": "Knopfgrößen",
+      "summary": "Zwei Höhen: Knopf 22 px mit Ecke 3 px und kleiner Knopf 20 px ohne Ecke auf --at-flaeche-2; Symbolknöpfe je Ort von 18 bis 30 px.",
+      "aliases": [
+        "Größen",
+        "Sizes",
+        "Klein",
+        "Knopfhöhe"
+      ]
+    },
+    {
+      "id": "atelier/icon-button",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button",
+      "de": "Symbolknopf",
+      "summary": "Knopf nur mit Symbol in festen Maßen je Ort, durchsichtig mit Symbol in Nebenschrift; gedrückt auf --at-wahl; Name und Kürzel im Hinweis.",
+      "aliases": [
+        "Symbolknopf",
+        "Icon button",
+        "Ikon",
+        "Werkzeugknopf"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "atelier/close-button",
+      "group": "actions",
+      "kind": "close-button",
+      "name": "Close button",
+      "de": "Schließen",
+      "summary": "Symbolknopf mit Kreuz in den Maßen von Dokumentreiter, Dialogkopf und Reiterzeile, oder als Knopf mit dem Wort Schließen.",
+      "aliases": [
+        "Schließen",
+        "Close",
+        "Kreuz",
+        "Zumachen"
+      ],
+      "component": "CloseButton"
+    },
+    {
+      "id": "atelier/button-group",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Button group",
+      "de": "Knopfgruppe",
+      "summary": "Knöpfe nebeneinander mit 6 px Lücke, oder verbunden als Gruppe kleiner Knöpfe mit geteiltem Rand; bricht um und lässt Pfeiltasten wandern.",
+      "aliases": [
+        "Knopfgruppe",
+        "Button group",
+        "Leiste",
+        "Toolbar"
+      ],
+      "component": "ButtonGroup"
+    },
+    {
+      "id": "atelier/toggle-button",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle button",
+      "de": "Umschaltknopf",
+      "summary": "Knopf mit gedrücktem Zustand: --at-wahl mit Schrift 600, Rand bleibt neutral; Klick und Leertaste schalten sofort.",
+      "aliases": [
+        "Umschalter",
+        "Toggle",
+        "Gedrückt",
+        "An aus"
+      ],
+      "component": "ToggleButton"
+    },
+    {
+      "id": "atelier/segmented",
+      "group": "actions",
+      "kind": "segmented",
+      "name": "Segmented control",
+      "de": "Segment",
+      "summary": "Einfachwahl aus verbundenen kleinen Knöpfen, der gewählte auf --at-wahl mit Schrift 600; mit Symbol, Zahl und gesperrten Teilen mit Grund, bricht um statt zu kürzen.",
+      "aliases": [
+        "Segment",
+        "Segmented",
+        "Umschaltgruppe",
+        "Einfachwahl"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "atelier/link",
+      "group": "actions",
+      "kind": "link",
+      "name": "Link",
+      "de": "Verweis",
+      "summary": "Verweis in Akzentfarbe ohne Unterstrich; beim Überfahren ein neutraler Unterstrich, Fokus als Fläche, leise oder erbend, extern mit Pfeil, aktuelle Seite in 600, gesperrt mit Grund.",
+      "aliases": [
+        "Verweis",
+        "Link",
+        "Anker",
+        "Hyperlink"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "atelier/icon-link",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Icon link",
+      "de": "Verweis mit Symbol",
+      "summary": "Verweis mit Symbol vor dem Wort und 4 px Lücke, sonst wie der Verweis: Akzent oder leise, extern mit Pfeil dahinter, gesperrt mit Grund.",
+      "aliases": [
+        "Verweis mit Symbol",
+        "Icon link",
+        "Symbolverweis"
+      ],
+      "component": "IconLink"
+    },
+    {
+      "id": "atelier/filter-chip",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Filter chip",
+      "de": "Filter-Chip",
+      "summary": "Wählbarer Filter in Chipform: Umschalter auf --at-flaeche-2, gewählt --at-wahl mit Schrift 600, Rand bleibt neutral; mit Symbol und Zahl, gesperrt mit Grund.",
+      "aliases": [
+        "Filter",
+        "Chip",
+        "Filter chip",
+        "Umschalter"
+      ],
+      "component": "FilterChip"
+    },
+    {
+      "id": "atelier/filter-chip-group",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Filter chip group",
+      "de": "Filtergruppe",
+      "summary": "Filter-Chips nebeneinander, brechen um; einer oder beliebig viele gewählt, mit \"Alle\" zum Zurücksetzen, Pfeiltasten wandern.",
+      "aliases": [
+        "Filtergruppe",
+        "Chipwahl",
+        "Filter chips",
+        "Absichtsfilter"
+      ],
+      "component": "FilterChipGroup"
+    }
+  ]
+}

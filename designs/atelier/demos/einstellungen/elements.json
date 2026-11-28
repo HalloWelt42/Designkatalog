@@ -1,0 +1,44 @@
+{
+  "elements": [
+    {
+      "id": "atelier/einstellungen-eintrag",
+      "kind": "page-part",
+      "name": "Setting entry",
+      "de": "Einstellungseintrag",
+      "summary": "Hülle einer Einstellungszeile mit Kennung: die Suche springt dorthin, die gefundene Zeile liegt auf der Wahlfläche und ihr erstes Feld bekommt den Fokus.",
+      "aliases": ["Einstellungszeile", "Setting row", "Suchziel"]
+    },
+    {
+      "id": "atelier/einstellungen-vorschau",
+      "kind": "page-part",
+      "name": "Appearance preview",
+      "de": "Vorschau des Erscheinungsbilds",
+      "summary": "Drei kleine Fenster der Werkbank in Hell, Dunkel und halb und halb für System, je in ihren echten Marken; das gewählte steht mit Haken auf der Wahlfläche. Reine Anzeige neben dem Segment.",
+      "aliases": ["Themenvorschau", "Theme preview", "Hell Dunkel System"]
+    },
+    {
+      "id": "atelier/einstellungen-bildschirm",
+      "kind": "page-part",
+      "name": "Display preview",
+      "de": "Bildschirmvorschau",
+      "summary": "Bildschirmrahmen im Seitenverhältnis der Auflösung mit einem Bild der Sammlung; Helligkeit dunkelt es ab, der Nachtmodus legt die Farbwärme als warmen Schleier darüber; darunter Auflösung, Rate und Skalierung in Chakra Petch.",
+      "aliases": ["Monitor", "Display", "Bildschirm"]
+    },
+    {
+      "id": "atelier/einstellungen-belegung",
+      "kind": "page-part",
+      "name": "Storage usage",
+      "de": "Speicherbelegung",
+      "summary": "Waagrechter Balken auf der Feldfläche mit je einem Teil pro Art in der Farbe der Dateiart und freiem Rest, darunter die Legende mit Farbfeld, Name und Größe; Vorleser hören die Liste mit allen Werten.",
+      "aliases": ["Belegung", "Storage bar", "Speicher"]
+    },
+    {
+      "id": "atelier/einstellungen-aenderungen",
+      "kind": "page-part",
+      "name": "Change list",
+      "de": "Liste der Änderungen",
+      "summary": "Änderungen dieser Sitzung als Medienzeilen, neueste oben: Einstellung, alter und neuer Wert, Symbol des Bereichs und rechts Zurücknehmen; ohne Änderung ein leiser Satz.",
+      "aliases": ["Änderungen", "Verlauf", "Change history", "Undo list"]
+    }
+  ]
+}

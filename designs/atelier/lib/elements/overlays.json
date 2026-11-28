@@ -1,0 +1,96 @@
+{
+  "group": "overlays",
+  "elements": [
+    {
+      "id": "atelier/menu",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu",
+      "de": "Aufklappmenü",
+      "summary": "Menütafel mit Zeilen aus Symbol oder Haken, Name und Kürzel in der Grundform, Trennlinien, Kopfzeilen und Untermenüs; Überfahren und Fokus --at-wahl mit normaler Schrift, gesperrte Zeilen nennen ihren Grund als zweite Zeile, Pfeile, Anfangsbuchstabe, Enter und Esc. Untermenüs stehen in der obersten Ebene ganz im Fenster: rechts neben der Zeile, ohne Platz links, unten zu knapp nach oben gerückt, und höher als das Fenster rollen sie in sich, auch bei Schrift 140 %.",
+      "aliases": [
+        "Menü",
+        "Aufklappmenü",
+        "Dropdown",
+        "Menu",
+        "Untermenü"
+      ],
+      "component": "MenuList"
+    },
+    {
+      "id": "atelier/menu-button",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu button",
+      "de": "Knopf mit Menü",
+      "summary": "Knopf oder Symbolknopf, der ein Aufklappmenü 1 px darunter öffnet, immer ganz im Fenster; Pfeil runter und hoch öffnen mit Fokus oben oder unten, Esc, Tab und Klick daneben schließen und geben den Fokus zurück.",
+      "aliases": [
+        "Menüknopf",
+        "Dropdown-Knopf",
+        "Palettenmenü",
+        "Menu button"
+      ],
+      "component": "MenuButton"
+    },
+    {
+      "id": "atelier/dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Dialog",
+      "de": "Dialog",
+      "summary": "Dialog der Werkbank: Schleier, Kopf 30 px auf --at-leiste mit Titel 600 und Schließen, Inhalt 12 px, Fuß rechtsbündig mit Hauptknopf zuletzt; hält den Fokus, Enter bestätigt, Esc schließt, am Kopf ziehbar, Breiten 420 bis 860 px.",
+      "aliases": [
+        "Dialog",
+        "Fenster",
+        "Modal",
+        "Dialogfenster"
+      ],
+      "component": "Dialog"
+    },
+    {
+      "id": "atelier/drawer",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Drawer",
+      "de": "Schublade",
+      "summary": "Einschiebbare Tafel an der rechten oder linken Kante der Fläche, volle Höhe, 320 px, Schatten der schwebenden Tafel; Kopf wie eine Tafelreiterzeile, modal mit Schleier und Fokusfalle oder neben der Arbeit, Esc schließt.",
+      "aliases": [
+        "Schublade",
+        "Seitentafel",
+        "Drawer",
+        "Panel"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "atelier/tooltip",
+      "group": "overlays",
+      "kind": "tooltip",
+      "name": "Tooltip",
+      "de": "Kurzinfo",
+      "summary": "Kurzinfo auf --at-flaeche-2 mit Linie und Schatten der Menüs, 11,5 px: nennt Name, Kürzel und bei Sperre den Grund; erscheint nach 400 ms Überfahren oder sofort bei Fokus, unter oder über dem Auslöser, Esc blendet sie aus.",
+      "aliases": [
+        "Kurzinfo",
+        "Hinweis",
+        "Tooltip",
+        "Quickinfo"
+      ],
+      "component": "Tooltip"
+    },
+    {
+      "id": "atelier/popover",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Popover",
+      "de": "Infofenster",
+      "summary": "Schwebendes Aufklappfeld mit Fläche und Schatten der Menüs, 6 px am Auslöser und immer ganz im Fenster; Kopf mit Titel und Schließen, Fokus beim Öffnen hinein, Esc und Klick daneben schließen.",
+      "aliases": [
+        "Infofenster",
+        "Aufklappfeld",
+        "Popover",
+        "Ausklapper"
+      ],
+      "component": "Popover"
+    }
+  ]
+}

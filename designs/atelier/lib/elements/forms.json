@@ -1,0 +1,334 @@
+{
+  "group": "forms",
+  "elements": [
+    {
+      "id": "atelier/field",
+      "group": "forms",
+      "kind": "field",
+      "name": "Field",
+      "de": "Feld mit Beschriftung",
+      "summary": "Beschriftung über dem Feld, rechts ein Zusatz, darunter Hilfe oder Meldung; Kennung, Beschreibung und Fehler sind mit dem Feld verbunden.",
+      "aliases": [
+        "Feld",
+        "Field",
+        "Beschriftung",
+        "Label"
+      ],
+      "component": "Field"
+    },
+    {
+      "id": "atelier/form-row",
+      "group": "forms",
+      "kind": "field",
+      "name": "Form row",
+      "de": "Feldzeile",
+      "summary": "Beschriftung links in fester Spalte, Feld rechts, Hilfe und Meldung darunter; die Beschriftung bricht um statt abgeschnitten zu werden, im schmalen Feld steht sie oben.",
+      "aliases": [
+        "Feldzeile",
+        "Form row",
+        "Zeile",
+        "be-zeile"
+      ],
+      "component": "FormRow"
+    },
+    {
+      "id": "atelier/form-table",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form table",
+      "de": "Formtabelle",
+      "summary": "Dichte Formtabelle der Tafeln und Dialoge: Zeilen mit 4 px Lücke, eine Spalte für alle Beschriftungen, Abschnitte mit Kopfzeile und Linie, als Formular mit Fuß.",
+      "aliases": [
+        "Formtabelle",
+        "Formularaufbau",
+        "Form layout",
+        "Formular"
+      ],
+      "component": "FormTable"
+    },
+    {
+      "id": "atelier/text-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input",
+      "de": "Eingabefeld",
+      "summary": "Eingabefeld 22 px mit Ecke 2 px oder 20 px ohne Ecke auf --at-feld; Schreibmarke färbt die Fläche, Fehler tönt den Grund, gesperrt mit Grund. Breiten von schmal (b80, b100 für Namen) bis b320 und ref für das Eingabeelement (bindbar).",
+      "aliases": [
+        "Eingabe",
+        "Textfeld",
+        "Input",
+        "Text input"
+      ],
+      "component": "TextInput"
+    },
+    {
+      "id": "atelier/textarea",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Textarea",
+      "de": "Textbereich",
+      "summary": "Mehrzeiliges Feld mit 4 px Innenrand, mindestens 50 px, senkrecht ziehbar; Anweisungsfeld ohne Ecke, Zeichenzähler in Chakra Petch.",
+      "aliases": [
+        "Textbereich",
+        "Textarea",
+        "Anweisung",
+        "Mehrzeilig"
+      ],
+      "component": "Textarea"
+    },
+    {
+      "id": "atelier/select",
+      "group": "forms",
+      "kind": "select",
+      "name": "Select",
+      "de": "Auswahlfeld",
+      "summary": "Natives Auswahlfeld im Stil der Werkbank, 20 oder 22 px, eigener Pfeil; Überfahren und Fokus färben die Fläche, der Rand bleibt; Gruppen und gesperrte Einträge.",
+      "aliases": [
+        "Auswahl",
+        "Select",
+        "Dropdown",
+        "be-auswahl"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "atelier/combobox",
+      "group": "forms",
+      "kind": "combobox",
+      "name": "Combobox",
+      "de": "Auswahl mit Suche",
+      "summary": "Sieht aus wie das Auswahlfeld und öffnet eine Liste wie das Menü mit Suchfeld oben; Tippen filtert, Pfeile wandern, Enter wählt, Esc schließt; Gruppen, Zusatz, eigene Schrift.",
+      "aliases": [
+        "Auswahl mit Suche",
+        "Combobox",
+        "Suchauswahl",
+        "Schriftwahl"
+      ],
+      "component": "Combobox"
+    },
+    {
+      "id": "atelier/checkbox",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox",
+      "de": "Haken",
+      "summary": "Kasten 11 x 11 mit Wort; an ist der Kasten eine Akzentfläche mit Haken, teilweise mit Strich; Fokus als Fläche um Kasten und Wort, gesperrt mit Grund.",
+      "aliases": [
+        "Haken",
+        "Checkbox",
+        "Kontrollkästchen",
+        "Ankreuzen"
+      ],
+      "component": "Checkbox"
+    },
+    {
+      "id": "atelier/radio",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio",
+      "de": "Optionsfeld",
+      "summary": "Kreis 11 px mit Wort; gewählt eine Akzentfläche mit Punkt; mit Zusatzzeile, gesperrt mit Grund; steht in einer Optionsgruppe.",
+      "aliases": [
+        "Optionsfeld",
+        "Radio",
+        "Radiobutton",
+        "Einfachwahl"
+      ],
+      "component": "Radio"
+    },
+    {
+      "id": "atelier/radio-group",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio group",
+      "de": "Optionsgruppe",
+      "summary": "Optionsfelder untereinander oder nebeneinander, genau eines gewählt; Pfeile wählen sofort und überspringen gesperrte, nur das gewählte liegt in der Tab-Folge.",
+      "aliases": [
+        "Optionsgruppe",
+        "Radio group",
+        "Einfachwahl"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "atelier/switch",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Switch",
+      "de": "Schalter",
+      "summary": "Kantige Wippe 26 x 14 mit Griff; an ist die Wippe eine Akzentfläche, ohne Bewegung; Wort links oder rechts, Zustand als Wort, gesperrt mit Grund.",
+      "aliases": [
+        "Schalter",
+        "Switch",
+        "Wippe",
+        "Ein aus"
+      ],
+      "component": "Switch"
+    },
+    {
+      "id": "atelier/slider",
+      "group": "forms",
+      "kind": "range",
+      "name": "Slider",
+      "de": "Schieber",
+      "summary": "Schieber 16 px mit Spur, Füllung ab Null und Griff 7 x 12; farbige Spuren, Dreieckgriff, senkrecht; Drücken, Ziehen, Doppelklick zur Vorgabe, Pfeile und Umschalt.",
+      "aliases": [
+        "Schieber",
+        "Regler",
+        "Slider",
+        "Range"
+      ],
+      "component": "Slider"
+    },
+    {
+      "id": "atelier/slider-row",
+      "group": "forms",
+      "kind": "range",
+      "name": "Slider row",
+      "de": "Reglerzeile",
+      "summary": "Beschriftung zum Ziehen, Schieber und Zahlfeld in festen Spalten je Ort (Tafel, Farbe, Pinsel, Dialog, Textur); Schieber und Zahl sind derselbe Wert.",
+      "aliases": [
+        "Reglerzeile",
+        "Slider row",
+        "be-zeile",
+        "Regler mit Wert"
+      ],
+      "component": "SliderRow"
+    },
+    {
+      "id": "atelier/file-input",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "File input",
+      "de": "Dateiauswahl",
+      "summary": "Knopf \"Datei wählen\" mit Namen dahinter oder Fläche zum Ablegen, die beim Ziehen das Ziel zeigt; gewählte Dateien als Chips mit Größe, Prüfung von Art und Größe.",
+      "aliases": [
+        "Dateiauswahl",
+        "Datei wählen",
+        "File input",
+        "Hochladen"
+      ],
+      "component": "FileInput"
+    },
+    {
+      "id": "atelier/input-group",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Input group",
+      "de": "Eingabegruppe",
+      "summary": "Rahmen wie das Feld mit Zusatz vorn, Eingabe und Einheit oder Knopf hinten; Schreibmarke und Fehler über die Fläche des Rahmens.",
+      "aliases": [
+        "Eingabegruppe",
+        "Input group",
+        "Feld mit Einheit",
+        "Präfix"
+      ],
+      "component": "InputGroup"
+    },
+    {
+      "id": "atelier/dimensions",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Dimensions",
+      "de": "Maße mit Kette",
+      "summary": "Zahlfelder B und H mit Kette dazwischen, die das Seitenverhältnis hält; Kette an in Akzentfarbe, wahlweise Tauschen.",
+      "aliases": [
+        "Maße",
+        "Größe",
+        "Seitenverhältnis",
+        "Kette"
+      ],
+      "component": "Dimensions"
+    },
+    {
+      "id": "atelier/angle-field",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Angle field",
+      "de": "Winkel",
+      "summary": "Rundes Rad mit Richtungsstrich und Zahlfeld in Grad; Ziehen dreht, Umschalt rastet in 15-Grad-Schritten, Pfeile, Doppelklick setzt 0.",
+      "aliases": [
+        "Winkel",
+        "Drehen",
+        "Angle",
+        "Winkelrad"
+      ],
+      "component": "AngleField"
+    },
+    {
+      "id": "atelier/reference-point",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Reference point",
+      "de": "Bezugspunkt",
+      "summary": "3 x 3 Punkte zur Wahl des Bezugspunkts, der gewählte gefüllt; Pfeile in beiden Richtungen, Werte auf Deutsch.",
+      "aliases": [
+        "Bezugspunkt",
+        "Ankerpunkt",
+        "Reference point",
+        "Ursprung"
+      ],
+      "component": "ReferencePoint"
+    },
+    {
+      "id": "atelier/search-input",
+      "group": "forms",
+      "kind": "search-input",
+      "name": "Search input",
+      "de": "Suchfeld",
+      "summary": "Suchfeld mit Lupe, Löschen bei Inhalt, Kürzel und Trefferzahl; 20, 22 oder 28 px; Esc leert erst.",
+      "aliases": [
+        "Suchfeld",
+        "Suche",
+        "Search",
+        "Filter"
+      ],
+      "component": "SearchInput"
+    },
+    {
+      "id": "atelier/date-input",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date input",
+      "de": "Datumsfeld",
+      "summary": "Datum als TT.MM.JJJJ in Chakra Petch mit Kalender zum Aufklappen; Tippen springt weiter, Pfeile zählen, nicht vorhandene Tage und Grenzen werden mit Grund gemeldet.",
+      "aliases": [
+        "Datumsfeld",
+        "Datum",
+        "Date",
+        "Kalender"
+      ],
+      "component": "DateInput"
+    },
+    {
+      "id": "atelier/calendar",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Calendar",
+      "de": "Monatskalender",
+      "summary": "Monatskalender mit Tagen 22 x 20 in Chakra Petch; heute in Akzentschrift, gewählt auf --at-wahl, Grenzen gesperrt; Pfeile, Bild hoch und runter, Enter.",
+      "aliases": [
+        "Kalender",
+        "Monat",
+        "Calendar",
+        "Datumswahl"
+      ],
+      "component": "Calendar"
+    },
+    {
+      "id": "atelier/field-message",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Field message",
+      "de": "Meldung am Feld",
+      "summary": "Meldung unter dem Feld mit Symbol: Fehler in Gefahrfarbe, Warnung, Hinweis leise, gut; Grund im Klartext mit Folge, das Feld tönt seinen Grund.",
+      "aliases": [
+        "Prüfung",
+        "Fehler",
+        "Validation",
+        "Fehlerzeile"
+      ],
+      "component": "FieldMessage"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@designkatalog/atelier",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Design Atelier: Marken (Tokens), Grundstile und Svelte-Bauteile. Version steht in ../design.json",
+  "svelte": "./src/index.js",
+  "exports": {
+    ".": {
+      "svelte": "./src/index.js",
+      "default": "./src/index.js"
+    },
+    "./styles.css": "./src/styles/index.css",
+    "./tokens": "./src/tokens.js",
+    "./registry": "./src/registry.js",
+    "./elements/*": "./elements/*"
+  },
+  "peerDependencies": {
+    "svelte": "^5.46.4",
+    "tailwindcss": "^4.3.0"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.2.0",
+    "@fontsource/chakra-petch": "^5.2.0",
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "@tailwindcss/forms": "^0.5.11",
+    "@tailwindcss/typography": "^0.5.20"
+  }
+}

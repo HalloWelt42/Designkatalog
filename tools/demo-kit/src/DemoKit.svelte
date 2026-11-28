@@ -100,7 +100,8 @@
   });
 
   function onKey(event) {
-    if (!event.altKey) return;
+    // Nur die reine Wahltaste mit N; mit Befehls- oder Steuertaste gehört das Kürzel der Seite (etwa ⌥⌘N)
+    if (!event.altKey || event.metaKey || event.ctrlKey || event.defaultPrevented) return;
     if (event.code === 'KeyN' && showNames) {
       event.preventDefault();
       setNames(!prefs.names);

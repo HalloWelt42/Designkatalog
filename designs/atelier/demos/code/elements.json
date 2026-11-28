@@ -1,0 +1,10 @@
+{
+  "elements": [
+    { "id": "atelier/code-suche", "kind": "page-part", "name": "Find and replace", "de": "Suchen und Ersetzen", "summary": "Bereich mit Suchtext und Trefferzahl, Ersatz, Groß und klein, ganzes Wort und Umfang Projekt oder Datei; Treffer je Datei mit Zeile und Vorschau, Klick springt an die Stelle, Ersetzen je Treffer oder alle nach Rückfrage.", "aliases": ["Suche", "Ersetzen", "Finden", "find", "replace"] },
+    { "id": "atelier/code-versionen", "kind": "page-part", "name": "Version control", "de": "Versionen", "summary": "Geänderte Dateien seit dem letzten Stand mit Zeilen hinzu und weg, Zurücksetzen mit Rückfrage, Beschreibung und Stand sichern, darunter der Verlauf der Stände mit Kennung und Zeit.", "aliases": ["Änderungen", "Stände", "Verlauf", "commit", "source control"] },
+    { "id": "atelier/code-pruefen", "kind": "page-part", "name": "Test runner", "de": "Prüfungen", "summary": "Liste der Prüfungen einer Prüfdatei mit Ergebnis, Grund und Dauer; Alle prüfen startet einen Lauf mit drehendem Symbol, danach Zahl der bestandenen und fehlgeschlagenen.", "aliases": ["Tests", "Prüfen", "test runner"] },
+    { "id": "atelier/code-ausgabe", "kind": "page-part", "name": "Output log", "de": "Ausgabe", "summary": "Zeilen eines Laufs mit Uhrzeit in Chakra Petch und Ton je Zeile, rollt in sich und folgt dem Ende; während des Laufs ein Hinweis in Flieder.", "aliases": ["Ausgabe", "Protokoll", "Bauen", "output", "log"] },
+    { "id": "atelier/code-probleme", "kind": "page-part", "name": "Problems list", "de": "Probleme", "summary": "Fehler, Warnungen und Hinweise aller Dateien je Datei mit Symbol, Satz und Zeile; Klick öffnet die Datei an der Zeile.", "aliases": ["Probleme", "Fehler", "Warnungen", "problems", "diagnostics"] },
+    { "id": "atelier/code-konsole", "kind": "page-part", "name": "Console", "de": "Konsole", "summary": "Befehlszeilen mit Eingabe unten, bekannte Befehle wie hilfe, dateien, zeilen, pruefen, bauen; Pfeil hoch und runter holen frühere Eingaben.", "aliases": ["Konsole", "Terminal", "Befehle", "console"] }
+  ]
+}

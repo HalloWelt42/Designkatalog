@@ -1,0 +1,105 @@
+{
+  "group": "feedback",
+  "elements": [
+    {
+      "id": "atelier/alert",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert",
+      "de": "Hinweis",
+      "summary": "Kasten mit neutralem Rand und getönter Fläche, Symbol in der Farbe der Bedeutung, Titel und Satz, wahlweise Knöpfe und Schließen.",
+      "aliases": [
+        "Hinweis",
+        "Meldung im Text",
+        "Alert",
+        "Warnung"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "atelier/toast",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast",
+      "de": "Meldung",
+      "summary": "Kasten 320 px mit Schatten der Menüs, Symbol, Titel, Satz mit Folge, wahlweise ein Knopf und Schließen.",
+      "aliases": [
+        "Meldung",
+        "Toast",
+        "Benachrichtigung"
+      ],
+      "component": "Toast"
+    },
+    {
+      "id": "atelier/toast-stack",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast stack",
+      "de": "Meldungsleiste",
+      "summary": "Stapel der Meldungen unten rechts über der Statuszeile; Erfolg verschwindet nach 6 s, Fehler und Warnungen bleiben bis Schließen.",
+      "aliases": [
+        "Meldungsleiste",
+        "Meldungen",
+        "Toast stack"
+      ],
+      "component": "ToastStack"
+    },
+    {
+      "id": "atelier/progress",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress",
+      "de": "Fortschritt",
+      "summary": "Balken 4 px auf dem Feld in der Farbe des Rechenorts, bestimmt ohne Übergang oder unbestimmt wandernd (bei weniger Bewegung still), als Block oder Zeile.",
+      "aliases": [
+        "Fortschritt",
+        "Balken",
+        "Progress",
+        "Lauf"
+      ],
+      "component": "Progress"
+    },
+    {
+      "id": "atelier/spinner",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Spinner",
+      "de": "Lader",
+      "summary": "Drehendes Symbol mit Wort, bei weniger Bewegung still, in drei Größen und den Tönen erbt, leise und Leitstelle.",
+      "aliases": [
+        "Lader",
+        "Spinner",
+        "Lädt"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "atelier/placeholder",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder",
+      "de": "Platzhalter",
+      "summary": "Ruhige Flächen ohne Glanzlauf für ladende Texte, Listenzeilen und Bilder.",
+      "aliases": [
+        "Platzhalter",
+        "Skeleton",
+        "Lädt"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "atelier/empty-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state",
+      "de": "Leerzustand",
+      "summary": "Symbol und ein Satz, was zu tun ist, mittig und leise, wahlweise mit Knopf; kompakt als Zeile in einer Tafel.",
+      "aliases": [
+        "Leerzustand",
+        "Leer",
+        "Empty state"
+      ],
+      "component": "EmptyState"
+    }
+  ]
+}

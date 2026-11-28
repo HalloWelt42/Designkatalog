@@ -1,0 +1,75 @@
+{
+  "design": "atelier",
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Grundlagen",
+      "summary": "Flächen, Text, Linien, Akzent, Bedeutung und Zeichenfarben, Schriften und Schriftstufen mit Faktor, Lücken, Maße der Werkbank, Ecken, Schatten, Bewegung, Symbole"
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "summary": "Fensterbreiten, Raster mit Containerabfragen, Raster in ganzen Teilen, feste Lücken, Stapel, Trenner, Seitenverhältnis, Tafelabschnitt"
+    },
+    {
+      "id": "content",
+      "name": "Inhalt",
+      "summary": "Überschriften, Auszeichnungen, Listen, Begriffslisten, Langtext, Code, Tastenkappen, Tabellen, Abbildungen"
+    },
+    {
+      "id": "actions",
+      "name": "Aktionen",
+      "summary": "Knöpfe in zwei Höhen, Haupt- und Gefahrknöpfe, Symbolknöpfe je Ort, Umschalter, Knopfgruppen, Segment, Schließen, Verweise"
+    },
+    {
+      "id": "forms",
+      "name": "Formulare",
+      "summary": "Reglerzeilen, Felder, Auswahl, Haken, Optionsfeld, Schalter, Schieber, Suche, Datum, Prüfung"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "summary": "Reiter, Brotkrumen, Seitenleiste, Inhaltsverzeichnis, Schrittfolge"
+    },
+    {
+      "id": "display",
+      "name": "Anzeige",
+      "summary": "Marken, Chips, Zahlen, Zustandslampen, Kennzahlen, Karten, Listen, Aufklapper"
+    },
+    {
+      "id": "feedback",
+      "name": "Rückmeldung",
+      "summary": "Hinweise, Meldungen, Balken, Lader, Platzhalter, Leerzustände"
+    },
+    {
+      "id": "overlays",
+      "name": "Überlagerungen",
+      "summary": "Dialog, Schublade, Aufklappmenü, Kurzinfo, Infofenster"
+    },
+    {
+      "id": "window",
+      "name": "Fenster",
+      "summary": "Fensterrahmen, Menüleiste, Kontextmenü, Dokumentreiter, Statuszeile, Teiler, Einstellungsfenster, Dateidialog, Rückfrage, Befehlssuche, Tastenkürzel"
+    },
+    {
+      "id": "tools",
+      "name": "Werkzeuge",
+      "summary": "Werkzeugleiste, Werkzeugpalette, Optionsleiste, Tafeln und Tafelspalte, Eigenschaften, Zahlfeld, Farbwähler, Farbfelder, Lineal"
+    },
+    {
+      "id": "data",
+      "name": "Datenansichten",
+      "summary": "Baum, Datenraster, Symbol- und Spaltenansicht, Ebenenliste, Zeitleiste, Arbeitsfläche, Mehrfachauswahl, Rollleisten"
+    },
+    {
+      "id": "helpers",
+      "name": "Hilfen",
+      "summary": "Fokus als Fläche, Grund einer Sperre, Vorlesertext, Kürzen, klickbare Flächen, Pfeiltasten, Fokusfalle, Lage im Fenster"
+    },
+    {
+      "id": "pages",
+      "name": "Seitenteile",
+      "summary": "Zusammengesetzte Teile der Programmseiten, je Seite verzeichnet"
+    }
+  ]
+}

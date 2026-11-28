@@ -1,0 +1,36 @@
+{
+  "slug": "atelier",
+  "name": "Atelier",
+  "version": "0.1.0",
+  "id": "6f4454",
+  "summary": "Dichte, flache Werkbank für Bildbearbeitung am Rechner: neutral graue Leisten und Tafeln um ein ungestörtes Bild, kantige Ecken bis 4 px, Linien als feine Schatten, Barlow in 12,5 px mit Zahlen in Chakra Petch und ein warmes Bernstein als einzige Signalfarbe, in Hell und Dunkel.",
+  "bereich": "desktop",
+  "font": "Barlow · Chakra Petch",
+  "themes": [
+    "hell",
+    "dunkel"
+  ],
+  "darkClass": "dark",
+  "tags": [
+    "werkbank",
+    "bildbearbeitung",
+    "dicht",
+    "flach",
+    "kantig",
+    "grau",
+    "hell",
+    "dunkel"
+  ],
+  "palette": [
+    { "name": "grund", "value": "#1c1c1e" },
+    { "name": "fläche", "value": "#2c2c2f" },
+    { "name": "leiste", "value": "#252528" },
+    { "name": "feld", "value": "#1a1a1c" },
+    { "name": "text", "value": "#dcdce0" },
+    { "name": "akzent", "value": "#f0a34a" },
+    { "name": "flieder", "value": "#8f7bff" },
+    { "name": "hilfslinie", "value": "#2ec4d6" }
+  ],
+  "preview": "bildbearbeitung",
+  "copyright": "HalloWelt42"
+}

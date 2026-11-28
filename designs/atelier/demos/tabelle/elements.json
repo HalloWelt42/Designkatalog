@@ -1,0 +1,7 @@
+{
+  "elements": [
+    { "id": "atelier/tabelle-formelzeile", "kind": "page-part", "name": "Formula bar", "de": "Formelzeile", "summary": "Leiste mit Namenfeld (Adresse der aktiven Zelle oder Spanne, Enter springt dorthin), Formelzeichen, Verwerfen und Übernehmen und der Eingabe über die ganze Breite; Enter übernimmt nach unten, Tab nach rechts, Esc verwirft, beim Tippen einer Formel setzt ein Klick ins Raster den Bezug ein.", "aliases": ["Formel", "Namenfeld", "Eingabezeile", "formula bar", "name box"] },
+    { "id": "atelier/tabelle-diagramm", "kind": "page-part", "name": "Chart", "de": "Diagramm", "summary": "Säulen- oder Liniendiagramm aus einem Bereich des Blatts mit Raster, Achsen in Chakra Petch und Legende, Reihen in Akzent, Flieder und Koralle; Überfahren nennt Kategorie, Reihe und Wert.", "aliases": ["Diagramm", "Säulen", "Linien", "chart", "graph"] },
+    { "id": "atelier/tabelle-funktionen", "kind": "page-part", "name": "Function list", "de": "Funktionsliste", "summary": "Liste der Funktionen mit Schreibweise und einem Satz, je Zeile Einfügen in die aktive Zelle mit passendem Bereich oder unter die gewählte Spanne.", "aliases": ["Funktionen", "Formeln", "Hilfe", "functions"] }
+  ]
+}

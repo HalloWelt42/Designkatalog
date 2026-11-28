@@ -1,0 +1,238 @@
+{
+  "group": "tools",
+  "elements": [
+    {
+      "id": "atelier/number-field",
+      "group": "tools",
+      "kind": "number-field",
+      "name": "Number field",
+      "de": "Zahlfeld",
+      "summary": "Zahlfeld mit Einheit: an der Beschriftung waagrecht ziehen, Pfeile und Umschalt, Bild hoch und runter, Grenzen, Mausrad, Esc verwirft; ungültige Werte nennen den Grund.",
+      "aliases": [
+        "Zahlfeld",
+        "Number",
+        "Spinbutton",
+        "Werteziehen"
+      ],
+      "component": "NumberField"
+    },
+    {
+      "id": "atelier/toolbar",
+      "group": "tools",
+      "kind": "toolbar",
+      "name": "Toolbar",
+      "de": "Werkzeugleiste",
+      "summary": "Leiste aus Knöpfen, Feldern und Trennern mit Pfeiltasten: Optionsleiste 36 px, Tafelfuß oder ohne Fläche; bricht um statt abzuschneiden.",
+      "aliases": [
+        "Werkzeugleiste",
+        "Toolbar",
+        "Leiste",
+        "Tafelfuß"
+      ],
+      "component": "Toolbar"
+    },
+    {
+      "id": "atelier/options-bar",
+      "group": "tools",
+      "kind": "options-bar",
+      "name": "Options bar",
+      "de": "Optionsleiste",
+      "summary": "Optionsleiste des Werkzeugs: Werkzeugname mit Symbol, Optionen, rechts Rechenort und höchstens ein Hauptknopf; bricht bei vielen Optionen und großer Schrift um.",
+      "aliases": [
+        "Optionsleiste",
+        "Options bar",
+        "Werkzeugoptionen"
+      ],
+      "component": "OptionsBar"
+    },
+    {
+      "id": "atelier/tool-palette",
+      "group": "tools",
+      "kind": "tool-palette",
+      "name": "Tool palette",
+      "de": "Werkzeugpalette",
+      "summary": "Werkzeugspalte 36 px mit Gruppen, gewählt auf --at-wahl ohne Ring, Dreieck für weitere; Rechtsklick, Halten oder Pfeil rechts öffnet den Ausklapper; Einzeltasten wählen, schon behandelte Tastendrücke und offene modale Dialoge haben Vorrang. Klick auf das schon gewählte Werkzeug meldet onreselect.",
+      "aliases": [
+        "Werkzeugpalette",
+        "Werkzeuge",
+        "Tool palette",
+        "Werkzeugspalte"
+      ],
+      "component": "ToolPalette"
+    },
+    {
+      "id": "atelier/panel",
+      "group": "tools",
+      "kind": "panel",
+      "name": "Panel",
+      "de": "Tafel",
+      "summary": "Tafelgruppe mit Reitern, Tafelmenü und Einklappen; Inhalt rollt in sich, Fuß mit Symbolknöpfen; schwebend mit Schließen, Ablageziel und Zug ohne Ring. shrink gibt den Vorrang beim Schrumpfen in einer knappen Tafelspalte, minHeight die Untergrenze dabei (etwa Kopf und drei Zeilen), sonst bleibt die Reiterzeile stehen.",
+      "aliases": [
+        "Tafel",
+        "Palette",
+        "Panel",
+        "Tafelgruppe"
+      ],
+      "component": "Panel"
+    },
+    {
+      "id": "atelier/panel-dock",
+      "group": "tools",
+      "kind": "panel-dock",
+      "name": "Panel dock",
+      "de": "Tafelspalte",
+      "summary": "Andockbereich mit Symbolleiste eingeklappter Tafeln und Tafelspalte 280 px; Symbol öffnet die Tafel schwebend daneben, die Spalte klappt ein und auf. Breite der Tafelspalte (width, bindbar) und der schwebenden Tafel (floatingWidth) einstellbar.",
+      "aliases": [
+        "Tafelspalte",
+        "Andockbereich",
+        "Dock",
+        "Panel dock"
+      ],
+      "component": "PanelDock"
+    },
+    {
+      "id": "atelier/inspector",
+      "group": "tools",
+      "kind": "inspector",
+      "name": "Inspector",
+      "de": "Eigenschaften",
+      "summary": "Eigenschaften-Tafel: Titel nach Art mit Rechenort, Regler als Formtabelle, Knöpfe der Einstellungsebene und gewählte Ebene.",
+      "aliases": [
+        "Eigenschaften",
+        "Inspector",
+        "Properties",
+        "Einstellungsebene"
+      ],
+      "component": "Inspector"
+    },
+    {
+      "id": "atelier/adjustments",
+      "group": "tools",
+      "kind": "inspector",
+      "name": "Adjustments",
+      "de": "Korrekturen",
+      "summary": "Raster der Korrektur-Symbole 30 x 28 unter dem Satz \"Einstellungsebene hinzufügen\"; Klick legt eine Einstellungsebene an.",
+      "aliases": [
+        "Korrekturen",
+        "Adjustments",
+        "Einstellungsebene"
+      ],
+      "component": "Adjustments"
+    },
+    {
+      "id": "atelier/color-picker",
+      "group": "tools",
+      "kind": "color-picker",
+      "name": "Color picker",
+      "de": "Farbwähler",
+      "summary": "Farbfeld 200 x 200, Farbton- und Deckkraftstreifen, neu und bisher, Werte F S H und R G B in Chakra Petch, Hex und zuletzt genutzte Farben; Zeiger und Pfeiltasten.",
+      "aliases": [
+        "Farbwähler",
+        "Color picker",
+        "Farbe wählen"
+      ],
+      "component": "ColorPicker"
+    },
+    {
+      "id": "atelier/color-swatch",
+      "group": "tools",
+      "kind": "swatches",
+      "name": "Color swatch",
+      "de": "Farbfeld",
+      "summary": "Farbprobe 18, 26 x 22 oder 14 px mit Lichtkante, leer mit rotem Schrägstrich; gewählt mit Punkt, Fokus mit Quadrat.",
+      "aliases": [
+        "Farbfeld",
+        "Swatch",
+        "Farbprobe"
+      ],
+      "component": "ColorSwatch"
+    },
+    {
+      "id": "atelier/color-pair",
+      "group": "tools",
+      "kind": "swatches",
+      "name": "Color pair",
+      "de": "Farbpaar",
+      "summary": "Vorder- und Hintergrundfarbe versetzt; Klick öffnet den Farbwähler, X tauscht, D setzt Schwarz und Weiß.",
+      "aliases": [
+        "Farbpaar",
+        "Vordergrundfarbe",
+        "Hintergrundfarbe"
+      ],
+      "component": "ColorPair"
+    },
+    {
+      "id": "atelier/swatches",
+      "group": "tools",
+      "kind": "swatches",
+      "name": "Swatches",
+      "de": "Farbfelder",
+      "summary": "Raster der Farbfelder 26 x 22 oder Reihe der zuletzt genutzten; Klick setzt die Vordergrundfarbe, Wahltaste die Hintergrundfarbe, Pfeile wandern.",
+      "aliases": [
+        "Farbfelder",
+        "Swatches",
+        "Palette"
+      ],
+      "component": "Swatches"
+    },
+    {
+      "id": "atelier/ruler",
+      "group": "tools",
+      "kind": "ruler",
+      "name": "Ruler",
+      "de": "Lineal",
+      "summary": "Lineal 18 px oben oder links mit Bildpixeln, Teilung nach Zoom und Zeiger in Akzentfarbe; Ziehen oder Enter legt eine Hilfslinie an.",
+      "aliases": [
+        "Lineal",
+        "Ruler",
+        "Maßstab"
+      ],
+      "component": "Ruler"
+    },
+    {
+      "id": "atelier/ruler-frame",
+      "group": "tools",
+      "kind": "ruler",
+      "name": "Ruler frame",
+      "de": "Lineale mit Hilfslinien",
+      "summary": "Linealecke, Lineal oben und links um eine Fläche mit Hilfslinien: aus dem Lineal ziehen legt an, ziehen verschiebt, zurück ins Lineal löscht; Pfeile und Entf.",
+      "aliases": [
+        "Hilfslinien",
+        "Lineale",
+        "Guides",
+        "Ruler frame"
+      ],
+      "component": "RulerFrame"
+    },
+    {
+      "id": "atelier/curves",
+      "group": "tools",
+      "kind": "inspector",
+      "name": "Curves",
+      "de": "Gradationskurve",
+      "summary": "Quadratische Kurvenfläche mit Histogramm, Viertelraster und Diagonale; Klick setzt Punkte, Ziehen verschiebt, hinausziehen oder Entf entfernt; Vorgabe, Kanal, Auto, Eingabe und Ausgabe, Pipetten.",
+      "aliases": [
+        "Gradationskurve",
+        "Kurven",
+        "Curves",
+        "Tonkurve"
+      ],
+      "component": "Curves"
+    },
+    {
+      "id": "atelier/levels",
+      "group": "tools",
+      "kind": "inspector",
+      "name": "Levels",
+      "de": "Tonwertkorrektur",
+      "summary": "Histogramm 90 px mit Schwarz-, Grau- und Weißgriff samt Zahlfeldern, darunter die Ausgabe-Tonwerte; Ziehen, Pfeiltasten, Doppelklick setzt zurück, Vorgabe, Kanal, Auto.",
+      "aliases": [
+        "Tonwertkorrektur",
+        "Tonwerte",
+        "Levels",
+        "Gamma"
+      ],
+      "component": "Levels"
+    }
+  ]
+}

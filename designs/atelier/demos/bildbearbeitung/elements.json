@@ -1,0 +1,28 @@
+{
+  "elements": [
+    {
+      "id": "atelier/bildbearbeitung-werkbank",
+      "kind": "page-part",
+      "name": "Image editor workbench",
+      "de": "Werkbank der Bildbearbeitung",
+      "summary": "Gerüst der Seite: Menüleiste, Optionsleiste, Werkzeugpalette, Dokument mit Linealen und Arbeitsfläche, Tafelspalte und Statuszeile; die Seite rollt nie, nur Tafeln und Arbeitsfläche rollen in sich.",
+      "aliases": ["Werkbank", "Rahmen", "Layout", "workbench", "image editor"]
+    },
+    {
+      "id": "atelier/bildbearbeitung-dokument",
+      "kind": "page-part",
+      "name": "Layered document",
+      "de": "Bild aus Ebenen",
+      "summary": "Zeichnet das Bild aus seinen Ebenen mit Deckkraft, Mischmodus, Lage und Drehung; Einstellungsebenen wirken als Filter auf alles darunter; nimmt Verschieben, Pipette, Pinsel, Radierer, Text, Hand und Zoom an.",
+      "aliases": ["Leinwand", "Ebenenstapel", "Komposition", "document", "composite"]
+    },
+    {
+      "id": "atelier/bildbearbeitung-navigator",
+      "kind": "page-part",
+      "name": "Navigator",
+      "de": "Navigator",
+      "summary": "Ganzes Bild als Vorschau mit dem sichtbaren Ausschnitt als Sichtrahmen; Klick, Ziehen und Pfeiltasten verschieben den Ausschnitt, darunter Zoom als Schieber mit Zahlfeld.",
+      "aliases": ["Übersicht", "Ausschnitt", "Vorschau", "navigator", "overview"]
+    }
+  ]
+}

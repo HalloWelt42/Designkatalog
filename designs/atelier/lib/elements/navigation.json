@@ -1,0 +1,114 @@
+{
+  "group": "navigation",
+  "elements": [
+    {
+      "id": "atelier/tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Panel tabs",
+      "de": "Tafelreiter",
+      "summary": "Reiterzeile der Tafel: 26 px auf --at-leiste, Reiter in --at-text-3 mit Linie rechts, der aktive auf der Tafelfläche mit Schrift 600; Pfeile wechseln sofort, gesperrte Reiter nennen ihren Grund, bei großer Schrift brechen die Reiter um statt zu kürzen.",
+      "aliases": [
+        "Reiter",
+        "Tafelreiter",
+        "Tabs",
+        "Registerkarten",
+        "Panel tabs"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "atelier/tabs-dialog",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Dialog tabs",
+      "de": "Reiterwahl im Dialog",
+      "summary": "Reiterwahl im Dialog: Linie unten --at-rand-stark, der aktive Reiter auf --at-wahl mit Schrift 600, die übrigen leise; gleiche Tastatur und Sperre wie die Tafelreiter.",
+      "aliases": [
+        "Reiterwahl",
+        "Dialogreiter",
+        "Tabs",
+        "Umschalter im Dialog"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "atelier/segmented-tabs",
+      "group": "navigation",
+      "kind": "segmented",
+      "name": "Segmented tabs",
+      "de": "Segment als Reiter",
+      "summary": "Segmentwahl aus actions als Reiterliste: schaltet Ansichten darunter (Symbole, Liste, Spalten), gewählt --at-wahl mit Schrift 600, Pfeile wechseln sofort, gesperrte Teile nennen ihren Grund.",
+      "aliases": [
+        "Segment",
+        "Ansichtswahl",
+        "Segmented control",
+        "View switch"
+      ],
+      "component": "SegmentTabs"
+    },
+    {
+      "id": "atelier/breadcrumb",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Breadcrumb",
+      "de": "Brotkrumen",
+      "summary": "Pfad aus durchsichtigen Gliedern 20 px mit fa-chevron-right, das letzte Glied ist die aktuelle Stelle in Schrift 600; lange Pfade kürzen in der Mitte zu einem Knopf mit Menü der ausgelassenen Ordner und brechen bei großer Schrift um.",
+      "aliases": [
+        "Brotkrumen",
+        "Pfad",
+        "Breadcrumb",
+        "Pfadleiste"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "atelier/sidebar-nav",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar navigation",
+      "de": "Seitenleiste",
+      "summary": "Liste der Bereiche mit Kopfzeilen, Einträgen 24 px aus Symbol, Name und Zahl, gewählt --at-wahl mit Schrift 600; Pfeil hoch und runter wandern, gesperrte Einträge nennen ihren Grund, eingeklappt bleiben nur Symbole mit Kurzinfo.",
+      "aliases": [
+        "Seitenleiste",
+        "Navigation",
+        "Bereiche",
+        "Sidebar",
+        "Orte"
+      ],
+      "component": "SidebarNav"
+    },
+    {
+      "id": "atelier/toc",
+      "group": "navigation",
+      "kind": "toc",
+      "name": "Table of contents",
+      "de": "Inhaltsverzeichnis",
+      "summary": "Tafel 220 px mit Kopf je Gruppe in --at-akzent und Einträgen 22 px mit Nummer in Chakra Petch; die aktuelle Stelle steht auf --at-wahl, Klick rollt nur den eigenen Bereich, beim Rollen folgt die Markierung dem Abschnitt.",
+      "aliases": [
+        "Inhaltsverzeichnis",
+        "Inhalt",
+        "Gliederung",
+        "Table of contents",
+        "TOC"
+      ],
+      "component": "Toc"
+    },
+    {
+      "id": "atelier/stepper",
+      "group": "navigation",
+      "kind": "stepper",
+      "name": "Stepper",
+      "de": "Schrittfolge",
+      "summary": "Nummerierte Schritte mit runder Zahl 18 px in Chakra Petch: aktiv auf der Akzentfläche, erledigt mit Haken, offen leise, Fehler getönt; waagrecht mit Linien, senkrecht mit Zusatzzeile, erledigte Schritte wieder aufrufbar.",
+      "aliases": [
+        "Schritte",
+        "Schrittfolge",
+        "Assistent",
+        "Stepper",
+        "Wizard"
+      ],
+      "component": "Stepper"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "group": "helpers",
+  "elements": [
+    {
+      "id": "atelier/focus",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus surface",
+      "de": "Fokus als Fläche",
+      "summary": "Tastaturfokus ohne Ring: Fläche --at-hover und Haupttext, an Gewähltem die tiefere Wahlfläche, an Feldern mit Schreibmarke --at-flaeche-2.",
+      "aliases": [
+        "Fokus",
+        "Focus",
+        "Tastatur",
+        "Fokusfläche"
+      ],
+      "component": "FocusArea"
+    },
+    {
+      "id": "atelier/reason",
+      "group": "helpers",
+      "kind": "tooltip",
+      "name": "Disabled reason",
+      "de": "Grund einer Sperre",
+      "summary": "Gesperrte Bedienelemente nennen ihren Grund als Kurzinfo, die nach 400 ms Überfahren oder sofort bei Fokus unter ihnen erscheint, ohne Bewegung.",
+      "aliases": [
+        "Gesperrt",
+        "Grund",
+        "Disabled",
+        "Kurzinfo"
+      ],
+      "component": "Reason"
+    },
+    {
+      "id": "atelier/visually-hidden",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Visually hidden",
+      "de": "Nur für Vorleser",
+      "summary": "Text, der nur für Vorleser da ist, etwa die Bedeutung eines Symbols.",
+      "aliases": [
+        "Screenreader",
+        "sr-only",
+        "Vorleser"
+      ],
+      "component": "VisuallyHidden"
+    },
+    {
+      "id": "atelier/truncate",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Truncate",
+      "de": "Kürzen und Umbrechen",
+      "summary": "Kürzt Reiter, Ebenennamen und Beschriftungen am Ende und Pfade vorn mit Auslassung, der volle Text steht im Hinweis; Namen können stattdessen an beliebiger Stelle umbrechen.",
+      "aliases": [
+        "Kürzen",
+        "Ellipsis",
+        "Truncate",
+        "Umbruch"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "atelier/stretched-link",
+      "group": "helpers",
+      "kind": "link",
+      "name": "Stretched link",
+      "de": "Ganze Fläche klickbar",
+      "summary": "Ein Verweis macht die ganze umgebende Fläche klickbar und zeigt seinen Fokus als Fläche.",
+      "aliases": [
+        "Klickfläche",
+        "Stretched link",
+        "Ganze Kachel"
+      ],
+      "component": "StretchedLink"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "group": "data",
+  "elements": [
+    {
+      "id": "atelier/tree-view",
+      "group": "data",
+      "kind": "tree-view",
+      "name": "Tree view",
+      "de": "Baum",
+      "summary": "Baum auf dem Feld mit Knoten 22 px, Dreieck, Symbol der Art (eigenes Symbol auch regular) und Zahl leise oder als Marke, je Tiefe 14 px eingerückt; Pfeiltasten klappen und wandern, gewählt auf der Wahlfläche.",
+      "aliases": [
+        "Baum",
+        "Ordnerbaum",
+        "Tree"
+      ],
+      "component": "TreeView"
+    },
+    {
+      "id": "atelier/data-grid",
+      "group": "data",
+      "kind": "data-grid",
+      "name": "Data grid",
+      "de": "Datenraster",
+      "summary": "Tabelle so breit wie ihre Spalten mit Köpfen und Zeilennummern wie das Lineal, Sortierung mit eigener Vergleichsregel je Spalte (compare), Spaltenbreite am Griff, Ausrichtung je Spalte und je Zelle (cellAlign), Inhalt und Klassen je Zelle; als Zellenraster mit bindbarer Spanne und Bearbeiten in der Zelle (das Feld rollt ans Ende), als Zeilenliste mit Mehrfachauswahl für Dateilisten.",
+      "aliases": [
+        "Datenraster",
+        "Tabelle",
+        "Raster",
+        "Data grid",
+        "Tabellenkalkulation",
+        "Listenansicht",
+        "List view"
+      ],
+      "component": "DataGrid"
+    },
+    {
+      "id": "atelier/icon-view",
+      "group": "data",
+      "kind": "icon-view",
+      "name": "Icon view",
+      "de": "Symbolansicht",
+      "summary": "Raster aus Kacheln in einstellbarer Größe mit Symbol der Dateiart oder Vorschau und Namen in zwei Zeilen; Mehrfachauswahl mit Befehlstaste, Umschalt und Aufziehen.",
+      "aliases": [
+        "Symbolansicht",
+        "Kacheln",
+        "Icon view"
+      ],
+      "component": "IconView"
+    },
+    {
+      "id": "atelier/column-view",
+      "group": "data",
+      "kind": "column-view",
+      "name": "Column view",
+      "de": "Spaltenansicht",
+      "summary": "Ordner nebeneinander in Spalten zu 220 px mit Vorschau am Ende; rollt waagrecht, Pfeiltasten öffnen und gehen zurück, wahlweise Mehrfachauswahl in der letzten Spalte.",
+      "aliases": [
+        "Spaltenansicht",
+        "Spalten",
+        "Column view"
+      ],
+      "component": "ColumnView"
+    },
+    {
+      "id": "atelier/layer-list",
+      "group": "data",
+      "kind": "layer-list",
+      "name": "Layer list",
+      "de": "Ebenenliste",
+      "summary": "Ebenen mit Auge, Vorschau, Maske, Name und Schloss; Mehrfachauswahl, Umordnen durch Ziehen mit Einfügelinie, Kopf mit Deckkraft und Fixieren, Fuß mit Befehlen.",
+      "aliases": [
+        "Ebenenliste",
+        "Ebenen",
+        "Layers"
+      ],
+      "component": "LayerList"
+    },
+    {
+      "id": "atelier/timeline",
+      "group": "data",
+      "kind": "timeline",
+      "name": "Timeline",
+      "de": "Zeitleiste",
+      "summary": "Spuren mit Köpfen und Clips mit Kennung, Zeitachse wie das Lineal, Abspielkopf in Bernstein zum Ziehen, dem die Sicht folgen kann, Rechtsklick auf Clips meldet den Clip vor dem Öffnen eines umgebenden Kontextmenüs, Zoom und Rollen in beide Richtungen.",
+      "aliases": [
+        "Zeitleiste",
+        "Spuren",
+        "Timeline",
+        "Schnitt"
+      ],
+      "component": "Timeline"
+    },
+    {
+      "id": "atelier/canvas",
+      "group": "data",
+      "kind": "canvas",
+      "name": "Canvas",
+      "de": "Arbeitsfläche",
+      "summary": "Leinwand auf neutralem Grund mit Zoom, Rechteckauswahl als Ameisen, drehbarem Transformationsrahmen, Hilfslinien, intelligenten Hilfslinien und Maßschildern, Raster; meldet Ursprung und sichtbaren Ausschnitt.",
+      "aliases": [
+        "Arbeitsfläche",
+        "Leinwand",
+        "Canvas"
+      ],
+      "component": "Canvas"
+    },
+    {
+      "id": "atelier/selection",
+      "group": "data",
+      "kind": "selection",
+      "name": "Selection",
+      "de": "Mehrfachauswahl",
+      "summary": "Fläche aus wählbaren Teilen: Klick, Befehlstaste, Umschalt, Aufziehen eines Auswahlrahmens, Befehlstaste-A und Esc; gewählt nur als Fläche.",
+      "aliases": [
+        "Mehrfachauswahl",
+        "Auswahl",
+        "Lasso",
+        "Selection"
+      ],
+      "component": "SelectionArea"
+    },
+    {
+      "id": "atelier/scrollbars",
+      "group": "data",
+      "kind": "scrollbars",
+      "name": "Scrollbars",
+      "de": "Rollleisten",
+      "summary": "Rollbereich mit schmalen Rollleisten der Werkbank ohne Pfeile, senkrecht, waagrecht oder beides, oder mit ausgeblendeten Leisten.",
+      "aliases": [
+        "Rollleisten",
+        "Scrollbar",
+        "Rollbereich"
+      ],
+      "component": "ScrollArea"
+    }
+  ]
+}

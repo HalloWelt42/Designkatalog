@@ -1,0 +1,321 @@
+/* Atelier - Grundstile und Hilfsklassen (Vorgabe 1.1, 1.8, 1.13, 1.14, A1 bis A4).
+   Fokus zeigt sich nie als Ring, Rahmen, Schein oder Unterstrich, sondern als Flächenwechsel und Schrift
+   (Festlegung des Nutzers, 0.4): Tasten --at-hover und Schrift --at-text, Gewähltes --at-wahl-fokus und 600,
+   Felder mit Schreibmarke --at-flaeche-2 statt --at-feld. Überfahren, Wahl und Aufklappen wechseln sofort (1.13).
+   Gesperrtes (aria-disabled) reagiert auf nichts; jede Hilfsklasse prüft das selbst. */
+@layer base {
+  html {
+    background: var(--at-grund);
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--at-schrift);
+    font-size: var(--at-basis);
+    line-height: 1.3;
+    color: var(--at-text);
+    background: var(--at-grund);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Thema an einem Teilbaum: eigene Schrift- und Grundfarbe */
+  .at-hell,
+  .at-dunkel {
+    color: var(--at-text);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  p {
+    margin: 0;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+    max-width: 100%;
+  }
+  /* Kein Systemring: jedes Bedienteil zeigt seinen Fokus selbst über Fläche und Schrift */
+  :focus-visible {
+    outline: none;
+  }
+  /* Verweise ohne eigenes Bauteil: Fokus als Fläche */
+  a:focus-visible {
+    background-color: var(--at-hover);
+    color: var(--at-text);
+  }
+  ::selection {
+    background: var(--at-wahl);
+    color: var(--at-text);
+  }
+}
+
+/* 1.13 Vorschlag: bei weniger Bewegung dreht der Spinner nicht */
+@media (prefers-reduced-motion: reduce) {
+  .fa-spin {
+    animation: none;
+  }
+}
+
+/* ---------- 1.8 Typografische Muster ---------- */
+/* Zahl der Werkbank: Chakra Petch 12 px, feste Ziffernbreiten */
+@utility at-zahl {
+  font-family: var(--at-schrift-zahl);
+  font-size: var(--at-zahl);
+  font-variant-numeric: tabular-nums;
+}
+/* Tastenkürzel im Menü: Chakra Petch 11,5 px in --at-text-3 */
+@utility at-taste {
+  font-family: var(--at-schrift-zahl);
+  font-size: var(--at-status);
+  color: var(--at-text-3);
+  white-space: nowrap;
+}
+/* Kopfzeile im Menü: 11 px, Großbuchstaben, leicht gesperrt */
+@utility at-kopfzeile {
+  font-size: var(--at-einheit);
+  color: var(--at-text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+/* Beschriftung von Reglern und Optionen */
+@utility at-beschriftung {
+  color: var(--at-text-2);
+  white-space: nowrap;
+}
+/* leise Hinweise, Leer-Texte */
+@utility at-leise {
+  font-size: var(--at-status);
+  color: var(--at-text-3);
+}
+/* Einheit hinter einer Zahl */
+@utility at-einheit {
+  font-size: var(--at-einheit);
+  color: var(--at-text-3);
+}
+
+/* ---------- A1 Knopf (knopf-w) und A3 kleiner Knopf (be-knopf): Flächen je Art mit Überfahren und Fokus ----------
+   Überfahren und Fokus stehen zusammen in einer Regel je Art; gesperrt (aria-disabled) reagiert auf keins. */
+@utility at-knopf-standard {
+  border-color: var(--at-rand-stark);
+  background-color: var(--at-flaeche);
+  color: var(--at-text);
+  &:hover:not([aria-disabled='true']),
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-hover);
+  }
+}
+/* Hauptknopf: Akzentfläche, Schrift --at-auf-akzent 600; Überfahren heller (Vorschlag A1), Fokus eine Stufe zur Schrift */
+@utility at-knopf-haupt {
+  border-color: var(--at-akzent-flaeche);
+  background-color: var(--at-akzent-flaeche);
+  color: var(--at-auf-akzent);
+  font-weight: 600;
+  &:hover:not([aria-disabled='true']) {
+    filter: brightness(1.08);
+  }
+  &:focus-visible:not([aria-disabled='true']) {
+    border-color: var(--at-akzent-fokus);
+    background-color: var(--at-akzent-fokus);
+    filter: none;
+  }
+}
+/* still: ohne Fläche und Rand, Schrift --at-text-2 */
+@utility at-knopf-still {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--at-text-2);
+  &:hover:not([aria-disabled='true']),
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-hover);
+    color: var(--at-text);
+  }
+}
+/* Gefahr weich: Schrift --at-gefahr auf --at-gefahr-weich, Rand neutral (keine farbigen Rahmen) */
+@utility at-knopf-gefahr {
+  border-color: var(--at-rand-stark);
+  background-color: var(--at-gefahr-weich);
+  color: var(--at-gefahr);
+  &:hover:not([aria-disabled='true']) {
+    background-color: var(--at-gefahr-hover);
+  }
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-gefahr-fokus);
+  }
+}
+/* Gefahr voll (G3 .knopf-w.gefahr): --at-gefahr-flaeche, Schrift --at-auf-farbe; nur für endgültiges Löschen */
+@utility at-knopf-gefahr-voll {
+  border-color: var(--at-gefahr-flaeche);
+  background-color: var(--at-gefahr-flaeche);
+  color: var(--at-auf-farbe);
+  font-weight: 600;
+  &:hover:not([aria-disabled='true']) {
+    filter: brightness(1.08);
+  }
+  &:focus-visible:not([aria-disabled='true']) {
+    border-color: var(--at-gefahr-flaeche-fokus);
+    background-color: var(--at-gefahr-flaeche-fokus);
+    filter: none;
+  }
+}
+/* kleiner Knopf be-knopf: --at-flaeche-2, Rand 1 px --at-rand, Schrift 12 px */
+@utility at-knopf-klein {
+  border-color: var(--at-rand);
+  background-color: var(--at-flaeche-2);
+  color: var(--at-text);
+  &:hover:not([aria-disabled='true']),
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-hover);
+  }
+}
+/* gedrückt oder gewählt (.ikon.an, .be-knopf.an): --at-wahl, Schrift --at-text 600; Rand bleibt (Abweichung A3);
+   Fokus: tiefere Wahlfläche */
+@utility at-knopf-an {
+  background-color: var(--at-wahl);
+  color: var(--at-text);
+  font-weight: 600;
+  &:hover:not([aria-disabled='true']) {
+    background-color: var(--at-wahl);
+  }
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-wahl-fokus);
+  }
+}
+/* Symbolknopf (.ikon): durchsichtig, Symbol --at-text-2; Überfahren und Fokus --at-hover mit --at-text */
+@utility at-ikon {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--at-text-2);
+  &:hover:not([aria-disabled='true']),
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-hover);
+    color: var(--at-text);
+  }
+}
+/* Schließen am Fenster (G1 .at-fensterknoepfe .zu): wie der Symbolknopf, Überfahren und Fokus --at-gefahr-flaeche mit
+   Schrift --at-auf-farbe; eine Fläche, kein Rand */
+@utility at-ikon-fenster-zu {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--at-text-2);
+  &:hover:not([aria-disabled='true']),
+  &:focus-visible:not([aria-disabled='true']) {
+    background-color: var(--at-gefahr-flaeche);
+    color: var(--at-auf-farbe);
+  }
+}
+/* Gesperrt (F3): Deckkraft 0,45, Zeiger normal, kein Überfahren (die Arten oben prüfen aria-disabled) */
+@utility at-gesperrt {
+  &[aria-disabled='true'] {
+    opacity: 0.45;
+    cursor: default;
+  }
+}
+
+/* ---------- Fokus als Flächenwechsel (Hilfen), für Teile ohne eigene Knopfart ---------- */
+/* Eintrag, Zeile, Kachel, Verweis: Fläche --at-hover, Schrift --at-text */
+@utility at-fokus {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--at-hover);
+    color: var(--at-text);
+  }
+}
+/* gewählter Eintrag (auf --at-wahl): tiefere Wahlfläche, Schrift 600 */
+@utility at-fokus-gewaehlt {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--at-wahl-fokus);
+    color: var(--at-text);
+    font-weight: 600;
+  }
+}
+/* Feld mit Schreibmarke (1.14): Fläche --at-flaeche-2 statt --at-feld, Rand unverändert --at-rand, kein Ring */
+@utility at-fokus-feld {
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    box-shadow: none;
+    border-color: var(--at-rand);
+    background-color: var(--at-flaeche-2);
+  }
+}
+/* dasselbe am Rahmen um ein Feld (Zahlfeld mit Einheit, Suchfeld mit Symbol) */
+@utility at-fokus-feld-innen {
+  &:focus-within {
+    background-color: var(--at-flaeche-2);
+  }
+}
+/* Eingabe ohne eigene Gestalt im Feldrahmen (.be-wert input { all: unset }): keine Fläche, kein Rand, kein Ring */
+@utility at-eingabe-bloss {
+  appearance: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  min-width: 0;
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    box-shadow: none;
+  }
+}
+
+/* ---------- Hilfen ---------- */
+@utility at-nur-vorleser {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+/* Pfad vorn kürzen: das Ende bleibt sichtbar */
+@utility at-kuerzen-vorn {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+}
+/* Namen und Pfade brechen an beliebiger Stelle um, statt überzulaufen */
+@utility at-umbruch {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Raster in ganzen Teilen (1:1, rechnet; Vorgabe 4 grid) ----------
+   Würde eine Spalte schmaler als --at-spalte-min, springt das Raster auf die nächste ganze Teilung, nie 3 + 1. */
+@utility at-raster {
+  display: grid;
+  gap: var(--at-l8);
+  min-width: 0;
+  --at-ganz: 100%;
+  --at-halb: calc((100% - var(--at-l8)) / 2 - 0.1px);
+  --at-drittel: calc((100% - 2 * var(--at-l8)) / 3 - 0.1px);
+  --at-viertel: calc((100% - 3 * var(--at-l8)) / 4 - 0.1px);
+}
+@utility at-raster-zwei {
+  --at-spalte-min: calc(10rem * var(--at-faktor));
+  --at-spalte: max(var(--at-halb), min(var(--at-ganz), (var(--at-spalte-min) - var(--at-halb)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--at-spalte), 1fr));
+}
+@utility at-raster-drei {
+  --at-spalte-min: calc(8rem * var(--at-faktor));
+  --at-spalte: max(var(--at-drittel), min(var(--at-ganz), (var(--at-spalte-min) - var(--at-drittel)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--at-spalte), 1fr));
+}
+@utility at-raster-vier {
+  --at-spalte-min: calc(6rem * var(--at-faktor));
+  --at-spalte-halb: max(var(--at-viertel), min(var(--at-halb), (var(--at-spalte-min) - var(--at-viertel)) * 1000));
+  --at-spalte: max(var(--at-spalte-halb), min(var(--at-ganz), (var(--at-spalte-min) - var(--at-halb)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--at-spalte), 1fr));
+}

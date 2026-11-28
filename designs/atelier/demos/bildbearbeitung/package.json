@@ -1,0 +1,27 @@
+{
+  "name": "atelier-bildbearbeitung",
+  "private": true,
+  "type": "module",
+  "description": "Ebenen, Werkzeuge, Eigenschaften und Arbeitsfläche mit Lineal",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@designkatalog/atelier": "*",
+    "@designkatalog/demo-kit": "file:../../../../tools/demo-kit",
+    "@designkatalog/demo-content": "file:../../../../tools/demo-content"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "svelte": "^5.59.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  },
+  "designkatalog": {
+    "title": "Bildbearbeitung",
+    "summary": "Ebenen, Werkzeuge, Eigenschaften und Arbeitsfläche mit Lineal"
+  }
+}

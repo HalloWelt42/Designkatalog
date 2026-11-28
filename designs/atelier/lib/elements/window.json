@@ -1,0 +1,185 @@
+{
+  "group": "window",
+  "elements": [
+    {
+      "id": "atelier/window-frame",
+      "group": "window",
+      "kind": "window-frame",
+      "name": "Window frame",
+      "de": "Fensterrahmen",
+      "summary": "Neutraler Fensterrahmen mit Titelleiste 28 px: Zeichen und Name der App, Titel mittig gekürzt, Fensterknöpfe Minimieren, Maximieren und Schließen als neutrale Symbolknöpfe; Doppelklick maximiert, inaktiv tritt die Leiste zurück.",
+      "aliases": [
+        "Fenster",
+        "Fensterrahmen",
+        "Titelleiste",
+        "Window frame"
+      ],
+      "component": "WindowFrame"
+    },
+    {
+      "id": "atelier/menu-bar",
+      "group": "window",
+      "kind": "menu-bar",
+      "name": "Menu bar",
+      "de": "Menüleiste",
+      "summary": "Menüleiste 30 px mit Zeichen der App, Menüs in fester Reihenfolge und rechts Zustand und Hauptknopf; Klick öffnet, Überfahren wechselt bei offenem Menü, F10 oder Wahltaste holen den Fokus, Pfeile wandern, Untermenüs, Haken und gesperrte Einträge mit Grund. Mit shortcuts führt sie die Kürzel ihrer Einträge selbst aus (ein Verteiler, auch in Untermenüs, abschaltbar, wahlweise nur in shortcutScope, Schreibweise frei), gesperrte Einträge nicht, sondern meldet sie über onblocked; Einträge mit inFields gelten auch in Textfeldern, bei offenem modalem Dialog ruhen alle Kürzel. Das Aufklappmenü steht in der obersten Ebene und rollt, wenn der Platz nach unten nicht reicht.",
+      "aliases": [
+        "Menüleiste",
+        "Menü",
+        "Menu bar",
+        "Hauptmenü"
+      ],
+      "component": "MenuBar"
+    },
+    {
+      "id": "atelier/context-menu",
+      "group": "window",
+      "kind": "context-menu",
+      "name": "Context menu",
+      "de": "Kontextmenü",
+      "summary": "Kontextmenü am Zeiger: Rechtsklick oder Umschalt+F10 öffnet es, ohne Ecke, mindestens 230 px, Kopf leise, Zeilen mit Symbol 11 px, Kürzel, Untermenü und gesperrten Einträgen mit Grund; im Fenster gehalten, Esc und Klick daneben schließen. Aus dem Programm öffnet openAt das Menü an einem Punkt oder unter einem Element (bind:this), auf Wunsch mit eigenen Einträgen und Fokus auf der ersten Zeile; close und isOpen dazu.",
+      "aliases": [
+        "Kontextmenü",
+        "Rechtsklickmenü",
+        "Context menu"
+      ],
+      "component": "ContextMenu"
+    },
+    {
+      "id": "atelier/document-tabs",
+      "group": "window",
+      "kind": "document-tabs",
+      "name": "Document tabs",
+      "de": "Dokumentreiter",
+      "summary": "Reiter offener Dokumente: der aktive auf der Fläche der Arbeit mit neutraler Linie, hintere leise; Titel mit Zoom in Chakra Petch und Ebene, Schließen, Punkt in Akzent für geändert, Überlauf rollt waagrecht, auch gespiegelt als Blattreiter.",
+      "aliases": [
+        "Dokumentreiter",
+        "Reiter",
+        "Dateireiter",
+        "Blattreiter",
+        "Document tabs"
+      ],
+      "component": "DocumentTabs"
+    },
+    {
+      "id": "atelier/status-bar",
+      "group": "window",
+      "kind": "status-bar",
+      "name": "Status bar",
+      "de": "Statuszeile",
+      "summary": "Statuszeile 24 px in --at-leiste mit Teilen und Linien, rechts die Verbindungen mit Lampen; zeigt Sperrgründe und Meldungen 6 s lang, und fallen bei Platzmangel zuerst die Nebensachen weg, gemessen an der eigenen Breite. Die Meldung trägt ihr Symbol je Ton: normal ohne Symbol, Hinweis, Warnung und Fehler.",
+      "aliases": [
+        "Statuszeile",
+        "Statusleiste",
+        "Status bar",
+        "Fußleiste"
+      ],
+      "component": "StatusBar"
+    },
+    {
+      "id": "atelier/status-item",
+      "group": "window",
+      "kind": "status-bar",
+      "name": "Status item",
+      "de": "Teil der Statuszeile",
+      "summary": "Teil der Statuszeile mit Symbol, Wort und Wert in Chakra Petch, Linie rechts; Ton lauf in Flieder für Aufträge über die Leitstelle, warn und gefahr für gestörte Verbindungen, Vorrang für das Wegfallen bei Platzmangel.",
+      "aliases": [
+        "Statusteil",
+        "Statusfeld",
+        "Status item"
+      ],
+      "component": "StatusItem"
+    },
+    {
+      "id": "atelier/splitter",
+      "group": "window",
+      "kind": "splitter",
+      "name": "Splitter",
+      "de": "Teiler",
+      "summary": "Teiler zum Ziehen mit 5 px Griff und 1 px Linie, die beim Überfahren, Ziehen und Fokus kräftiger wird; Grenzen min und max, Doppelklick setzt die Vorgabe, Pfeile ±8 px, Umschalt ±32 px, senkrecht oder waagrecht.",
+      "aliases": [
+        "Teiler",
+        "Trennbalken",
+        "Splitter",
+        "Größe ziehen"
+      ],
+      "component": "Splitter"
+    },
+    {
+      "id": "atelier/preferences-window",
+      "group": "window",
+      "kind": "preferences-window",
+      "name": "Preferences window",
+      "de": "Einstellungsfenster",
+      "summary": "Einstellungsfenster 760 px: links Suchfeld und Liste der Bereiche, rechts Gruppen mit Kopfzeile und Reglerzeilen; Änderungen wirken sofort, gesperrte Zeilen nennen ihren Grund, der Fuß hat nur Fertig. Die eingebettete Fassung (embedded) füllt ohne Dialog und Fuß den Platz ihres Elternteils, etwa für eine Einstellungsseite.",
+      "aliases": [
+        "Einstellungen",
+        "Einstellungsfenster",
+        "Preferences",
+        "Optionen"
+      ],
+      "component": "PreferencesWindow"
+    },
+    {
+      "id": "atelier/file-dialog",
+      "group": "window",
+      "kind": "file-dialog",
+      "name": "File dialog",
+      "de": "Dateidialog",
+      "summary": "Datei öffnen und sichern in 860 px: Leiste mit Zurück, Vor, Pfad als Brotkrumen und Ansicht, links die Orte, in der Mitte Spalten- oder Symbolansicht, unten Name und Format, Hauptknopf nennt seinen Grund, solange er nicht geht.",
+      "aliases": [
+        "Dateidialog",
+        "Öffnen",
+        "Sichern unter",
+        "File dialog",
+        "Speichern"
+      ],
+      "component": "FileDialog"
+    },
+    {
+      "id": "atelier/sheet-dialog",
+      "group": "window",
+      "kind": "sheet-dialog",
+      "name": "Sheet dialog",
+      "de": "Rückfrage am Fenster",
+      "summary": "Oben an der Fläche hängender Kasten 420 px mit Satz zur Folge, den betroffenen Objekten mit Pfad und den Knöpfen Abbrechen und Hauptknopf oder Löschen; hält den Fokus, steht zuerst auf Abbrechen, Esc bricht ab. Jeder Eintrag der Folgenvorschau trägt ein eigenes Schlüsselfeld key; ohne key zählt die Lage in der Liste.",
+      "aliases": [
+        "Rückfrage",
+        "Bestätigung",
+        "Sheet",
+        "Nachfrage"
+      ],
+      "component": "SheetDialog"
+    },
+    {
+      "id": "atelier/command-palette",
+      "group": "window",
+      "kind": "command-palette",
+      "name": "Command palette",
+      "de": "Befehlssuche",
+      "summary": "Befehlssuche 560 px oben mittig: Suchfeld 28 px, Treffer wie Menüzeilen mit Symbol, Name mit markierten Fundstellen, Zusatz Leitstelle und Kürzel, je Bereich eine Kopfzeile; Pfeile wählen, Enter führt aus, Esc schließt, gesperrte Befehle nennen ihren Grund.",
+      "aliases": [
+        "Befehlssuche",
+        "Befehle",
+        "Command palette",
+        "Schnellsuche"
+      ],
+      "component": "CommandPalette"
+    },
+    {
+      "id": "atelier/shortcut-list",
+      "group": "window",
+      "kind": "shortcut-list",
+      "name": "Shortcut list",
+      "de": "Übersicht der Tastenkürzel",
+      "summary": "Übersicht der Tastenkürzel je Bereich mit Kappen, Suchfeld oben und Spalten nach der Breite des Felds; die Suche findet Befehl, Bereich und Kürzel, Kürzel brechen nie mitten um.",
+      "aliases": [
+        "Tastenkürzel",
+        "Kürzel",
+        "Shortcuts",
+        "Tastaturbefehle"
+      ],
+      "component": "ShortcutList"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "group": "content",
+  "elements": [
+    {
+      "id": "atelier/heading",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading",
+      "de": "Überschrift",
+      "summary": "Überschrift im Maß der Werkbank in vier Stufen von Seitentitel 20 px bis Kopfzeile 11 px, mit Symbol und Zusatz rechts.",
+      "aliases": [
+        "Überschrift",
+        "Titel",
+        "Heading"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "atelier/inline-text",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Inline text",
+      "de": "Auszeichnung",
+      "summary": "Auszeichnungen im Text: Zahl, Kürzel, leise, Einheit, stark, Rechenort, markiert, entfernt und neu.",
+      "aliases": [
+        "Auszeichnung",
+        "Inline",
+        "Hervorhebung"
+      ],
+      "component": "InlineText"
+    },
+    {
+      "id": "atelier/list",
+      "group": "content",
+      "kind": "lists",
+      "name": "List",
+      "de": "Liste",
+      "summary": "Liste mit Strich, Nummern in Chakra Petch oder Symbolen, mit Unterzeilen und einer Ebene Unterpunkte.",
+      "aliases": [
+        "Liste",
+        "Aufzählung",
+        "List"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "atelier/description-list",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list",
+      "de": "Begriffsliste",
+      "summary": "Begriff und Wert als Zeilen, als Info-Raster der Werkbank oder gestapelt; lange Begriffe brechen um, Zahlen mit Einheit brechen nie um.",
+      "aliases": [
+        "Begriffsliste",
+        "Angaben",
+        "Info",
+        "Description list"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "atelier/prose",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose",
+      "de": "Langtext",
+      "summary": "Langtext 12,5 px mit Zeilenhöhe 1,5, höchstens 70 Zeichen breit, mit Zwischentiteln, Listen, Verweisen und Code.",
+      "aliases": [
+        "Langtext",
+        "Fließtext",
+        "Hilfetext",
+        "Prose"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "atelier/code-inline",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code",
+      "de": "Code im Text",
+      "summary": "Code, Kennung oder Pfad im Text in der Codeschrift auf dem Feld mit 1 px Rand, ohne Umbruch.",
+      "aliases": [
+        "Code",
+        "Kennung",
+        "Pfad",
+        "Inline code"
+      ],
+      "component": "CodeInline"
+    },
+    {
+      "id": "atelier/code-block",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code block",
+      "de": "Codeblock",
+      "summary": "Codeblock auf dem Feld mit Zeilennummern in einer Rinne wie das Lineal, Kopf mit Dateiname und Kopieren, Hervorhebung aus den Marken, rollt waagrecht.",
+      "aliases": [
+        "Codeblock",
+        "Quelltext",
+        "Code block"
+      ],
+      "component": "CodeBlock"
+    },
+    {
+      "id": "atelier/code-editor",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code editor",
+      "de": "Code-Editor",
+      "summary": "Echtes Eingabefeld mit Hervorhebung aus den Editor-Marken, Zeilennummern, aktueller Zeile, Auswahl, Faltmarken, Suchtreffern und Meldungen in drei Stufen am Rand; springt und markiert auf Zuruf, rollt in beide Richtungen, unten wahlweise Zeile, Spalte und Zahl je Stufe.",
+      "aliases": [
+        "Code-Editor",
+        "Editor",
+        "Quelltext bearbeiten",
+        "Code editor"
+      ],
+      "component": "CodeEditor"
+    },
+    {
+      "id": "atelier/kbd",
+      "group": "content",
+      "kind": "kbd",
+      "name": "Keyboard keys",
+      "de": "Tastenkürzel",
+      "summary": "Tastenkürzel als Kappen je Taste oder dicht als Text der Menüzeile; Vorleser hören die Tasten ausgeschrieben.",
+      "aliases": [
+        "Tastenkürzel",
+        "Taste",
+        "Kappe",
+        "kbd"
+      ],
+      "component": "Kbd"
+    },
+    {
+      "id": "atelier/table",
+      "group": "content",
+      "kind": "table",
+      "name": "Table",
+      "de": "Tabelle",
+      "summary": "Dichte Tabelle mit Kopf wie das Lineal, Zeilen 22 px, Zahlen rechtsbündig in Chakra Petch, Fußzeile und Satz für leere Tabellen.",
+      "aliases": [
+        "Tabelle",
+        "Table",
+        "Übersicht"
+      ],
+      "component": "Table"
+    },
+    {
+      "id": "atelier/figure",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure",
+      "de": "Abbildung",
+      "summary": "Bild in der Art der Leinwand mit Schachbrett und Schatten oder im Rahmen der Tafel, darunter Unterschrift und Maß.",
+      "aliases": [
+        "Abbildung",
+        "Bild",
+        "Figure"
+      ],
+      "component": "Figure"
+    }
+  ]
+}

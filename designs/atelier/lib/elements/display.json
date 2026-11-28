@@ -1,0 +1,218 @@
+{
+  "group": "display",
+  "elements": [
+    {
+      "id": "atelier/badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge",
+      "de": "Marke",
+      "summary": "Kleine Marke 16 px mit 14 % Farbe auf der Fläche und Schrift in voller Farbe, oder nur Symbol und Wort wie der Rechenort.",
+      "aliases": [
+        "Marke",
+        "Badge",
+        "Etikett",
+        "Rechenort"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "atelier/chip",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip",
+      "de": "Chip",
+      "summary": "Kantiger Chip 20 px auf --at-flaeche-2 mit Rand, wahlweise mit Schließen zum Entfernen.",
+      "aliases": [
+        "Chip",
+        "Filter",
+        "Tag",
+        "Baustein"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "atelier/counter",
+      "group": "display",
+      "kind": "badge",
+      "name": "Counter",
+      "de": "Zahl",
+      "summary": "Zahl in Chakra Petch mit festen Ziffernbreiten und deutschem Tausenderpunkt, frei oder als Marke auf --at-flaeche-2.",
+      "aliases": [
+        "Zahl",
+        "Zähler",
+        "Counter",
+        "Anzahl"
+      ],
+      "component": "Counter"
+    },
+    {
+      "id": "atelier/status-dot",
+      "group": "display",
+      "kind": "badge",
+      "name": "Status dot",
+      "de": "Zustandslampe",
+      "summary": "Lampe 7 px der Verbindungen: Kreis gut oder Leitstelle, Dreieck Warnung, Raute Fehler, leer aus; mit Wort daneben.",
+      "aliases": [
+        "Lampe",
+        "Status",
+        "Punkt",
+        "Verbindung"
+      ],
+      "component": "StatusDot"
+    },
+    {
+      "id": "atelier/stat",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat",
+      "de": "Kennzahl",
+      "summary": "Kennzahl auf --at-feld: Ziffer in Chakra Petch 18 px 600 mit Einheit, darunter das Wort leise; Farbe nach Bedeutung.",
+      "aliases": [
+        "Kennzahl",
+        "Stat",
+        "Wert",
+        "Metrik"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "atelier/file-kind",
+      "group": "display",
+      "kind": "badge",
+      "name": "File kind",
+      "de": "Typmarke",
+      "summary": "Symbol der Dateiart in deren Farbe mit der Endung in Chakra Petch, als Schildchen auf 14 % der Artfarbe, ohne Fläche oder nur als Symbol.",
+      "aliases": [
+        "Typmarke",
+        "Dateiart",
+        "Endung",
+        "File type"
+      ],
+      "component": "FileKind"
+    },
+    {
+      "id": "atelier/card",
+      "group": "display",
+      "kind": "card",
+      "name": "Card",
+      "de": "Karte",
+      "summary": "Karte auf der Tafelfläche mit Bild 16/10, Titel, Marken, Angaben und Fuß; klickbar tönt sie den Textteil, gewählt liegt sie auf der Wahlfläche, als Leerkarte gestrichelt.",
+      "aliases": [
+        "Karte",
+        "Projektkarte",
+        "Kachel",
+        "Card"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "atelier/avatar",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar",
+      "de": "Avatar",
+      "summary": "Quadrat in festen Maßen 16, 22 oder 32 px mit Anfangsbuchstaben auf getöntem Grund oder Bild, wahlweise mit Zustandslampe.",
+      "aliases": [
+        "Avatar",
+        "Konto",
+        "Profilbild",
+        "Benutzer"
+      ],
+      "component": "Avatar"
+    },
+    {
+      "id": "atelier/list-group",
+      "group": "display",
+      "kind": "list-group",
+      "name": "List group",
+      "de": "Listengruppe",
+      "summary": "Liste mit Zeilen 24 px aus Symbol, Wort und Zusatz in Chakra Petch, im Feld oder bündig in der Tafel; als Einfachwahl mit Pfeiltasten, gewählt auf der Wahlfläche.",
+      "aliases": [
+        "Listengruppe",
+        "Liste",
+        "Verlauf",
+        "Maskenliste",
+        "List"
+      ],
+      "component": "ListGroup"
+    },
+    {
+      "id": "atelier/accordion",
+      "group": "display",
+      "kind": "accordion",
+      "name": "Accordion",
+      "de": "Akkordeon",
+      "summary": "Aufklappbare Kategorien im Feld mit Dreieck und Anzahl, mehrere oder eine offen, Pfeiltasten zwischen den Köpfen, gesperrte Köpfe mit Grund.",
+      "aliases": [
+        "Akkordeon",
+        "Kategorien",
+        "Aufklappliste",
+        "Accordion"
+      ],
+      "component": "Accordion"
+    },
+    {
+      "id": "atelier/collapse",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Collapse",
+      "de": "Aufklapper",
+      "summary": "Tafelgruppe mit Kopf als Reiterzeile, die sich mit einem Klick auf den Kopf ein- und aufklappt; eingeklappt bleibt nur der Kopf.",
+      "aliases": [
+        "Aufklapper",
+        "Einklappen",
+        "Tafelgruppe",
+        "Collapse"
+      ],
+      "component": "Collapse"
+    },
+    {
+      "id": "atelier/media-object",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Media object",
+      "de": "Medienzeile",
+      "summary": "Zeile mit Vorschau in festem Maß (30 x 18, 34 x 22 oder 48 x 32), Titel, leiser Unterzeile und Zusatz rechts.",
+      "aliases": [
+        "Medienzeile",
+        "Auftrag",
+        "Schnappschuss",
+        "Media object"
+      ],
+      "component": "MediaObject"
+    },
+    {
+      "id": "atelier/histogram",
+      "group": "display",
+      "kind": "stat",
+      "name": "Histogram",
+      "de": "Histogramm",
+      "summary": "Verteilung der Tonwerte als ruhige Fläche auf dem Feld, darunter die Kennwerte Mittel, Abweichung und Zentralwert im Info-Raster; leer und lädt mit eigenem Zustand.",
+      "aliases": [
+        "Histogramm",
+        "Tonwerte",
+        "Verteilung",
+        "Histogram"
+      ],
+      "component": "Histogram"
+    },
+    {
+      "id": "atelier/level-meter",
+      "group": "display",
+      "kind": "progress",
+      "name": "Level meter",
+      "de": "Pegelanzeige",
+      "summary": "Pegel je Kanal als Balken senkrecht oder waagrecht in dB, grün, Warnung und Gefahr, mit Spitzenhalter, Skala und Lampe der Übersteuerung, die bis zum Löschen leuchtet; ohne Übergänge.",
+      "aliases": [
+        "Pegelanzeige",
+        "Pegel",
+        "Aussteuerung",
+        "Level meter",
+        "VU meter",
+        "Peak meter"
+      ],
+      "component": "LevelMeter"
+    }
+  ]
+}
