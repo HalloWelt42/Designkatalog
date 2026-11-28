@@ -12,16 +12,10 @@ function finde(kennung) {
   );
 }
 
-/** Rollt das Ziel in die Mitte und hebt es kurz mit einem Rahmen hervor. @param {Element} ziel */
+/** Rollt das Ziel in die Mitte und hebt es kurz durch Aufhellen hervor (kein Rahmen um das Element). @param {Element} ziel */
 export function hebeHervor(ziel) {
   ziel.scrollIntoView({ block: 'center' });
-  ziel.animate(
-    [
-      { outline: '3px solid #6aa1ff', outlineOffset: '4px' },
-      { outline: '3px solid transparent', outlineOffset: '4px' },
-    ],
-    { duration: 2000, easing: 'ease-out' },
-  );
+  ziel.animate([{ filter: 'brightness(1.35)' }, { filter: 'none' }], { duration: 1600, easing: 'ease-out' });
 }
 
 /**

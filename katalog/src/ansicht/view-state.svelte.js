@@ -51,6 +51,27 @@ export function selectDemo(slug) {
   view.el = '';
 }
 
+/**
+ * Zeigt ein Element aus der Schnellsuche: steht es auf der gezeigten Seite, springen alle Geräte dorthin
+ * (springen); sonst wechseln Design und Seite, und die neue Seite springt beim Laden selbst (Adresse ?el=).
+ * Bauteile der Bibliothek liegen im Kitchensink, Seitenteile auf ihrer Themenseite.
+ * @param {{ id: string, design: string, demo?: string }} treffer
+ * @param {(kennung: string) => void} springen
+ */
+export function zeigeElement(treffer, springen) {
+  const design = catalog.designs.find((d) => d.slug === treffer.design);
+  if (!design) return;
+  const demo = treffer.demo ?? 'kitchensink';
+  if (design.slug === view.design && demo === view.demo) {
+    springen(treffer.id);
+    return;
+  }
+  view.design = design.slug;
+  setzeDesign(design.slug);
+  view.demo = design.demos.some((d) => d.slug === demo) ? demo : (design.demos[0]?.slug ?? '');
+  view.el = treffer.id;
+}
+
 export function stepDemo(direction) {
   const demos = currentDesign()?.demos ?? [];
   const index = demos.findIndex((d) => d.slug === view.demo);

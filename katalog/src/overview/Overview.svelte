@@ -179,8 +179,7 @@
     background: var(--surface);
   }
   .search:focus-within {
-    outline: 2px solid var(--accent);
-    outline-offset: 1px;
+    background: var(--surface-2);
   }
   .search i {
     color: var(--muted);
@@ -222,15 +221,14 @@
     color: inherit;
     background: var(--surface);
   }
-  .tab[aria-selected='true'] {
-    color: inherit;
-    border-color: var(--line);
-    background: var(--surface);
-    box-shadow: inset 0 -2px 0 var(--accent);
+  /* gewählt: gefüllt wie die gewählte Taste der Kopfleiste */
+  .tab[aria-selected='true'],
+  .tab[aria-selected='true']:focus-visible {
+    color: var(--accent-fg);
+    background: var(--accent);
   }
-  .tab:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 1px;
+  .tab[aria-selected='true'] .tab-count {
+    background: rgb(0 0 0 / 0.15);
   }
   .tab i {
     font-size: 0.9em;

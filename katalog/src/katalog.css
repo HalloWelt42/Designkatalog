@@ -51,9 +51,16 @@ code,
   font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
   font-size: 0.9375rem;
 }
+/* Fokus und Wahl zeigen sich nur über Fläche und Schrift, nie über einen Rahmen, Ring oder Schein */
 :focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
+  outline: none;
+}
+a:focus-visible,
+button:focus-visible,
+[role='tab']:focus-visible,
+[role='radio']:focus-visible {
+  background-color: var(--surface-2);
+  color: inherit;
 }
 
 /* Gemeinsame Bedienelemente der Leisten */

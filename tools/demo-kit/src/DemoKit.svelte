@@ -250,8 +250,8 @@
     background: rgb(255 255 255 / 0.08);
   }
   .tool:focus-visible {
-    outline: 2px solid var(--kit-active);
-    outline-offset: 1px;
+    outline: none;
+    background: rgb(255 255 255 / 0.14);
   }
   .tool.active {
     color: #101010;

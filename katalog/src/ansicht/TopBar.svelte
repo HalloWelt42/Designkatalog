@@ -1,11 +1,11 @@
 <script>
   // Feste Kopfleiste der Ansicht: zurück zum Katalog, Design, Demo, Gerät, Ausrichtung,
-  // Erscheinungsbild, Schriftgröße, Elementnamen, Demo einzeln öffnen, Schnellsuche für die gezeigte Seite.
+  // Erscheinungsbild, Schriftgröße, Elementnamen, Demo einzeln öffnen, Schnellsuche über alle Designs und Seiten.
   import catalog from 'virtual:catalog';
   import { prefs, setNames, Schnellsuche, springeInRahmen } from '@designkatalog/demo-kit';
   import Menu from './Menu.svelte';
   import PrefsControls from '../shared/PrefsControls.svelte';
-  import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc } from './view-state.svelte.js';
+  import { view, currentDesign, currentDemo, selectDesign, selectDemo, stepDemo, demoSrc, zeigeElement } from './view-state.svelte.js';
 
   const design = $derived(currentDesign());
   const demo = $derived(currentDemo());
@@ -29,11 +29,17 @@
   const canRotate = $derived(view.device !== 'desktop');
   const multipleDemos = $derived((design?.demos.length ?? 0) > 1);
 
-  // Suchbar ist, was auf der gezeigten Seite steht: im Kitchensink alle Bauteile, auf Themenseiten deren Seitenteile.
-  // Der Sprung geht an alle eingebetteten Geräte zugleich.
-  const searchable = $derived(
-    (design?.elements ?? []).filter((el) => (demo?.slug === 'kitchensink' ? el.group !== 'pages' : el.demo === demo?.slug)),
-  );
+  // Suchbar ist jedes Element aller Designs: Bauteile (liegen im Kitchensink) und Seitenteile (auf ihrer Themenseite).
+  // Der Ort nennt Design und Seite; ein Treffer auf einer anderen Seite wechselt dorthin (zeigeElement).
+  const searchable = catalog.designs.flatMap((d) => {
+    const gruppe = new Map(d.groups.map((g) => [g.id, g.name]));
+    const seite = new Map(d.demos.map((x) => [x.slug, x.title]));
+    return d.elements.map((el) => ({
+      ...el,
+      design: d.slug,
+      ort: `${d.name} · ${el.demo ? seite.get(el.demo) ?? el.demo : gruppe.get(el.group) ?? el.group}`,
+    }));
+  });
 </script>
 
 <header class="bar">
@@ -56,7 +62,7 @@
     </div>
 
     <div class="grow search">
-      <Schnellsuche lage="leiste" elements={searchable} groups={design?.groups ?? []} onspringe={springeInRahmen} />
+      <Schnellsuche lage="leiste" elements={searchable} kopieren onspringe={(treffer) => zeigeElement(treffer, springeInRahmen)} />
     </div>
 
     <div class="group" role="radiogroup" aria-label="Gerät">

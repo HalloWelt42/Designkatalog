@@ -3,20 +3,34 @@
   // Kennung, Beschreibung), Enter oder Klick springt zur Stelle und hebt sie hervor. Pfeiltasten wählen, Escape leert.
   // "/" sowie Strg+K bzw. Cmd+K setzen den Fokus ins Feld. Eingebettet in die Katalog-Ansicht und bei ?aufnahme verborgen.
   // lage "oben": schwebt oben in der Mitte der Seite (Kitchensink); "leiste": steht in einer Kopfleiste (Katalog-Ansicht).
-  // onspringe: eigene Sprungart, etwa in eingebettete Seiten (springeInRahmen); ohne sie springt die Seite selbst.
+  // onspringe: eigene Sprungart mit dem ganzen Treffer, etwa in eingebettete Seiten oder in ein anderes Design;
+  // ohne sie springt die Seite selbst. ort: Lage eines Treffers in Worten (sonst der Gruppenname).
+  // kopieren: je Treffer eine Taste, die die Kennung kopiert; Strg+C bzw. Cmd+C kopiert den gewählten Treffer,
+  // solange im Feld nichts markiert ist.
   import { springeZu } from './springe.js';
   import { isEmbedded } from './prefs.svelte.js';
 
   /**
    * @type {{
-   *   elements: Array<{ id: string, name: string, de?: string, aliases?: string[], summary?: string, group?: string }>,
+   *   elements: Array<{ id: string, name: string, de?: string, aliases?: string[], summary?: string, group?: string, ort?: string }>,
    *   groups?: Array<{ id: string, name: string }>,
    *   max?: number,
    *   lage?: 'oben' | 'leiste',
-   *   onspringe?: (kennung: string) => void
+   *   onspringe?: (treffer: { id: string }) => void,
+   *   kopieren?: boolean
    * }}
    */
-  let { elements, groups = [], max = 8, lage = 'oben', onspringe } = $props();
+  let { elements, groups = [], max = 8, lage = 'oben', onspringe, kopieren = false } = $props();
+  let kopiert = $state('');
+
+  /** @param {string} kennung */
+  async function kopiere(kennung) {
+    try {
+      await navigator.clipboard.writeText(kennung);
+      kopiert = kennung;
+      setTimeout(() => kopiert === kennung && (kopiert = ''), 1500);
+    } catch {}
+  }
 
   // in einer Kopfleiste gehört das Feld zur umgebenden Seite und bleibt immer sichtbar
   const embedded = $derived(lage === 'oben' && isEmbedded());
@@ -59,7 +73,7 @@
 
   function springe(el) {
     abbrechen();
-    if (onspringe) onspringe(el.id);
+    if (onspringe) onspringe(el);
     else abbrechen = springeZu(el.id);
     offen = false;
     text = '';
@@ -78,6 +92,9 @@
     } else if (e.key === 'Enter' && treffer[aktiv]) {
       e.preventDefault();
       springe(treffer[aktiv]);
+    } else if (kopieren && (e.key === 'c' || e.key === 'C') && (e.ctrlKey || e.metaKey) && treffer[aktiv] && feld?.selectionStart === feld?.selectionEnd) {
+      e.preventDefault();
+      kopiere(treffer[aktiv].id);
     } else if (e.key === 'Escape') {
       text = '';
       offen = false;
@@ -127,22 +144,38 @@
     {#if offen && text.trim()}
       <ul id="schnellsuche-liste" class="liste" role="listbox" aria-label="Treffer">
         {#each treffer as el, i (el.id)}
-          <!-- Tastatur bedient das Feld (Pfeile, Enter); der Klick ist die Mausbedienung derselben Wahl -->
-          <!-- svelte-ignore a11y_click_events_have_key_events -->
-          <li
-            id="schnellsuche-{i}"
-            role="option"
-            aria-selected={i === aktiv}
-            class:aktiv={i === aktiv}
-            onmousedown={(e) => e.preventDefault()}
-            onclick={() => springe(el)}
-            onmouseenter={() => (aktiv = i)}
-          >
-            <span class="name">{el.name}{#if el.de}<span class="de">{el.de}</span>{/if}</span>
-            <span class="zeile">
-              <code>{el.id}</code>
-              {#if el.group && gruppenName.get(el.group)}<span class="gruppe">{gruppenName.get(el.group)}</span>{/if}
-            </span>
+          <li class="reihe" role="none">
+            <!-- Tastatur bedient das Feld (Pfeile, Enter); der Klick ist die Mausbedienung derselben Wahl -->
+            <!-- svelte-ignore a11y_click_events_have_key_events -->
+            <div
+              id="schnellsuche-{i}"
+              role="option"
+              tabindex="-1"
+              aria-selected={i === aktiv}
+              class="treffer"
+              class:aktiv={i === aktiv}
+              onmousedown={(e) => e.preventDefault()}
+              onclick={() => springe(el)}
+              onmouseenter={() => (aktiv = i)}
+            >
+              <span class="name">{el.name}{#if el.de}<span class="de">{el.de}</span>{/if}</span>
+              <span class="zeile">
+                <code>{el.id}</code>
+                {#if el.ort}<span class="gruppe">{el.ort}</span>{:else if el.group && gruppenName.get(el.group)}<span class="gruppe">{gruppenName.get(el.group)}</span>{/if}
+              </span>
+            </div>
+            {#if kopieren}
+              <button
+                type="button"
+                class="kopieren"
+                title="Kennung kopieren"
+                aria-label="Kennung {el.id} kopieren"
+                onmousedown={(e) => e.preventDefault()}
+                onclick={() => kopiere(el.id)}
+              >
+                <i class="fa-solid {kopiert === el.id ? 'fa-check' : 'fa-copy'}" aria-hidden="true"></i>
+              </button>
+            {/if}
           </li>
         {:else}
           <li class="leer" role="option" aria-selected="false" aria-disabled="true">Kein Element passt zu "{text.trim()}"</li>
@@ -179,7 +212,7 @@
     box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12);
   }
   .suche.leiste .feld:focus-within {
-    box-shadow: 0 0 0 2px #6aa1ff;
+    background: rgb(40 43 52);
   }
   .suche.leiste .liste {
     position: absolute;
@@ -200,10 +233,9 @@
       0 8px 28px rgb(0 0 0 / 0.35);
     backdrop-filter: blur(10px);
   }
+  /* Fokus nur über die Fläche, kein Ring */
   .feld:focus-within {
-    box-shadow:
-      0 0 0 2px #6aa1ff,
-      0 8px 28px rgb(0 0 0 / 0.35);
+    background: rgb(40 43 52);
   }
   .feld i {
     color: #9aa3b2;
@@ -243,15 +275,40 @@
       0 0 0 1px rgb(255 255 255 / 0.12),
       0 12px 32px rgb(0 0 0 / 0.4);
   }
-  li {
+  .reihe {
     display: flex;
+    align-items: stretch;
+    gap: 0.25rem;
+  }
+  .treffer,
+  .leer {
+    display: flex;
+    flex: 1;
+    min-width: 0;
     flex-direction: column;
     gap: 0.15rem;
     padding: 0.5rem 0.65rem;
     border-radius: 0.4rem;
     cursor: pointer;
   }
-  li.aktiv {
+  .kopieren {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 2.75rem;
+    border: 0;
+    border-radius: 0.4rem;
+    background: transparent;
+    color: #9aa3b2;
+    cursor: copy;
+  }
+  .kopieren:hover,
+  .kopieren:focus-visible {
+    background: rgb(255 255 255 / 0.08);
+    color: #f1f3f7;
+    outline: none;
+  }
+  .treffer.aktiv {
     background: rgb(106 161 255 / 0.18);
   }
   .name {

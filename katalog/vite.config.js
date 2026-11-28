@@ -31,12 +31,11 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
-    // Seiten: Übersicht aller Designs, Seite je Design, Elementsuche, Ansicht mit Geräterahmen
+    // Seiten: Übersicht aller Designs, Seite je Design, Ansicht mit Geräterahmen (sucht auch Elemente aller Designs)
     rollupOptions: {
       input: {
         katalog: 'index.html',
         design: 'design/index.html',
-        elemente: 'elemente/index.html',
         ansicht: 'ansicht/index.html',
       },
     },

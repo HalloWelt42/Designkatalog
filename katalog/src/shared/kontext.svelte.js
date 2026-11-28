@@ -1,6 +1,6 @@
 // Zusammenhang über alle Katalogseiten: das gerade gewählte Design. Eine Quelle, aus der die Kopfleiste ihre Verweise
 // baut (Elemente gefiltert auf dieses Design, Ansicht mit seiner Vorschauseite). Gesetzt wird es dort, wo man ein Design
-// wählt: Startseite, Designseite, Ansicht und Elementsuche. Es bleibt über Seitenwechsel im Speicher des Browsers.
+// wählt: Startseite, Designseite und Ansicht. Es bleibt über Seitenwechsel im Speicher des Browsers.
 import catalog from 'virtual:catalog';
 
 const SCHLUESSEL = 'designkatalog:design';

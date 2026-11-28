@@ -1,6 +1,6 @@
 <script>
   // Seite eines Designs: Beispielseiten mit Vorschau, Farben, Abdeckung des Baukastens. Die Elemente zeigt der Kitchensink,
-  // die Suche über alle Kennungen die Seite elemente/.
+  // die Suche über alle Kennungen die Schnellsuche der Ansicht.
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';

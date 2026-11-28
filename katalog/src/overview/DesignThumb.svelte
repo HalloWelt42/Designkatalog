@@ -41,11 +41,14 @@
     text-align: left;
     cursor: pointer;
   }
-  .thumb:hover {
-    border-color: var(--line);
+  .thumb:hover,
+  .thumb:focus-visible {
+    background: var(--line);
   }
+  /* gewählt: gefüllt wie die gewählte Taste der Kopfleiste, kein Rahmen */
   .thumb.selected {
-    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--accent-fg);
   }
   .mini {
     display: block;

@@ -101,8 +101,7 @@
     cursor: pointer;
   }
   .shot:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 4px;
+    background: var(--surface-2);
   }
   .info {
     display: flex;
