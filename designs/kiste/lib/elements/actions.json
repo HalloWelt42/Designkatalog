@@ -1,0 +1,267 @@
+{
+  "group": "actions",
+  "elements": [
+    {
+      "id": "kiste/button",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button",
+      "de": "Knopf",
+      "summary": "Standardknopf auf Papier mit neutralem Rand, Symbol vor dem Wort; am Telefon 48 hoch mit Druck-Schrumpf, am Rechner 34 hoch mit Hover; auf Tinte still oder mit getönter Fläche, gedrückt auf Tinte als Papierfläche; gesperrt reagiert er nicht und nennt seinen Grund.",
+      "aliases": [
+        "Knopf",
+        "Button",
+        "Schaltfläche"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/button-primary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Primary button",
+      "de": "Hauptknopf",
+      "summary": "Tintenfläche mit Papierschrift für die stärkste Handlung, nennt Menge und Gegenstand; Hover und Fokus werden weichere Tinte, im Dunkel hell mit dunkler Schrift.",
+      "aliases": [
+        "Hauptknopf",
+        "Primär",
+        "Tinte",
+        "CTA"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/button-brass",
+      "group": "actions",
+      "kind": "button",
+      "name": "Brass button",
+      "de": "Messing-Knopf",
+      "summary": "Messingfläche ohne Rand für den zweiten Knopf wie Code zuweisen; Hover etwas heller, Fokus weiche Tinte.",
+      "aliases": [
+        "Messing",
+        "Zweitknopf",
+        "Secondary"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/button-quiet",
+      "group": "actions",
+      "kind": "button",
+      "name": "Quiet button",
+      "de": "Stiller Knopf",
+      "summary": "Knopf ohne Fläche und Rand in weicher Tinte für Abbrechen; Hover legt das tiefe Papier unter, Fokus Messing.",
+      "aliases": [
+        "Still",
+        "Abbrechen",
+        "Ghost",
+        "Textknopf"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/button-danger",
+      "group": "actions",
+      "kind": "button",
+      "name": "Danger button",
+      "de": "Gefahrknopf",
+      "summary": "Löschen in Ochsenblut auf getönter Fläche bei neutralem Rand; Hover kräftiger getönt, Fokus als volle Ochsenblutfläche.",
+      "aliases": [
+        "Gefahr",
+        "Löschen",
+        "Danger"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/button-sizes",
+      "group": "actions",
+      "kind": "button-sizes",
+      "name": "Button sizes",
+      "de": "Knopfgrößen",
+      "summary": "Klein, Grund und Haupt in den Fassungen Telefon (44, 48, 56), Tablet (44, 44, 48) und Rechner (28, 34, 34), dazu volle Breite.",
+      "aliases": [
+        "Größe",
+        "Haupt",
+        "klein",
+        "breit"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "kiste/icon-button",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button",
+      "de": "Symbolknopf",
+      "summary": "Quadratischer Knopf nur mit Symbol, 48 oder 34 groß, auf weichem Papier oder nackt; an als Tintenfläche, Gehirn-Schalter an als Messing, Hilfe mit blauem i; auf Tinte still oder getönt, an als Papierfläche.",
+      "aliases": [
+        "Symbolknopf",
+        "Icon button",
+        "Werkzeug"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "kiste/close-button",
+      "group": "actions",
+      "kind": "close-button",
+      "name": "Close button",
+      "de": "Schließen",
+      "summary": "Nackter Symbolknopf mit Kreuz für Blatt, Fenster und Meldung, winzig in der Pille mit großer Tippfläche, auch auf der Tintenfläche der Meldung.",
+      "aliases": [
+        "Schließen",
+        "Close",
+        "Kreuz",
+        "Entfernen"
+      ],
+      "component": "CloseButton"
+    },
+    {
+      "id": "kiste/button-group",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Button group",
+      "de": "Knopfreihe",
+      "summary": "Knöpfe nebeneinander mit 8 px Abstand, umbrechend und rechtsbündig im Fensterfuß, zweigeteilt im Fuß am Handy oder untereinander; als Werkzeugleiste mit Pfeiltasten.",
+      "aliases": [
+        "Knopfgruppe",
+        "Fuß",
+        "Toolbar"
+      ],
+      "component": "ButtonGroup"
+    },
+    {
+      "id": "kiste/toggle-button",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle button",
+      "de": "Umschalter",
+      "summary": "Knopf, der an und aus schaltet: an als Tintenfläche, auf Tinte an als Papierfläche; als Pille für Filter mit Mehrfachwahl mit Haken und Zahl.",
+      "aliases": [
+        "Umschalter",
+        "Toggle",
+        "gedrückt",
+        "Pillenwahl"
+      ],
+      "component": "ToggleButton"
+    },
+    {
+      "id": "kiste/segmented",
+      "group": "actions",
+      "kind": "segmented",
+      "name": "Segmented",
+      "de": "Wahlreihe",
+      "summary": "Gleich breite Werte auf einer Schiene aus weichem Papier, genau einer aktiv als Tintenfläche; Pfeiltasten wechseln sofort; als Pillenreihe für Filter mit Zahlen.",
+      "aliases": [
+        "Wahlreihe",
+        "Segment",
+        "Segmented",
+        "Reiterliste",
+        "Filter"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "kiste/hold-button",
+      "group": "actions",
+      "kind": "button",
+      "name": "Hold button",
+      "de": "Halten-Knopf",
+      "summary": "Folgenreiches wie Löschen braucht Drücken und Halten: ein Ring füllt sich in einstellbarer Zeit, Loslassen vor dem Ende bricht ab; auch mit gehaltener Leertaste; nie breiter als sein Platz, die Beschriftung bricht um.",
+      "aliases": [
+        "Halten",
+        "Long press",
+        "Löschen bestätigen"
+      ],
+      "component": "HoldButton"
+    },
+    {
+      "id": "kiste/disabled-reason",
+      "group": "actions",
+      "kind": "button",
+      "name": "Disabled reason",
+      "de": "Sperrgrund",
+      "summary": "Satz mit Schloss unter oder neben einem gesperrten Teil, der sagt, warum es gerade nicht geht; Knöpfe verweisen mit aria-describedby darauf.",
+      "aliases": [
+        "Gesperrt",
+        "Grund",
+        "disabled"
+      ],
+      "component": "DisabledReason"
+    },
+    {
+      "id": "kiste/link",
+      "group": "actions",
+      "kind": "link",
+      "name": "Link",
+      "de": "Verweis",
+      "summary": "Textknopf in Messingschrift 600, am Telefon 44 hoch, am Rechner 13 px und beim Überfahren unterstrichen; im Fließtext immer unterstrichen, auch in Tinte, leise und auf Tinte.",
+      "aliases": [
+        "Verweis",
+        "Link",
+        "Textlink"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "kiste/icon-link",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Icon link",
+      "de": "Verweis mit Symbol",
+      "summary": "Verweis mit Chevron dahinter wie Alle ansehen oder davor wie Zurück im Kopf; Fokus als Messingfläche.",
+      "aliases": [
+        "Verweis mit Symbol",
+        "Zurück",
+        "Alle ansehen"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "kiste/help-dot",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Help dot",
+      "de": "Hilfepunkt",
+      "summary": "Das blaue i direkt hinter einer Beschriftung: am Rechner ein Kreis 18 mit Hover, am Telefon eine Tippfläche 44, die in der Zeile nur das Zeichen braucht.",
+      "aliases": [
+        "Hilfepunkt",
+        "Hilfe",
+        "Info"
+      ],
+      "component": "HelpDot"
+    },
+    {
+      "id": "kiste/segmented-pills",
+      "group": "actions",
+      "kind": "segmented",
+      "name": "Pill choice",
+      "de": "Wahlreihe als Pillen",
+      "summary": "Werte als umbrechende Pillen mit Zahl, genau einer gewählt als Tintenfläche; Filter nach Kategorie oder Art einer Eigenschaft.",
+      "aliases": [
+        "Pillenwahl",
+        "Filter",
+        "Pillen",
+        "Wahlreihe"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "kiste/selection-bar",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Selection bar",
+      "de": "Auswahlleiste",
+      "summary": "Tintenband bei Mehrfachauswahl mit der Zahl der gewählten Einträge und Knöpfen auf getönter Fläche ohne Rand; breit eine Zeile, schmal steht die Zahl über den Knöpfen, die die Zeile füllen.",
+      "aliases": [
+        "Auswahlleiste",
+        "Mehrfachauswahl",
+        "Sammelaktionen",
+        "Selection bar",
+        "Bulk actions"
+      ],
+      "component": "SelectionBar"
+    }
+  ]
+}

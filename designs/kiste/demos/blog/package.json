@@ -1,0 +1,27 @@
+{
+  "name": "kiste-blog",
+  "private": true,
+  "type": "module",
+  "description": "Artikelliste, Artikel mit Langtext, Autorin, Schlagworte, Kommentare",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@designkatalog/kiste": "*",
+    "@designkatalog/demo-kit": "file:../../../../tools/demo-kit",
+    "@designkatalog/demo-content": "file:../../../../tools/demo-content"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "svelte": "^5.59.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  },
+  "designkatalog": {
+    "title": "Blog",
+    "summary": "Artikelliste, Artikel mit Langtext, Autorin, Schlagworte, Kommentare"
+  }
+}

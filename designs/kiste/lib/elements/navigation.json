@@ -1,0 +1,294 @@
+{
+  "group": "navigation",
+  "elements": [
+    {
+      "id": "kiste/app-shell",
+      "group": "navigation",
+      "kind": "page-part",
+      "name": "App shell",
+      "de": "Hülle",
+      "summary": "Hülle einer Ansicht in drei Fassungen über eine Kennung: am Rechner Seitenleiste, Anfasser, Baum und Inhalt mit Seitenkopf, am Tablet die eingeklappte Leiste mit dem Baum als Schublade, am Telefon Kopf, Rollfeld, Fuß und untere Leiste; jede Fassung hat genau ein Rollfeld auf Karopapier, ein haftender Fuß (Abspielleiste) steht auch am Tablet und Rechner, Meldungen liegen über dem Rollfeld.",
+      "aliases": [
+        "Hülle",
+        "Rechner-Hülle",
+        "Handy-Hülle",
+        "Tablet-Hülle",
+        "App shell",
+        "Layout"
+      ],
+      "component": "AppShell"
+    },
+    {
+      "id": "kiste/sidebar",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar",
+      "de": "Seitenleiste",
+      "summary": "Seitenleiste auf Papier weich mit Markenzeichen und Einklappen, rollender Navigation, Fuß mit Vorgängen, Nutzer und Fassung mit Leuchte und Themawechsel; offen 208 breit, eingeklappt 56 nur mit Symbolen, am Tablet immer eingeklappt mit der Zahl als Marke am Symbol.",
+      "aliases": [
+        "Seitenleiste",
+        "Navigationsspalte",
+        "Sidebar",
+        "Rail"
+      ],
+      "component": "Sidebar"
+    },
+    {
+      "id": "kiste/nav",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Navigation list",
+      "de": "Navigationsliste",
+      "summary": "Senkrechte Reihe aus Navigationseinträgen mit Gruppen als Mono-Beschriftung; der aktive Eintrag ist eine Tintenfläche mit aria-current, eingeklappt bleiben nur die Symbole.",
+      "aliases": [
+        "Navigation",
+        "Navigationsleiste",
+        "Nav",
+        "Menüliste"
+      ],
+      "component": "Nav"
+    },
+    {
+      "id": "kiste/nav-item",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Nav item",
+      "de": "Navigationseintrag",
+      "summary": "Eintrag mit Symbol, gekürztem Namen und Zahl in Mono, 34 hoch am Rechner und 44 am Tablet und Telefon; Hover eine Papierstufe tiefer, aktiv Tintenfläche, Fokus Messingfläche, gesperrt mit sichtbarem Grund.",
+      "aliases": [
+        "Navigationseintrag",
+        "Eintrag",
+        "Nav item",
+        "Link"
+      ],
+      "component": "NavItem"
+    },
+    {
+      "id": "kiste/brand",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Brand",
+      "de": "Markenzeichen",
+      "summary": "Name in der Titelschrift 500 mit dem Symbol des Karorasters davor, in drei Größen für Kopf, Seitenleiste und Anmeldung; eingeklappt nur das Symbol mit dem Namen als Beschriftung, wahlweise umbrechend statt gekürzt.",
+      "aliases": [
+        "Markenzeichen",
+        "Marke",
+        "Logo",
+        "Brand"
+      ],
+      "component": "Brand"
+    },
+    {
+      "id": "kiste/resize-handle",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Resize handle",
+      "de": "Anfasser",
+      "summary": "Spalte von 7 zwischen den Spalten der Rechner-Hülle mit einer Linie in der Mitte, die beim Überfahren, Fokus und Ziehen 3 px Messing wird; zieht die Breite mit Zeiger oder Pfeiltasten, Pos1 setzt die Vorgabe, gesperrt bei eingeklappter Leiste.",
+      "aliases": [
+        "Anfasser",
+        "Spaltengriff",
+        "Resize handle",
+        "Splitter"
+      ],
+      "component": "ResizeHandle"
+    },
+    {
+      "id": "kiste/tree",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Tree",
+      "de": "Baum",
+      "summary": "Baum der Lagerorte mit Griff, Symbol, Namen und Zähler, Kinder gestrichelt eingerückt; aktiv Tintenfläche, Ziehziel Messingfläche mit Pfeil, gezogen verblasst, leer leise, Suchtreffer ohne Ring; Pfeiltasten wie ein Baum, Buchstaben springen; schmal brechen Namen um statt gekürzt zu werden.",
+      "aliases": [
+        "Baum",
+        "Lagerorte",
+        "Ordnerbaum",
+        "Tree",
+        "Tree view"
+      ],
+      "component": "Tree"
+    },
+    {
+      "id": "kiste/page-header",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Page header",
+      "de": "Seitenkopf",
+      "summary": "Seitenkopf mit Brotkrumen, Titel in der Titelschrift (Rechner 38, Tablet 36) breit einzeilig gekürzt und schmal umbrechend, wahlweise immer umbrechend für lange Titel, Handlungen und ganz rechts hinter einer Linie Info und Bearbeiten, darunter Code, Pillen und Zahlen; bei schmalem Container rücken die Handlungen in eine zweite Zeile.",
+      "aliases": [
+        "Seitenkopf",
+        "Titelzeile",
+        "Page header",
+        "Kopfleiste"
+      ],
+      "component": "PageHeader"
+    },
+    {
+      "id": "kiste/phone-header",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Phone header",
+      "de": "Kopf am Telefon",
+      "summary": "Kopf 52 hoch mit Zurück und dem Namen des Elternteils in Messingschrift oder dem Markenzeichen, dem kurzen Titel in der Mitte, sobald der große hinausgerollt ist, und höchstens zwei nackten Symbolknöpfen, die nie über das Markenzeichen laufen; bei großer Schrift bricht der Text um.",
+      "aliases": [
+        "Kopf",
+        "Kopfleiste Telefon",
+        "Phone header",
+        "App bar"
+      ],
+      "component": "PhoneHeader"
+    },
+    {
+      "id": "kiste/tab-bar",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Tab bar",
+      "de": "Untere Leiste",
+      "summary": "Untere Leiste mit fünf gleich breiten Zielen und dem erhabenen runden Scan-Knopf in Tinte in der Mitte; aktiv 600 mit vertieftem Feld, Zahl ungelesen als Marke am Symbol, bei großer Schrift nur Symbole und das umbrechende Wort unter dem aktiven Ziel.",
+      "aliases": [
+        "Untere Leiste",
+        "Tab-Leiste",
+        "Tab bar",
+        "Bottom navigation"
+      ],
+      "component": "TabBar"
+    },
+    {
+      "id": "kiste/phone-more",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "More",
+      "de": "Mehr",
+      "summary": "Alle Bereiche ohne Platz in der unteren Leiste als Zeilen in Haupthöhe mit Symbol, Namen, Zahl und Chevron, in Gruppen; gesperrte Ziele nennen den Grund.",
+      "aliases": [
+        "Mehr",
+        "Telefonmenü",
+        "More menu",
+        "Overflow"
+      ],
+      "component": "PhoneMore"
+    },
+    {
+      "id": "kiste/nav-dropdown",
+      "group": "navigation",
+      "kind": "nav-dropdown",
+      "name": "Nav dropdown",
+      "de": "Menü der Kopfleiste",
+      "summary": "Knopf mit Wort und Chevron oder Symbolknopf, der ein Menü mit Symbol, Wort und Kürzel unter sich in der obersten Ebene öffnet, am Telefon das Aktions-Blatt; aria-expanded am Knopf, Fokus kehrt zurück.",
+      "aliases": [
+        "Menü der Kopfleiste",
+        "Aufklapper",
+        "Nav dropdown",
+        "Dropdown"
+      ],
+      "component": "NavDropdown"
+    },
+    {
+      "id": "kiste/tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Tabs",
+      "de": "Reiter",
+      "summary": "Reiter in Knopfhöhe mit Schrift klein, Hover Papier weich, aktiv als Tintenfläche; als Verweisleiste mit aria-current oder als Reiterliste mit Pfeiltasten, mit Symbol, Zahl und gesperrten Reitern mit Grund.",
+      "aliases": [
+        "Reiter",
+        "Registerkarten",
+        "Tabs",
+        "Tab list"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "kiste/breadcrumb",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Breadcrumb",
+      "de": "Brotkrumen",
+      "summary": "Pfad zum gezeigten Ort: am Rechner Verweise mit Chevron und letztem Glied in 500, am Telefon als eine Taste 44 hoch mit letztem Glied 600, die das Pfad-Blatt öffnet; frühe Glieder kürzen sich.",
+      "aliases": [
+        "Brotkrumen",
+        "Pfad",
+        "Breadcrumb",
+        "Path"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "kiste/path-list",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Path list",
+      "de": "Pfad-Blatt",
+      "summary": "Liste \"Wo liegt das\": je Vorfahr eine Zeile in Haupthöhe, eingerückt um 20 je Stufe, mit Symbol, Namen und Code-Stempel; der aktuelle Ort in 600 mit Symbol in Messingschrift.",
+      "aliases": [
+        "Pfad-Blatt",
+        "Pfadzeilen",
+        "Wo liegt das",
+        "Path list",
+        "Ancestors"
+      ],
+      "component": "PathList"
+    },
+    {
+      "id": "kiste/pagination",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Pagination",
+      "de": "Seitenwahl",
+      "summary": "Seitenwahl mit Zurück, Seitenzahlen als quadratische Tasten in Knopfhöhe mit Tabellenziffern, aktuelle Seite als Tintenfläche, Auslassung und Weiter, dazu \"Seite 3 von 12\"; am Rand gesperrt mit Grund.",
+      "aliases": [
+        "Seitenwahl",
+        "Seiten",
+        "Pagination",
+        "Blättern"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "kiste/load-more",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Load more",
+      "de": "Fuß einer langen Liste",
+      "summary": "Fuß einer langen Liste mit \"25 von 64\" in Tabellenziffern und dem Knopf \"Weitere 25 laden\" darunter oder daneben; lädt mit Lader, am Ende \"Alle 64 gezeigt\".",
+      "aliases": [
+        "Weitere laden",
+        "Mehr laden",
+        "Load more",
+        "Listenfuß"
+      ],
+      "component": "LoadMore"
+    },
+    {
+      "id": "kiste/toc",
+      "group": "navigation",
+      "kind": "toc",
+      "name": "Table of contents",
+      "de": "Inhaltsverzeichnis",
+      "summary": "Themenliste des Hilfefensters unter einer Mono-Beschriftung, Einträge wie die Navigation ohne Symbol, eingerückt um 12 je Ebene, das aktive Thema als Tintenfläche.",
+      "aliases": [
+        "Inhaltsverzeichnis",
+        "Themen",
+        "Table of contents",
+        "TOC"
+      ],
+      "component": "Toc"
+    },
+    {
+      "id": "kiste/stepper",
+      "group": "navigation",
+      "kind": "stepper",
+      "name": "Stepper",
+      "de": "Schrittfolge",
+      "summary": "Schritte als Kreise 24 mit Zahl in Mono: erledigt Moos mit Haken, aktuell Tinte, offen vertieft, Fehler Ochsenblut, verbunden durch eine feine Linie, dazu \"Schritt 2 von 3\"; waagrecht oder senkrecht, waagrecht wird unter 30rem Feldbreite senkrecht, erledigte Schritte wählbar.",
+      "aliases": [
+        "Schrittfolge",
+        "Schritte",
+        "Stepper",
+        "Wizard"
+      ],
+      "component": "Stepper"
+    }
+  ]
+}

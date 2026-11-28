@@ -1,0 +1,171 @@
+{
+  "group": "overlays",
+  "elements": [
+    {
+      "id": "kiste/dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Dialog",
+      "de": "Fenster und Blatt",
+      "summary": "Fenster am Rechner mittig über dem Schleier (460, 640, 920 breit, Ecke 8, Fuß Papier weich) und Blatt von unten am Telefon (obere Ecken 24, Griff, Vollblatt ohne Ecken); Fokus bleibt drin, Esc und Schließen schließen, Halbblatt auch Schleier und Wischen.",
+      "aliases": [
+        "Fenster",
+        "Blatt",
+        "Dialog",
+        "Modal",
+        "Bottom sheet"
+      ],
+      "component": "Dialog"
+    },
+    {
+      "id": "kiste/backdrop",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Backdrop",
+      "de": "Schleier",
+      "summary": "Fläche hinter Blatt, Fenster und Schublade, Hell Tinte 45 %, Dunkel Schwarz 60 %, ohne Bewegung; Tippen schließt ein Halbblatt.",
+      "aliases": [
+        "Schleier",
+        "Abdunkeln",
+        "Backdrop",
+        "Scrim"
+      ],
+      "component": "Backdrop"
+    },
+    {
+      "id": "kiste/drawer",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Drawer",
+      "de": "Schublade",
+      "summary": "Schublade rechts 440 breit über die ganze Höhe mit Linie und tiefem Schatten (Vorgänge, Scanner), links 20rem als Baum am Tablet, als Nachtfläche für den Scanner; am Telefon ein Vollblatt.",
+      "aliases": [
+        "Schublade",
+        "Seitenblatt",
+        "Drawer",
+        "Sheet"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "kiste/confirm-delete",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Delete confirmation",
+      "de": "Löschrückfrage",
+      "summary": "Rückfrage vor dem Löschen mit Folge in Worten, Wahl für den Inhalt und Folgenvorschau aller betroffenen Objekte mit Ort und Code; erst Drücken und Halten löst aus, Abbrechen steht daneben oder darunter.",
+      "aliases": [
+        "Löschrückfrage",
+        "Löschen bestätigen",
+        "Delete confirmation",
+        "Folgenvorschau"
+      ],
+      "component": "ConfirmDelete"
+    },
+    {
+      "id": "kiste/menu",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu",
+      "de": "Aufklappmenü",
+      "summary": "Menü wie die Auswahlliste: Papier mit Rand und Schatten, Einträge mit Symbol, Wort und Kürzel in Mono, Haken, Trenner, Gruppenköpfe, Gefahr in Ochsenblut und gesperrte Einträge mit Grund; in der obersten Ebene am Auslöser, am Telefon das Aktions-Blatt.",
+      "aliases": [
+        "Aufklappmenü",
+        "Menü",
+        "Kontextmenü",
+        "Menu",
+        "Dropdown menu"
+      ],
+      "component": "Menu"
+    },
+    {
+      "id": "kiste/row-actions",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Row actions",
+      "de": "Zeilenaktionen",
+      "summary": "Symbolknopf mit drei Punkten am Zeilenende, der die Handlungen einer Zeile öffnet: am Rechner als Menü rechtsbündig am Knopf, am Telefon als Aktions-Blatt mit dem Namen der Zeile als Titel.",
+      "aliases": [
+        "Zeilenaktionen",
+        "Mehr-Knopf",
+        "Row actions",
+        "Kebab menu"
+      ],
+      "component": "RowActions"
+    },
+    {
+      "id": "kiste/tooltip",
+      "group": "overlays",
+      "kind": "tooltip",
+      "name": "Tooltip",
+      "de": "Schwebehinweis",
+      "summary": "Hinweis als Tintenfläche, höchstens 280 breit, Schrift klein, beim Überfahren und Fokus in der obersten Ebene auf der bevorzugten Seite (oben, unten, links, rechts) und ohne Platz auf der Gegenseite, Esc schließt; auch für Sperrgründe an gesperrten Knöpfen.",
+      "aliases": [
+        "Schwebehinweis",
+        "Kurzinfo",
+        "Tooltip",
+        "Hinweis"
+      ],
+      "component": "Tooltip"
+    },
+    {
+      "id": "kiste/popover",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Popover",
+      "de": "Infofenster",
+      "summary": "Kleines Infofenster auf Papier weich mit Rand und Schatten in der obersten Ebene am Auslöser, auf der bevorzugten Seite mit Ausweichen, mit Titel, Schließen, Inhalt und Handlungen; nicht modal, Esc und Druck außerhalb schließen.",
+      "aliases": [
+        "Infofenster",
+        "Popover",
+        "Aufklapptafel"
+      ],
+      "component": "Popover"
+    },
+    {
+      "id": "kiste/help-window",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Help window",
+      "de": "Hilfefenster",
+      "summary": "Hilfefenster ohne Schleier, am Kopf verschiebbar, am Griff in der Größe ziehbar, maximiert und minimiert, mit Themen links und Text rechts, schmal untereinander; F6 wechselt zwischen Seite und Fenster.",
+      "aliases": [
+        "Hilfefenster",
+        "Hilfe",
+        "Help window",
+        "Docs panel"
+      ],
+      "component": "HelpWindow"
+    },
+    {
+      "id": "kiste/image-viewer",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Image viewer",
+      "de": "Bildbetrachter",
+      "summary": "Dunkle Nachtfläche in beiden Themen mit dem Bild ganz eingepasst, Zähler \"2 von 3\", Blättern, Drehen und Schließen; am Rechner Blätterknöpfe 44 an den Seiten und Nachtknöpfe im Fuß, am Telefon Blättern im Fuß.",
+      "aliases": [
+        "Bildbetrachter",
+        "Lightbox",
+        "Image viewer",
+        "Galerie"
+      ],
+      "component": "ImageViewer"
+    },
+    {
+      "id": "kiste/scanner",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Scanner",
+      "de": "Scanner",
+      "summary": "Nachtfläche zum Scannen mit Modi in zwei Reihen, Zielort, Anzahl des nächsten Scans, Sucher mit Rahmen und Farbblitz, Ergebnis und Protokoll aus Protokollzeilen; am Telefon über allem, am Rechner als Schublade.",
+      "aliases": [
+        "Scanner",
+        "Kamera",
+        "Code scannen",
+        "Scanner"
+      ],
+      "component": "Scanner"
+    }
+  ]
+}

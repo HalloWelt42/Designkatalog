@@ -1,0 +1,78 @@
+{
+  "group": "helpers",
+  "elements": [
+    {
+      "id": "kiste/focus",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus surface",
+      "de": "Fokus als Fläche",
+      "summary": "Tastaturfokus ohne Ring: Messingfläche mit dunkler Schrift, auf Tinte eine weichere Tintenfläche, in Feldern ein getönter Feldgrund bei neutralem Rand.",
+      "aliases": [
+        "Fokus",
+        "Focus",
+        "Tastatur"
+      ],
+      "component": "FocusArea"
+    },
+    {
+      "id": "kiste/visually-hidden",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Visually hidden",
+      "de": "Nur für Vorleser",
+      "summary": "Text, der nur für Vorleser da ist, etwa die Beschriftung eines Symbols.",
+      "aliases": [
+        "Vorleser",
+        "sr-only",
+        "Screenreader"
+      ],
+      "component": "VisuallyHidden"
+    },
+    {
+      "id": "kiste/truncate",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Truncate",
+      "de": "Kürzen und Umbrechen",
+      "summary": "Kürzt Namen am Ende und Pfade vorn mit Auslassung und nennt den vollen Text im Hinweis; Werte brechen stattdessen an beliebiger Stelle um.",
+      "aliases": [
+        "Kürzen",
+        "Ellipsis",
+        "Truncate",
+        "Umbruch"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "kiste/stretched-link",
+      "group": "helpers",
+      "kind": "stretched-link",
+      "name": "Stretched link",
+      "de": "Ganze Fläche klickbar",
+      "summary": "Ein Verweis macht die ganze umgebende Zeile oder Karte klickbar und zeigt seinen Fokus als Messingfläche.",
+      "aliases": [
+        "Klickfläche",
+        "Stretched link",
+        "Ganze Karte"
+      ],
+      "component": "StretchedLink"
+    },
+    {
+      "id": "kiste/hover-lift",
+      "group": "helpers",
+      "kind": "hover-lift",
+      "name": "Hover lift",
+      "de": "Anheben beim Überfahren",
+      "summary": "Ersatz ohne Anheben: am Rechner liegt die Fläche beim Überfahren eine Papierstufe tiefer, am Handy schrumpft sie beim Drücken auf 0,98; bei verringerter Bewegung ohne Übergang, Fokus als Messingfläche.",
+      "aliases": [
+        "Anheben beim Überfahren",
+        "Hover lift",
+        "Hover",
+        "Überfahren",
+        "Druck-Schrumpf"
+      ],
+      "component": "HoverLift"
+    }
+  ]
+}

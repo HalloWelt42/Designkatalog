@@ -1,0 +1,120 @@
+{
+  "group": "layout",
+  "elements": [
+    {
+      "id": "kiste/container",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container",
+      "de": "Container",
+      "summary": "Inhaltsbreite: Anmeldung 420, Fenster 460, 640 und 920, Seite höchstens 1180 px, voll; Seitenrand aus der Größenleiter.",
+      "aliases": [
+        "Container",
+        "Breite",
+        "Wrapper"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "kiste/grid",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid",
+      "de": "Raster",
+      "summary": "Raster der Vorgabe (Kacheln ab 200, Karten ab 208, Zwei, Drei, Detail mit Seitenspalte, Handy-Kacheln, schmal untereinander statt zwei und eins) und freie Raster, die nach der eigenen Breite schalten, nie nach dem Fenster.",
+      "aliases": [
+        "Raster",
+        "Grid",
+        "Spalten",
+        "Kacheln",
+        "Detail"
+      ],
+      "component": "Grid"
+    },
+    {
+      "id": "kiste/gutters",
+      "group": "layout",
+      "kind": "gutters",
+      "name": "Gutters",
+      "de": "Spaltenabstände",
+      "summary": "Lücken der Abstandsreihe zwischen Spalten und Reihen, wie die Raster der Vorgabe sie nutzen: Karten 12, Zwei 24, Detail 32.",
+      "aliases": [
+        "Lücke",
+        "Gutter",
+        "gap"
+      ]
+    },
+    {
+      "id": "kiste/stack",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack",
+      "de": "Stapel",
+      "summary": "Teile unter- oder nebeneinander mit gleichem Abstand, wie Stapel (12) und Reihe (8) der Vorgabe, wahlweise umbrechend und verteilt.",
+      "aliases": [
+        "Stapel",
+        "Reihe",
+        "Stack",
+        "Flex"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "kiste/spacer",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer",
+      "de": "Abstand",
+      "summary": "Leerer Abstand aus der Abstandsreihe ohne Fläche, nur wo eine Lücke nicht reicht; grow füllt den Rest einer Zeile.",
+      "aliases": [
+        "Abstand",
+        "Spacer",
+        "Lücke"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "kiste/divider",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider",
+      "de": "Trenner",
+      "summary": "Linie 1 px in Papierlinie, waagrecht, senkrecht oder gestrichelt, wahlweise mit Mono-Beschriftung davor.",
+      "aliases": [
+        "Trenner",
+        "Linie",
+        "Divider",
+        "hr"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "kiste/aspect-ratio",
+      "group": "layout",
+      "kind": "aspect-ratio",
+      "name": "Aspect ratio",
+      "de": "Bildrahmen",
+      "summary": "Rahmen mit festem Seitenverhältnis 1:1, 4:3, 16:9 oder 21:9; das Bild wird immer ganz eingepasst, nie beschnitten, ohne Bild bleibt ein Platzhalter.",
+      "aliases": [
+        "Seitenverhältnis",
+        "Bild",
+        "Aspect ratio"
+      ],
+      "component": "AspectRatio"
+    },
+    {
+      "id": "kiste/section",
+      "group": "layout",
+      "kind": "section",
+      "name": "Section",
+      "de": "Abschnitt",
+      "summary": "Abschnitt mit Titel in der Titelschrift, rechts Zählung in Mono oder Handlungen, darunter eine Linie; Inhalt im Raster mit 12 px Lücke.",
+      "aliases": [
+        "Abschnitt",
+        "Section",
+        "Kopf"
+      ],
+      "component": "Section"
+    }
+  ]
+}

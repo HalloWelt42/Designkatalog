@@ -1,0 +1,90 @@
+{
+  "elements": [
+    {
+      "id": "kiste/music-player-bar",
+      "kind": "page-part",
+      "name": "Player bar",
+      "de": "Abspielleiste",
+      "summary": "Tintenband wie die Auswahlleiste mit Titelbild, Titel und Künstler, Zurück, Abspielen in Messing, Weiter und Fortschritt mit Zeiten; am Telefon über der unteren Leiste, der Titel öffnet Läuft gerade.",
+      "aliases": [
+        "Abspieler",
+        "Now playing bar",
+        "Transportleiste",
+        "Tintenband"
+      ]
+    },
+    {
+      "id": "kiste/music-now-playing",
+      "kind": "page-part",
+      "name": "Now playing",
+      "de": "Läuft gerade",
+      "summary": "Fläche mit eingepasstem Titelbild, Titel in der Titelschrift, Merken, Reglern für Stelle und Lautstärke, Zufall und Wiederholen; ohne Ton nennt ein Messing-Hinweis den Grund.",
+      "aliases": [
+        "Jetzt läuft",
+        "Now playing",
+        "Abspielfläche"
+      ]
+    },
+    {
+      "id": "kiste/music-queue",
+      "kind": "page-part",
+      "name": "Queue",
+      "de": "Als Nächstes",
+      "summary": "Warteschlange als Eintragszeilen mit Titelbild, Künstler und Dauer; Tippen springt zum Titel, das Kreuz nimmt ihn heraus, im Fuß Zahl, Länge und Leeren.",
+      "aliases": [
+        "Warteschlange",
+        "Queue",
+        "Up next"
+      ]
+    },
+    {
+      "id": "kiste/music-track-table",
+      "kind": "page-part",
+      "name": "Track table",
+      "de": "Titelliste",
+      "summary": "Tabelle mit Nummer in Mono, Titel als Taste zum Abspielen, Dauer in Tabellenziffern und Merken; der laufende Titel zeigt den Lautsprecher und steht in 600.",
+      "aliases": [
+        "Titel",
+        "Tracklist",
+        "Trackliste"
+      ]
+    },
+    {
+      "id": "kiste/music-collection",
+      "kind": "page-part",
+      "name": "Collection",
+      "de": "Sammlung",
+      "summary": "Mittelspalte mit Suchfeld und Wahlreihe Album, Titel, Künstler: Alben als Karten mit Bild und Code, Titel als kompakte Zeilen, Künstler als Zeilen; am Telefon als eigene Ansicht.",
+      "aliases": [
+        "Bibliothek",
+        "Library",
+        "Alben"
+      ]
+    },
+    {
+      "id": "kiste/music-title-block",
+      "kind": "page-part",
+      "name": "Title block",
+      "de": "Titelblock am Telefon",
+      "summary": "Großer Titel in der Titelschrift mit Unterzeile aus Code, Pillen und fetten Zahlen und den Handlungen der Ansicht darunter, wie der Titelblock der Handy-Hülle.",
+      "aliases": [
+        "Titelblock",
+        "Seitentitel",
+        "Page title"
+      ]
+    },
+    {
+      "id": "kiste/music-selection",
+      "kind": "page-part",
+      "name": "Track selection",
+      "de": "Auswahl der Titel",
+      "summary": "Auswahlleiste der Bibliothek für gewählte Titel mit Abspielen, Anhängen und Merken; haftet über der Titelliste oder steht beim Wählen in Eintragszeilen im Fuß.",
+      "aliases": [
+        "Auswahlleiste",
+        "Mehrfachwahl",
+        "Titel wählen",
+        "Selection"
+      ]
+    }
+  ]
+}

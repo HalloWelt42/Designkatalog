@@ -1,0 +1,439 @@
+{
+  "group": "display",
+  "elements": [
+    {
+      "id": "kiste/badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "State badge",
+      "de": "Zustandsmarke",
+      "summary": "Wort mit Symbol für Haltbarkeit und Bestand in Moos, Messing oder Ochsenblut auf getönter Fläche ohne Rand, neutral für leer; rund als Zeichen am Zeilenende.",
+      "aliases": [
+        "Schildchen",
+        "Zustand",
+        "Badge",
+        "Marke"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "kiste/code-stamp",
+      "group": "display",
+      "kind": "badge",
+      "name": "Code stamp",
+      "de": "Code-Stempel",
+      "summary": "Kurzer Code in Mono und Großbuchstaben, gesperrt, Messingschrift auf tiefem Papier; groß für das Etikett, gedruckt dunkel auf Weiß; bricht nie um.",
+      "aliases": [
+        "Code",
+        "Kennung",
+        "Stempel"
+      ],
+      "component": "CodeStamp"
+    },
+    {
+      "id": "kiste/chip",
+      "group": "display",
+      "kind": "chip",
+      "name": "Pill",
+      "de": "Pille",
+      "summary": "Voll gerundete Pille für Sorte und Kategorie, neutral mit Rand oder in Messing, Moos und Ochsenblut getönt ohne Rand, mit Zahl oder Entfernen-Knöpfchen.",
+      "aliases": [
+        "Pille",
+        "Chip",
+        "Kategorie",
+        "Tag"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "kiste/counter",
+      "group": "display",
+      "kind": "badge",
+      "name": "Counter",
+      "de": "Zahl",
+      "summary": "Zahl mit Tabellenziffern und Tausenderpunkt, leise in Mono für Navigation und Baum, kräftig in Pillen und Wahlen, als runde Tintenmarke für die Zahl ungelesen (auf Tinte umgekehrt); bricht nie um.",
+      "aliases": [
+        "Zähler",
+        "Anzahl",
+        "Counter"
+      ],
+      "component": "Counter"
+    },
+    {
+      "id": "kiste/stat",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat tile",
+      "de": "Kennzahl-Kachel",
+      "summary": "Eine Zahl in der Titelschrift und ein Wort mit Symbol, führt zur Liste; bald fällig in Messing getönt ohne Rand; Kacheln einer Reihe sind gleich hoch.",
+      "aliases": [
+        "Kachel",
+        "Kennzahl",
+        "Stat",
+        "KPI"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "kiste/amount",
+      "group": "display",
+      "kind": "stat",
+      "name": "Amount",
+      "de": "Mengentext",
+      "summary": "Fertiger Mengentext mit Zahl in Tinte 600 und Einheit, mehrere Teile durch Komma, leer ganz leise; einzeilig mit Tabellenziffern.",
+      "aliases": [
+        "Menge",
+        "Bestand",
+        "Einheit"
+      ],
+      "component": "Amount"
+    },
+    {
+      "id": "kiste/score",
+      "group": "display",
+      "kind": "badge",
+      "name": "Score mark",
+      "de": "Bewertungsmarke",
+      "summary": "Fünfstufige Nährwert-Ampel mit hervorgehobener Stufe und vierstufige Verarbeitungsgruppe, in amtlichen Farben und in beiden Themen gleich.",
+      "aliases": [
+        "Bewertung",
+        "Ampel",
+        "Score",
+        "Nährwert"
+      ],
+      "component": "Score"
+    },
+    {
+      "id": "kiste/status-light",
+      "group": "display",
+      "kind": "badge",
+      "name": "Status light",
+      "de": "Leuchte",
+      "summary": "Kleiner Kreis für die Verbindung: verbunden Moos, Last Messing, getrennt leise, wahlweise mit Wort daneben.",
+      "aliases": [
+        "Leuchte",
+        "Lampe",
+        "Status",
+        "LED"
+      ],
+      "component": "StatusLight"
+    },
+    {
+      "id": "kiste/appearance",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Appearance",
+      "de": "Erscheinungsbild",
+      "summary": "Quadrat mit Symbol, Bild oder nichts in Papier oder einem der vier Farbtöne Messing, Moos, Ochsenblut und Tinte; Größe nach der Oberfläche, kompakt 24 und groß 64, leer verblasst, gewählt mit Haken.",
+      "aliases": [
+        "Erscheinungsbild",
+        "Symbol",
+        "Icon",
+        "Eintragsbild",
+        "appearance"
+      ],
+      "component": "Appearance"
+    },
+    {
+      "id": "kiste/avatar",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar",
+      "de": "Nutzerbild",
+      "summary": "Kreis mit Anfangsbuchstabe in Messing oder einem anderen Ton, Bild eingepasst, Größen 24, 30 und 44, wahlweise mit Leuchte für den Zustand.",
+      "aliases": [
+        "Nutzerbild",
+        "Avatar",
+        "Person",
+        "Profilbild"
+      ],
+      "component": "Avatar"
+    },
+    {
+      "id": "kiste/avatar-group",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar group",
+      "de": "Nutzerbilder gestapelt",
+      "summary": "Mehrere Nutzerbilder mit 8 px Überlappung und Trennrand in Papier, der Rest als Zahl im selben Kreis.",
+      "aliases": [
+        "Gruppe",
+        "Mitglieder",
+        "avatar group",
+        "Stapel"
+      ],
+      "component": "AvatarGroup"
+    },
+    {
+      "id": "kiste/entry-list",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Entry list",
+      "de": "Eintragsliste",
+      "summary": "Liste von Eintragszeilen, als Zeilen mit eigener Karte und 8 px Lücke oder kompakt mit einer Zeile je Eintrag in einem gemeinsamen Rahmen.",
+      "aliases": [
+        "Liste",
+        "Zeilenliste",
+        "list group",
+        "kompakte Liste"
+      ],
+      "component": "EntryList"
+    },
+    {
+      "id": "kiste/entry-row",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Entry row",
+      "de": "Eintragszeile",
+      "summary": "Zeile mit Erscheinungsbild oder Nutzerbild, gekürztem Namen, Code, Menge und Datum in Mono, Zahl ungelesen, Zeichen und Chevron am Ende; als Karte oder kompakt, kompakt wahlweise mit der Unterzeile unter dem Namen, Zustände leer, gewählt als Tintenfläche und Ziel als Messingfläche.",
+      "aliases": [
+        "Zeile",
+        "Eintrag",
+        "Listenzeile",
+        "row"
+      ],
+      "component": "EntryRow"
+    },
+    {
+      "id": "kiste/entry-card",
+      "group": "display",
+      "kind": "card",
+      "name": "Entry card",
+      "de": "Eintragskarte",
+      "summary": "Karte für Behälter und Gegenstände mit Erscheinungsbild, Name, Zustand, Code und Menge im Fuß, wahlweise mit Foto eingepasst; leer, gewählt als Tintenfläche, Karten einer Reihe gleich hoch.",
+      "aliases": [
+        "Karte",
+        "Behälterkarte",
+        "Gegenstandskarte",
+        "card"
+      ],
+      "component": "EntryCard"
+    },
+    {
+      "id": "kiste/panel",
+      "group": "display",
+      "kind": "card",
+      "name": "Panel",
+      "de": "Fläche",
+      "summary": "Karte aus Papier weich mit Rand und ruhendem Schatten, Titel als Mono-Beschriftung, Handlungen rechts und Fuß mit gestrichelter Linie.",
+      "aliases": [
+        "Fläche",
+        "Karte",
+        "Kasten",
+        "panel"
+      ],
+      "component": "Panel"
+    },
+    {
+      "id": "kiste/quantity-block",
+      "group": "display",
+      "kind": "stat",
+      "name": "Quantity block",
+      "de": "Mengenblock",
+      "summary": "Menge groß in der Titelschrift mit Zustand, Zusammensetzung, Alltagsknöpfen und Fuß; schmal einspaltig wie am Handy, breit mit Knöpfen rechts wie am Rechner; ein gesperrter Knopf trägt seinen Grund unter sich.",
+      "aliases": [
+        "Menge",
+        "Bestand",
+        "Mengenblock",
+        "quantity"
+      ],
+      "component": "QuantityBlock"
+    },
+    {
+      "id": "kiste/fill-level",
+      "group": "display",
+      "kind": "range",
+      "name": "Fill level",
+      "de": "Füllstand",
+      "summary": "Senkrechter Pegel einer angebrochenen Packung im festen Gefäß 64 x 128 mit Viertelstrichen, mit Ziehen oder Pfeiltasten einstellbar, im Fokus mit kräftiger Pegellinie.",
+      "aliases": [
+        "Füllstand",
+        "Pegel",
+        "Regler",
+        "fill level"
+      ],
+      "component": "FillLevel"
+    },
+    {
+      "id": "kiste/properties",
+      "group": "display",
+      "kind": "description-list",
+      "name": "Properties",
+      "de": "Eigenschaften",
+      "summary": "Begriffsliste der Werte eines Eintrags: Schlüssel in Mono Großbuchstaben, Wert blau und fett, errechnete Werte gekennzeichnet, Herkunft leise darunter.",
+      "aliases": [
+        "Eigenschaften",
+        "Merkmale",
+        "Werte",
+        "properties"
+      ],
+      "component": "Properties"
+    },
+    {
+      "id": "kiste/history",
+      "group": "display",
+      "kind": "list-group",
+      "name": "History",
+      "de": "Verlauf",
+      "summary": "Wer, wann, was in klarer Sprache; schmal Zeit und Person über dem Satz, breit in drei Spalten mit Zeit in Mono.",
+      "aliases": [
+        "Verlauf",
+        "Protokoll",
+        "Chronik",
+        "history"
+      ],
+      "component": "History"
+    },
+    {
+      "id": "kiste/image-grid",
+      "group": "display",
+      "kind": "figure",
+      "name": "Image grid",
+      "de": "Bilder",
+      "summary": "Bilder eines Eintrags ganz eingepasst in 4:3 auf Papier tief, zwei je Reihe oder so viele ab 180 px wie passen; ansehen, wählen mit Kästchen und Tönung, Titelbild als Schildchen, Kachel Weiteres Foto.",
+      "aliases": [
+        "Bilder",
+        "Bildwahl",
+        "Galerie",
+        "Fotos"
+      ],
+      "component": "ImageGrid"
+    },
+    {
+      "id": "kiste/carousel",
+      "group": "display",
+      "kind": "carousel",
+      "name": "Carousel",
+      "de": "Bildreihe",
+      "summary": "Waagrecht rollende Bilder mit Einrasten, ganz eingepasst, Zurück und Weiter und Zähler, ein Bild je Fläche oder mehrere mit Ausblendung am Rand.",
+      "aliases": [
+        "Karussell",
+        "Bildreihe",
+        "Slider",
+        "carousel"
+      ],
+      "component": "Carousel"
+    },
+    {
+      "id": "kiste/label-tag",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Label",
+      "de": "Etikett",
+      "summary": "Weißes Etikett in beiden Themen mit QR-Bild, gedrucktem Code-Stempel und Strichcode EAN-13 als Zeichnung, dunkel auf Weiß.",
+      "aliases": [
+        "Etikett",
+        "QR-Code",
+        "Strichcode",
+        "label"
+      ],
+      "component": "LabelTag"
+    },
+    {
+      "id": "kiste/data-table",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Data table",
+      "de": "Tabelle der Rechner-Oberfläche",
+      "summary": "Tabelle mit haftendem Kopf, Erscheinungsbild in der Namensspalte, Zustandsmarken und Mengen; Zeilen wählbar als Tintenfläche oder abzuhaken mit Kästchen (Einkaufsliste), schmal als Liste von Eintragszeilen.",
+      "aliases": [
+        "Tabelle",
+        "Datentabelle",
+        "Liste",
+        "data table"
+      ],
+      "component": "DataTable"
+    },
+    {
+      "id": "kiste/accordion",
+      "group": "display",
+      "kind": "accordion",
+      "name": "Accordion",
+      "de": "Akkordeon",
+      "summary": "Kopfzeilen wie der Abschnittskopf als Knopf mit drehendem Chevron, einzeln oder mehrere offen, Fokus als Messingfläche.",
+      "aliases": [
+        "Akkordeon",
+        "Aufklappliste",
+        "FAQ",
+        "accordion"
+      ],
+      "component": "Accordion"
+    },
+    {
+      "id": "kiste/collapse",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Collapse",
+      "de": "Aufklapper",
+      "summary": "Stiller Knopf Mehr Felder oder Weniger Felder mit Chevron, der einen Teil ohne Bewegung zeigt oder verbirgt.",
+      "aliases": [
+        "Aufklapper",
+        "Mehr anzeigen",
+        "collapse",
+        "Weniger Felder"
+      ],
+      "component": "Collapse"
+    },
+    {
+      "id": "kiste/media-object",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Media object",
+      "de": "Medienzeile",
+      "summary": "Bild links, Titel und Unterzeile gekürzt rechts daneben, Handlungen am Ende, wie die Zeile des Nutzers in der Seitenleiste; wahlweise brechen Titel und Unterzeile um, statt gekürzt zu werden.",
+      "aliases": [
+        "Medienzeile",
+        "Nutzerzeile",
+        "media object"
+      ],
+      "component": "MediaObject"
+    },
+    {
+      "id": "kiste/testimonial",
+      "group": "display",
+      "kind": "testimonial",
+      "name": "Testimonial",
+      "de": "Stimme",
+      "summary": "Fläche mit Zitat in der Titelschrift, Zitatzeichen in Messing und Nutzerbild mit Name und Haushalt im Fuß, gleich hoch in einer Reihe.",
+      "aliases": [
+        "Stimme",
+        "Zitat",
+        "Bewertung",
+        "testimonial"
+      ],
+      "component": "Testimonial"
+    },
+    {
+      "id": "kiste/log",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Log",
+      "de": "Protokoll",
+      "summary": "Liste von Protokollzeilen, das Jüngste oben, auf Papier oder auf der Nachtfläche von Scanner und Leitstand, wahlweise mit gestrichelten Linien und höflicher Ansage neuer Zeilen.",
+      "aliases": [
+        "Protokoll",
+        "Verlauf",
+        "Meldungen",
+        "Log",
+        "Activity log"
+      ],
+      "component": "Log"
+    },
+    {
+      "id": "kiste/log-row",
+      "group": "display",
+      "kind": "list-group",
+      "name": "Log row",
+      "de": "Protokollzeile",
+      "summary": "Zeile im Protokoll mit Symbol der Stufe, Text, Zeit in Mono und Nebenwert; leise Zeilen haben nichts gebucht, der Text bricht um, Zeit und Nebenwert stehen breit rechts und schmal darunter.",
+      "aliases": [
+        "Protokollzeile",
+        "Scanzeile",
+        "Meldungszeile",
+        "Log row",
+        "Log entry"
+      ],
+      "component": "LogRow"
+    }
+  ]
+}

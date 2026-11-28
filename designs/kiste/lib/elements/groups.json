@@ -1,0 +1,70 @@
+{
+  "design": "kiste",
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Grundlagen",
+      "summary": "Papier, Tinte, Messing, Moos, Ochsenblut, Werte und Hilfe, Bewertungsfarben, Kontraste, drei Schriften, Schriftgrade und Maße beider Oberflächen, Abstände, Ecken, Linien, Schatten, Flächen, Karopapier, Bewegung, Ebenen, Symbole"
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "summary": "Container, Raster der Vorgabe mit Containerabfragen, Spaltenabstände, Stapel, Abstand, Trenner, Bildrahmen, Abschnitt"
+    },
+    {
+      "id": "content",
+      "name": "Inhalt",
+      "summary": "Überschriften, Beschriftungen, Lesetext der Hilfe, Code, Tasten, Tabellen, Abbildungen"
+    },
+    {
+      "id": "actions",
+      "name": "Aktionen",
+      "summary": "Knöpfe in Tinte, Messing, still und Gefahr, Knopfgrößen beider Oberflächen, Symbolknöpfe, Umschalter, Wahlreihe, Halten-Knopf, Knopfreihen, Sperrgrund"
+    },
+    {
+      "id": "forms",
+      "name": "Formulare",
+      "summary": "Felder mit Beschriftung, Auswahl, Mengenfeld, Suchfeld, Schalter, Kästchen, Wahlkarten, Datum, Prüfung"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "summary": "Kopf, untere Leiste, Seitenleiste, Baum, Reiter, Brotkrumen, Seitenwahl"
+    },
+    {
+      "id": "display",
+      "name": "Anzeige",
+      "summary": "Zustandsmarken, Code-Stempel, Pillen, Zahlen, Kennzahl-Kacheln, Mengentext, Bewertungsmarken, Leuchten"
+    },
+    {
+      "id": "feedback",
+      "name": "Rückmeldung",
+      "summary": "Hinweise, Meldung mit Rückgängig, Fortschritt, Skelett, Leerzustand, Fehler"
+    },
+    {
+      "id": "overlays",
+      "name": "Überlagerungen",
+      "summary": "Blatt von unten, Fenster, Schublade, Auswahlliste, Schwebehinweis, Hilfefenster"
+    },
+    {
+      "id": "sections",
+      "name": "Abschnitte",
+      "summary": "Ankündigungsband, Kopfbereich, Funktionsraster, Preise, Handlungsaufruf, Häufige Fragen, Fußzeile, Dokuseite"
+    },
+    {
+      "id": "effects",
+      "name": "Effekte",
+      "summary": "Stiltreuer Ersatz für fremde Effekte: Karoraster, Leuchte, Messingschrift, Ausblendmaske"
+    },
+    {
+      "id": "helpers",
+      "name": "Hilfen",
+      "summary": "Fokus als Fläche, Vorlesertext, Kürzen und Umbrechen, klickbare Flächen, Pfeiltasten, Fokusfalle, Lage im Fenster"
+    },
+    {
+      "id": "pages",
+      "name": "Seitenteile",
+      "summary": "Zusammengesetzte Teile der Beispielseiten, je Seite verzeichnet"
+    }
+  ]
+}

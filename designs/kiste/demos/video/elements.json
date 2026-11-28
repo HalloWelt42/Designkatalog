@@ -1,0 +1,9 @@
+{
+  "elements": [
+    { "id": "kiste/video-player", "kind": "page-part", "name": "Video player", "de": "Spieler", "summary": "Bildbetrachter als Spieler: Nachtfläche in beiden Themen, Standbild eingepasst, Kapitelzähler, Untertitelzeile, Stelle als Regler mit Zeit in Tabellenziffern, Abspielen, Springen, Tempo, Untertitel und Lautstärke; Leertaste und Pfeile bedienen.", "aliases": ["Abspieler", "Wiedergabe", "Betrachter", "player"] },
+    { "id": "kiste/video-chapters", "kind": "page-part", "name": "Chapters", "de": "Kapitel", "summary": "Kapitel als Zeilen mit Startzeit als Code-Stempel und Länge; das laufende Kapitel als Tintenfläche, ein Druck springt hin und spielt ab.", "aliases": ["Kapitelliste", "Abschnitte", "chapters"] },
+    { "id": "kiste/video-card", "kind": "page-part", "name": "Video card", "de": "Titelkarte", "summary": "Fläche mit Standbild 16:9 eingepasst, Art und Länge in Mono, Titel als gestreckter Verweis, Folge oder Jahr, wahlweise Fortschrittsbalken; gleich hoch in einer Reihe.", "aliases": ["Karte", "Film", "Vorschau", "card"] },
+    { "id": "kiste/video-hero", "kind": "page-part", "name": "Featured title", "de": "Empfehlung", "summary": "Große Fläche mit Standbild, Art, Jahr und Länge, Titel, Text, Code, Abspielen oder Weiterschauen und Merken; ab 44rem Bild neben dem Text.", "aliases": ["Aufmacher", "Hervorgehoben", "hero"] },
+    { "id": "kiste/video-title-list", "kind": "page-part", "name": "Title list", "de": "Titelliste", "summary": "Alle Titel als Zeilenkarten in der Mittelspalte mit Standbild, Art und Länge, Zeichen für angefangene Titel und dem laufenden als Tintenfläche; ohne Treffer ein Leerzustand.", "aliases": ["Mediathek", "Liste", "Titel", "list"] }
+  ]
+}

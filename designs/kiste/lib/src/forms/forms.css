@@ -1,0 +1,440 @@
+/* Kiste - Marken und Hilfsklassen der Gruppe forms (Vorgabe B3 bis B8, B16, B23, B25, B28, C3 bis C10, C28, 5.1).
+   Eine Größenleiter mit drei Belegungen wie styles/theme.css: Rechner auf :root, Tablet und Telefon per Breite,
+   danach dieselben Belegungen über data-oberflaeche (gewinnt, damit beide Oberflächen nebeneinander zu sehen sind).
+   Bauteile sprechen nur diese Marken an, nie --h-* oder --r-*. Alle Maße in rem. */
+
+/* ---------- Rechner (C3 bis C10) ---------- */
+:root {
+  /* Feld: Innenrand 12 waagrecht, Höhe aus --ki-griff, Lücke zur Beschriftung 4 */
+  --ki-feld-innen-x: 0.75rem;
+  --ki-feld-innen-y: 0rem;
+  --ki-feld-luecke: 0.25rem;
+  /* großes Namensfeld 44 in der Titelschrift */
+  --ki-feld-gross: 2.75rem;
+  /* Textbereich mindestens 84, senkrecht ziehbar */
+  --ki-textbereich: 5.25rem;
+  --ki-textbereich-innen-y: 0.5rem;
+  --ki-textbereich-ziehen: vertical;
+  /* Schalter: Bahn links 36 x 20, Knauf 14, Weg 16; Zeile mindestens 28, so breit wie ihr Inhalt */
+  --ki-schalter-b: 2.25rem;
+  --ki-schalter-h: 1.25rem;
+  --ki-schalter-knauf: 0.875rem;
+  --ki-schalter-weg: 1rem;
+  --ki-schalter-abstand: 0.125rem;
+  --ki-schalter-flaechen: 'bahn text';
+  --ki-schalter-spalten: auto minmax(0, 1fr);
+  --ki-wahlzeile-breite: auto;
+  --ki-wahlzeile-min: 1.75rem;
+  /* Kästchen 18, Ecke 2; Punkt der Wahl 18 */
+  --ki-kaestchen: 1.125rem;
+  --ki-kaestchen-rund: 0.125rem;
+  --ki-punkt: 1.125rem;
+  /* Kalender 280 breit, Tage 32 hoch, Wochentage 24 */
+  --ki-kalender-breite: 17.5rem;
+  --ki-tag: 2rem;
+  --ki-wochentag: 1.5rem;
+  /* Datumsfeld 168 breit */
+  --ki-datumsfeld: 10.5rem;
+  /* Mengenfeld: Zahl 112, Einheit füllt */
+  --ki-mengenfeld-spalten: 7rem minmax(0, 1fr);
+  /* Suchfeld: Platz für Lupe vorn und Leeren hinten */
+  --ki-suche-vorn: 2rem;
+  /* Einmalcode: festes Quadrat je Ziffer */
+  --ki-code-feld: 2.75rem;
+  /* Regler: Griff 16 */
+  --ki-regler-griff: 1rem;
+  /* schmale Felder, Einheit: 112 */
+  --ki-feld-schmal: 7rem;
+  /* Auswahlliste höchstens 280 hoch */
+  --ki-liste-hoehe: 17.5rem;
+  /* Einheit im Mengenfeld: am Rechner eine Auswahl wie jede andere, am Telefon Papier weich (Anteil im Farbmix,
+     damit die Farbe im Thema des Teilbaums aufgelöst wird) */
+  --ki-einheit-weich: 0%;
+  --ki-einheit-gewicht: 400;
+  /* Farbtöne (C28): Quadrate in Griffgröße; Iconraster Lücke 4 */
+  --ki-ton-spalten: repeat(5, var(--ki-griff));
+  --ki-iconraster-luecke: 0.25rem;
+}
+
+/* ---------- Tablet (600 bis 1023 px, 5.3: Tippflächen 44, Kästchen bleiben 18) ---------- */
+@media (min-width: 600px) and (max-width: 1023px) {
+  :root {
+    --ki-feld-innen-x: 1rem;
+    --ki-feld-innen-y: 0.5rem;
+    --ki-feld-luecke: 0.5rem;
+    --ki-feld-gross: 3rem;
+    --ki-textbereich: 6rem;
+    --ki-textbereich-innen-y: 0.625rem;
+    --ki-textbereich-ziehen: vertical;
+    --ki-schalter-b: 3.25rem;
+    --ki-schalter-h: 2rem;
+    --ki-schalter-knauf: 1.5rem;
+    --ki-schalter-weg: 1.25rem;
+    --ki-schalter-abstand: 0.1875rem;
+    --ki-schalter-flaechen: 'bahn text';
+    --ki-schalter-spalten: auto minmax(0, 1fr);
+    --ki-wahlzeile-breite: auto;
+    --ki-wahlzeile-min: 2.75rem;
+    --ki-kaestchen: 1.125rem;
+    --ki-kaestchen-rund: 0.125rem;
+    --ki-punkt: 1.125rem;
+    --ki-kalender-breite: 20rem;
+    --ki-tag: 2.75rem;
+    --ki-wochentag: 1.75rem;
+    --ki-datumsfeld: 12rem;
+    --ki-mengenfeld-spalten: 8rem minmax(0, 1fr);
+    --ki-suche-vorn: 2.5rem;
+    --ki-code-feld: 3rem;
+    --ki-regler-griff: 1.5rem;
+    --ki-feld-schmal: 8rem;
+    --ki-liste-hoehe: 20rem;
+    --ki-einheit-weich: 0%;
+    --ki-einheit-gewicht: 400;
+    --ki-ton-spalten: repeat(5, var(--ki-griff));
+    --ki-iconraster-luecke: 0.5rem;
+  }
+}
+
+/* ---------- Telefon (bis 599 px, B3 bis B8: Berührflächen ab 44, Feldschrift 16) ---------- */
+@media (max-width: 599px) {
+  :root {
+    --ki-feld-innen-x: 1rem;
+    --ki-feld-innen-y: 0.75rem;
+    --ki-feld-luecke: 0.5rem;
+    --ki-feld-gross: 3.5rem;
+    --ki-textbereich: 6rem;
+    --ki-textbereich-innen-y: 0.75rem;
+    --ki-textbereich-ziehen: none;
+    --ki-schalter-b: 3.25rem;
+    --ki-schalter-h: 2rem;
+    --ki-schalter-knauf: 1.5rem;
+    --ki-schalter-weg: 1.25rem;
+    --ki-schalter-abstand: 0.1875rem;
+    --ki-schalter-flaechen: 'text bahn';
+    --ki-schalter-spalten: minmax(0, 1fr) auto;
+    --ki-wahlzeile-breite: calc(100% + 1rem);
+    --ki-wahlzeile-min: 3rem;
+    --ki-kaestchen: 1.625rem;
+    --ki-kaestchen-rund: 0.25rem;
+    --ki-punkt: 1.5rem;
+    --ki-kalender-breite: 100%;
+    --ki-tag: 2.75rem;
+    --ki-wochentag: 1.75rem;
+    --ki-datumsfeld: 100%;
+    --ki-mengenfeld-spalten: minmax(0, 1fr) minmax(7rem, auto);
+    --ki-suche-vorn: 2.5rem;
+    --ki-code-feld: 3rem;
+    --ki-regler-griff: 1.5rem;
+    --ki-feld-schmal: 7rem;
+    --ki-liste-hoehe: 60dvh;
+    --ki-einheit-weich: 100%;
+    --ki-einheit-gewicht: 500;
+    --ki-ton-spalten: repeat(5, minmax(0, 1fr));
+    --ki-iconraster-luecke: 0.5rem;
+  }
+}
+
+/* grober Zeiger am Rechner: Tage, Zeilen und Griffe auf Tippgröße (5.1) */
+@media (pointer: coarse) and (min-width: 1024px) {
+  :root {
+    --ki-tag: 2.75rem;
+    --ki-wahlzeile-min: 2.75rem;
+    --ki-regler-griff: 1.5rem;
+  }
+}
+
+[data-oberflaeche='rechner'] {
+  --ki-feld-innen-x: 0.75rem;
+  --ki-feld-innen-y: 0rem;
+  --ki-feld-luecke: 0.25rem;
+  --ki-feld-gross: 2.75rem;
+  --ki-textbereich: 5.25rem;
+  --ki-textbereich-innen-y: 0.5rem;
+  --ki-textbereich-ziehen: vertical;
+  --ki-schalter-b: 2.25rem;
+  --ki-schalter-h: 1.25rem;
+  --ki-schalter-knauf: 0.875rem;
+  --ki-schalter-weg: 1rem;
+  --ki-schalter-abstand: 0.125rem;
+  --ki-schalter-flaechen: 'bahn text';
+  --ki-schalter-spalten: auto minmax(0, 1fr);
+  --ki-wahlzeile-breite: auto;
+  --ki-wahlzeile-min: 1.75rem;
+  --ki-kaestchen: 1.125rem;
+  --ki-kaestchen-rund: 0.125rem;
+  --ki-punkt: 1.125rem;
+  --ki-kalender-breite: 17.5rem;
+  --ki-tag: 2rem;
+  --ki-wochentag: 1.5rem;
+  --ki-datumsfeld: 10.5rem;
+  --ki-mengenfeld-spalten: 7rem minmax(0, 1fr);
+  --ki-suche-vorn: 2rem;
+  --ki-code-feld: 2.75rem;
+  --ki-regler-griff: 1rem;
+  --ki-feld-schmal: 7rem;
+  --ki-liste-hoehe: 17.5rem;
+  /* Einheit im Mengenfeld: am Rechner eine Auswahl wie jede andere, am Telefon Papier weich (Anteil im Farbmix,
+     damit die Farbe im Thema des Teilbaums aufgelöst wird) */
+  --ki-einheit-weich: 0%;
+  --ki-einheit-gewicht: 400;
+  /* Farbtöne (C28): Quadrate in Griffgröße; Iconraster Lücke 4 */
+  --ki-ton-spalten: repeat(5, var(--ki-griff));
+  --ki-iconraster-luecke: 0.25rem;
+}
+[data-oberflaeche='tablet'] {
+  --ki-feld-innen-x: 1rem;
+  --ki-feld-innen-y: 0.5rem;
+  --ki-feld-luecke: 0.5rem;
+  --ki-feld-gross: 3rem;
+  --ki-textbereich: 6rem;
+  --ki-textbereich-innen-y: 0.625rem;
+  --ki-textbereich-ziehen: vertical;
+  --ki-schalter-b: 3.25rem;
+  --ki-schalter-h: 2rem;
+  --ki-schalter-knauf: 1.5rem;
+  --ki-schalter-weg: 1.25rem;
+  --ki-schalter-abstand: 0.1875rem;
+  --ki-schalter-flaechen: 'bahn text';
+  --ki-schalter-spalten: auto minmax(0, 1fr);
+  --ki-wahlzeile-breite: auto;
+  --ki-wahlzeile-min: 2.75rem;
+  --ki-kaestchen: 1.125rem;
+  --ki-kaestchen-rund: 0.125rem;
+  --ki-punkt: 1.125rem;
+  --ki-kalender-breite: 20rem;
+  --ki-tag: 2.75rem;
+  --ki-wochentag: 1.75rem;
+  --ki-datumsfeld: 12rem;
+  --ki-mengenfeld-spalten: 8rem minmax(0, 1fr);
+  --ki-suche-vorn: 2.5rem;
+  --ki-code-feld: 3rem;
+  --ki-regler-griff: 1.5rem;
+  --ki-feld-schmal: 8rem;
+  --ki-liste-hoehe: 20rem;
+  --ki-einheit-weich: 0%;
+  --ki-einheit-gewicht: 400;
+  /* Farbtöne (C28): Quadrate in Griffgröße; Iconraster Lücke 4 */
+  --ki-ton-spalten: repeat(5, var(--ki-griff));
+  --ki-iconraster-luecke: 0.5rem;
+}
+[data-oberflaeche='handy'] {
+  --ki-feld-innen-x: 1rem;
+  --ki-feld-innen-y: 0.75rem;
+  --ki-feld-luecke: 0.5rem;
+  --ki-feld-gross: 3.5rem;
+  --ki-textbereich: 6rem;
+  --ki-textbereich-innen-y: 0.75rem;
+  --ki-textbereich-ziehen: none;
+  --ki-schalter-b: 3.25rem;
+  --ki-schalter-h: 2rem;
+  --ki-schalter-knauf: 1.5rem;
+  --ki-schalter-weg: 1.25rem;
+  --ki-schalter-abstand: 0.1875rem;
+  --ki-schalter-flaechen: 'text bahn';
+  --ki-schalter-spalten: minmax(0, 1fr) auto;
+  --ki-wahlzeile-breite: calc(100% + 1rem);
+  --ki-wahlzeile-min: 3rem;
+  --ki-kaestchen: 1.625rem;
+  --ki-kaestchen-rund: 0.25rem;
+  --ki-punkt: 1.5rem;
+  --ki-kalender-breite: 100%;
+  --ki-tag: 2.75rem;
+  --ki-wochentag: 1.75rem;
+  --ki-datumsfeld: 100%;
+  --ki-mengenfeld-spalten: minmax(0, 1fr) minmax(7rem, auto);
+  --ki-suche-vorn: 2.5rem;
+  --ki-code-feld: 3rem;
+  --ki-regler-griff: 1.5rem;
+  --ki-feld-schmal: 7rem;
+  --ki-liste-hoehe: 60dvh;
+  --ki-einheit-weich: 100%;
+  --ki-einheit-gewicht: 500;
+  --ki-ton-spalten: repeat(5, minmax(0, 1fr));
+  --ki-iconraster-luecke: 0.5rem;
+}
+
+@theme inline {
+  --spacing-ki-feld-innen-x: var(--ki-feld-innen-x);
+  --spacing-ki-feld-innen-y: var(--ki-feld-innen-y);
+  --spacing-ki-feld-luecke: var(--ki-feld-luecke);
+  --spacing-ki-feld-gross: var(--ki-feld-gross);
+  --spacing-ki-textbereich: var(--ki-textbereich);
+  --spacing-ki-textbereich-innen-y: var(--ki-textbereich-innen-y);
+  --spacing-ki-wahlzeile: var(--ki-wahlzeile-min);
+  --spacing-ki-kaestchen: var(--ki-kaestchen);
+  --spacing-ki-punkt: var(--ki-punkt);
+  --spacing-ki-kalender: var(--ki-kalender-breite);
+  --spacing-ki-tag: var(--ki-tag);
+  --spacing-ki-wochentag: var(--ki-wochentag);
+  --spacing-ki-datumsfeld: var(--ki-datumsfeld);
+  --spacing-ki-suche-vorn: var(--ki-suche-vorn);
+  --spacing-ki-code-feld: var(--ki-code-feld);
+  --spacing-ki-feld-schmal: var(--ki-feld-schmal);
+  --spacing-ki-liste: var(--ki-liste-hoehe);
+  --radius-ki-kaestchen: var(--ki-kaestchen-rund);
+}
+
+/* ---------- B7, C7 Schalter: Bahn mit Knauf, an in Moos ---------- */
+@utility ki-schalter-bahn {
+  position: relative;
+  flex: none;
+  inline-size: var(--ki-schalter-b);
+  block-size: var(--ki-schalter-h);
+  border: 1px solid var(--ki-feld-rand);
+  border-radius: var(--ki-rund-voll);
+  background-color: var(--ki-papier-tief);
+  transition: background-color var(--ki-dauer);
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block-start: calc(var(--ki-schalter-abstand) - 1px);
+    inset-inline-start: calc(var(--ki-schalter-abstand) - 1px);
+    inline-size: var(--ki-schalter-knauf);
+    block-size: var(--ki-schalter-knauf);
+    border-radius: 50%;
+    background-color: var(--ki-tinte-leise);
+    transition: transform var(--ki-dauer);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &::after {
+      transition: none;
+    }
+  }
+}
+@utility ki-schalter-an {
+  border-color: var(--ki-moos);
+  background-color: var(--ki-moos);
+  &::after {
+    transform: translateX(var(--ki-schalter-weg));
+    background-color: var(--ki-auf-moos);
+  }
+}
+
+/* ---------- Zeile mit Kästchen, Punkt oder Schalter: die ganze Zeile ist die Fläche, Fokus als Messingfläche ---------- */
+@utility ki-wahl-zeile {
+  &:has(input:focus-visible) {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+  &:has(input:focus-visible) :is(small, .ki-leise) {
+    color: var(--ki-auf-messing);
+  }
+  &:has(input:disabled) {
+    opacity: 0.45;
+    cursor: default;
+  }
+}
+
+/* ---------- B8, C8 Punkt der Wahl: Kreis auf Papier, gewählt gefüllt (kein Ring, 1.15) ---------- */
+@utility ki-punkt {
+  display: grid;
+  flex: none;
+  inline-size: var(--ki-punkt);
+  block-size: var(--ki-punkt);
+  border: 1px solid var(--ki-feld-rand);
+  border-radius: 50%;
+  background-color: var(--ki-papier);
+}
+@utility ki-punkt-an {
+  border-color: transparent;
+  background: radial-gradient(circle, var(--ki-auf-tinte) 0 0.3125rem, var(--ki-tinte) calc(0.3125rem + 0.5px));
+}
+/* auf der Tintenfläche der gewählten Wahlkarte: Kreis in Papierschrift, Kern in Tinte */
+@utility ki-punkt-auf-tinte {
+  border-color: transparent;
+  background: radial-gradient(circle, var(--ki-tinte) 0 0.3125rem, var(--ki-auf-tinte) calc(0.3125rem + 0.5px));
+}
+
+/* ---------- Regler (Abschnitt 4 range): Bahn 8 hoch, Tinte bis zum Wert, Griff Kreis in Tinte, Fokus Messing ---------- */
+@utility ki-regler {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  inline-size: 100%;
+  min-block-size: var(--ki-griff-klein);
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  &::-webkit-slider-runnable-track {
+    block-size: 0.5rem;
+    border-radius: var(--ki-rund-voll);
+    background: linear-gradient(to right, var(--ki-regler-voll, var(--ki-tinte)) calc(var(--ki-stand, 0) * 1%), var(--ki-regler-rest, var(--ki-papier-tief)) 0);
+  }
+  &::-moz-range-track {
+    block-size: 0.5rem;
+    border-radius: var(--ki-rund-voll);
+    background: linear-gradient(to right, var(--ki-regler-voll, var(--ki-tinte)) calc(var(--ki-stand, 0) * 1%), var(--ki-regler-rest, var(--ki-papier-tief)) 0);
+  }
+  &::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    inline-size: var(--ki-regler-griff);
+    block-size: var(--ki-regler-griff);
+    margin-block-start: calc((0.5rem - var(--ki-regler-griff)) / 2);
+    border: 0;
+    border-radius: 50%;
+    background: var(--ki-regler-knopf, var(--ki-tinte));
+    transition: background-color var(--ki-dauer);
+  }
+  &::-moz-range-thumb {
+    inline-size: var(--ki-regler-griff);
+    block-size: var(--ki-regler-griff);
+    border: 0;
+    border-radius: 50%;
+    background: var(--ki-regler-knopf, var(--ki-tinte));
+  }
+  &:focus-visible {
+    outline: none;
+  }
+  &:focus-visible::-webkit-slider-thumb {
+    background: var(--ki-regler-fokus, var(--ki-messing));
+  }
+  &:focus-visible::-moz-range-thumb {
+    background: var(--ki-regler-fokus, var(--ki-messing));
+  }
+  &:disabled {
+    cursor: default;
+    opacity: 0.45;
+  }
+}
+
+/* Regler auf einer Tintenfläche (Abspielleiste): Bahn Papier 25 %, Wert und Griff Papier, Fokus Messing auf Tinte */
+@utility ki-regler-auf-tinte {
+  --ki-regler-voll: var(--ki-auf-tinte);
+  --ki-regler-rest: color-mix(in srgb, var(--ki-auf-tinte) 25%, transparent);
+  --ki-regler-knopf: var(--ki-auf-tinte);
+  --ki-regler-fokus: var(--ki-messing-auf-tinte);
+}
+
+/* ---------- B23, C5 Tag "heute": Messingschrift 700 und Punkt 4 px darunter statt Messingrand (1.15) ---------- */
+@utility ki-tag-heute {
+  position: relative;
+  color: var(--ki-messing-schrift);
+  font-weight: 700;
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block-end: 0.1875rem;
+    inset-inline-start: 50%;
+    inline-size: 0.25rem;
+    block-size: 0.25rem;
+    border-radius: 50%;
+    background: var(--ki-messing);
+    translate: -50% 0;
+  }
+}
+
+/* Suchfeld: Leeren des Browsers ausblenden, das Feld hat ein eigenes (r-grund:72-76) */
+@utility ki-suche {
+  &::-webkit-search-cancel-button,
+  &::-webkit-search-decoration {
+    -webkit-appearance: none;
+    appearance: none;
+  }
+}
+
+/* Textbereich: am Rechner und Tablet senkrecht ziehbar, am Telefon fest */
+@utility ki-textbereich {
+  resize: var(--ki-textbereich-ziehen);
+}

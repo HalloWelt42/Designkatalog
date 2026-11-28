@@ -1,0 +1,98 @@
+{
+  "group": "effects",
+  "elements": [
+    {
+      "id": "kiste/ink-line",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Ink line",
+      "de": "Tintenlinie",
+      "summary": "Ersatz der Lichtlinien: feine Linie aus Tinte wie im Lagerbuch, allein als Trennstrich oder oben und unten an einem Block, auch als doppelter Summenstrich, ohne Schein.",
+      "aliases": [
+        "Tintenlinie",
+        "Lichtlinien",
+        "Linie",
+        "Summenstrich",
+        "Light lines"
+      ],
+      "component": "InkLine"
+    },
+    {
+      "id": "kiste/lamp",
+      "group": "effects",
+      "kind": "glow",
+      "name": "Lamp",
+      "de": "Leuchtfläche",
+      "summary": "Ersatz des Leuchtens ohne Ring und Schein: an zeigt die Leuchte vorn und die weiche Messingfläche als Grund, aus eine leise Leuchte auf Papier; auch in Moos.",
+      "aliases": [
+        "Leuchtfläche",
+        "Leuchten",
+        "Glow",
+        "Lampe",
+        "Hervorhebung"
+      ],
+      "component": "Lamp"
+    },
+    {
+      "id": "kiste/brass-text",
+      "group": "effects",
+      "kind": "gradient-text",
+      "name": "Brass text",
+      "de": "Messingschrift",
+      "summary": "Ersatz der Verlaufsschrift: Wort oder Zeile in der Titelschrift in Messingschrift, ohne Verlauf, in drei Gewichten, erbt die Größe.",
+      "aliases": [
+        "Messingschrift",
+        "Verlaufsschrift",
+        "Gradient text",
+        "Akzentschrift"
+      ],
+      "component": "BrassText"
+    },
+    {
+      "id": "kiste/fade-mask",
+      "group": "effects",
+      "kind": "fade-mask",
+      "name": "Fade mask",
+      "de": "Ausblendmaske",
+      "summary": "Rollende Reihe läuft am Ende über 24 px aus und nach dem Rollen auch am Anfang; die Maske steht nur, wo mehr Inhalt liegt, waagrecht oder senkrecht; mit Tastatur über ihren Inhalt oder als Rollfeld erreichbar.",
+      "aliases": [
+        "Ausblendmaske",
+        "Maske",
+        "Fade",
+        "Verlauf am Rand"
+      ],
+      "component": "FadeMask"
+    },
+    {
+      "id": "kiste/reveal",
+      "group": "effects",
+      "kind": "reveal",
+      "name": "Reveal",
+      "de": "Einblenden",
+      "summary": "Neu erscheinender Inhalt blendet nur über die Deckkraft in 0,15 s ein und aus, ohne Versatz und ohne Rollen; Vorhandenes steht sofort da, bei verringerter Bewegung ohne Übergang.",
+      "aliases": [
+        "Einblenden",
+        "Reveal",
+        "Fade in",
+        "Erscheinen"
+      ],
+      "component": "Reveal"
+    },
+    {
+      "id": "kiste/grid-pattern",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Grid pattern",
+      "de": "Karomuster",
+      "summary": "Karoraster der Vorgabe als Ebene unter einem Block auf jeder Papierstufe, leise oder deutlich, Weite 32 oder 16 px, wahlweise zum Rand auslaufend.",
+      "aliases": [
+        "Karomuster",
+        "Hintergrundmuster",
+        "Karo",
+        "Raster",
+        "Pattern"
+      ],
+      "component": "GridPattern"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "group": "foundations",
+  "elements": [
+    {
+      "id": "kiste/color-palette",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Color roles",
+      "de": "Farbrollen",
+      "summary": "Papier in drei Stufen mit Linie und Karo, Tinte als Schrift und stärkste Fläche, Messing zeichnet aus, Moos und Ochsenblut, Werte und Hilfe, Schrift auf Flächen, Etikett und Nacht, je mit Hell- und Dunkelwert.",
+      "aliases": [
+        "Farben",
+        "Palette",
+        "Colors",
+        "Papier",
+        "Tinte"
+      ]
+    },
+    {
+      "id": "kiste/state-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "State colors",
+      "de": "Zustandsfarben",
+      "summary": "Gut ist Moos, Warnung ist Messing, Gefahr ist Ochsenblut, Hilfe ist Blau; Schrift in voller Farbe auf der getönten Fläche, immer mit Symbol.",
+      "aliases": [
+        "Zustand",
+        "Status",
+        "Semantic colors"
+      ]
+    },
+    {
+      "id": "kiste/score-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Score colors",
+      "de": "Bewertungsfarben",
+      "summary": "Amtliche Ampelfarben der Nährwert-Stufen A bis E und der Verarbeitungsgruppen 1 bis 4, in beiden Themen gleich, dazu die ruhenden Felder.",
+      "aliases": [
+        "Ampel",
+        "Bewertung",
+        "Score"
+      ]
+    },
+    {
+      "id": "kiste/color-modes",
+      "group": "foundations",
+      "kind": "color-modes",
+      "name": "Color modes",
+      "de": "Hell und Dunkel",
+      "summary": "Beide Themen nebeneinander als Teilbaum: im Dunkel wird die Tinte hell und das Papier dunkel, Schatten werden schwarz und kräftig.",
+      "aliases": [
+        "Thema",
+        "Dunkel",
+        "Dark mode",
+        "Light mode"
+      ]
+    },
+    {
+      "id": "kiste/contrast",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Contrast pairs",
+      "de": "Kontraste",
+      "summary": "Prüfliste der gemessenen Paarungen je Thema mit Soll 4,5 für Text und 3 für Rahmen und Zeichen, jede als echtes Farbmuster.",
+      "aliases": [
+        "Kontrast",
+        "WCAG",
+        "Lesbarkeit"
+      ]
+    },
+    {
+      "id": "kiste/fonts",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Fonts",
+      "de": "Schriften",
+      "summary": "Fraunces mit weichen Achsen für Titel und große Zahlen, Work Sans für alles Bedienbare, JetBrains Mono für Codes, Zeitstempel und Beschriftungen in Großbuchstaben, mit ihren Gewichten.",
+      "aliases": [
+        "Schrift",
+        "Font",
+        "Fraunces",
+        "Work Sans",
+        "JetBrains Mono"
+      ]
+    },
+    {
+      "id": "kiste/type-scale",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type scale",
+      "de": "Schriftgrade",
+      "summary": "Schriftgrade und Symbolgrößen der Größenleiter in Telefon, Tablet und Rechner, nebeneinander in echter Größe.",
+      "aliases": [
+        "Schriftgröße",
+        "Type scale",
+        "Größen"
+      ]
+    },
+    {
+      "id": "kiste/type-patterns",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type patterns",
+      "de": "Typografische Muster",
+      "summary": "Titel, Beschriftung in Großbuchstaben in Work Sans und in Mono, Zahl mit Tabellenziffern, Wert und errechneter Wert, leiser Nebentext.",
+      "aliases": [
+        "Typografie",
+        "Beschriftung",
+        "Etikett"
+      ]
+    },
+    {
+      "id": "kiste/spacing-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Spacing scale",
+      "de": "Abstandsstufen",
+      "summary": "Neutrale Stufen a1 bis a9 auf dem 4er-Raster und welche Stufen Handy und Rechner unter a5 bis a7 meinen.",
+      "aliases": [
+        "Abstand",
+        "Spacing",
+        "Raster"
+      ]
+    },
+    {
+      "id": "kiste/size-ladder",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Size ladder",
+      "de": "Maße beider Oberflächen",
+      "summary": "Bedienhöhen und feste Maße der Größenleiter für Telefon, Tablet und Rechner als sichtbare Balken, dazu die festen Spalten der Rechner-Hülle.",
+      "aliases": [
+        "Größenleiter",
+        "Höhen",
+        "Tippfläche",
+        "Oberfläche"
+      ]
+    },
+    {
+      "id": "kiste/radius-scale",
+      "group": "foundations",
+      "kind": "radius",
+      "name": "Radius",
+      "de": "Ecken",
+      "summary": "Kleine Rundungen 2, 4 und 8 px, nur das Blatt von unten (24 px) und Pillen sind rund, Leuchten und Zeichen kreisrund.",
+      "aliases": [
+        "Rundung",
+        "Radius",
+        "Ecke"
+      ]
+    },
+    {
+      "id": "kiste/line-styles",
+      "group": "foundations",
+      "kind": "rings",
+      "name": "Lines",
+      "de": "Linien",
+      "summary": "Nur neutrale Ränder: 1 px Papierlinie an Flächen, Feldrand an Knöpfen und Feldern, gestrichelt für Ablage und Vorschau; nie farbige Ränder oder Ringe.",
+      "aliases": [
+        "Rand",
+        "Linie",
+        "Border"
+      ]
+    },
+    {
+      "id": "kiste/shadows",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Shadows",
+      "de": "Schatten",
+      "summary": "Drei neutrale Schatten: ruhend, Karte und schwebend; im Dunkel schwarz und kräftig, nie farbig.",
+      "aliases": [
+        "Schatten",
+        "Shadow",
+        "Tiefe"
+      ]
+    },
+    {
+      "id": "kiste/surface",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Surface",
+      "de": "Fläche",
+      "summary": "Flächen in den Papierstufen: Papier, Karte, vertieft, gehoben, schwebend und Nacht, alle mit neutraler Linie und ohne eigene Breite.",
+      "aliases": [
+        "Fläche",
+        "Surface",
+        "Karte",
+        "Panel"
+      ],
+      "component": "Surface"
+    },
+    {
+      "id": "kiste/paper",
+      "group": "foundations",
+      "kind": "background-pattern",
+      "name": "Grid paper",
+      "de": "Karopapier",
+      "summary": "Seitengrund aus warmem Papier mit feinem Karoraster alle 32 px, wahlweise glatt.",
+      "aliases": [
+        "Karo",
+        "Raster",
+        "Papier",
+        "Hintergrund"
+      ],
+      "component": "Paper"
+    },
+    {
+      "id": "kiste/icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Icon",
+      "de": "Symbol",
+      "summary": "Symbole aus Font Awesome im Stil solid, erben Größe und Farbe, schmückend für Vorleser verborgen oder mit Namen; der Lader dreht sich nur ohne verringerte Bewegung.",
+      "aliases": [
+        "Symbol",
+        "Icon",
+        "Zeichen"
+      ],
+      "component": "Icon"
+    },
+    {
+      "id": "kiste/motion-tokens",
+      "group": "foundations",
+      "kind": "motion",
+      "name": "Motion",
+      "de": "Bewegung",
+      "summary": "Grunddauer 0,15 s, Druck-Schrumpf nur am Handy, Skelett-Puls 1,4 s, Überlagerungen ohne Bewegung; bei verringerter Bewegung steht alles still.",
+      "aliases": [
+        "Bewegung",
+        "Animation",
+        "Motion"
+      ]
+    },
+    {
+      "id": "kiste/breakpoints",
+      "group": "foundations",
+      "kind": "breakpoints",
+      "name": "Devices",
+      "de": "Geräte",
+      "summary": "Telefon bis 599 px mit Handy-Oberfläche, Tablet bis 1023 px mit eigener Fassung, Rechner ab 1024 px; dieselben Bauteile, nur die Größenleiter wechselt.",
+      "aliases": [
+        "Umbruchpunkte",
+        "Breakpoints",
+        "Geräte",
+        "Telefon",
+        "Tablet"
+      ]
+    },
+    {
+      "id": "kiste/layers",
+      "group": "foundations",
+      "kind": "z-index",
+      "name": "Layers",
+      "de": "Ebenen",
+      "summary": "Ebenen von klebendem Tabellenkopf über Schleier, Blatt und Fenster bis zu Meldungen und der obersten Ebene für Auswahlliste und Kalender.",
+      "aliases": [
+        "Ebene",
+        "z-index",
+        "Stapelung"
+      ]
+    }
+  ]
+}

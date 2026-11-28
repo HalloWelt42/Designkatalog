@@ -1,0 +1,489 @@
+{
+  "group": "forms",
+  "elements": [
+    {
+      "id": "kiste/form",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form",
+      "de": "Formular",
+      "summary": "Formularaufbau: am Rechner Beschriftung links auf Höhe des Felds und Feld rechts, unter 520 px Feldbreite Beschriftung oben; einspaltig am Telefon, als Zeile für Filter.",
+      "aliases": [
+        "Formular",
+        "Form",
+        "Formularaufbau",
+        "Layout"
+      ],
+      "component": "Form"
+    },
+    {
+      "id": "kiste/field",
+      "group": "forms",
+      "kind": "field",
+      "name": "Field",
+      "de": "Feld",
+      "summary": "Feld mit Beschriftung in Großbuchstaben, Hilfepunkt und genau einer Zeile darunter; im Fokus wird die Beschriftung Messing 700, bei Fehler Ochsenblut, die Eingabe färbt ihren Grund.",
+      "aliases": [
+        "Feld",
+        "Beschriftung",
+        "Label",
+        "Hilfetext"
+      ],
+      "component": "Field"
+    },
+    {
+      "id": "kiste/field-message",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Field message",
+      "de": "Feldzeile",
+      "summary": "Hinweis, Deutung in Worten mit Haken in Moos, Fehler mit Grund und Abhilfe in Ochsenblut oder Zähler unter einem Feld; Prüfungen für Strichcode, Datum, Zahl und Länge.",
+      "aliases": [
+        "Prüfung",
+        "Validierung",
+        "Fehler",
+        "Deutung",
+        "Hinweis"
+      ],
+      "component": "FieldMessage"
+    },
+    {
+      "id": "kiste/text-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input",
+      "de": "Eingabefeld",
+      "summary": "Eingabe 48 hoch am Telefon und 34 am Rechner, groß in der Titelschrift für Namen, rechtsbündig für Zahlen, schmal, nur lesen und Klartext; Fokus und Fehler nur über den Feldgrund.",
+      "aliases": [
+        "Eingabe",
+        "Input",
+        "Textfeld"
+      ],
+      "component": "Input"
+    },
+    {
+      "id": "kiste/password-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Password input",
+      "de": "Kennwortfeld",
+      "summary": "Kennwort verdeckt mit Augen-Knopf am Ende, der zwischen verdeckt und sichtbar schaltet.",
+      "aliases": [
+        "Kennwort",
+        "Passwort",
+        "Password"
+      ],
+      "component": "PasswordInput"
+    },
+    {
+      "id": "kiste/textarea",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Textarea",
+      "de": "Textbereich",
+      "summary": "Mehrzeilige Eingabe, am Telefon mindestens 96 hoch und fest, am Rechner 84 und senkrecht ziehbar; Länge mit Zähler im Feld.",
+      "aliases": [
+        "Textbereich",
+        "Textarea",
+        "Beschreibung"
+      ],
+      "component": "Textarea"
+    },
+    {
+      "id": "kiste/select",
+      "group": "forms",
+      "kind": "select",
+      "name": "Select",
+      "de": "Auswahl",
+      "summary": "Feld mit Wert und Chevron, das nie die Liste des Systems öffnet: am Rechner eine Liste in der obersten Ebene, am Telefon ein Wahl-Blatt von unten; auch mehrfach mit Übernehmen.",
+      "aliases": [
+        "Auswahl",
+        "Select",
+        "Dropdown",
+        "Wahl-Blatt"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "kiste/combobox",
+      "group": "forms",
+      "kind": "combobox",
+      "name": "Combobox",
+      "de": "Auswahl mit Suche",
+      "summary": "Auswahl mit Suchfeld oben in der Liste oder im Blatt, gefilterten Treffern und einem neuen Wert zum Anlegen.",
+      "aliases": [
+        "Combobox",
+        "Suche",
+        "Filter",
+        "Kategorie suchen"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "kiste/option-list",
+      "group": "forms",
+      "kind": "select",
+      "name": "Option list",
+      "de": "Werteliste",
+      "summary": "Liste der Werte als kompakte Optionen am Rechner oder als Wahlzeilen 56 hoch am Telefon; gewählt 600 mit Haken, aktiv als Messingfläche.",
+      "aliases": [
+        "Optionen",
+        "Listbox",
+        "Wahlzeile"
+      ],
+      "component": "OptionList"
+    },
+    {
+      "id": "kiste/checkbox",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox",
+      "de": "Kästchen",
+      "summary": "Kästchen mit Text und Unterzeile, wirkt erst mit dem Speichern; an als Tintenfläche mit Haken, unbestimmt mit Strich, die ganze Zeile ist die Fläche.",
+      "aliases": [
+        "Kästchen",
+        "Checkbox",
+        "Haken"
+      ],
+      "component": "Checkbox"
+    },
+    {
+      "id": "kiste/switch",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Switch",
+      "de": "Schalter",
+      "summary": "Schalter, der sofort wirkt: am Telefon Text links und Bahn rechts in voller Breite, am Rechner Bahn links; an in Moos.",
+      "aliases": [
+        "Schalter",
+        "Switch",
+        "Umschalter"
+      ],
+      "component": "Switch"
+    },
+    {
+      "id": "kiste/tristate",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Three-way choice",
+      "de": "Dreiwahl",
+      "summary": "An, aus oder nicht gesetzt; daneben der wirksame Wert mit Herkunft wie an, von Lebensmittel.",
+      "aliases": [
+        "Dreiwahl",
+        "erben",
+        "nicht gesetzt"
+      ],
+      "component": "TriState"
+    },
+    {
+      "id": "kiste/radio",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio",
+      "de": "Optionsfeld",
+      "summary": "Schlichter Punkt mit Text ohne Karte; gewählt gefüllt in Tinte mit Papierkern, die ganze Zeile ist die Fläche.",
+      "aliases": [
+        "Optionsfeld",
+        "Radio",
+        "Punkt"
+      ],
+      "component": "Radio"
+    },
+    {
+      "id": "kiste/radio-group",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio group",
+      "de": "Optionsgruppe",
+      "summary": "Gruppe von Optionsfeldern untereinander oder nebeneinander, als Wahlkarten auch in Spalten; Pfeiltasten wechseln die Wahl.",
+      "aliases": [
+        "Optionsgruppe",
+        "Radio group",
+        "Wahl"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "kiste/choice-card",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Choice card",
+      "de": "Wahlkarte",
+      "summary": "Eine von wenigen Möglichkeiten mit einem Satz Erklärung auf weichem Papier; gewählt als Tintenfläche mit Papierschrift.",
+      "aliases": [
+        "Wahlkarte",
+        "Karte",
+        "Option"
+      ],
+      "component": "ChoiceCard"
+    },
+    {
+      "id": "kiste/range",
+      "group": "forms",
+      "kind": "range",
+      "name": "Range",
+      "de": "Regler",
+      "summary": "Bahn 8 hoch in Tinte bis zum Wert, Griff als Tintenkreis, Fokus Messing; Wert mit Einheit daneben, Grenzen oder benannte Stufen darunter; auf einer Tintenfläche in Papier.",
+      "aliases": [
+        "Regler",
+        "Range",
+        "Schieber"
+      ],
+      "component": "Range"
+    },
+    {
+      "id": "kiste/file-input",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "File input",
+      "de": "Dateiauswahl",
+      "summary": "Sieht aus wie eine Auswahl mit Büroklammer und Dateinamen, auch mehrere; als Foto öffnet sie am Telefon gleich die Kamera.",
+      "aliases": [
+        "Datei",
+        "Upload",
+        "Foto aufnehmen"
+      ],
+      "component": "FileInput"
+    },
+    {
+      "id": "kiste/photo-add",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "Add photo tile",
+      "de": "Weiteres Foto",
+      "summary": "Kachel in der Form eines Bildes mit Kamerasymbol, die am Telefon die Kamera und am Rechner die Dateiwahl öffnet.",
+      "aliases": [
+        "Foto",
+        "Kamera",
+        "Bild hinzufügen"
+      ],
+      "component": "PhotoAdd"
+    },
+    {
+      "id": "kiste/floating-label",
+      "group": "forms",
+      "kind": "floating-label",
+      "name": "Inset label",
+      "de": "Beschriftung im Feld",
+      "summary": "Ersatz für die schwebende Beschriftung: sie sitzt fest oben im Feldrahmen, der Wert darunter, nichts bewegt sich.",
+      "aliases": [
+        "Floating label",
+        "Beschriftung innen"
+      ],
+      "component": "InsetField"
+    },
+    {
+      "id": "kiste/input-group",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Input group",
+      "de": "Eingabegruppe",
+      "summary": "Ein Feldrahmen mit Vorsatz und Nachsatz in leiser Schrift und wahlweise einem Knopf am Ende; Fokus färbt den ganzen Rahmen.",
+      "aliases": [
+        "Eingabegruppe",
+        "Vorsatz",
+        "Nachsatz",
+        "Addon"
+      ],
+      "component": "InputGroup"
+    },
+    {
+      "id": "kiste/amount-field",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Amount field",
+      "de": "Mengenfeld",
+      "summary": "Zahl und Einheit als ein Baustein: am Telefon füllt die Zahl und die Einheit öffnet ein Wahl-Blatt, am Rechner Zahl 112 breit und Einheit daneben.",
+      "aliases": [
+        "Menge",
+        "Einheit",
+        "Mengenfeld"
+      ],
+      "component": "AmountField"
+    },
+    {
+      "id": "kiste/otp-input",
+      "group": "forms",
+      "kind": "otp-input",
+      "name": "One-time code",
+      "de": "Einmalcode",
+      "summary": "Feste Quadrate je Ziffer in Mono, Tippen springt weiter, Löschen zurück, Einfügen verteilt den ganzen Code.",
+      "aliases": [
+        "Einmalcode",
+        "OTP",
+        "Code",
+        "Zweiter Schritt"
+      ],
+      "component": "OtpInput"
+    },
+    {
+      "id": "kiste/password-strength",
+      "group": "forms",
+      "kind": "password-strength",
+      "name": "Password strength",
+      "de": "Kennwortstärke",
+      "summary": "Balken in vier Stufen von Ochsenblut über Messing bis Moos, darunter Wort, Zeichenzahl und was fehlt.",
+      "aliases": [
+        "Kennwortstärke",
+        "Password strength"
+      ],
+      "component": "PasswordStrength"
+    },
+    {
+      "id": "kiste/date-input",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date input",
+      "de": "Datumsfeld",
+      "summary": "Datum tippen oder wählen: am Rechner Feld 168 breit mit schwebendem Kalender, am Telefon das Datums-Blatt; Deutung in Worten und Haltbarkeits-Schnellwahl.",
+      "aliases": [
+        "Datum",
+        "Datumsfeld",
+        "Haltbar bis"
+      ],
+      "component": "DateInput"
+    },
+    {
+      "id": "kiste/date-panel",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date sheet",
+      "de": "Datums-Blatt",
+      "summary": "Inhalt des Datums-Blatts: Wahlreihe Tippen oder Kalender, Feld mit Deutung, Schnellwahl und Ziffernblock oder Kalenderblatt.",
+      "aliases": [
+        "Datums-Blatt",
+        "Tippen",
+        "Kalender"
+      ],
+      "component": "DatePanel"
+    },
+    {
+      "id": "kiste/calendar",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Calendar",
+      "de": "Kalenderblatt",
+      "summary": "Monat ab Montag, heute in Messingschrift mit Punkt, gewählt Tintenfläche, fremde Tage blass; Pfeiltasten, Bild auf und ab.",
+      "aliases": [
+        "Kalender",
+        "Calendar",
+        "Monat"
+      ],
+      "component": "Calendar"
+    },
+    {
+      "id": "kiste/keypad",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Keypad",
+      "de": "Ziffernblock",
+      "summary": "Drei Spalten mit Tasten 56 hoch in Tabellenziffern, Nebentasten für Punkt und Löschen; nimmt auch Ziffern der Tastatur an.",
+      "aliases": [
+        "Ziffernblock",
+        "Keypad",
+        "Ziffern"
+      ],
+      "component": "Keypad"
+    },
+    {
+      "id": "kiste/quick-dates",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Quick dates",
+      "de": "Haltbarkeits-Schnellwahl",
+      "summary": "Pillen in 1 Woche, in 1 Monat, in 1 Jahr setzen das Datum ab heute; die passende Pille steht als Tintenfläche.",
+      "aliases": [
+        "Schnellwahl",
+        "Haltbarkeit",
+        "Kurzwahl"
+      ],
+      "component": "QuickDates"
+    },
+    {
+      "id": "kiste/search-input",
+      "group": "forms",
+      "kind": "search-input",
+      "name": "Search input",
+      "de": "Suchfeld",
+      "summary": "Lupe vorn, Leeren hinten in Griffbreite, Esc leert, Eingabe sucht; Fokus als getönter Feldgrund.",
+      "aliases": [
+        "Suche",
+        "Search",
+        "Suchfeld"
+      ],
+      "component": "SearchInput"
+    },
+    {
+      "id": "kiste/quantity-stepper",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Quantity stepper",
+      "de": "Mengenstufe",
+      "summary": "Minus, Wert mit Einheit und Plus in einem Feldrahmen; an den Grenzen gesperrt mit sichtbarem Grund, Pfeiltasten ändern den Wert.",
+      "aliases": [
+        "Stufen",
+        "Menge",
+        "Stepper",
+        "Plus Minus"
+      ],
+      "component": "QuantityStepper"
+    },
+    {
+      "id": "kiste/quantity-kind",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Quantity kind",
+      "de": "Mengenart",
+      "summary": "Wahlreihe Stück, Packung, Lose Menge mit dem Satz, was die Wahl bedeutet, und den Feldern, die dazugehören.",
+      "aliases": [
+        "Mengenart",
+        "Stück",
+        "Packung",
+        "Lose Menge"
+      ],
+      "component": "QuantityKind"
+    },
+    {
+      "id": "kiste/custom-property",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Custom property",
+      "de": "Eigene Eigenschaft",
+      "summary": "Eigenschaft anlegen mit Name und Vorschlägen, Art als Pillen und einem Wertfeld, das zur Art passt; Hinzufügen nennt seinen Sperrgrund.",
+      "aliases": [
+        "Eigenschaft",
+        "eigenes Feld",
+        "Custom field"
+      ],
+      "component": "CustomProperty"
+    },
+    {
+      "id": "kiste/tone-picker",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Tone picker",
+      "de": "Farbton-Wahl",
+      "summary": "Kein Ton und die vier Töne als volle Flächen; gewählt mit Haken und Namen darunter, nie mit Schein.",
+      "aliases": [
+        "Farbton",
+        "Ton",
+        "Farbe wählen"
+      ],
+      "component": "TonePicker"
+    },
+    {
+      "id": "kiste/icon-picker",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Icon picker",
+      "de": "Symbol-Wahl",
+      "summary": "Raster aus Symbolkacheln ab Griffgröße, gewählt als Tintenfläche, Fokus Messing, Name der Wahl darunter.",
+      "aliases": [
+        "Symbol",
+        "Icon",
+        "Iconraster"
+      ],
+      "component": "IconPicker"
+    }
+  ]
+}

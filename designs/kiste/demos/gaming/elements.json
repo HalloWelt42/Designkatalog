@@ -1,0 +1,68 @@
+{
+  "elements": [
+    {
+      "id": "kiste/gaming-library-tree",
+      "kind": "page-part",
+      "name": "Library tree",
+      "de": "Bibliothek als Baum",
+      "summary": "Suchfeld und Baum der Vorlage mit Gerät und Raum, Reihe und Spiel, je mit Zahl der Spiele oder Stunden; verliehene Spiele leise, Treffer als Messingfläche, das gezeigte Spiel als Tintenzeile.",
+      "aliases": ["Bibliothek", "Spielregal", "Library", "Baum"]
+    },
+    {
+      "id": "kiste/gaming-session",
+      "kind": "page-part",
+      "name": "Session band",
+      "de": "Band der laufenden Sitzung",
+      "summary": "Messing-Band unter dem Kopf mit Spiel, Uhr in Tabellenziffern und Beenden; Beenden bucht die Zeit auf das Spiel und meldet sich mit Rückgängig.",
+      "aliases": ["Sitzung", "Spielzeit", "Session", "Timer"]
+    },
+    {
+      "id": "kiste/gaming-progress",
+      "kind": "page-part",
+      "name": "Chapter progress",
+      "de": "Fortschritt in Kapiteln",
+      "summary": "Fläche mit dem Satz Kapitel 6 von 9 über dem Balken, Anteil und Datum darunter und Kapitel abschließen im Fuß, am Ende gesperrt mit Grund; durchgespielt in Moos.",
+      "aliases": ["Fortschritt", "Kapitel", "Progress"]
+    },
+    {
+      "id": "kiste/gaming-lending",
+      "kind": "page-part",
+      "name": "Lending",
+      "de": "Verleih",
+      "summary": "Fläche mit dem Zustand als Pille, Im Regal in Moos oder Verliehen an in Messing mit Datum, dazu Verleihen mit Wahl der Person oder Zurückbekommen.",
+      "aliases": ["Verleihen", "Ausleihe", "Lending"]
+    },
+    {
+      "id": "kiste/gaming-achievements",
+      "kind": "page-part",
+      "name": "Achievements",
+      "de": "Erfolge eines Spiels",
+      "summary": "Eintragszeilen mit Pokal in Moos oder Schloss, Satz und Seltenheit, Zustandsmarke erreicht oder offen; Erfolg eintragen wählt einen offenen oder legt einen eigenen an.",
+      "aliases": ["Erfolge", "Trophäen", "Achievements"]
+    },
+    {
+      "id": "kiste/gaming-leaderboard",
+      "kind": "page-part",
+      "name": "Leaderboard",
+      "de": "Rangliste",
+      "summary": "Tabelle mit Platz in Mono, Name, Punkten mit Tausenderpunkt und der Bewegung seit gestern als Zustandsmarke; die eigene Zeile als Tintenfläche.",
+      "aliases": ["Bestenliste", "Ranking", "Leaderboard"]
+    },
+    {
+      "id": "kiste/gaming-friends",
+      "kind": "page-part",
+      "name": "Friends",
+      "de": "Freunde",
+      "summary": "Medienzeilen mit Nutzerbild und Leuchte für online, abwesend und offline, was gerade läuft und geliehene Spiele als Messing-Pille.",
+      "aliases": ["Freundesliste", "Friends", "Kontakte"]
+    },
+    {
+      "id": "kiste/gaming-title-block",
+      "kind": "page-part",
+      "name": "Title block",
+      "de": "Titelblock am Telefon",
+      "summary": "Großer Titel in der Titelschrift mit Unterzeile aus Code, Pillen und fetten Zahlen, beim Spiel mit Weiterspielen darunter, wie der Titelblock der Handy-Hülle.",
+      "aliases": ["Titelblock", "Seitentitel", "Page title"]
+    }
+  ]
+}

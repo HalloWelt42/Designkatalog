@@ -1,0 +1,11 @@
+{
+  "elements": [
+    { "id": "kiste/news-story-card", "kind": "page-part", "name": "Story card", "de": "Meldungskarte", "summary": "Fläche mit eingepasstem Bild oder dem Erscheinungsbild des Ressorts, Ressort und Zeit in Mono, Titel als gestreckter Verweis, Anriss und Marke gelesen; als Aufmacher ab 40rem Bild neben dem Text.", "aliases": ["Meldung", "Karte", "Aufmacher", "story card"] },
+    { "id": "kiste/news-story-list", "kind": "page-part", "name": "Story list", "de": "Meldungsliste", "summary": "Meldungen als Karten, als Zeilenkarten mit Bild oder kompakt mit Zeit rechts; gelesene Zeilen mit Zeichen, die gezeigte als Tintenfläche, ohne Treffer ein Leerzustand.", "aliases": ["Liste", "Meldungen", "Feed", "story list"] },
+    { "id": "kiste/news-list-bar", "kind": "page-part", "name": "List bar", "de": "Listenleiste", "summary": "Zahl der gezeigten Meldungen und die Wahl der Ansicht Karten, Liste oder Kompakt als Wahlreihe; am Telefon nur mit Symbolen.", "aliases": ["Ansicht", "Ansichtswahl", "Leiste", "list bar"] },
+    { "id": "kiste/news-breaking", "kind": "page-part", "name": "Breaking news", "de": "Eilmeldung", "summary": "Band in Messing mit Blitz, Satz, Verweis zum Liveticker und Schließen; geschlossen bleibt es für die Sitzung weg.", "aliases": ["Eilmeldung", "Band", "Hinweis", "breaking"] },
+    { "id": "kiste/news-live-ticker", "kind": "page-part", "name": "Live ticker", "de": "Liveticker", "summary": "Fläche mit Leuchte, Einträgen mit Uhrzeit in Mono und Marke neu; Anhalten und Weiterlaufen schalten den Takt, gekürzt mit Verweis auf alle Einträge.", "aliases": ["Ticker", "Live", "Liveblog", "live ticker"] },
+    { "id": "kiste/news-most-read", "kind": "page-part", "name": "Most read", "de": "Meistgelesen", "summary": "Nummerierte Verweise mit Zahl in Mono Messing, Titel und darunter Ressort und Zeit; jede Zeile mindestens 44 hoch.", "aliases": ["Beliebt", "Rangliste", "most read"] },
+    { "id": "kiste/news-article-body", "kind": "page-part", "name": "Story body", "de": "Text einer Meldung", "summary": "Anriss als Einleitung, eingepasstes Bild mit Unterschrift und Herkunft, Absätze als Lesetext mit höchstens 68 Zeichen.", "aliases": ["Artikel", "Text", "Meldung", "body"] }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "kiste",
+  "name": "Kiste",
+  "version": "0.1.0",
+  "id": "53437c",
+  "summary": "Inventar für Haushalt und Familie wie ein Lagerbuch auf Karopapier: warmes Papier trägt, Tinte schreibt und zeigt die stärkste Handlung, Messing zeichnet aus, Titel in weicher Serifenschrift, Codes in Großbuchstaben, in Hell und Dunkel.",
+  "bereich": "web",
+  "font": "Fraunces · Work Sans · JetBrains Mono",
+  "themes": [
+    "hell",
+    "dunkel"
+  ],
+  "darkClass": "dark",
+  "tags": [
+    "inventar",
+    "haushalt",
+    "papier",
+    "karo",
+    "serif",
+    "warm",
+    "hell",
+    "dunkel"
+  ],
+  "palette": [
+    { "name": "papier", "value": "#F5F0E3" },
+    { "name": "papier-weich", "value": "#EDE6D3" },
+    { "name": "papier-linie", "value": "#D4CDB8" },
+    { "name": "tinte", "value": "#1A1814" },
+    { "name": "messing", "value": "#A67C2E" },
+    { "name": "moos", "value": "#4A5D3A" },
+    { "name": "ochsenblut", "value": "#8B2E2E" },
+    { "name": "hilfe", "value": "#1B5FA8" }
+  ],
+  "preview": "blog",
+  "copyright": "HalloWelt42"
+}

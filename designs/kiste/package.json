@@ -1,0 +1,14 @@
+{
+  "name": "design-kiste",
+  "private": true,
+  "type": "module",
+  "description": "Arbeitsbereich des Designs Kiste: Bibliothek und unabhängige Demos",
+  "workspaces": [
+    "lib",
+    "demos/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w demos/kitchensink",
+    "build": "npm run build --workspaces --if-present"
+  }
+}

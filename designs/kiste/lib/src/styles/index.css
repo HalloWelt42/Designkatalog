@@ -1,0 +1,24 @@
+/*
+ * Kiste - Einstieg für Demos:
+ *   @import 'tailwindcss';
+ *   @import '@designkatalog/kiste/styles.css';
+ * Schriften und Symbole kommen über npm, nie über ein CDN (Vorgabe 1.6).
+ * Fraunces mit allen Achsen (SOFT, WONK, optische Größe), Work Sans und JetBrains Mono mit Gewichtsachse.
+ */
+@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource-variable/work-sans/index.css';
+@import '@fontsource-variable/jetbrains-mono/index.css';
+@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@import '@fortawesome/fontawesome-free/css/solid.min.css';
+@import '@fortawesome/fontawesome-free/css/regular.min.css';
+@plugin '@tailwindcss/forms' {
+  strategy: base;
+}
+@plugin '@tailwindcss/typography';
+@import './theme.css';
+@import './base.css';
+@import '../actions/actions.css';
+@import '../forms/forms.css';
+
+/* Bauteile der Bibliothek nach genutzten Klassen durchsuchen */
+@source '../';

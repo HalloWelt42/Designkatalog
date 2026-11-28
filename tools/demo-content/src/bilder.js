@@ -120,6 +120,16 @@ const TITEL = {
     social: 'home-design-c6e20538.webp', // helles Wohnzimmer mit Pflanzen
     mission: 'wissenschaft-50703721.webp', // Jupiter
   },
+  // Kiste: Papier, Tinte, Messing; warm und häuslich
+  kiste: {
+    blog: 'wohnen-528d1d6c.webp', // ruhiges Wohnzimmer mit Blume
+    news: 'natur-5f80bb3d.webp', // Park mit Laternen am Abend
+    gaming: 'kunst-0f571b68.webp', // Vogel aus Messing und Zahnrädern
+    music: 'musik-6d8b7bac.webp', // Gerätestapel mit Zeigerinstrumenten
+    video: 'architektur-2ea1ca61.webp', // Café mit Leuchtern
+    social: 'tiere-e7dc00cb.webp', // Katze unter der Decke
+    mission: 'wissenschaft-8247e830.webp', // Sonne
+  },
 };
 
 /** Bild zu einem Inhalt (Kennung wie b1, n3, g7, m2, pl1, v5, s4-2, mission); null, wenn keins vorgesehen ist. */

@@ -1,0 +1,154 @@
+{
+  "group": "feedback",
+  "elements": [
+    {
+      "id": "kiste/alert",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert",
+      "de": "Hinweis",
+      "summary": "Hinweis mit Symbol und kurzem Text in neutral, Messing, Hilfe, Moos oder Ochsenblut auf getönter Fläche mit neutralem Rand, Handlungen darunter oder rechts, wahlweise schließbar.",
+      "aliases": [
+        "Hinweis",
+        "Warnung",
+        "Fehler",
+        "alert"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "kiste/banner",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Banner",
+      "de": "Band",
+      "summary": "Band über die volle Breite unter dem Kopf für fehlende Verbindung, neue Fassung oder Hilfe, mit Linie unten und einer Handlung rechts.",
+      "aliases": [
+        "Band",
+        "Statusband",
+        "neue Fassung",
+        "banner"
+      ],
+      "component": "Banner"
+    },
+    {
+      "id": "kiste/toast",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast",
+      "de": "Meldung",
+      "summary": "Meldung auf Tintenfläche mit Schatten, die eine Buchung bestätigt und Rückgängig bietet; steht 8 Sekunden, beim Überfahren angehalten; Fehler in Ochsenblut bleiben bis zum Schließen.",
+      "aliases": [
+        "Meldung",
+        "Rückgängig",
+        "Toast",
+        "Snackbar"
+      ],
+      "component": "Toast"
+    },
+    {
+      "id": "kiste/toast-stack",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast stack",
+      "de": "Meldungsstapel",
+      "summary": "Stapel der Meldungen am Telefon unter dem Kopf, am Tablet unten mittig und am Rechner unten rechts 380 breit, oder an Ort und Stelle.",
+      "aliases": [
+        "Stapel",
+        "Meldungen",
+        "toast stack"
+      ],
+      "component": "ToastStack"
+    },
+    {
+      "id": "kiste/progress",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress",
+      "de": "Fortschritt",
+      "summary": "Schritt und Restzeit in Worten über einem Balken 8 hoch in Tinte, bestimmt, unbestimmt mit laufendem Stück oder mehrteilig mit Legende; auf einer Tintenfläche in Papier.",
+      "aliases": [
+        "Fortschritt",
+        "Balken",
+        "progress",
+        "Ladebalken"
+      ],
+      "component": "Progress"
+    },
+    {
+      "id": "kiste/spinner",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Spinner",
+      "de": "Lader",
+      "summary": "Drehendes Symbol in leiser Tinte mit dem Wort lädt, bei verringerter Bewegung stehend mit sichtbarem Wort.",
+      "aliases": [
+        "Lader",
+        "lädt",
+        "spinner",
+        "Warten"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "kiste/skeleton",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Skeleton",
+      "de": "Platzhalter",
+      "summary": "Form der Ansicht beim Laden in Papier tief mit leisem Puls: Textzeilen, Titel, kurz, Zeile, Karte, Kachel und Kreis.",
+      "aliases": [
+        "Skelett",
+        "Platzhalter",
+        "placeholder",
+        "Laden"
+      ],
+      "component": "Skeleton"
+    },
+    {
+      "id": "kiste/empty-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state",
+      "de": "Leerzustand",
+      "summary": "Ein Bild, ein Titel, ein Satz und genau eine Handlung, mittig ohne Fläche, Innenrand nach der Breite.",
+      "aliases": [
+        "Leer",
+        "Leerzustand",
+        "empty state",
+        "nichts da"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "kiste/error-page",
+      "group": "feedback",
+      "kind": "error-page",
+      "name": "Error page",
+      "de": "Fehlerseite",
+      "summary": "Fehler mit Kennung in Mono, Symbol in Ochsenblut, Titel, Grund mit Folge und einer Handlung; auch nicht gefunden, Sitzung abgelaufen und Fenster zu schmal.",
+      "aliases": [
+        "Fehlerseite",
+        "404",
+        "500",
+        "error page"
+      ],
+      "component": "ErrorPage"
+    },
+    {
+      "id": "kiste/job",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Job",
+      "de": "Vorgang",
+      "summary": "Vorgang mit Stand als Fläche: Titel, Zustand läuft, wartet, fertig oder gescheitert, Fortschritt, Hinweis, leiser Satz und Handlungen rechtsbündig.",
+      "aliases": [
+        "Vorgang",
+        "Auftrag",
+        "Aufgabe",
+        "job"
+      ],
+      "component": "Job"
+    }
+  ]
+}

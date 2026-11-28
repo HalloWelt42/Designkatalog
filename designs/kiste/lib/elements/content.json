@@ -1,0 +1,211 @@
+{
+  "group": "content",
+  "elements": [
+    {
+      "id": "kiste/heading",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading",
+      "de": "Überschrift",
+      "summary": "Überschriften h1 bis h6 in Fraunces mit Achsen, Stufen nach der Größenleiter, h5 und h6 in der Textschrift; Gestalt und Gliederung getrennt wählbar.",
+      "aliases": [
+        "Überschrift",
+        "Titel",
+        "heading",
+        "h1"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "kiste/display-heading",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading",
+      "de": "Schauüberschrift",
+      "summary": "Große Überschrift in der Titelschrift in vier Stufen von 56 bis 34 px, eng gesetzt, wahlweise mit Markenzeichen und einem Wort in Messing.",
+      "aliases": [
+        "Schauüberschrift",
+        "display",
+        "Aufmacher"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "kiste/eyebrow",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow",
+      "de": "Überzeile",
+      "summary": "Mono-Beschriftung in Großbuchstaben, gesperrt und leise, oder in Messing mit Nummer davor.",
+      "aliases": [
+        "Überzeile",
+        "Kicker",
+        "eyebrow",
+        "Beschriftung"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "kiste/lead",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead",
+      "de": "Einleitung",
+      "summary": "Satz unter dem Titel in Schrift groß und leiser Tinte, höchstens 60 Zeichen breit, Zahlen fett.",
+      "aliases": [
+        "Einleitung",
+        "Untertitel",
+        "lead",
+        "Vorspann"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "kiste/inline-text",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Inline text",
+      "de": "Auszeichnung im Text",
+      "summary": "Auszeichnungen im Fließtext: stark, kursiv, klein, Treffer und aktiver Treffer in Messing, gelöscht, eingefügt, leise, Wert und errechneter Wert.",
+      "aliases": [
+        "mark",
+        "strong",
+        "del",
+        "ins",
+        "Auszeichnung"
+      ],
+      "component": "InlineText"
+    },
+    {
+      "id": "kiste/blockquote",
+      "group": "content",
+      "kind": "blockquote",
+      "name": "Blockquote",
+      "de": "Zitat",
+      "summary": "Zitat auf Papier weich mit neutralem Rand, Text in der Titelschrift, Quelle in Mono darunter, ohne Seitenlinie.",
+      "aliases": [
+        "Zitat",
+        "Blockzitat",
+        "quote"
+      ],
+      "component": "Blockquote"
+    },
+    {
+      "id": "kiste/list",
+      "group": "content",
+      "kind": "lists",
+      "name": "List",
+      "de": "Liste",
+      "summary": "Liste mit Punkt, Zahl, ohne Punkte, waagrecht mit Trennpunkt oder mit Haken in Moos.",
+      "aliases": [
+        "Liste",
+        "Aufzählung",
+        "list",
+        "ul"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "kiste/description-list",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list",
+      "de": "Begriffsliste",
+      "summary": "Begriffe und Erklärungen untereinander oder nebeneinander mit gestrichelter Linie, schmal untereinander.",
+      "aliases": [
+        "Begriffsliste",
+        "Glossar",
+        "dl",
+        "definition"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "kiste/prose",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose",
+      "de": "Langtext",
+      "summary": "Lesetext der Hilfe: luftig mit Zwischentiteln, Listen, Code, Verweisen und umbrechenden Tabellen, höchstens 68 Zeichen breit.",
+      "aliases": [
+        "Langtext",
+        "Hilfetext",
+        "prose",
+        "Artikel"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "kiste/code-inline",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code",
+      "de": "Code im Text",
+      "summary": "Code im Fließtext in Mono 0,9em auf Papier tief, ohne Rand, bricht nie mitten um.",
+      "aliases": [
+        "Code",
+        "inline code",
+        "Befehl"
+      ],
+      "component": "CodeInline"
+    },
+    {
+      "id": "kiste/code-block",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code block",
+      "de": "Codeblock",
+      "summary": "Code in Mono auf Papier tief, umbrechend oder seitlich rollend, mit Titel, Zeilennummern und Kopieren.",
+      "aliases": [
+        "Codeblock",
+        "pre",
+        "Quelltext"
+      ],
+      "component": "CodeBlock"
+    },
+    {
+      "id": "kiste/kbd",
+      "group": "content",
+      "kind": "kbd",
+      "name": "Keyboard key",
+      "de": "Taste",
+      "summary": "Tastenkürzel in Mono 600 auf Papier tief ohne Rand, als Folge mit Plus dazwischen.",
+      "aliases": [
+        "Taste",
+        "Kürzel",
+        "kbd",
+        "Tastatur"
+      ],
+      "component": "Kbd"
+    },
+    {
+      "id": "kiste/table",
+      "group": "content",
+      "kind": "table",
+      "name": "Table",
+      "de": "Tabelle",
+      "summary": "Tabelle mit Mono-Kopf, Zahlen rechtsbündig, gestreift, Hover, gerahmt, dicht und mit haftendem Kopf im eigenen Rollfeld; gewählte Zeilen als Tintenfläche.",
+      "aliases": [
+        "Tabelle",
+        "table",
+        "Raster"
+      ],
+      "component": "Table"
+    },
+    {
+      "id": "kiste/figure",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure",
+      "de": "Abbildung",
+      "summary": "Bild eingepasst im Rahmen auf Papier tief in 4:3, 1:1, 16:9 oder 21:9 mit Unterschrift und Herkunft darunter.",
+      "aliases": [
+        "Abbildung",
+        "Bild",
+        "figure",
+        "Foto"
+      ],
+      "component": "Figure"
+    }
+  ]
+}

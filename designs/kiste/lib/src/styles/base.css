@@ -1,0 +1,447 @@
+/* Kiste - Grundstile und Hilfsklassen (Vorgabe 1.1, 1.6, 1.11, 1.13, A1 bis A4, B1, B2, B14 bis B17).
+   Fokus zeigt sich nie als Ring, Outline, Schein oder farbiger Rand, sondern als Fläche und Schrift (1.13):
+   an Tasten, Reitern, Kacheln und Zeilen als Messingfläche mit Schrift --ki-auf-messing, auf einer Tintenfläche als
+   --ki-tinte-weich mit --ki-auf-tinte, in Feldern als Feldgrund --ki-messing-flaeche. Wahl ist eine Tintenfläche.
+   Gesperrtes reagiert nicht (kein Hover, kein Druck) und nennt seinen Grund sichtbar (DisabledReason). */
+@layer base {
+  html {
+    background: var(--ki-papier);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--ki-schrift-text);
+    font-size: var(--ki-schrift);
+    line-height: var(--ki-zeilenhoehe);
+    color: var(--ki-tinte);
+    background: var(--ki-papier);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Thema an einem Teilbaum: eigene Schrift- und Grundfarbe */
+  .ki-hell,
+  .ki-dunkel {
+    color: var(--ki-tinte);
+  }
+  /* 1.6 Titel: Titelschrift mit Achsen SOFT 30, WONK 0, 400, leicht enger, Zeilenhöhe 1,15 */
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    font-family: var(--ki-schrift-titel);
+    font-variation-settings: var(--ki-titel-achsen);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+  }
+  p {
+    margin: 0;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+    letter-spacing: inherit;
+    max-width: 100%;
+  }
+  /* Kein Systemring: jedes Bedienteil zeigt seinen Fokus selbst als Fläche (1.13) */
+  :focus-visible {
+    outline: none;
+  }
+  /* Verweise ohne eigenes Bauteil: Fokus als Messingfläche */
+  a:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+  ::selection {
+    background: var(--ki-messing-flaeche);
+    color: var(--ki-tinte);
+  }
+}
+
+/* 0.2 Bilder werden nie beschnitten, immer eingepasst. Ungeschichtet und mit [src], damit die Regel auch gegen die
+   eigenen Regeln eines eingesetzten Bildbausteins gewinnt. */
+.ki-einpassen :is(img, video)[src] {
+  object-fit: contain;
+}
+
+/* ---------- 1.6 Typografische Muster ---------- */
+@utility ki-titelschrift {
+  font-family: var(--ki-schrift-titel);
+  font-variation-settings: var(--ki-titel-achsen);
+  letter-spacing: -0.01em;
+}
+/* Beschriftung in Großbuchstaben (Work Sans): .h-feld-name, .r-feld-name */
+@utility ki-beschriftung {
+  font-size: var(--ki-schrift-winzig);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ki-tinte-leise);
+}
+/* Beschriftung in Großbuchstaben (Mono): Abschnittszahl, Navigationsgruppe, Flächentitel */
+@utility ki-etikett {
+  font-family: var(--ki-schrift-code);
+  font-size: var(--ki-schrift-winzig);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ki-tinte-leise);
+}
+/* Zahl: Tabellenziffern in der jeweiligen Schrift */
+@utility ki-zahl {
+  font-variant-numeric: tabular-nums;
+}
+/* Wert einer Eigenschaft: 600 in --ki-wert */
+@utility ki-wert {
+  font-weight: 600;
+  color: var(--ki-wert);
+}
+@utility ki-leise {
+  color: var(--ki-tinte-leise);
+}
+@utility ki-klein {
+  font-size: var(--ki-schrift-klein);
+}
+
+/* ---------- Karoraster (h-huelle:12-15, r-huelle:12-15): Papier mit Linien alle 32 px ---------- */
+@utility ki-karo {
+  background-color: var(--ki-papier);
+  background-image:
+    linear-gradient(var(--ki-raster-linie) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ki-raster-linie) 1px, transparent 1px);
+  background-size: var(--ki-raster-weite) var(--ki-raster-weite);
+}
+
+/* ---------- Gemeinsames Verhalten aller Tasten ----------
+   Druck: am Handy schrumpft die Taste auf 0,98 (--ki-druck), am Rechner nicht, bei verringerter Bewegung nie.
+   Gesperrt: Deckkraft 0,45, kein Zeiger, kein Hover, kein Druck (1.13). */
+@utility ki-taste {
+  transition:
+    transform var(--ki-dauer),
+    background-color var(--ki-dauer),
+    color var(--ki-dauer),
+    border-color var(--ki-dauer);
+  &:active:not(:disabled, [aria-disabled='true']) {
+    transform: scale(var(--ki-druck));
+  }
+  &:disabled,
+  &[aria-disabled='true'] {
+    pointer-events: none;
+    cursor: default;
+  }
+  /* lädt: gesperrt, aber nicht verblasst (der Lader zeigt den Zustand) */
+  &:disabled:not([aria-busy='true']),
+  &[aria-disabled='true']:not([aria-busy='true']) {
+    opacity: 0.45;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+/* ---------- B1, C1 Knopf: Arten mit Hover und Fokus in einer Regel ----------
+   Fokus steht nach Hover, damit er auch beim Überfahren sichtbar bleibt. */
+@utility ki-knopf-standard {
+  border-color: var(--ki-feld-rand);
+  background-color: var(--ki-papier);
+  color: var(--ki-tinte);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-weich);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+/* primaer: Tintenfläche, Hover --ki-tinte-weich (Quelle), Fokus --ki-tinte-weich (1.13) */
+@utility ki-knopf-tinte {
+  border-color: transparent;
+  background-color: var(--ki-tinte);
+  color: var(--ki-auf-tinte);
+  &:hover:not(:disabled, [aria-disabled='true']),
+  &:focus-visible {
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+/* messing: Rand durchsichtig (1.15), Hover etwas heller, Fokus --ki-tinte-weich mit Papierschrift */
+@utility ki-knopf-messing {
+  border-color: transparent;
+  background-color: var(--ki-messing);
+  color: var(--ki-auf-messing);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    filter: brightness(1.06);
+  }
+  &:focus-visible {
+    filter: none;
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+/* still: durchsichtig, Schrift --ki-tinte-weich; Hover --ki-papier-tief mit Tinte */
+@utility ki-knopf-still {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--ki-tinte-weich);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-tief);
+    color: var(--ki-tinte);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+/* gefahr (1.15): Rand neutral, Fläche Ochsenblut getönt, Schrift Ochsenblut 600; Hover 14 % kräftiger;
+   Fokus als volle Ochsenblutfläche, damit die Gefahr im Fokus sichtbar bleibt */
+@utility ki-knopf-gefahr {
+  border-color: var(--ki-feld-rand);
+  background-color: var(--ki-ochsenblut-flaeche);
+  color: var(--ki-ochsenblut);
+  font-weight: 600;
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-gefahr-hover);
+  }
+  &:focus-visible {
+    border-color: transparent;
+    background-color: var(--ki-ochsenblut);
+    color: var(--ki-auf-ochsenblut);
+  }
+}
+/* gedrückt, gewählt, an (aria-pressed, aktiv): Tintenfläche 600 (1.13 Wahl), Fokus --ki-tinte-weich */
+@utility ki-knopf-gedrueckt {
+  border-color: transparent;
+  background-color: var(--ki-tinte);
+  color: var(--ki-auf-tinte);
+  font-weight: 600;
+  &:hover:not(:disabled, [aria-disabled='true']),
+  &:focus-visible {
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+
+/* auf einer Tintenfläche (Auswahlleiste C27, Abspielleiste, Ersatz 1.15): ohne Rand, Fläche --ki-auf-tinte-flaeche,
+   Schrift --ki-auf-tinte; Hover eine Stufe heller, Fokus --ki-tinte-weich */
+@utility ki-knopf-auf-tinte {
+  border-color: transparent;
+  background-color: var(--ki-auf-tinte-flaeche);
+  color: var(--ki-auf-tinte);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: color-mix(in srgb, var(--ki-auf-tinte) 26%, var(--ki-tinte));
+  }
+  &:focus-visible {
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+/* gedrückt, an auf einer Tintenfläche: Papierfläche mit Tintenschrift 600 (die Wahl kehrt sich um), Fokus Messing auf
+   Tinte mit Tintenschrift */
+@utility ki-knopf-gedrueckt-tinte {
+  border-color: transparent;
+  background-color: var(--ki-auf-tinte);
+  color: var(--ki-tinte);
+  font-weight: 600;
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: color-mix(in srgb, var(--ki-auf-tinte) 86%, var(--ki-tinte));
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing-auf-tinte);
+    color: var(--ki-tinte);
+  }
+}
+
+/* ---------- B2, C2 Symbolknopf ---------- */
+@utility ki-symbol-standard {
+  border-color: var(--ki-papier-linie);
+  background-color: var(--ki-papier-weich);
+  color: var(--ki-tinte-weich);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-tief);
+    color: var(--ki-tinte);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+/* nackt: ohne Fläche und Rand (Kopf, Blatt, Fenster) */
+@utility ki-symbol-nackt {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--ki-tinte-weich);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-tief);
+    color: var(--ki-tinte);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+/* Gehirn-Schalter an: Messingfläche ohne Rand (1.15); Fokus --ki-tinte-weich */
+@utility ki-symbol-messing {
+  border-color: transparent;
+  background-color: var(--ki-messing);
+  color: var(--ki-auf-messing);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    filter: brightness(1.06);
+  }
+  &:focus-visible {
+    filter: none;
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+
+/* ---------- B16, C10 Wahl in der Wahlreihe ---------- */
+@utility ki-wahl {
+  background-color: transparent;
+  color: var(--ki-tinte-weich);
+  font-weight: 500;
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-tief);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+@utility ki-wahl-aktiv {
+  background-color: var(--ki-tinte);
+  color: var(--ki-auf-tinte);
+  font-weight: 600;
+  &:focus-visible {
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+
+/* ---------- B16, C10 Stufen: Minus und Plus ---------- */
+@utility ki-stufe {
+  color: var(--ki-tinte-weich);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-weich);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+
+/* ---------- B17, C21 Halten-Knopf: Ochsenblutfläche, Ring füllt sich als Kegelverlauf nach --ki-stand ---------- */
+@utility ki-halten {
+  border-color: transparent;
+  background-color: var(--ki-ochsenblut);
+  color: var(--ki-auf-ochsenblut);
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+  &:focus-visible {
+    background-color: var(--ki-halten-fokus);
+  }
+}
+@utility ki-halten-ring {
+  flex: none;
+  inline-size: var(--ki-haltering);
+  block-size: var(--ki-haltering);
+  border-radius: 50%;
+  background: conic-gradient(currentColor calc(var(--ki-stand, 0) * 1%), color-mix(in srgb, currentColor 28%, transparent) 0);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - var(--ki-haltering-staerke)), #000 calc(100% - var(--ki-haltering-staerke) + 1px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - var(--ki-haltering-staerke)), #000 calc(100% - var(--ki-haltering-staerke) + 1px));
+}
+
+/* ---------- B14, C19 Pille als Wahl (Filter): Rand neutral, aktiv Tintenfläche ---------- */
+@utility ki-pille-wahl {
+  border-color: var(--ki-papier-linie);
+  background-color: var(--ki-papier);
+  color: var(--ki-tinte-weich);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--ki-papier-tief);
+  }
+  &:focus-visible {
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+@utility ki-pille-wahl-aktiv {
+  border-color: transparent;
+  background-color: var(--ki-tinte);
+  color: var(--ki-auf-tinte);
+  font-weight: 600;
+  &:focus-visible {
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+
+/* ---------- Fokus als Fläche (Hilfen) für Teile ohne eigene Tastenart ---------- */
+/* Zeile, Kachel, Karte, Eintrag: Messingfläche, Schrift und Symbole --ki-auf-messing */
+@utility ki-fokus {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--ki-messing);
+    color: var(--ki-auf-messing);
+  }
+}
+/* Teil auf einer Tintenfläche (gewählt, aktiv): --ki-tinte-weich mit Papierschrift */
+@utility ki-fokus-tinte {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--ki-tinte-weich);
+    color: var(--ki-auf-tinte);
+  }
+}
+/* Feld in Bearbeitung: Rand bleibt --ki-feld-rand, Feldgrund --ki-messing-flaeche, kein Schein */
+@utility ki-fokus-feld {
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    box-shadow: none;
+    border-color: var(--ki-feld-rand);
+    background-color: var(--ki-messing-flaeche);
+  }
+}
+/* dasselbe am Rahmen um ein Feld (Suchfeld mit Symbol, Mengenfeld) */
+@utility ki-fokus-feld-innen {
+  &:focus-within {
+    background-color: var(--ki-messing-flaeche);
+  }
+}
+
+/* ---------- Hilfen ---------- */
+@utility ki-nur-vorleser {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+/* Pfad vorn kürzen: das Ende bleibt sichtbar */
+@utility ki-kuerzen-vorn {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+}
+/* 0.2 Werte brechen an beliebiger Stelle um, statt überzulaufen */
+@utility ki-umbruch {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- B24 Skelett: bei verringerter Bewegung still ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .animate-ki-puls {
+    animation: none;
+  }
+}

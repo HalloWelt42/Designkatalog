@@ -1,0 +1,674 @@
+/*
+ * Kiste - Marken (Design-Tokens), Vorgabe Abschnitt 1 und 5.1, Farbwerte 1:1 aus der Quelle (stil/10-marken.css).
+ * Vorsilbe überall: ki. Rohe Marken heißen --ki-<name>, als Tailwind-Klassen bg-ki-<name>, text-ki-<name> usw.
+ * Hell gilt immer auf :root. Dunkel überschreibt mit .dark (Katalog), data-thema="dunkel" (App, Quelle) oder
+ * data-schema="dunkel" am Wurzelelement. .ki-hell und .ki-dunkel setzen ein Thema für einen Teilbaum.
+ * Alle Maße in rem (16 px = 1rem): die Schriftgröße am html (75 bis 200 %) nimmt alles mit.
+ * Die Quelle kennt zwei Oberflächen mit eigenen Maßen (Handy, Rechner). Die Bibliothek führt sie als eine
+ * Größenleiter --ki-* mit drei Belegungen: Telefon, Tablet, Rechner (5.1). Bauteile sprechen nur diese Leiter an.
+ */
+
+@custom-variant dark (&:where(.dark, .dark *, [data-thema='dunkel'], [data-thema='dunkel'] *, [data-schema='dunkel'], [data-schema='dunkel'] *, .ki-dunkel, .ki-dunkel *));
+
+/* ---------- 1.6, 1.8, 1.9, 1.11 Schriften, feste Abstände, Ecken, Raster, Bewegung (in beiden Themen gleich) ---------- */
+:root {
+  --ki-schrift-titel: 'Fraunces Variable', 'Times New Roman', serif;
+  --ki-schrift-text: 'Work Sans Variable', system-ui, sans-serif;
+  --ki-schrift-code: 'JetBrains Mono Variable', 'Courier New', monospace;
+  --ki-titel-achsen: 'SOFT' 30, 'WONK' 0;
+
+  /* 1.8 neutrale Abstandsstufen (4er-Raster); a9 = 48 ist der Rechner-Schritt r-a7 */
+  --ki-a1: 0.25rem;
+  --ki-a2: 0.5rem;
+  --ki-a3: 0.75rem;
+  --ki-a4: 1rem;
+  --ki-a5: 1.25rem;
+  --ki-a6: 1.5rem;
+  --ki-a7: 2rem;
+  --ki-a8: 2.5rem;
+  --ki-a9: 3rem;
+
+  /* 1.9 Ecken */
+  --ki-rund-1: 0.125rem;
+  --ki-rund-2: 0.25rem;
+  --ki-rund-3: 0.5rem;
+  --ki-rund-blatt: 1.5rem;
+  --ki-rund-voll: 999px;
+
+  /* 1.8 Karoraster 32 px */
+  --ki-raster-weite: 2rem;
+
+  /* 1.11 Grunddauer */
+  --ki-dauer: 0.15s;
+
+  /* 1.8 feste Spalten und Breiten der Rechner-Oberfläche */
+  --ki-leiste: 13rem;
+  --ki-leiste-zu: 3.5rem;
+  --ki-mitte: 18.75rem;
+  --ki-anfasser: 0.4375rem;
+  --ki-seite: 17.5rem;
+  --ki-breite: 73.75rem;
+}
+
+/* ---------- 5.1 Größenleiter: Rechner (ab 1024 px, Vorgabe r-masse) ---------- */
+:root {
+  --ki-schrift-winzig: 0.6875rem;
+  --ki-schrift-klein: 0.8125rem;
+  --ki-schrift: 0.9375rem;
+  --ki-schrift-feld: 0.9375rem;
+  --ki-schrift-gross: 1.0625rem;
+  --ki-titel-3: 1.0625rem;
+  --ki-titel-2: 1.3125rem;
+  --ki-titel: 2.375rem;
+  --ki-zahl: 2rem;
+  --ki-zeilenhoehe: 1.5;
+
+  --ki-icon-klein: 0.75rem;
+  --ki-icon: 0.875rem;
+  --ki-icon-gross: 1.125rem;
+  --ki-icon-riesig: 2.25rem;
+
+  /* Bedienhöhen: Knopf und Feld 34, klein 28, Hauptknopf gleich dem Knopf */
+  --ki-griff: 2.125rem;
+  --ki-griff-klein: 1.75rem;
+  --ki-haupt: 2.125rem;
+  --ki-z-mass: 2.125rem;
+  --ki-seitenrand: 2rem;
+
+  /* Knopf (C1): 13 px 500, Innenrand 16, klein 12, Symbol 14, Zeilenhöhe 1, kein Druck-Schrumpf */
+  --ki-knopf-schrift: 0.8125rem;
+  --ki-knopf-innen: 1rem;
+  --ki-knopf-klein-innen: 0.75rem;
+  --ki-knopf-icon: 0.875rem;
+  --ki-knopf-zeile: 1;
+  --ki-druck: 1;
+
+  /* Wahlreihe (C10): Schiene 2 px Innenrand und Lücke, Ecke 4, Wahl Ecke 2, Innenrand 12 */
+  --ki-wahlreihe-innen: 0.125rem;
+  --ki-wahlreihe-rund: 0.25rem;
+  --ki-wahl-rund: 0.125rem;
+  --ki-wahl-innen: 0.75rem;
+
+  /* Stufen (C10): Wert mindestens 48 breit, Grundschrift */
+  --ki-stufen-wert: 3rem;
+  --ki-stufen-schrift: 0.9375rem;
+
+  /* Halten (C21): Knopfgröße, Ring 16 px, 3 px stark, Schrift klein */
+  --ki-halten-schrift: 0.8125rem;
+  --ki-haltering: 1rem;
+  --ki-haltering-staerke: 0.25rem;
+
+  /* Pille (C19) 24 hoch, Lücke 4; Zustand (C20) 24 hoch, Innenrand 8, Symbol 12; Leuchte 9 */
+  --ki-pille: 1.5rem;
+  --ki-pille-luecke: 0.25rem;
+  --ki-zustand: 1.5rem;
+  --ki-zustand-innen: 0.5rem;
+  --ki-zustand-icon: 0.75rem;
+  --ki-leuchte: 0.5625rem;
+  --ki-zeichen: 1.5rem;
+
+  /* Kachel (C16): mindestens 108 hoch, Innenrand 16, Lücke 12 */
+  --ki-kachel: 6.75rem;
+  --ki-kachel-innen: 1rem;
+  --ki-kachel-luecke: 0.75rem;
+
+  /* Abschnitt (C18): Kopf 34 hoch */
+  --ki-abschnitt-kopf: 2.125rem;
+}
+
+/* ---------- 5.1 Größenleiter: Tablet (600 bis 1023 px, eigene Fassung 5.3, Tippflächen 44) ---------- */
+@media (min-width: 600px) and (max-width: 1023px) {
+  :root {
+    --ki-schrift-winzig: 0.75rem;
+    --ki-schrift-klein: 0.875rem;
+    --ki-schrift: 1rem;
+    --ki-schrift-feld: 1rem;
+    --ki-schrift-gross: 1.125rem;
+    --ki-titel-3: 1.125rem;
+    --ki-titel-2: 1.375rem;
+    --ki-titel: 2.25rem;
+    --ki-zahl: 2rem;
+    --ki-zeilenhoehe: 1.45;
+    --ki-icon-klein: 1rem;
+    --ki-icon: 1.125rem;
+    --ki-icon-gross: 1.375rem;
+    --ki-icon-riesig: 2.5rem;
+    --ki-griff: 2.75rem;
+    --ki-griff-klein: 2.75rem;
+    --ki-haupt: 3rem;
+    --ki-z-mass: 2.5rem;
+    --ki-seitenrand: 1.5rem;
+    --ki-knopf-schrift: 1rem;
+    --ki-knopf-innen: 1.25rem;
+    --ki-knopf-klein-innen: 1rem;
+    --ki-knopf-icon: 1rem;
+    --ki-knopf-zeile: 1.2;
+    --ki-druck: 0.98;
+    --ki-wahlreihe-innen: 0.25rem;
+    --ki-wahlreihe-rund: 0.5rem;
+    --ki-wahl-rund: 0.25rem;
+    --ki-wahl-innen: 0.5rem;
+    --ki-stufen-wert: 4.5rem;
+    --ki-stufen-schrift: 1.125rem;
+    --ki-halten-schrift: 1.125rem;
+    --ki-haltering: 1.75rem;
+    --ki-haltering-staerke: 0.3125rem;
+    --ki-pille: 2rem;
+    --ki-pille-luecke: 0.5rem;
+    --ki-zustand: 1.75rem;
+    --ki-zustand-innen: 0.75rem;
+    --ki-zustand-icon: 1em;
+    --ki-leuchte: 0.625rem;
+    --ki-zeichen: 1.75rem;
+    --ki-kachel: 6rem;
+    --ki-kachel-innen: 0.75rem;
+    --ki-kachel-luecke: 0.5rem;
+    --ki-abschnitt-kopf: 0;
+  }
+}
+
+/* ---------- 5.1 Größenleiter: Telefon (bis 599 px, Vorgabe h-masse: Berührflächen ab 44, Feldschrift ab 16) ---------- */
+@media (max-width: 599px) {
+  :root {
+    --ki-schrift-winzig: 0.75rem;
+    --ki-schrift-klein: 0.875rem;
+    --ki-schrift: 1rem;
+    --ki-schrift-feld: 1rem;
+    --ki-schrift-gross: 1.125rem;
+    --ki-titel-3: 1.125rem;
+    --ki-titel-2: 1.375rem;
+    --ki-titel: 2rem;
+    --ki-zahl: 2.125rem;
+    --ki-zeilenhoehe: 1.45;
+    --ki-icon-klein: 1rem;
+    --ki-icon: 1.25rem;
+    --ki-icon-gross: 1.5rem;
+    --ki-icon-riesig: 2.5rem;
+    --ki-griff: 3rem;
+    --ki-griff-klein: 2.75rem;
+    --ki-haupt: 3.5rem;
+    --ki-z-mass: 2.75rem;
+    --ki-seitenrand: 1rem;
+    --ki-knopf-schrift: 1rem;
+    --ki-knopf-innen: 1.25rem;
+    --ki-knopf-klein-innen: 1rem;
+    --ki-knopf-icon: 1rem;
+    --ki-knopf-zeile: 1.2;
+    --ki-druck: 0.98;
+    --ki-wahlreihe-innen: 0.25rem;
+    --ki-wahlreihe-rund: 0.5rem;
+    --ki-wahl-rund: 0.25rem;
+    --ki-wahl-innen: 0.5rem;
+    --ki-stufen-wert: 4.5rem;
+    --ki-stufen-schrift: 1.125rem;
+    --ki-halten-schrift: 1.125rem;
+    --ki-haltering: 1.75rem;
+    --ki-haltering-staerke: 0.3125rem;
+    --ki-pille: 2rem;
+    --ki-pille-luecke: 0.5rem;
+    --ki-zustand: 1.75rem;
+    --ki-zustand-innen: 0.75rem;
+    --ki-zustand-icon: 1em;
+    --ki-leuchte: 0.625rem;
+    --ki-zeichen: 1.75rem;
+    --ki-kachel: 6rem;
+    --ki-kachel-innen: 0.75rem;
+    --ki-kachel-luecke: 0.5rem;
+    --ki-abschnitt-kopf: 0;
+  }
+}
+
+/* 5.1 grober Zeiger am Rechner: Bedienhöhen auf die Tablet-Stufe (Tippflächen 44) */
+@media (pointer: coarse) and (min-width: 1024px) {
+  :root {
+    --ki-griff: 2.75rem;
+    --ki-griff-klein: 2.75rem;
+    --ki-haupt: 3rem;
+    --ki-pille: 2rem;
+  }
+}
+
+/* Gleiche Belegung über das Merkmal der App (data-oberflaeche) am Wurzelelement oder an einem Teilbaum,
+   damit beide Oberflächen nebeneinander zu sehen sind. Steht nach den Breitenabfragen und gewinnt daher. */
+[data-oberflaeche='rechner'] {
+  --ki-schrift-winzig: 0.6875rem;
+  --ki-schrift-klein: 0.8125rem;
+  --ki-schrift: 0.9375rem;
+  --ki-schrift-feld: 0.9375rem;
+  --ki-schrift-gross: 1.0625rem;
+  --ki-titel-3: 1.0625rem;
+  --ki-titel-2: 1.3125rem;
+  --ki-titel: 2.375rem;
+  --ki-zahl: 2rem;
+  --ki-zeilenhoehe: 1.5;
+  --ki-icon-klein: 0.75rem;
+  --ki-icon: 0.875rem;
+  --ki-icon-gross: 1.125rem;
+  --ki-icon-riesig: 2.25rem;
+  --ki-griff: 2.125rem;
+  --ki-griff-klein: 1.75rem;
+  --ki-haupt: 2.125rem;
+  --ki-z-mass: 2.125rem;
+  --ki-seitenrand: 2rem;
+  --ki-knopf-schrift: 0.8125rem;
+  --ki-knopf-innen: 1rem;
+  --ki-knopf-klein-innen: 0.75rem;
+  --ki-knopf-icon: 0.875rem;
+  --ki-knopf-zeile: 1;
+  --ki-druck: 1;
+  --ki-wahlreihe-innen: 0.125rem;
+  --ki-wahlreihe-rund: 0.25rem;
+  --ki-wahl-rund: 0.125rem;
+  --ki-wahl-innen: 0.75rem;
+  --ki-stufen-wert: 3rem;
+  --ki-stufen-schrift: 0.9375rem;
+  --ki-halten-schrift: 0.8125rem;
+  --ki-haltering: 1rem;
+  --ki-haltering-staerke: 0.25rem;
+  --ki-pille: 1.5rem;
+  --ki-pille-luecke: 0.25rem;
+  --ki-zustand: 1.5rem;
+  --ki-zustand-innen: 0.5rem;
+  --ki-zustand-icon: 0.75rem;
+  --ki-leuchte: 0.5625rem;
+  --ki-zeichen: 1.5rem;
+  --ki-kachel: 6.75rem;
+  --ki-kachel-innen: 1rem;
+  --ki-kachel-luecke: 0.75rem;
+  --ki-abschnitt-kopf: 2.125rem;
+}
+[data-oberflaeche='tablet'] {
+  --ki-schrift-winzig: 0.75rem;
+  --ki-schrift-klein: 0.875rem;
+  --ki-schrift: 1rem;
+  --ki-schrift-feld: 1rem;
+  --ki-schrift-gross: 1.125rem;
+  --ki-titel-3: 1.125rem;
+  --ki-titel-2: 1.375rem;
+  --ki-titel: 2.25rem;
+  --ki-zahl: 2rem;
+  --ki-zeilenhoehe: 1.45;
+  --ki-icon-klein: 1rem;
+  --ki-icon: 1.125rem;
+  --ki-icon-gross: 1.375rem;
+  --ki-icon-riesig: 2.5rem;
+  --ki-griff: 2.75rem;
+  --ki-griff-klein: 2.75rem;
+  --ki-haupt: 3rem;
+  --ki-z-mass: 2.5rem;
+  --ki-seitenrand: 1.5rem;
+  --ki-knopf-schrift: 1rem;
+  --ki-knopf-innen: 1.25rem;
+  --ki-knopf-klein-innen: 1rem;
+  --ki-knopf-icon: 1rem;
+  --ki-knopf-zeile: 1.2;
+  --ki-druck: 0.98;
+  --ki-wahlreihe-innen: 0.25rem;
+  --ki-wahlreihe-rund: 0.5rem;
+  --ki-wahl-rund: 0.25rem;
+  --ki-wahl-innen: 0.5rem;
+  --ki-stufen-wert: 4.5rem;
+  --ki-stufen-schrift: 1.125rem;
+  --ki-halten-schrift: 1.125rem;
+  --ki-haltering: 1.75rem;
+  --ki-haltering-staerke: 0.3125rem;
+  --ki-pille: 2rem;
+  --ki-pille-luecke: 0.5rem;
+  --ki-zustand: 1.75rem;
+  --ki-zustand-innen: 0.75rem;
+  --ki-zustand-icon: 1em;
+  --ki-leuchte: 0.625rem;
+  --ki-zeichen: 1.75rem;
+  --ki-kachel: 6rem;
+  --ki-kachel-innen: 0.75rem;
+  --ki-kachel-luecke: 0.5rem;
+  --ki-abschnitt-kopf: 0;
+}
+[data-oberflaeche='handy'] {
+  --ki-schrift-winzig: 0.75rem;
+  --ki-schrift-klein: 0.875rem;
+  --ki-schrift: 1rem;
+  --ki-schrift-feld: 1rem;
+  --ki-schrift-gross: 1.125rem;
+  --ki-titel-3: 1.125rem;
+  --ki-titel-2: 1.375rem;
+  --ki-titel: 2rem;
+  --ki-zahl: 2.125rem;
+  --ki-zeilenhoehe: 1.45;
+  --ki-icon-klein: 1rem;
+  --ki-icon: 1.25rem;
+  --ki-icon-gross: 1.5rem;
+  --ki-icon-riesig: 2.5rem;
+  --ki-griff: 3rem;
+  --ki-griff-klein: 2.75rem;
+  --ki-haupt: 3.5rem;
+  --ki-z-mass: 2.75rem;
+  --ki-seitenrand: 1rem;
+  --ki-knopf-schrift: 1rem;
+  --ki-knopf-innen: 1.25rem;
+  --ki-knopf-klein-innen: 1rem;
+  --ki-knopf-icon: 1rem;
+  --ki-knopf-zeile: 1.2;
+  --ki-druck: 0.98;
+  --ki-wahlreihe-innen: 0.25rem;
+  --ki-wahlreihe-rund: 0.5rem;
+  --ki-wahl-rund: 0.25rem;
+  --ki-wahl-innen: 0.5rem;
+  --ki-stufen-wert: 4.5rem;
+  --ki-stufen-schrift: 1.125rem;
+  --ki-halten-schrift: 1.125rem;
+  --ki-haltering: 1.75rem;
+  --ki-haltering-staerke: 0.3125rem;
+  --ki-pille: 2rem;
+  --ki-pille-luecke: 0.5rem;
+  --ki-zustand: 1.75rem;
+  --ki-zustand-innen: 0.75rem;
+  --ki-zustand-icon: 1em;
+  --ki-leuchte: 0.625rem;
+  --ki-zeichen: 1.75rem;
+  --ki-kachel: 6rem;
+  --ki-kachel-innen: 0.75rem;
+  --ki-kachel-luecke: 0.5rem;
+  --ki-abschnitt-kopf: 0;
+}
+
+/* 1.11 verringerte Bewegung: kein Druck-Schrumpf */
+@media (prefers-reduced-motion: reduce) {
+  :root,
+  [data-oberflaeche] {
+    --ki-druck: 1;
+  }
+}
+
+/* ---------- 1.2 bis 1.5 Hell ---------- */
+:root,
+.ki-hell {
+  color-scheme: light;
+
+  /* 1.2 Papier und Tinte */
+  --ki-papier: #f5f0e3;
+  --ki-papier-weich: #ede6d3;
+  --ki-papier-tief: #e2d9c2;
+  --ki-papier-linie: #d4cdb8;
+  --ki-raster-linie: #f0ebdd;
+  --ki-tinte: #1a1814;
+  --ki-tinte-weich: #4a433a;
+  --ki-tinte-leise: #665d4f;
+  --ki-tinte-blass: #a39878;
+  --ki-feld-rand: #8c8266;
+
+  /* 1.3 Messing, Moos, Ochsenblut, Werte, Hilfe */
+  --ki-messing: #a67c2e;
+  --ki-messing-schrift: #755619;
+  --ki-messing-weich: #d4b470;
+  --ki-messing-flaeche: #efe3c4;
+  --ki-messing-auf-tinte: #d4b470;
+  --ki-moos: #4a5d3a;
+  --ki-moos-weich: #8ba06e;
+  --ki-moos-flaeche: #e1e7d1;
+  --ki-ochsenblut: #8b2e2e;
+  --ki-ochsenblut-weich: #c67a7a;
+  --ki-ochsenblut-flaeche: #f1ddd3;
+  --ki-wert: #1f3e72;
+  /* Entscheidung zu Frage 11: eigener ruhiger Ton der Werte-Familie, nicht Ochsenblut (6,13 : 1 auf Papier) */
+  --ki-wert-errechnet: #3d5a87;
+  --ki-hilfe: #1b5fa8;
+  --ki-hilfe-weich: #8fb3d9;
+  --ki-hilfe-flaeche: #dce7f0;
+
+  /* 1.4 Schrift auf Flächen, Etikett, Nacht, Bewertung */
+  --ki-auf-tinte: #f5f0e3;
+  --ki-auf-messing: #1a1814;
+  --ki-auf-moos: #f5f0e3;
+  --ki-auf-ochsenblut: #f5f0e3;
+  --ki-auf-hilfe: #f7f9fc;
+  --ki-etikett: #ffffff;
+  --ki-etikett-tinte: #14110d;
+  --ki-nacht: #14110d;
+  --ki-nacht-weich: #26211b;
+  --ki-nacht-linie: #4a4237;
+  --ki-auf-nacht: #f0e8d6;
+  --ki-auf-nacht-leise: #b5aa93;
+  --ki-nutri-a: #038141;
+  --ki-nutri-b: #85bb2f;
+  --ki-nutri-c: #fecb02;
+  --ki-nutri-d: #ee8100;
+  --ki-nutri-e: #e63e11;
+  --ki-nova-1: #00aa00;
+  --ki-nova-2: #ffcc00;
+  --ki-nova-3: #ff6600;
+  --ki-nova-4: #ff0000;
+  --ki-auf-score-hell: #14110d;
+  --ki-auf-score-dunkel: #ffffff;
+  --ki-score-ruhe: #c9c2b0;
+
+  /* 1.5 Schatten, Schleier, Fokus, Glanz */
+  --ki-schatten-hub: 0 1px 0 rgba(26, 24, 20, 0.04), 0 2px 8px rgba(26, 24, 20, 0.06);
+  --ki-schatten-karte: 0 1px 2px rgba(26, 24, 20, 0.05), 0 4px 16px rgba(26, 24, 20, 0.08);
+  --ki-schatten-tief: 0 2px 4px rgba(26, 24, 20, 0.08), 0 12px 32px rgba(26, 24, 20, 0.14);
+  --ki-schleier: rgba(26, 24, 20, 0.45);
+  --ki-fokus: rgba(166, 124, 46, 0.3);
+  --ki-glanz: rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- Dunkel ---------- */
+:root.dark,
+:root[data-thema='dunkel'],
+:root[data-schema='dunkel'],
+.ki-dunkel {
+  color-scheme: dark;
+
+  --ki-papier: #1b1714;
+  --ki-papier-weich: #24201c;
+  --ki-papier-tief: #2a2521;
+  --ki-papier-linie: #3a342c;
+  --ki-raster-linie: #201b18;
+  --ki-tinte: #f0e8d6;
+  --ki-tinte-weich: #d4c9b1;
+  --ki-tinte-leise: #9f947e;
+  --ki-tinte-blass: #6e6554;
+  --ki-feld-rand: #786e5c;
+
+  --ki-messing: #d4a85a;
+  --ki-messing-schrift: #d4a85a;
+  --ki-messing-weich: #80612b;
+  --ki-messing-flaeche: #342a1a;
+  --ki-messing-auf-tinte: #755619;
+  --ki-moos: #8ba06e;
+  --ki-moos-weich: #4a5d3a;
+  --ki-moos-flaeche: #232b1d;
+  --ki-ochsenblut: #c67a7a;
+  --ki-ochsenblut-weich: #8b2e2e;
+  --ki-ochsenblut-flaeche: #3a2220;
+  --ki-wert: #a7c2e8;
+  --ki-wert-errechnet: #8aa3c6;
+  --ki-hilfe: #7fb2f0;
+  --ki-hilfe-weich: #3b5f8a;
+  --ki-hilfe-flaeche: #1d2a3a;
+
+  --ki-auf-tinte: #1b1714;
+  --ki-auf-messing: #1b1714;
+  --ki-auf-moos: #1b1714;
+  --ki-auf-ochsenblut: #1b1714;
+  --ki-auf-hilfe: #14110d;
+  --ki-score-ruhe: #4a4237;
+
+  --ki-schatten-hub: 0 1px 0 rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.4);
+  --ki-schatten-karte: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 16px rgba(0, 0, 0, 0.5);
+  --ki-schatten-tief: 0 2px 4px rgba(0, 0, 0, 0.5), 0 12px 32px rgba(0, 0, 0, 0.7);
+  --ki-schleier: rgba(0, 0, 0, 0.6);
+  --ki-fokus: rgba(212, 168, 90, 0.35);
+  --ki-glanz: rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- 1.3 Bedeutungsmarken und abgeleitete Flächen ----------
+   Sie zeigen nur auf Farbfamilien. Sie stehen an jedem Themaselektor, damit sie in einem Teilbaum (.ki-dunkel unter
+   Hell, .ki-hell unter Dunkel) mit den Werten dieses Teilbaums rechnen. */
+:root,
+.ki-hell,
+:root.dark,
+:root[data-thema='dunkel'],
+:root[data-schema='dunkel'],
+.ki-dunkel {
+  --ki-gut: var(--ki-moos);
+  --ki-gut-weich: var(--ki-moos-weich);
+  --ki-gut-flaeche: var(--ki-moos-flaeche);
+  --ki-warn: var(--ki-messing-schrift);
+  --ki-warn-weich: var(--ki-messing-weich);
+  --ki-warn-flaeche: var(--ki-messing-flaeche);
+  --ki-gefahr: var(--ki-ochsenblut);
+  --ki-gefahr-weich: var(--ki-ochsenblut-weich);
+  --ki-gefahr-flaeche: var(--ki-ochsenblut-flaeche);
+
+  /* 1.15 Ersatz: Gefahrknopf beim Überfahren (14 % Ochsenblut in seiner Fläche) */
+  --ki-gefahr-hover: color-mix(in srgb, var(--ki-ochsenblut) 14%, var(--ki-ochsenblut-flaeche));
+  /* Ergänzung: Halten-Knopf im Fokus, Ochsenblut eine Stufe zur Tinte hin (keine Messingfläche, die Gefahr bleibt sichtbar) */
+  --ki-halten-fokus: color-mix(in srgb, var(--ki-ochsenblut) 72%, var(--ki-tinte));
+  /* 1.15 Knöpfe auf Tintenfläche (Auswahlleiste): 14 % Papierschrift in der Tinte */
+  --ki-auf-tinte-flaeche: color-mix(in srgb, var(--ki-auf-tinte) 14%, var(--ki-tinte));
+}
+
+/* ---------- Tailwind-Klassen aus den Marken (Vorgabe 0.3) ---------- */
+@theme inline {
+  --font-sans: var(--ki-schrift-text);
+  --font-serif: var(--ki-schrift-titel);
+  --font-mono: var(--ki-schrift-code);
+  --font-ki-titel: var(--ki-schrift-titel);
+  --font-ki-text: var(--ki-schrift-text);
+  --font-ki-code: var(--ki-schrift-code);
+
+  --color-ki-papier: var(--ki-papier);
+  --color-ki-papier-weich: var(--ki-papier-weich);
+  --color-ki-papier-tief: var(--ki-papier-tief);
+  --color-ki-papier-linie: var(--ki-papier-linie);
+  --color-ki-raster-linie: var(--ki-raster-linie);
+  --color-ki-tinte: var(--ki-tinte);
+  --color-ki-tinte-weich: var(--ki-tinte-weich);
+  --color-ki-tinte-leise: var(--ki-tinte-leise);
+  --color-ki-tinte-blass: var(--ki-tinte-blass);
+  --color-ki-feld-rand: var(--ki-feld-rand);
+  --color-ki-messing: var(--ki-messing);
+  --color-ki-messing-schrift: var(--ki-messing-schrift);
+  --color-ki-messing-weich: var(--ki-messing-weich);
+  --color-ki-messing-flaeche: var(--ki-messing-flaeche);
+  --color-ki-messing-auf-tinte: var(--ki-messing-auf-tinte);
+  --color-ki-moos: var(--ki-moos);
+  --color-ki-moos-weich: var(--ki-moos-weich);
+  --color-ki-moos-flaeche: var(--ki-moos-flaeche);
+  --color-ki-ochsenblut: var(--ki-ochsenblut);
+  --color-ki-ochsenblut-weich: var(--ki-ochsenblut-weich);
+  --color-ki-ochsenblut-flaeche: var(--ki-ochsenblut-flaeche);
+  --color-ki-wert: var(--ki-wert);
+  --color-ki-wert-errechnet: var(--ki-wert-errechnet);
+  --color-ki-hilfe: var(--ki-hilfe);
+  --color-ki-hilfe-weich: var(--ki-hilfe-weich);
+  --color-ki-hilfe-flaeche: var(--ki-hilfe-flaeche);
+  --color-ki-auf-tinte: var(--ki-auf-tinte);
+  --color-ki-auf-messing: var(--ki-auf-messing);
+  --color-ki-auf-moos: var(--ki-auf-moos);
+  --color-ki-auf-ochsenblut: var(--ki-auf-ochsenblut);
+  --color-ki-auf-hilfe: var(--ki-auf-hilfe);
+  --color-ki-auf-tinte-flaeche: var(--ki-auf-tinte-flaeche);
+  --color-ki-etikett: var(--ki-etikett);
+  --color-ki-etikett-tinte: var(--ki-etikett-tinte);
+  --color-ki-nacht: var(--ki-nacht);
+  --color-ki-nacht-weich: var(--ki-nacht-weich);
+  --color-ki-nacht-linie: var(--ki-nacht-linie);
+  --color-ki-auf-nacht: var(--ki-auf-nacht);
+  --color-ki-auf-nacht-leise: var(--ki-auf-nacht-leise);
+  --color-ki-nutri-a: var(--ki-nutri-a);
+  --color-ki-nutri-b: var(--ki-nutri-b);
+  --color-ki-nutri-c: var(--ki-nutri-c);
+  --color-ki-nutri-d: var(--ki-nutri-d);
+  --color-ki-nutri-e: var(--ki-nutri-e);
+  --color-ki-nova-1: var(--ki-nova-1);
+  --color-ki-nova-2: var(--ki-nova-2);
+  --color-ki-nova-3: var(--ki-nova-3);
+  --color-ki-nova-4: var(--ki-nova-4);
+  --color-ki-auf-score-hell: var(--ki-auf-score-hell);
+  --color-ki-auf-score-dunkel: var(--ki-auf-score-dunkel);
+  --color-ki-score-ruhe: var(--ki-score-ruhe);
+  --color-ki-schleier: var(--ki-schleier);
+  --color-ki-gut: var(--ki-gut);
+  --color-ki-gut-weich: var(--ki-gut-weich);
+  --color-ki-gut-flaeche: var(--ki-gut-flaeche);
+  --color-ki-warn: var(--ki-warn);
+  --color-ki-warn-weich: var(--ki-warn-weich);
+  --color-ki-warn-flaeche: var(--ki-warn-flaeche);
+  --color-ki-gefahr: var(--ki-gefahr);
+  --color-ki-gefahr-weich: var(--ki-gefahr-weich);
+  --color-ki-gefahr-flaeche: var(--ki-gefahr-flaeche);
+  --color-ki-gefahr-hover: var(--ki-gefahr-hover);
+  --color-ki-halten-fokus: var(--ki-halten-fokus);
+
+  /* 1.7 Schriftgrade der Größenleiter: text-ki-klein, text-ki-titel-2 ... */
+  --text-ki-winzig: var(--ki-schrift-winzig);
+  --text-ki-klein: var(--ki-schrift-klein);
+  --text-ki-grund: var(--ki-schrift);
+  --text-ki-feld: var(--ki-schrift-feld);
+  --text-ki-gross: var(--ki-schrift-gross);
+  --text-ki-titel-3: var(--ki-titel-3);
+  --text-ki-titel-2: var(--ki-titel-2);
+  --text-ki-titel: var(--ki-titel);
+  --text-ki-zahl: var(--ki-zahl);
+  --text-ki-icon-klein: var(--ki-icon-klein);
+  --text-ki-icon: var(--ki-icon);
+  --text-ki-icon-gross: var(--ki-icon-gross);
+  --text-ki-icon-riesig: var(--ki-icon-riesig);
+  --text-ki-knopf: var(--ki-knopf-schrift);
+  --text-ki-knopf-icon: var(--ki-knopf-icon);
+  --text-ki-stufen: var(--ki-stufen-schrift);
+  --text-ki-halten: var(--ki-halten-schrift);
+  --text-ki-zustand-icon: var(--ki-zustand-icon);
+
+  /* 1.8 Bedienhöhen und Maße der Größenleiter: h-ki-griff, size-ki-griff-klein, px-ki-knopf-innen ... */
+  --spacing-ki-griff: var(--ki-griff);
+  --spacing-ki-griff-klein: var(--ki-griff-klein);
+  --spacing-ki-haupt: var(--ki-haupt);
+  --spacing-ki-z-mass: var(--ki-z-mass);
+  --spacing-ki-seitenrand: var(--ki-seitenrand);
+  --spacing-ki-knopf-innen: var(--ki-knopf-innen);
+  --spacing-ki-knopf-klein-innen: var(--ki-knopf-klein-innen);
+  --spacing-ki-wahlreihe-innen: var(--ki-wahlreihe-innen);
+  --spacing-ki-wahl-innen: var(--ki-wahl-innen);
+  --spacing-ki-stufen-wert: var(--ki-stufen-wert);
+  --spacing-ki-haltering: var(--ki-haltering);
+  --spacing-ki-pille: var(--ki-pille);
+  --spacing-ki-pille-luecke: var(--ki-pille-luecke);
+  --spacing-ki-zustand: var(--ki-zustand);
+  --spacing-ki-zustand-innen: var(--ki-zustand-innen);
+  --spacing-ki-leuchte: var(--ki-leuchte);
+  --spacing-ki-zeichen: var(--ki-zeichen);
+  --spacing-ki-kachel: var(--ki-kachel);
+  --spacing-ki-kachel-innen: var(--ki-kachel-innen);
+  --spacing-ki-kachel-luecke: var(--ki-kachel-luecke);
+  --spacing-ki-abschnitt-kopf: var(--ki-abschnitt-kopf);
+  --spacing-ki-leiste: var(--ki-leiste);
+  --spacing-ki-leiste-zu: var(--ki-leiste-zu);
+  --spacing-ki-mitte: var(--ki-mitte);
+  --spacing-ki-seite: var(--ki-seite);
+  --spacing-ki-breite: var(--ki-breite);
+
+  --radius-ki-1: var(--ki-rund-1);
+  --radius-ki-2: var(--ki-rund-2);
+  --radius-ki-3: var(--ki-rund-3);
+  --radius-ki-blatt: var(--ki-rund-blatt);
+  --radius-ki-voll: var(--ki-rund-voll);
+  --radius-ki-wahlreihe: var(--ki-wahlreihe-rund);
+  --radius-ki-wahl: var(--ki-wahl-rund);
+
+  --shadow-ki-hub: var(--ki-schatten-hub);
+  --shadow-ki-karte: var(--ki-schatten-karte);
+  --shadow-ki-tief: var(--ki-schatten-tief);
+
+  --spacing: 0.25rem;
+
+  /* B24 Skelett: Puls 1,4 s */
+  --animate-ki-puls: ki-puls 1.4s ease-in-out infinite;
+}
+
+@keyframes ki-puls {
+  50% {
+    opacity: 0.55;
+  }
+}

@@ -1,0 +1,86 @@
+/* Kiste - Marken der Gruppe actions für Verweis und Hilfepunkt (Vorgabe B9, C9, 5.1).
+   Belegung wie styles/theme.css: Rechner auf :root, Tablet und Telefon per Breite, danach über data-oberflaeche. */
+
+/* Rechner: Hilfepunkt 18 rund ohne Außenrand, Verweis 13 px ohne Mindesthöhe */
+:root {
+  --ki-hilfepunkt: 1.125rem;
+  --ki-hilfepunkt-rand: 0rem;
+  --ki-verweis-hoehe: 0rem;
+  --ki-verweis-schrift: 0.8125rem;
+  /* gestapelter Knopf (Mengenknöpfe): am Rechner eine Zeile wie der kleine Knopf */
+  --ki-stapel-richtung: row;
+  --ki-stapel-hoehe: 1.75rem;
+  --ki-stapel-luecke: 0.5rem;
+  --ki-stapel-innen-x: 0.75rem;
+}
+/* Tablet und Telefon: Hilfepunkt 44 x 44 Tippfläche, Platz in der Zeile nur das Zeichen (Außenrand -12);
+   Verweis mindestens 44 hoch in Grundschrift */
+@media (max-width: 1023px) {
+  :root {
+    --ki-hilfepunkt: 2.75rem;
+    --ki-hilfepunkt-rand: -0.75rem;
+    --ki-verweis-hoehe: 2.75rem;
+    --ki-verweis-schrift: 1rem;
+  }
+}
+@media (min-width: 600px) and (max-width: 1023px) {
+  :root {
+    --ki-stapel-richtung: row;
+    --ki-stapel-hoehe: 2.75rem;
+    --ki-stapel-luecke: 0.5rem;
+    --ki-stapel-innen-x: 1rem;
+  }
+}
+/* Telefon: Symbol über dem Wort, 64 hoch (B18 .h-mengenknopf) */
+@media (max-width: 599px) {
+  :root {
+    --ki-stapel-richtung: column;
+    --ki-stapel-hoehe: 4rem;
+    --ki-stapel-luecke: 0.25rem;
+    --ki-stapel-innen-x: 0.25rem;
+  }
+}
+@media (pointer: coarse) and (min-width: 1024px) {
+  :root {
+    --ki-stapel-hoehe: 2.75rem;
+    --ki-hilfepunkt: 2.75rem;
+    --ki-hilfepunkt-rand: -0.75rem;
+    --ki-verweis-hoehe: 2.75rem;
+  }
+}
+[data-oberflaeche='rechner'] {
+  --ki-hilfepunkt: 1.125rem;
+  --ki-hilfepunkt-rand: 0rem;
+  --ki-verweis-hoehe: 0rem;
+  --ki-verweis-schrift: 0.8125rem;
+  --ki-stapel-richtung: row;
+  --ki-stapel-hoehe: 1.75rem;
+  --ki-stapel-luecke: 0.5rem;
+  --ki-stapel-innen-x: 0.75rem;
+}
+[data-oberflaeche='tablet'],
+[data-oberflaeche='handy'] {
+  --ki-hilfepunkt: 2.75rem;
+  --ki-hilfepunkt-rand: -0.75rem;
+  --ki-verweis-hoehe: 2.75rem;
+  --ki-verweis-schrift: 1rem;
+}
+[data-oberflaeche='tablet'] {
+  --ki-stapel-richtung: row;
+  --ki-stapel-hoehe: 2.75rem;
+  --ki-stapel-luecke: 0.5rem;
+  --ki-stapel-innen-x: 1rem;
+}
+[data-oberflaeche='handy'] {
+  --ki-stapel-richtung: column;
+  --ki-stapel-hoehe: 4rem;
+  --ki-stapel-luecke: 0.25rem;
+  --ki-stapel-innen-x: 0.25rem;
+}
+
+@theme inline {
+  --spacing-ki-hilfepunkt: var(--ki-hilfepunkt);
+  --spacing-ki-hilfepunkt-rand: var(--ki-hilfepunkt-rand);
+  --spacing-ki-verweis: var(--ki-verweis-hoehe);
+  --text-ki-verweis: var(--ki-verweis-schrift);
+}

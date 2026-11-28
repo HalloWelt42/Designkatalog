@@ -1,0 +1,191 @@
+{
+  "group": "sections",
+  "elements": [
+    {
+      "id": "kiste/section-head",
+      "group": "sections",
+      "kind": "section",
+      "name": "Section head",
+      "de": "Abschnittskopf",
+      "summary": "Gemeinsamer Kopf der Abschnitte: Überzeile in Messing oder mit Nummer, Titel oder Schauüberschrift in der Titelschrift und Einleitung, links oder mittig, Handlungen rechts.",
+      "aliases": [
+        "Abschnittskopf",
+        "Kopf",
+        "Section header",
+        "Überschrift"
+      ],
+      "component": "SectionHead"
+    },
+    {
+      "id": "kiste/announcement",
+      "group": "sections",
+      "kind": "announcement",
+      "name": "Announcement",
+      "de": "Ankündigungsband",
+      "summary": "Band über die volle Breite für Neues wie eine neue Fassung, auf Messingfläche mit Symbol, Verweis mit Chevron und Schließen; auch neutral, Hilfe oder Gefahr.",
+      "aliases": [
+        "Ankündigung",
+        "Band",
+        "Banner",
+        "Hinweisleiste",
+        "Announcement bar"
+      ],
+      "component": "Announcement"
+    },
+    {
+      "id": "kiste/hero",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero",
+      "de": "Kopfbereich",
+      "summary": "Großer Titelblock auf Karopapier mit Schauüberschrift samt Markenzeichen, Einleitung und zwei Knöpfen; rechts ein Bild ganz eingepasst oder das gedruckte Etikett, schmal untereinander.",
+      "aliases": [
+        "Kopfbereich",
+        "Bühne",
+        "Hero",
+        "Titelblock",
+        "Header"
+      ],
+      "component": "Hero"
+    },
+    {
+      "id": "kiste/marquee",
+      "group": "sections",
+      "kind": "marquee",
+      "name": "Marquee",
+      "de": "Laufband",
+      "summary": "Reihe von Pillen, die nur ohne verringerte Bewegung langsam nach links läuft und beim Überfahren, Fokus oder über Anhalten steht; sonst rollt sie von Hand mit Ausblendmaske.",
+      "aliases": [
+        "Laufband",
+        "Ticker",
+        "Marquee",
+        "Laufschrift"
+      ],
+      "component": "Marquee"
+    },
+    {
+      "id": "kiste/feature-grid",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Feature grid",
+      "de": "Funktionsraster",
+      "summary": "Flächen mit Erscheinungsbild im Farbton, Titel und Satz im Raster ab 16rem je Spalte, alle einer Reihe gleich hoch, wahlweise mit Verweis im Fuß.",
+      "aliases": [
+        "Funktionsraster",
+        "Funktionen",
+        "Features",
+        "Vorteile"
+      ],
+      "component": "FeatureGrid"
+    },
+    {
+      "id": "kiste/logo-cloud",
+      "group": "sections",
+      "kind": "logo-cloud",
+      "name": "Logo cloud",
+      "de": "Logoband",
+      "summary": "Reihe eigener neutraler Zeichen als große Erscheinungsbilder ohne Farbton mit Namen in Mono, mittig umbrechend, ohne fremde Marken.",
+      "aliases": [
+        "Logoband",
+        "Logos",
+        "Zeichen",
+        "Logo cloud",
+        "Partner"
+      ],
+      "component": "LogoCloud"
+    },
+    {
+      "id": "kiste/testimonials",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Testimonials",
+      "de": "Stimmen",
+      "summary": "Abschnitt mit Stimmen aus Haushalten im Raster, Zitat in der Titelschrift und Nutzerbild im Fuß, alle einer Reihe gleich hoch.",
+      "aliases": [
+        "Stimmen",
+        "Erfahrungen",
+        "Testimonials",
+        "Zitate"
+      ],
+      "component": "Testimonials"
+    },
+    {
+      "id": "kiste/pricing",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing",
+      "de": "Preise",
+      "summary": "Stufen nebeneinander als gleich hohe Tafeln mit Wert als Kachelzahl, Merkmalen mit Haken und Knopf; die empfohlene ohne Akzentrand auf weicher Messingfläche mit Schildchen Empfohlen und Hauptknopf.",
+      "aliases": [
+        "Preise",
+        "Stufen",
+        "Tarife",
+        "Pricing",
+        "Pläne"
+      ],
+      "component": "Pricing"
+    },
+    {
+      "id": "kiste/cta",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Call to action",
+      "de": "Handlungsaufruf",
+      "summary": "Aktionsleiste in voller Breite auf Papier weich mit Titel und Satz links und Knöpfen rechts, schmal untereinander, mit Sperrgrund darunter.",
+      "aliases": [
+        "Handlungsaufruf",
+        "Aufruf",
+        "Call to action",
+        "CTA",
+        "Aktionsleiste"
+      ],
+      "component": "CallToAction"
+    },
+    {
+      "id": "kiste/faq",
+      "group": "sections",
+      "kind": "faq",
+      "name": "FAQ",
+      "de": "Häufige Fragen",
+      "summary": "Fragen als Akkordeon mit drehendem Chevron, einzeln oder mehrere offen, Antworten als Lesetext; Fokus als Messingfläche.",
+      "aliases": [
+        "Häufige Fragen",
+        "Fragen",
+        "FAQ",
+        "Fragen und Antworten"
+      ],
+      "component": "Faq"
+    },
+    {
+      "id": "kiste/footer",
+      "group": "sections",
+      "kind": "footer",
+      "name": "Footer",
+      "de": "Fußzeile",
+      "summary": "Seitenfuß mit Linie oben, Markenzeichen und Satz, Spalten mit Verweisen in leiser Tinte und einer Zeile mit Rechtehinweis, Leuchte und Fassung in Mono.",
+      "aliases": [
+        "Fußzeile",
+        "Seitenfuß",
+        "Footer",
+        "Fuß"
+      ],
+      "component": "Footer"
+    },
+    {
+      "id": "kiste/docs-layout",
+      "group": "sections",
+      "kind": "docs-layout",
+      "name": "Docs layout",
+      "de": "Dokuseite",
+      "summary": "Hülle mit Seitenleiste, Inhaltsverzeichnis in der Mittelspalte und Langtext unter Seitenkopf mit Pfad; am Tablet das Verzeichnis als Schublade, am Telefon über dem Text.",
+      "aliases": [
+        "Dokuseite",
+        "Dokumentation",
+        "Hilfe",
+        "Docs",
+        "Handbuch"
+      ],
+      "component": "DocsLayout"
+    }
+  ]
+}
