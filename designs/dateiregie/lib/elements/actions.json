@@ -1,0 +1,223 @@
+{
+  "group": "actions",
+  "elements": [
+    {
+      "id": "dateiregie/button",
+      "group": "actions",
+      "kind": "button",
+      "name": "Button",
+      "de": "Knopf",
+      "summary": "Standardknopf auf der Zweitfläche mit 1 px Rand, Symbol und Zahl; Hover dunkelt die Fläche, Fokus wird weicher Akzent, gesperrt reagiert er nicht.",
+      "aliases": [
+        "Knopf",
+        "Button",
+        "Schaltfläche"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-primary",
+      "group": "actions",
+      "kind": "button",
+      "name": "Primary button",
+      "de": "Primärknopf",
+      "summary": "Knopf in Petrol für die eine Hauptaktion, nennt Zahl und Gegenstand; Hover hellt auf, Fokus wird eine Stufe dunkler.",
+      "aliases": [
+        "Hauptknopf",
+        "Primary",
+        "CTA"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-quiet",
+      "group": "actions",
+      "kind": "button",
+      "name": "Quiet button",
+      "de": "Stiller Knopf",
+      "summary": "Knopf ohne Fläche und Rand mit leiser Schrift; Hover legt die Zweitfläche unter, Fokus den weichen Akzent.",
+      "aliases": [
+        "Still",
+        "Quiet",
+        "Ghost",
+        "Textknopf"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-danger",
+      "group": "actions",
+      "kind": "button",
+      "name": "Danger button",
+      "de": "Gefahrknopf",
+      "summary": "Knopf in der Gefahrfarbe für Löschen und Abbrechen, rote Schrift auf weichem Rot bei neutralem Rand; behält beim Überfahren seine Farbe.",
+      "aliases": [
+        "Gefahr",
+        "Danger",
+        "Löschen",
+        "Abbrechen"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-danger-solid",
+      "group": "actions",
+      "kind": "button",
+      "name": "Solid danger button",
+      "de": "Gefahrknopf voll",
+      "summary": "Knopf auf voller Gefahrfläche mit heller Schrift für die letzte, nicht umkehrbare Bestätigung wie Endgültig löschen; Hover hellt auf, Fokus dunkelt ab.",
+      "aliases": [
+        "Endgültig löschen",
+        "Danger solid",
+        "Gefahr voll"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-header",
+      "group": "actions",
+      "kind": "button",
+      "name": "Header button",
+      "de": "Kopfknopf",
+      "summary": "Randloser Knopf der Kopfleiste mit Symbol und Wort, linksbündig in 500; Hover legt die Zweitfläche unter, Fokus den weichen Akzent, gedrückt wie jeder Knopf.",
+      "aliases": [
+        "Kopfknopf",
+        "Werkzeugknopf",
+        "Header",
+        "Toolbar"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-status",
+      "group": "actions",
+      "kind": "button",
+      "name": "Status button",
+      "de": "Zustandsknopf",
+      "summary": "Kopfknopf mit neutralem Rand für den Zustand der Leitstelle, Leuchte und Wort linksbündig; kein Akzentrahmen.",
+      "aliases": [
+        "Zustand",
+        "Leitstelle",
+        "Status"
+      ],
+      "component": "Button"
+    },
+    {
+      "id": "dateiregie/button-sizes",
+      "group": "actions",
+      "kind": "button-sizes",
+      "name": "Button sizes",
+      "de": "Knopfgrößen",
+      "summary": "Drei Höhen 28, 36 und 44 px, quadratisch in denselben Maßen; volle Breite nur für Knöpfe mit Text.",
+      "aliases": [
+        "Größen",
+        "Sizes",
+        "Klein",
+        "Groß"
+      ]
+    },
+    {
+      "id": "dateiregie/icon-button",
+      "group": "actions",
+      "kind": "icon-button",
+      "name": "Icon button",
+      "de": "Symbolknopf",
+      "summary": "Quadratischer Knopf nur mit Symbol in 28, 36 oder 44 px, Name als Beschriftung und Hinweis; gedrückt als Umschalter.",
+      "aliases": [
+        "Symbolknopf",
+        "Icon button",
+        "Quadrat"
+      ],
+      "component": "IconButton"
+    },
+    {
+      "id": "dateiregie/close-button",
+      "group": "actions",
+      "kind": "close-button",
+      "name": "Close button",
+      "de": "Schließen",
+      "summary": "Schließen als stiller Quadratknopf mit Kreuz in 20, 28 oder 36 px oder als Standardknopf mit dem Wort im Fensterkopf.",
+      "aliases": [
+        "Schließen",
+        "Close",
+        "Kreuz",
+        "Entfernen"
+      ],
+      "component": "CloseButton"
+    },
+    {
+      "id": "dateiregie/button-group",
+      "group": "actions",
+      "kind": "button-group",
+      "name": "Button group",
+      "de": "Knopfreihe",
+      "summary": "Knöpfe nebeneinander mit 8 px Abstand, links- oder rechtsbündig, die bei Platzmangel umbrechen; wahlweise mit Pfeiltasten.",
+      "aliases": [
+        "Knopfgruppe",
+        "Button group",
+        "Werkzeugleiste",
+        "Knöpfe"
+      ],
+      "component": "ButtonGroup"
+    },
+    {
+      "id": "dateiregie/toggle-button",
+      "group": "actions",
+      "kind": "toggle-button",
+      "name": "Toggle button",
+      "de": "Umschaltknopf",
+      "summary": "Knopf, der gedrückt bleibt: weicher Akzent ohne Rand mit Akzentschrift, auch beim Überfahren.",
+      "aliases": [
+        "Umschalter",
+        "Toggle",
+        "Gedrückt"
+      ],
+      "component": "ToggleButton"
+    },
+    {
+      "id": "dateiregie/segmented",
+      "group": "actions",
+      "kind": "segmented",
+      "name": "Segmented control",
+      "de": "Segment",
+      "summary": "Gleich breite Teile in einer Schiene in 28, 36 oder 44 px, gewählt auf der Tafelfläche mit Akzentschrift; bricht um statt zu kürzen, Pfeiltasten wechseln sofort, auch als Reihe von Handlungen.",
+      "aliases": [
+        "Segment",
+        "Segmented",
+        "Umschaltleiste",
+        "Auswahl"
+      ],
+      "component": "Segmented"
+    },
+    {
+      "id": "dateiregie/link",
+      "group": "actions",
+      "kind": "link",
+      "name": "Link",
+      "de": "Verweis",
+      "summary": "Verweis in Akzentschrift 600 mit feinem Unterstrich, der beim Überfahren kräftiger wird; leise Variante, gesperrt ohne Unterstrich, Fokus als weiche Akzentfläche.",
+      "aliases": [
+        "Verweis",
+        "Link",
+        "Anker",
+        "Textlink"
+      ],
+      "component": "Link"
+    },
+    {
+      "id": "dateiregie/icon-link",
+      "group": "actions",
+      "kind": "icon-link",
+      "name": "Icon link",
+      "de": "Verweis mit Symbol",
+      "summary": "Verweis als Zeile mit Pfeil hinten oder Symbol vorn, nur das Wort unterstrichen; nach außen mit eigenem Symbol und Hinweis für Vorleser.",
+      "aliases": [
+        "Verweis mit Symbol",
+        "Icon link",
+        "Weiter",
+        "Extern"
+      ],
+      "component": "IconLink"
+    }
+  ]
+}

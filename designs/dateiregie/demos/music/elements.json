@@ -1,0 +1,212 @@
+{
+  "elements": [
+    {
+      "id": "dateiregie/music-player-bar",
+      "kind": "page-part",
+      "name": "Player bar",
+      "de": "Abspielleiste",
+      "summary": "Band am unteren Rand ab Tablet auf der Leistenfläche mit Titelbild, Titel, Bedienreihe, Wellenform mit Zeiten in Chakra Petch, Lautstärke und Umschalter für Läuft gerade; schmal rückt die Wellenform in eine eigene Zeile.",
+      "aliases": [
+        "Abspieler",
+        "Now playing bar",
+        "Transportleiste"
+      ]
+    },
+    {
+      "id": "dateiregie/music-controls",
+      "kind": "page-part",
+      "name": "Transport controls",
+      "de": "Bedienreihe des Abspielers",
+      "summary": "Zufall und Wiederholen als Umschalter im weichen Akzent, Zurück und Weiter still, Abspielen oder Anhalten als Primärknopf; 36 px in der Leiste, 44 px am Telefon.",
+      "aliases": [
+        "Steuerung",
+        "Playback controls"
+      ]
+    },
+    {
+      "id": "dateiregie/music-volume",
+      "kind": "page-part",
+      "name": "Volume control",
+      "de": "Lautstärke",
+      "summary": "Stiller Quadratknopf Stumm mit Symbol nach Stufe und der Regler der Bibliothek mit Wert in Prozent; Ziehen hebt Stumm auf.",
+      "aliases": [
+        "Lautstärkeregler",
+        "Volume",
+        "Stumm"
+      ]
+    },
+    {
+      "id": "dateiregie/music-waveform",
+      "kind": "page-part",
+      "name": "Waveform seek bar",
+      "de": "Wellenform als Suchleiste",
+      "summary": "Eckige Balken, gespielter Teil im Akzent, der Rest im starken Rand; Klick, Ziehen und Pfeiltasten springen im Titel, Fokus als Fläche.",
+      "aliases": [
+        "Wellenform",
+        "Waveform",
+        "Fortschritt",
+        "Suchleiste"
+      ]
+    },
+    {
+      "id": "dateiregie/music-now-playing",
+      "kind": "page-part",
+      "name": "Now playing panel",
+      "de": "Tafel Läuft gerade",
+      "summary": "Tafel mit quadratischem Titelbild, Titel, Album als Verweis, Merken, Dateiart, Wellenform, Bedienreihe und Lautstärke; darunter der Zustand des Tons oder ein Hinweis, warum kein Ton läuft.",
+      "aliases": [
+        "Läuft gerade",
+        "Now playing",
+        "Inspektor"
+      ]
+    },
+    {
+      "id": "dateiregie/music-queue",
+      "kind": "page-part",
+      "name": "Play queue",
+      "de": "Warteschlange",
+      "summary": "Tafel mit Zahl im Kopf und Leeren; je Titel eine Zeile von 44 px mit Platz, Titel, Künstler und Dauer, Klick springt dorthin, Kreuz nimmt ihn heraus; Zurückholen nach dem Leeren, leer mit Hinweis.",
+      "aliases": [
+        "Queue",
+        "Als Nächstes",
+        "Up next"
+      ]
+    },
+    {
+      "id": "dateiregie/music-mini-player",
+      "kind": "page-part",
+      "name": "Mini player",
+      "de": "Mini-Abspieler",
+      "summary": "Leiste über der unteren Leiste am Telefon mit Balken der Stelle, Titelbild, Titel und Künstler, Abspielen und Weiter mit 44 px; Tippen öffnet den Abspieler als Tafel von unten.",
+      "aliases": [
+        "Mini-Player",
+        "Kleiner Abspieler"
+      ]
+    },
+    {
+      "id": "dateiregie/music-track-list",
+      "kind": "page-part",
+      "name": "Track list",
+      "de": "Titelliste",
+      "summary": "Liste mit Kopfzeile und Gesamtdauer; ab Tablet eine Tabelle mit Platz, Titel, Dateiart als Schildchen, Dauer, Merken und Menü, laufender Titel als gewählte Zeile; am Telefon Zeilen mit Tippflächen von 44 px.",
+      "aliases": [
+        "Trackliste",
+        "Songliste",
+        "Playlist rows"
+      ]
+    },
+    {
+      "id": "dateiregie/music-collection-card",
+      "kind": "page-part",
+      "name": "Album or playlist card",
+      "de": "Karte für Album oder Liste",
+      "summary": "Karte mit quadratischem Titelbild, Etikett, Titel als Verweis über die ganze Karte, Nebenzeile, Schildchen Läuft oder Gespeichert und Abspieltaste mit Titelzahl im Fuß; Karten einer Reihe enden gleich hoch.",
+      "aliases": [
+        "Albumkarte",
+        "Listenkarte",
+        "Album tile"
+      ]
+    },
+    {
+      "id": "dateiregie/music-collection-head",
+      "kind": "page-part",
+      "name": "Collection header",
+      "de": "Kopf der Album- und Listenansicht",
+      "summary": "Tafel mit quadratischem Titelbild, Etikett, Titel, Nebenzeile und Schildchen für Richtung und Dateiart; ab 30rem Tafelbreite stehen Bild und Text nebeneinander.",
+      "aliases": [
+        "Albumkopf",
+        "Playlist header"
+      ]
+    },
+    {
+      "id": "dateiregie/music-continue",
+      "kind": "page-part",
+      "name": "Continue listening",
+      "de": "Tafel Weiterhören",
+      "summary": "Tafel der Startansicht mit Titelbild des Themas, zuletzt gehörtem Titel, Balken der Stelle mit Zeiten und den Knöpfen Weiterhören und Zum Album.",
+      "aliases": [
+        "Weiterhören",
+        "Continue",
+        "Hero"
+      ]
+    },
+    {
+      "id": "dateiregie/music-home",
+      "kind": "page-part",
+      "name": "Music home",
+      "de": "Startansicht der Musik-App",
+      "summary": "Titelzeile, Weiterhören, Aktionsleiste mit Kennzahlen der Sammlung und Alles abspielen, darunter zuletzt gehört und Wiedergabelisten als Karten.",
+      "aliases": [
+        "Startseite",
+        "Home"
+      ]
+    },
+    {
+      "id": "dateiregie/music-library",
+      "kind": "page-part",
+      "name": "Library",
+      "de": "Bibliothek",
+      "summary": "Filtertafel mit Richtung als Segment oder Auswahl und Umschalter Nur gespeicherte, Aktionsleiste mit Treffern und Zurücksetzen, Alben als Karten; ohne Treffer ein Leerzustand.",
+      "aliases": [
+        "Sammlung",
+        "Library"
+      ]
+    },
+    {
+      "id": "dateiregie/music-album",
+      "kind": "page-part",
+      "name": "Album page",
+      "de": "Albumansicht",
+      "summary": "Kopf mit Titelbild und Schildchen, Aktionsleiste mit Titelzahl, Dauer, gemerkten Titeln und Jahr sowie Speichern, Zufall und Abspielen, Titelliste und weitere Alben.",
+      "aliases": [
+        "Albumseite",
+        "Album detail"
+      ]
+    },
+    {
+      "id": "dateiregie/music-playlist",
+      "kind": "page-part",
+      "name": "Playlist page",
+      "de": "Listenansicht",
+      "summary": "Wiedergabeliste mit Kopf, Aktionsleiste mit Titelzahl, Dauer und Alben, Titelliste mit Spalte Album; eigene Listen erlauben Herausnehmen, leer mit nächstem Schritt.",
+      "aliases": [
+        "Playlist",
+        "Wiedergabeliste"
+      ]
+    },
+    {
+      "id": "dateiregie/music-playlists",
+      "kind": "page-part",
+      "name": "Playlists overview",
+      "de": "Übersicht der Wiedergabelisten",
+      "summary": "Titelzeile mit Neue Liste und alle Listen als gleich hohe Karten, eigene Listen mit Platzhalter statt Bild.",
+      "aliases": [
+        "Listen",
+        "Playlists"
+      ]
+    },
+    {
+      "id": "dateiregie/music-liked",
+      "kind": "page-part",
+      "name": "Liked tracks",
+      "de": "Gemerkte Titel",
+      "summary": "Titelzeile, Aktionsleiste mit Zahl, Dauer und Alben sowie Abspielen, Titelliste mit Spalte Album; ohne gemerkte Titel ein Leerzustand.",
+      "aliases": [
+        "Gemerkt",
+        "Favoriten",
+        "Liked songs"
+      ]
+    },
+    {
+      "id": "dateiregie/music-search",
+      "kind": "page-part",
+      "name": "Music search",
+      "de": "Suche der Musik-App",
+      "summary": "Suchfeld mit Trefferzahl filtert beim Tippen Alben, Titel und Listen; ohne Begriff Richtungen zum Stöbern als Raster in ganzen Teilen, ohne Treffer ein Leerzustand mit Leeren.",
+      "aliases": [
+        "Suche",
+        "Search"
+      ]
+    }
+  ]
+}

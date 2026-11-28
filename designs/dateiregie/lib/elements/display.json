@@ -1,0 +1,365 @@
+{
+  "group": "display",
+  "elements": [
+    {
+      "id": "dateiregie/badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "Badge",
+      "de": "Schildchen",
+      "summary": "Getöntes Schildchen 24 px hoch: weiche Fläche, Schrift und Symbol in voller Farbe, neutral, Akzent, gut, Warnung, Gefahr, Hinweis oder nur mit Innenlinie; auf getönter Fläche wahlweise auf dem Grund der Tafel.",
+      "aliases": [
+        "Schildchen",
+        "Badge",
+        "Marke",
+        "Tag"
+      ],
+      "component": "Badge"
+    },
+    {
+      "id": "dateiregie/state-badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "State badge",
+      "de": "Schildchen für Zustand",
+      "summary": "Schildchen mit festem Wort, Symbol und Ton je Zustand der Arbeit: bereit, umbenannt, Konflikt, unklar, unterbrochen, von Hand, ausgelassen und mehr.",
+      "aliases": [
+        "Zustand",
+        "Status",
+        "State",
+        "Prüfung"
+      ],
+      "component": "StateBadge"
+    },
+    {
+      "id": "dateiregie/file-kind-badge",
+      "group": "display",
+      "kind": "badge",
+      "name": "File kind badge",
+      "de": "Schildchen für Dateiart",
+      "summary": "Symbol der Art und Endung klein in der Artfarbe auf getöntem Grund, mindestens 68 px breit; ohne Endung steht ohne, wahlweise ein freies Wort in Artfarbe.",
+      "aliases": [
+        "Dateiart",
+        "Endung",
+        "Dateityp",
+        "Art"
+      ],
+      "component": "FileKindBadge"
+    },
+    {
+      "id": "dateiregie/status-light",
+      "group": "display",
+      "kind": "badge",
+      "name": "Status light",
+      "de": "Leuchte",
+      "summary": "Kleine Leuchte, deren Form zusätzlich zur Farbe spricht: Kreis gut oder Hinweis, Dreieck Warnung, Raute Fehler, leerer Ring aus; wahlweise mit Wort.",
+      "aliases": [
+        "Leuchte",
+        "LED",
+        "Status dot",
+        "Ampel"
+      ],
+      "component": "StatusLight"
+    },
+    {
+      "id": "dateiregie/counter",
+      "group": "display",
+      "kind": "badge",
+      "name": "Counter",
+      "de": "Zahl",
+      "summary": "Zahl in Chakra Petch mit festen Ziffernbreiten und deutschem Tausenderpunkt, im Segment, in Kacheln und hinter Knöpfen; bricht nie um.",
+      "aliases": [
+        "Zähler",
+        "Anzahl",
+        "Counter",
+        "Zahl"
+      ],
+      "component": "Counter"
+    },
+    {
+      "id": "dateiregie/chip",
+      "group": "display",
+      "kind": "chip",
+      "name": "Chip",
+      "de": "Chip",
+      "summary": "Schildchen mit stillem Schließen für gewählte Filterteile; das Kreuz entfernt den Teil und hat am Telefon eine Tippfläche von 44 px.",
+      "aliases": [
+        "Chip",
+        "Filterteil",
+        "Tag",
+        "Entfernen"
+      ],
+      "component": "Chip"
+    },
+    {
+      "id": "dateiregie/stat",
+      "group": "display",
+      "kind": "stat",
+      "name": "Stat",
+      "de": "Kennzahl",
+      "summary": "Wort klein oben, Ziffer groß darunter in Chakra Petch, farbig nach Bedeutung; die Ziffer bricht nie um, in einer Reihe gleich breit, ohne Wert steht ein Strich.",
+      "aliases": [
+        "Kennzahl",
+        "Stat",
+        "KPI",
+        "Zähler"
+      ],
+      "component": "Stat"
+    },
+    {
+      "id": "dateiregie/panel",
+      "group": "display",
+      "kind": "card",
+      "name": "Panel",
+      "de": "Tafel",
+      "summary": "Tafel mit Kopf: fast weiße Fläche, 1 px Rand, Ecke 6 px, Etikett mit Symbol als Titel und Steuerung rechts; Container für Formtabelle und Vorlagenwahl, auch mit weichem Gefahrgrund bei neutralem Rand.",
+      "aliases": [
+        "Tafel",
+        "Panel",
+        "Karte",
+        "Tafelkopf"
+      ],
+      "component": "Panel"
+    },
+    {
+      "id": "dateiregie/panel-row",
+      "group": "display",
+      "kind": "card",
+      "name": "Panel row",
+      "de": "Tafeln",
+      "summary": "Zwei Tafeln nebeneinander, von Hand links breiter, Leitstelle rechts, gleich hoch; allein in voller Breite, im schmalen Feld untereinander.",
+      "aliases": [
+        "Tafeln",
+        "Spalten",
+        "Panel row",
+        "Zwei Spalten"
+      ],
+      "component": "PanelRow"
+    },
+    {
+      "id": "dateiregie/card",
+      "group": "display",
+      "kind": "card",
+      "name": "Card",
+      "de": "Karte",
+      "summary": "Tafel mit Titelbild, Etikett, Titel, Satz, Angaben und Fuß unten; ganze Karte klickbar über den Titel, gewählt über Fläche und Schrift.",
+      "aliases": [
+        "Karte",
+        "Card",
+        "Kachel",
+        "Beitrag"
+      ],
+      "component": "Card"
+    },
+    {
+      "id": "dateiregie/template-card",
+      "group": "display",
+      "kind": "card",
+      "name": "Template card",
+      "de": "Vorlagenkarte",
+      "summary": "Vorlage mit Titel und Art-Schildchen, Eingaben als Liste, Anweisung, Zeit und kleinen Knöpfen Einsetzen, Bearbeiten, Löschen; gesperrtes Einsetzen nennt den Grund als Kurzinfo.",
+      "aliases": [
+        "Vorlage",
+        "Vorlagenkarte",
+        "Template",
+        "Preset"
+      ],
+      "component": "TemplateCard"
+    },
+    {
+      "id": "dateiregie/avatar",
+      "group": "display",
+      "kind": "avatar",
+      "name": "Avatar",
+      "de": "Avatar",
+      "summary": "Quadrat mit festen Maßen 28, 36 oder 44 px auf weichem Akzent mit Initialen in Chakra Petch oder einem Symbol, wahlweise mit Leuchte.",
+      "aliases": [
+        "Avatar",
+        "Profilbild",
+        "Kürzel",
+        "Initialen"
+      ],
+      "component": "Avatar"
+    },
+    {
+      "id": "dateiregie/list-group",
+      "group": "display",
+      "kind": "list-group",
+      "name": "List group",
+      "de": "Listengruppe",
+      "summary": "Einträge mit fettem Titel und kleiner Angabe, mindestens 44 px hoch; wählbar mit Klick oder Pfeiltasten auf weichem Akzent, sonst reine Zeilen mit Linie.",
+      "aliases": [
+        "Listengruppe",
+        "Auftragsliste",
+        "List group",
+        "Einträge"
+      ],
+      "component": "ListGroup"
+    },
+    {
+      "id": "dateiregie/accordion",
+      "group": "display",
+      "kind": "accordion",
+      "name": "Accordion",
+      "de": "Akkordeon",
+      "summary": "Köpfe wie Einträge mit Pfeil rechts, Inhalt darunter ohne Bewegung, Linie zwischen den Teilen; mehrere offen oder nur einer.",
+      "aliases": [
+        "Akkordeon",
+        "Accordion",
+        "Aufklappliste",
+        "FAQ"
+      ],
+      "component": "Accordion"
+    },
+    {
+      "id": "dateiregie/collapse",
+      "group": "display",
+      "kind": "collapse",
+      "name": "Collapse",
+      "de": "Aufklapper",
+      "summary": "Zeigt weitere Inhalte auf Klick: kleiner Knopf mit Pfeil und Zahl unter dem sichtbaren Teil oder ein Kopf mit Etikett und Pfeil in einer Tafel.",
+      "aliases": [
+        "Aufklapper",
+        "Collapse",
+        "Mehr zeigen",
+        "Einklappen"
+      ],
+      "component": "Collapse"
+    },
+    {
+      "id": "dateiregie/carousel",
+      "group": "display",
+      "kind": "carousel",
+      "name": "Carousel",
+      "de": "Karussell",
+      "summary": "Folien nebeneinander mit Einrasten, ohne Selbstlauf; darunter Pfeilknöpfe und die Lage in Chakra Petch, an den Enden gesperrt.",
+      "aliases": [
+        "Karussell",
+        "Carousel",
+        "Slider",
+        "Folien"
+      ],
+      "component": "Carousel"
+    },
+    {
+      "id": "dateiregie/testimonial",
+      "group": "display",
+      "kind": "testimonial",
+      "name": "Testimonial",
+      "de": "Stimme",
+      "summary": "Tafel mit einem Satz in Grundschrift, darunter Avatar, Name als Etikett und Rolle; gleich hoch in einer Reihe.",
+      "aliases": [
+        "Stimme",
+        "Testimonial",
+        "Zitat",
+        "Rückmeldung"
+      ],
+      "component": "Testimonial"
+    },
+    {
+      "id": "dateiregie/media-object",
+      "group": "display",
+      "kind": "media-object",
+      "name": "Media object",
+      "de": "Medienzeile",
+      "summary": "Bild, Symbol oder Avatar links, Titel und Text oder Pfad daneben, rechts Angaben oder ein Knopf; frei oder in einer Tafel.",
+      "aliases": [
+        "Medienzeile",
+        "Media object",
+        "Zeile mit Bild",
+        "Stamm"
+      ],
+      "component": "MediaObject"
+    },
+    {
+      "id": "dateiregie/action-bar",
+      "group": "display",
+      "kind": "stat",
+      "name": "Action bar",
+      "de": "Aktionsleiste",
+      "summary": "Leiste mit gleich breiten Kennzahlen links und Knöpfen rechts, Primärknopf zuletzt; bricht als Ganzes um, nennt Sperrgründe darunter, am Telefon als Raster in ganzen Teilen (vier, zwei, eins).",
+      "aliases": [
+        "Aktionsleiste",
+        "Kennzahlen",
+        "Action bar",
+        "Leiste"
+      ],
+      "component": "ActionBar"
+    },
+    {
+      "id": "dateiregie/title-row",
+      "group": "display",
+      "kind": "headings",
+      "name": "Title row",
+      "de": "Titelzeile",
+      "summary": "Titel des Schritts 20 px 700 und ein Satz, was hier geschieht, auf gemeinsamer Grundlinie; bricht um.",
+      "aliases": [
+        "Titelzeile",
+        "Seitentitel",
+        "Title row",
+        "Kopfzeile"
+      ],
+      "component": "TitleRow"
+    },
+    {
+      "id": "dateiregie/list-panel",
+      "group": "display",
+      "kind": "card",
+      "name": "List panel",
+      "de": "Liste mit Tabellenkopf",
+      "summary": "Tafel mit Kopfzeile auf Bereichsfläche: Titel links, Steuerung rechts, darunter der rollende Inhalt; Rahmen für Dateiliste, Vorschau und Ergebnis.",
+      "aliases": [
+        "Liste",
+        "Tabellenkopf",
+        "List panel",
+        "Tabkopf"
+      ],
+      "component": "ListPanel"
+    },
+    {
+      "id": "dateiregie/file-table",
+      "group": "display",
+      "kind": "table",
+      "name": "File table",
+      "de": "Dateiliste",
+      "summary": "Dateien mit Haken, Art, Name, Größe, Datum und Grund, sortierbar, mit Kopfhaken, Bereichswahl und Nachladen; im schmalen Feld als Kartenliste.",
+      "aliases": [
+        "Dateiliste",
+        "Dateitabelle",
+        "File table",
+        "Liste"
+      ],
+      "component": "FileTable"
+    },
+    {
+      "id": "dateiregie/preview-table",
+      "group": "display",
+      "kind": "table",
+      "name": "Preview table",
+      "de": "Vorschau alt/neu",
+      "summary": "Vorschau der neuen Namen mit Filter nach Zustand, Haken zum Einbeziehen, altem und neuem Namen, Feld an Ort und Stelle und Prüfung je Zeile.",
+      "aliases": [
+        "Vorschau",
+        "Alt neu",
+        "Preview",
+        "Umbenennen"
+      ],
+      "component": "PreviewTable"
+    },
+    {
+      "id": "dateiregie/result",
+      "group": "display",
+      "kind": "table",
+      "name": "Result",
+      "de": "Ergebnis",
+      "summary": "Titelzeile, Kennzahlen Umbenannt und Nicht umbenannt mit Knöpfen und die Liste des Auftrags mit vorher, jetzt und Stand; auch nach dem Zurücknehmen.",
+      "aliases": [
+        "Ergebnis",
+        "Result",
+        "Auftrag",
+        "Bericht"
+      ],
+      "component": "Result"
+    }
+  ]
+}

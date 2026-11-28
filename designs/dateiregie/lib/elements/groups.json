@@ -1,0 +1,70 @@
+{
+  "design": "dateiregie",
+  "groups": [
+    {
+      "id": "foundations",
+      "name": "Grundlagen",
+      "summary": "Flächen, Text, Linien, Akzent, Zustands- und Artfarben, Schriften und Schriftstufen, Abstände, Höhenleiter, Ecken, Schatten, Bewegung, Symbole"
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "summary": "Container, Raster mit Containerabfragen, Raster in ganzen Teilen, Spaltenabstände, Stapel, Trenner, Seitenverhältnis, Abschnitt"
+    },
+    {
+      "id": "content",
+      "name": "Inhalt",
+      "summary": "Überschriften, Etiketten, Langtext, Code und Pfade, Tasten, Tabellen, Abbildungen"
+    },
+    {
+      "id": "actions",
+      "name": "Aktionen",
+      "summary": "Knöpfe in drei Höhen, Symbolknöpfe, Umschalter, Segment, Knopfreihen, Verweise, Schließen"
+    },
+    {
+      "id": "forms",
+      "name": "Formulare",
+      "summary": "Formtabelle, Felder, Auswahl, Haken, Schalter, Endungskacheln, Teilfelder, Prüfung"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "summary": "Kopfleiste, Seitenleiste, Ordnerbaum, Ablaufschritte, Reiter, Pfad, Seitenwahl"
+    },
+    {
+      "id": "display",
+      "name": "Anzeige",
+      "summary": "Schildchen für Zustand und Dateiart, Leuchten, Chips, Zahlen, Kennzahlen, Tafeln, Listen"
+    },
+    {
+      "id": "feedback",
+      "name": "Rückmeldung",
+      "summary": "Hinweise, Verstanden-Zeile, Meldungen, Balken, Leer- und Fehlerzustände"
+    },
+    {
+      "id": "overlays",
+      "name": "Überlagerungen",
+      "summary": "Fenster, Schublade, Menü, Kurzinfo, Infofenster"
+    },
+    {
+      "id": "sections",
+      "name": "Abschnitte",
+      "summary": "Schale, Abschnittskopf, Ankündigungsband, Kopfbereich, Laufband, Funktionsraster, Logoband, Stimmen, Preise, Handlungsaufruf, Häufige Fragen, Fußzeile, Dokuseite"
+    },
+    {
+      "id": "effects",
+      "name": "Effekte",
+      "summary": "Stiltreuer Ersatz für fremde Effekte: Linie an Leisten, Leuchte mit Tönung, Akzentschrift, Ausblendmaske, Einblenden, Punktraster, Hover färbt"
+    },
+    {
+      "id": "helpers",
+      "name": "Hilfen",
+      "summary": "Fokus als Fläche, Vorlesertext, Kürzen und Umbrechen, klickbare Flächen, Pfeiltasten, Fokusfalle, Lage im Fenster"
+    },
+    {
+      "id": "pages",
+      "name": "Seitenteile",
+      "summary": "Zusammengesetzte Teile der Beispielseiten, je Seite verzeichnet"
+    }
+  ]
+}

@@ -110,6 +110,16 @@ const TITEL = {
     social: 'innenarchitektur-4876b8a8.webp', // ruhiger Raum
     mission: 'wissenschaft-23cf165d.webp', // Saturn
   },
+  // Dateiregie: warm, ruhig, Papier und Holz
+  dateiregie: {
+    blog: 'essen-58ee792b.webp', // Kaffeebecher am regnerischen Fenster
+    news: 'natur-93eebf5a.webp', // Grasfelder im Morgennebel
+    gaming: 'kunst-378e9e3c.webp', // Laderaum mit Kisten und Fässern
+    music: 'musikproduktion-44369aaa.webp', // Geräteturm im Holzrahmen
+    video: 'reisen-09575db3.webp', // Küste mit Terrasse
+    social: 'home-design-c6e20538.webp', // helles Wohnzimmer mit Pflanzen
+    mission: 'wissenschaft-50703721.webp', // Jupiter
+  },
 };
 
 /** Bild zu einem Inhalt (Kennung wie b1, n3, g7, m2, pl1, v5, s4-2, mission); null, wenn keins vorgesehen ist. */

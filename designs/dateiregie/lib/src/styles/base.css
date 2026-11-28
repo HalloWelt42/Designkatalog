@@ -1,0 +1,303 @@
+/* Dateiregie - Grundstile und Hilfsklassen (Vorgabe 1.1, 1.9, 1.13, A1, A6).
+   Fokus zeigt sich nie als Ring, Rahmen, Schein oder Unterstrich, sondern als Flächenwechsel und Schrift
+   (Festlegung des Nutzers). Hover, Gedrückt und Wahl wechseln sofort, ohne Übergang (1.13). */
+@layer base {
+  html {
+    background: var(--dr-hg);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: var(--dr-schrift);
+    font-size: var(--dr-gross);
+    line-height: 1.35;
+    color: var(--dr-text);
+    background: var(--dr-hg);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Thema an einem Teilbaum: eigene Schrift- und Grundfarbe */
+  .dr-hell,
+  .dr-dunkel {
+    color: var(--dr-text);
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: var(--dr-text);
+    max-width: 100%;
+  }
+  /* Kein Systemring: jedes Bedienteil zeigt seinen Fokus selbst über Fläche und Schrift */
+  :focus-visible {
+    outline: none;
+  }
+  /* Verweise ohne eigenes Bauteil: Fokus als Fläche */
+  a:focus-visible {
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+  ::selection {
+    background: var(--dr-akzent-weich);
+    color: var(--dr-text);
+  }
+
+  /* 1.6 Dateiart färbt über die lokale Marke --dr-f; jedes Bauteil mit data-art nutzt sie (Schildchen, Kachel) */
+  [data-art] {
+    --dr-f: var(--dr-art-sonst);
+  }
+  [data-art='bild'] {
+    --dr-f: var(--dr-art-bild);
+  }
+  [data-art='video'] {
+    --dr-f: var(--dr-art-video);
+  }
+  [data-art='audio'] {
+    --dr-f: var(--dr-art-audio);
+  }
+  [data-art='dokument'] {
+    --dr-f: var(--dr-art-dokument);
+  }
+  [data-art='tabelle'] {
+    --dr-f: var(--dr-art-tabelle);
+  }
+  [data-art='praesentation'] {
+    --dr-f: var(--dr-art-praesentation);
+  }
+  [data-art='buch'] {
+    --dr-f: var(--dr-art-buch);
+  }
+  [data-art='archiv'] {
+    --dr-f: var(--dr-art-archiv);
+  }
+  [data-art='code'] {
+    --dr-f: var(--dr-art-code);
+  }
+}
+
+/* ---------- 1.9 Typografische Muster ---------- */
+@utility dr-zahl {
+  font-family: var(--dr-schrift-zahl);
+  font-variant-numeric: tabular-nums;
+}
+@utility dr-code {
+  font-family: var(--dr-schrift-code);
+  font-size: var(--dr-marke);
+}
+@utility dr-klein {
+  font-size: var(--dr-klein);
+  color: var(--dr-text-2);
+}
+@utility dr-etikett {
+  font-size: var(--dr-marke);
+  font-weight: 600;
+  color: var(--dr-text-2);
+}
+@utility dr-problem {
+  color: var(--dr-gefahr);
+}
+
+/* ---------- A1 Knopf: Flächen je Art mit Hover und Fokus in einer Regel ----------
+   Hover und Fokus stehen zusammen, damit der Fokus auch beim Überfahren sichtbar bleibt (spätere Regel gewinnt).
+   Gesperrt reagiert nicht auf Hover (Festlegung des Nutzers). */
+@utility dr-knopf-standard {
+  border-color: var(--dr-rand);
+  background-color: var(--dr-flaeche-2);
+  color: var(--dr-text);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-karte-3);
+  }
+  &:focus-visible:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+}
+@utility dr-knopf-primaer {
+  border-color: transparent;
+  background-color: var(--dr-akzent);
+  color: var(--dr-auf-akzent);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    filter: brightness(1.08);
+  }
+  &:focus-visible:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-akzent-fokus);
+  }
+}
+@utility dr-knopf-still {
+  border-color: transparent;
+  background-color: transparent;
+  color: var(--dr-text-2);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-flaeche-2);
+    color: var(--dr-text);
+  }
+  &:focus-visible:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+}
+/* Gefahr (Festlegung 7.3 und 7.5): behält beim Überfahren seine Gefahrfarbe; Rand neutral wie beim Standardknopf
+   (harte Regel des Nutzers: keine farbigen Rahmen), nur Grund und Schrift tragen die Gefahr */
+@utility dr-knopf-gefahr {
+  border-color: var(--dr-rand);
+  background-color: var(--dr-gefahr-weich);
+  color: var(--dr-gefahr);
+  &:hover:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-gefahr-hover);
+  }
+  &:focus-visible:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-gefahr-fokus);
+  }
+}
+/* gedrückt (aria-pressed): Akzentgrund ohne Rand; behält beim Überfahren den Akzentgrund (Festlegung 7.10) */
+@utility dr-knopf-gedrueckt {
+  border-color: transparent;
+  background-color: var(--dr-akzent-weich);
+  color: var(--dr-akzent);
+  &:hover:not(:disabled, [aria-disabled='true']),
+  &:focus-visible:not(:disabled, [aria-disabled='true']) {
+    background-color: var(--dr-akzent-weich-2);
+  }
+}
+
+/* ---------- A6 Segment ---------- */
+@utility dr-segment-teil {
+  background-color: transparent;
+  color: var(--dr-text);
+  font-weight: 500;
+  &:hover:not(:disabled) {
+    background-color: var(--dr-karte-3);
+  }
+  &:focus-visible:not(:disabled) {
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+}
+/* gewählt: Tafelfläche, Schrift Akzent 600 und ruhiger neutraler Schatten, damit sich der Teil im Hell abhebt;
+   kein Ring (Festlegung des Nutzers) */
+@utility dr-segment-gewaehlt {
+  background-color: var(--dr-flaeche);
+  color: var(--dr-akzent);
+  font-weight: 600;
+  box-shadow: var(--dr-schatten);
+  &:hover:not(:disabled) {
+    background-color: var(--dr-karte-3);
+  }
+  &:focus-visible:not(:disabled) {
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+}
+
+/* ---------- Fokus als Flächenwechsel (Hilfen), für Teile ohne eigene Knopfart ---------- */
+/* Eintrag, Kachel, Karte, Verweis: Grund weicher Akzent, Schrift Akzent */
+@utility dr-fokus {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--dr-akzent-weich);
+    color: var(--dr-akzent);
+  }
+}
+/* Teil, das schon auf dem weichen Akzent liegt (gewählter Eintrag): eine Stufe kräftiger */
+@utility dr-fokus-gewaehlt {
+  &:focus-visible {
+    outline: none;
+    background-color: var(--dr-akzent-weich-2);
+    color: var(--dr-akzent);
+  }
+}
+/* Feld in Bearbeitung: etwas kräftigerer Grund und Rand in --dr-rand-stark, kein Akzentrahmen */
+@utility dr-fokus-feld {
+  &:focus,
+  &:focus-visible {
+    outline: none;
+    box-shadow: none;
+    border-color: var(--dr-rand-stark);
+    background-color: var(--dr-feld-fokus);
+  }
+}
+/* dasselbe für einen Feldrahmen, in dem das eigentliche Feld liegt (Suchfeld mit Symbol) */
+@utility dr-fokus-feld-innen {
+  &:focus-within {
+    border-color: var(--dr-rand-stark);
+    background-color: var(--dr-feld-fokus);
+  }
+}
+
+/* ---------- Hilfen ---------- */
+@utility dr-nur-vorleser {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+/* Pfad vorn kürzen: das Ende bleibt sichtbar */
+@utility dr-kuerzen-vorn {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+}
+/* Namen und Pfade brechen an beliebiger Stelle um, statt überzulaufen */
+@utility dr-umbruch {
+  overflow-wrap: anywhere;
+}
+
+/* ---------- C2 Raster in ganzen Teilen (1:1, rechnet) ----------
+   Würde eine Spalte schmaler als --dr-spalte-min, springt das Raster auf die nächste ganze Teilung, nie 3 + 1. */
+@utility dr-raster {
+  display: grid;
+  gap: var(--dr-a2);
+  min-width: 0;
+  --dr-ganz: 100%;
+  --dr-halb: calc((100% - var(--dr-a2)) / 2 - 0.1px);
+  --dr-drittel: calc((100% - 2 * var(--dr-a2)) / 3 - 0.1px);
+  --dr-viertel: calc((100% - 3 * var(--dr-a2)) / 4 - 0.1px);
+  /* Raster mit Teilfeldern (Klasse dr-teil am Kind): Mindestbreite 6rem */
+  &:has(> .dr-teil) {
+    --dr-spalte-min: 6rem;
+  }
+  /* Kind, das nicht die ganze Zelle füllt */
+  & > .dr-links {
+    justify-self: start;
+  }
+}
+@utility dr-raster-zwei {
+  --dr-spalte-min: 9.5rem;
+  --dr-spalte: max(var(--dr-halb), min(var(--dr-ganz), (var(--dr-spalte-min) - var(--dr-halb)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--dr-spalte), 1fr));
+}
+@utility dr-raster-drei {
+  --dr-spalte-min: 6.5rem;
+  --dr-spalte: max(var(--dr-drittel), min(var(--dr-ganz), (var(--dr-spalte-min) - var(--dr-drittel)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--dr-spalte), 1fr));
+}
+@utility dr-raster-vier {
+  --dr-spalte-min: 4.5rem;
+  --dr-spalte-halb: max(var(--dr-viertel), min(var(--dr-halb), (var(--dr-spalte-min) - var(--dr-viertel)) * 1000));
+  --dr-spalte: max(var(--dr-spalte-halb), min(var(--dr-ganz), (var(--dr-spalte-min) - var(--dr-halb)) * 1000));
+  grid-template-columns: repeat(auto-fill, minmax(var(--dr-spalte), 1fr));
+}
+
+/* ---------- 1.13 Bewegung: bei reduzierter Bewegung steht der unbestimmte Balken still (Festlegung 7.9) ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .animate-dr-laufen {
+    animation: none;
+    left: 0;
+    width: 100%;
+    opacity: 0.4;
+  }
+}

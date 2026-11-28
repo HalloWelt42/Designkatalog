@@ -1,0 +1,63 @@
+{
+  "group": "helpers",
+  "elements": [
+    {
+      "id": "dateiregie/focus",
+      "group": "helpers",
+      "kind": "focus-ring",
+      "name": "Focus surface",
+      "de": "Fokus als Fläche",
+      "summary": "Tastaturfokus ohne Ring: Grund weicher Akzent und Schrift Akzent, an gewählten Teilen eine Stufe kräftiger, an Feldern kräftigerer Grund mit starkem Rand.",
+      "aliases": [
+        "Fokus",
+        "Focus",
+        "Tastatur",
+        "Fokusfläche"
+      ],
+      "component": "FocusArea"
+    },
+    {
+      "id": "dateiregie/visually-hidden",
+      "group": "helpers",
+      "kind": "visually-hidden",
+      "name": "Visually hidden",
+      "de": "Nur für Vorleser",
+      "summary": "Text, der nur für Vorleser da ist, etwa die Beschriftung eines Symbols.",
+      "aliases": [
+        "Screenreader",
+        "sr-only",
+        "Vorleser"
+      ],
+      "component": "VisuallyHidden"
+    },
+    {
+      "id": "dateiregie/truncate",
+      "group": "helpers",
+      "kind": "truncate",
+      "name": "Truncate",
+      "de": "Kürzen und Umbrechen",
+      "summary": "Kürzt Namen am Ende und Pfade vorn mit Auslassung, der volle Text steht im Hinweis; Namen und Pfade können stattdessen an beliebiger Stelle umbrechen.",
+      "aliases": [
+        "Kürzen",
+        "Ellipsis",
+        "Truncate",
+        "Umbruch"
+      ],
+      "component": "Truncate"
+    },
+    {
+      "id": "dateiregie/stretched-link",
+      "group": "helpers",
+      "kind": "stretched-link",
+      "name": "Stretched link",
+      "de": "Ganze Fläche klickbar",
+      "summary": "Ein Verweis macht die ganze umgebende Fläche klickbar und zeigt seinen Fokus als Fläche.",
+      "aliases": [
+        "Klickfläche",
+        "Stretched link",
+        "Ganze Karte"
+      ],
+      "component": "StretchedLink"
+    }
+  ]
+}

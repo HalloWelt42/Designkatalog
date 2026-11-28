@@ -1,0 +1,200 @@
+{
+  "group": "feedback",
+  "elements": [
+    {
+      "id": "dateiregie/alert",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Alert",
+      "de": "Hinweis",
+      "summary": "Band aus Symbol, Text und Knopf auf weicher Farbe ohne Rand: Hinweis, Fehler, Warnung oder gut, auch mit Leuchte statt Symbol und mit Schließen.",
+      "aliases": [
+        "Hinweis",
+        "Alert",
+        "Meldungsband",
+        "Fehlerhinweis"
+      ],
+      "component": "Alert"
+    },
+    {
+      "id": "dateiregie/understood",
+      "group": "feedback",
+      "kind": "alert",
+      "name": "Understood line",
+      "de": "Verstanden-Zeile",
+      "summary": "Zeile mit Haken in Gut und kleinem Satz, was die Leitstelle verstanden und gesetzt hat; als Warnung, wenn keine Regel möglich ist.",
+      "aliases": [
+        "Verstanden",
+        "Bestätigung",
+        "Rückmeldung",
+        "Gesetzt"
+      ],
+      "component": "Understood"
+    },
+    {
+      "id": "dateiregie/toast",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast",
+      "de": "Meldung",
+      "summary": "Schwebende Tafel mit farbigem Symbol, Text in Klartext und stillem Schließen; Info als Status, Fehler als Alarm.",
+      "aliases": [
+        "Meldung",
+        "Toast",
+        "Benachrichtigung",
+        "Notification"
+      ],
+      "component": "Toast"
+    },
+    {
+      "id": "dateiregie/toast-stack",
+      "group": "feedback",
+      "kind": "toast",
+      "name": "Toast stack",
+      "de": "Meldungen",
+      "summary": "Stapel unten rechts über der Statuszeile, wahlweise unten mittig oder oben rechts mit einstellbarem Abstand, neueste unten, Info verschwindet nach 6 s, Fehler bleiben; am Telefon unten mittig.",
+      "aliases": [
+        "Meldungen",
+        "Toaster",
+        "Stapel",
+        "Benachrichtigungen"
+      ],
+      "component": "ToastStack"
+    },
+    {
+      "id": "dateiregie/progress",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Progress",
+      "de": "Balken",
+      "summary": "Balken 6 px auf Knopffläche mit Akzentfüllung, bestimmt in Prozent oder unbestimmt; steht bei reduzierter Bewegung still, wahlweise mit Zahl.",
+      "aliases": [
+        "Balken",
+        "Fortschritt",
+        "Progress",
+        "Ladebalken"
+      ],
+      "component": "Progress"
+    },
+    {
+      "id": "dateiregie/status-bar",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Status bar",
+      "de": "Statuszeile",
+      "summary": "Umrandete Zeile 36 px: in Ruhe Ordner und Pfad mit Version, während einer Arbeit Leuchte, Text, Balken und Abbrechen in Gefahrfarbe.",
+      "aliases": [
+        "Statuszeile",
+        "Fußzeile",
+        "Status bar",
+        "Fuß"
+      ],
+      "component": "StatusBar"
+    },
+    {
+      "id": "dateiregie/spinner",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Spinner",
+      "de": "Lader",
+      "summary": "Stillstehendes Ladesymbol in drei Größen, allein mit Vorlesertext oder mit Wort daneben; dreht sich nie.",
+      "aliases": [
+        "Lader",
+        "Spinner",
+        "Warten",
+        "Laden"
+      ],
+      "component": "Spinner"
+    },
+    {
+      "id": "dateiregie/placeholder",
+      "group": "feedback",
+      "kind": "placeholder",
+      "name": "Placeholder",
+      "de": "Platzhalter",
+      "summary": "Balken in Zeilenhöhe auf Knopffläche ohne Pulsieren, als Zeilen, als Tafel oder als Zeilen einer Dateiliste.",
+      "aliases": [
+        "Platzhalter",
+        "Skeleton",
+        "Ladeplatzhalter",
+        "Gerüst"
+      ],
+      "component": "Placeholder"
+    },
+    {
+      "id": "dateiregie/empty-state",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Empty state",
+      "de": "Leerzustand",
+      "summary": "Großes Symbol in Ordnerfarbe, Titel und Satz mittig in der Liste; auch Warten und nicht anwendbare Regel.",
+      "aliases": [
+        "Leerzustand",
+        "Leer",
+        "Empty state",
+        "Keine Treffer"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "dateiregie/welcome",
+      "group": "feedback",
+      "kind": "empty-state",
+      "name": "Welcome",
+      "de": "Willkommen",
+      "summary": "Start mitten in der Fläche: offener Ordner 48 px, Titel 20 px, Satz mit Folge und Primärknopf; auch für den Startfehler.",
+      "aliases": [
+        "Willkommen",
+        "Start",
+        "Welcome",
+        "Erster Schritt"
+      ],
+      "component": "EmptyState"
+    },
+    {
+      "id": "dateiregie/error-page",
+      "group": "feedback",
+      "kind": "error-page",
+      "name": "Error page",
+      "de": "Fehlerseite",
+      "summary": "Wie Willkommen mit Warnsymbol in Gefahrfarbe, Titel, Satz, Einzelheiten als Fehlerhinweis und Knöpfen Neu laden und Zur Übersicht.",
+      "aliases": [
+        "Fehlerseite",
+        "Error page",
+        "404",
+        "Fehler"
+      ],
+      "component": "ErrorPage"
+    },
+    {
+      "id": "dateiregie/work",
+      "group": "feedback",
+      "kind": "progress",
+      "name": "Work in progress",
+      "de": "Laufende Arbeit",
+      "summary": "Sperrt den Inhalt während einer Arbeit und zeigt in der Statuszeile Text, Laufzeit, Lage, Balken und Abbrechen; Esc bricht ab.",
+      "aliases": [
+        "Laufende Arbeit",
+        "Arbeit",
+        "Busy",
+        "Sperre"
+      ],
+      "component": "WorkArea"
+    },
+    {
+      "id": "dateiregie/load-more",
+      "group": "feedback",
+      "kind": "spinner",
+      "name": "Load more",
+      "de": "Wächterzeile",
+      "summary": "Letzte Zeile einer langen Liste mit der Zahl der folgenden Einträge, lädt beim Heranrollen nach; wahlweise mit Knopf.",
+      "aliases": [
+        "Wächterzeile",
+        "Nachladen",
+        "Load more",
+        "Mehr laden"
+      ],
+      "component": "LoadMore"
+    }
+  ]
+}

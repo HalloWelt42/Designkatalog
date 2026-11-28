@@ -1,0 +1,114 @@
+{
+  "group": "effects",
+  "elements": [
+    {
+      "id": "dateiregie/edge-line",
+      "group": "effects",
+      "kind": "light-lines",
+      "name": "Edge line",
+      "de": "Linie an Leisten",
+      "summary": "Ersatz für Lichtlinien: eine echte 1-px-Linie in --dr-rand an der Kante einer Leiste wie Kopfleiste und Statuszeile, wahlweise kräftiger; kein Verlauf, kein Schein.",
+      "aliases": [
+        "Linie an Leisten",
+        "Lichtlinien",
+        "Light lines",
+        "Kante",
+        "Trennlinie"
+      ],
+      "component": "EdgeLine"
+    },
+    {
+      "id": "dateiregie/glow-tint",
+      "group": "effects",
+      "kind": "glow",
+      "name": "Glow tint",
+      "de": "Leuchte mit Tönung",
+      "summary": "Ersatz für Leuchten ohne Ring und Schein: Leuchte in der Bedeutungsfarbe auf weich getönter, deckender Fläche, oder Artsymbol auf der Tönung der Dateiart.",
+      "aliases": [
+        "Leuchten",
+        "Glow",
+        "Hervorhebung",
+        "Tönung",
+        "Leuchte"
+      ],
+      "component": "GlowTint"
+    },
+    {
+      "id": "dateiregie/accent-text",
+      "group": "effects",
+      "kind": "gradient-text",
+      "name": "Accent text",
+      "de": "Akzentschrift",
+      "summary": "Ersatz für Verlaufsschrift: Schrift in Akzentfarbe mit Gewicht 700, ohne Verlauf; erbt Größe, wahlweise in der Farbe einer Dateiart.",
+      "aliases": [
+        "Akzentschrift",
+        "Verlaufsschrift",
+        "Gradient text",
+        "Hervorhebung"
+      ],
+      "component": "AccentText"
+    },
+    {
+      "id": "dateiregie/fade-mask",
+      "group": "effects",
+      "kind": "fade-mask",
+      "name": "Fade mask",
+      "de": "Ausblendmaske",
+      "summary": "Rollende Reihe ohne Leiste, die an der Kante mit verborgenem Inhalt auf 24 px weich ausblendet; passt alles, gibt es keine Maske und keinen Tab-Halt.",
+      "aliases": [
+        "Ausblendmaske",
+        "Fade mask",
+        "Maske",
+        "Rollreihe"
+      ],
+      "component": "FadeMask"
+    },
+    {
+      "id": "dateiregie/reveal",
+      "group": "effects",
+      "kind": "reveal",
+      "name": "Reveal",
+      "de": "Einblenden",
+      "summary": "Neu erscheinender Inhalt blendet nur über die Deckkraft in 120 ms ein, ohne Versatz und ohne Rollen; beim Laden ist alles sofort sichtbar, bei reduzierter Bewegung ohne Übergang.",
+      "aliases": [
+        "Einblenden",
+        "Reveal",
+        "Erscheinen",
+        "Fade in"
+      ],
+      "component": "Reveal"
+    },
+    {
+      "id": "dateiregie/dot-pattern",
+      "group": "effects",
+      "kind": "background-pattern",
+      "name": "Dot pattern",
+      "de": "Punktraster",
+      "summary": "Ruhiges Hintergrundmuster aus Punkten in --dr-rand je 16 px auf dem Seitengrund oder als Linienraster, ohne Farbe und Verlauf.",
+      "aliases": [
+        "Punktraster",
+        "Hintergrundmuster",
+        "Background pattern",
+        "Raster",
+        "Muster"
+      ],
+      "component": "DotPattern"
+    },
+    {
+      "id": "dateiregie/hover-tint",
+      "group": "effects",
+      "kind": "hover-lift",
+      "name": "Hover tint",
+      "de": "Hover färbt",
+      "summary": "Ersatz für Anheben beim Überfahren: nichts hebt sich, nur der Grund wechselt sofort, beim Knopf nach --dr-karte-3, beim Eintrag nach --dr-flaeche-2, bei Zeile und Tafel nach --dr-bereich.",
+      "aliases": [
+        "Hover färbt",
+        "Hover lift",
+        "Anheben",
+        "Hover",
+        "Überfahren"
+      ],
+      "component": "HoverTint"
+    }
+  ]
+}

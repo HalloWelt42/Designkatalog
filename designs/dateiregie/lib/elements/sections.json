@@ -1,0 +1,204 @@
+{
+  "group": "sections",
+  "elements": [
+    {
+      "id": "dateiregie/app-shell",
+      "group": "sections",
+      "kind": "page-part",
+      "name": "App shell",
+      "de": "Schale",
+      "summary": "Rahmen der App (B1): Kopf über der ganzen Breite, links die Seitenleiste 16,5rem, rechts die Arbeitsfläche, die als einzige rollt, und unten die Statuszeile; unter 60rem Breite oder ab 135 % Schrift liegt die Seitenleiste als Band oben.",
+      "aliases": [
+        "Schale",
+        "Rahmen",
+        "App shell",
+        "Layout",
+        "Gerüst"
+      ],
+      "component": "AppShell"
+    },
+    {
+      "id": "dateiregie/section-head",
+      "group": "sections",
+      "kind": "headings",
+      "name": "Section head",
+      "de": "Abschnittskopf",
+      "summary": "Gemeinsamer Kopf der Abschnitte: Überzeile als Etikett, Titel 20 px 700 oder Schauüberschrift 36 px und Einleitung in Nebentext, links oder mittig.",
+      "aliases": [
+        "Abschnittskopf",
+        "Kopf",
+        "Section header",
+        "Überschrift"
+      ],
+      "component": "SectionHead"
+    },
+    {
+      "id": "dateiregie/announcement",
+      "group": "sections",
+      "kind": "announcement",
+      "name": "Announcement",
+      "de": "Ankündigungsband",
+      "summary": "Hinweis in voller Breite über der Kopfleiste, ohne Ecken und 36 px hoch, mit Ton, Verweis und stillem Schließen; geschlossen verschwindet das Band.",
+      "aliases": [
+        "Ankündigung",
+        "Band",
+        "Announcement",
+        "Banner",
+        "Hinweisband"
+      ],
+      "component": "Announcement"
+    },
+    {
+      "id": "dateiregie/hero",
+      "group": "sections",
+      "kind": "hero",
+      "name": "Hero",
+      "de": "Kopfbereich",
+      "summary": "Leistenfläche mit Linie unten: App-Zeichen 64 px, Überzeile, Schauüberschrift, Einleitung und Knöpfe, rechts ein Bild in einer Tafel; ab 48rem Breite nebeneinander.",
+      "aliases": [
+        "Kopfbereich",
+        "Hero",
+        "Bühne",
+        "Einstieg"
+      ],
+      "component": "Hero"
+    },
+    {
+      "id": "dateiregie/marquee",
+      "group": "sections",
+      "kind": "marquee",
+      "name": "Marquee",
+      "de": "Laufband",
+      "summary": "Reihe von Art-Schildchen in einem Rollfeld ohne Leiste; läuft nur ohne reduzierte Bewegung in 40 s, hält beim Überfahren, beim Fokus und über den Knopf Anhalten, sonst steht sie still mit Ausblendmaske.",
+      "aliases": [
+        "Laufband",
+        "Marquee",
+        "Ticker",
+        "Endungen"
+      ],
+      "component": "Marquee"
+    },
+    {
+      "id": "dateiregie/feature-grid",
+      "group": "sections",
+      "kind": "feature-grid",
+      "name": "Feature grid",
+      "de": "Funktionsraster",
+      "summary": "Tafeln im Raster in ganzen Teilen (nie 3 + 1), gleich hoch, je Tafel ein Symbol 24 px in Artfarbe, Titel 16 px 700, ein Satz und wahlweise ein Verweis.",
+      "aliases": [
+        "Funktionsraster",
+        "Funktionen",
+        "Features",
+        "Merkmale"
+      ],
+      "component": "FeatureGrid"
+    },
+    {
+      "id": "dateiregie/logo-cloud",
+      "group": "sections",
+      "kind": "logo-cloud",
+      "name": "Logo cloud",
+      "de": "Logoband",
+      "summary": "Gleich große Kacheln 44 px hoch im Raster in ganzen Teilen, je Kachel ein eigenes neutrales Zeichen und Name in leiser Schrift, beim Überfahren Haupttext; keine fremden Marken.",
+      "aliases": [
+        "Logoband",
+        "Logos",
+        "Zeichen",
+        "Logo cloud"
+      ],
+      "component": "LogoCloud"
+    },
+    {
+      "id": "dateiregie/testimonials",
+      "group": "sections",
+      "kind": "testimonials",
+      "name": "Testimonials",
+      "de": "Stimmen",
+      "summary": "Raster in ganzen Teilen aus gleich hohen Stimmen: Satz in Grundschrift, darunter Avatar, Name als Etikett und Rolle; erfundene Personen, keine Anführungszeichengrafik.",
+      "aliases": [
+        "Stimmen",
+        "Testimonials",
+        "Rückmeldungen",
+        "Zitate"
+      ],
+      "component": "Testimonials"
+    },
+    {
+      "id": "dateiregie/pricing",
+      "group": "sections",
+      "kind": "pricing",
+      "name": "Pricing",
+      "de": "Preise",
+      "summary": "Stufen als gleich hohe Karten mit Wert in Chakra Petch 24 px, Merkmalen mit Haken und Knopf unten; die empfohlene Stufe auf weichem Akzentgrund mit Schildchen Empfohlen, ohne Akzentrand.",
+      "aliases": [
+        "Preise",
+        "Stufen",
+        "Pricing",
+        "Tarife",
+        "Pakete"
+      ],
+      "component": "Pricing"
+    },
+    {
+      "id": "dateiregie/cta",
+      "group": "sections",
+      "kind": "cta",
+      "name": "Call to action",
+      "de": "Handlungsaufruf",
+      "summary": "Aktionsleiste in voller Breite: Satz 20 px 700 links, Knöpfe rechts mit dem Primärknopf zuletzt, Sperrgrund als kleiner Satz darunter.",
+      "aliases": [
+        "Handlungsaufruf",
+        "Aufruf",
+        "CTA",
+        "Call to action"
+      ],
+      "component": "CallToAction"
+    },
+    {
+      "id": "dateiregie/faq",
+      "group": "sections",
+      "kind": "faq",
+      "name": "FAQ",
+      "de": "Häufige Fragen",
+      "summary": "Akkordeon in einer Tafel: Frage 16 px 600 als Kopf 44 px mit Pfeil, Antwort darunter in Nebentext, ohne Bewegung; mehrere Antworten offen.",
+      "aliases": [
+        "Häufige Fragen",
+        "Fragen",
+        "FAQ",
+        "Hilfe"
+      ],
+      "component": "Faq"
+    },
+    {
+      "id": "dateiregie/footer",
+      "group": "sections",
+      "kind": "footer",
+      "name": "Footer",
+      "de": "Fußzeile",
+      "summary": "Seitenfuß wie die Statuszeile: Leistenfläche mit Linie oben, Spalten mit leisen Verweisen im Raster in ganzen Teilen, unten Name, Hinweis und Version in Chakra Petch.",
+      "aliases": [
+        "Fußzeile",
+        "Fuß",
+        "Footer",
+        "Seitenfuß"
+      ],
+      "component": "Footer"
+    },
+    {
+      "id": "dateiregie/docs-layout",
+      "group": "sections",
+      "kind": "docs-layout",
+      "name": "Docs layout",
+      "de": "Dokuseite",
+      "summary": "Schale mit Kopfleiste, Inhaltsverzeichnis in der Seitenleiste und Langtext in der Arbeitsfläche; der aktuelle Abschnitt ist hinterlegt, unter 60rem liegt das Verzeichnis als Band oben.",
+      "aliases": [
+        "Dokuseite",
+        "Dokumentation",
+        "Hilfe",
+        "Docs layout",
+        "Handbuch"
+      ],
+      "component": "DocsLayout"
+    }
+  ]
+}

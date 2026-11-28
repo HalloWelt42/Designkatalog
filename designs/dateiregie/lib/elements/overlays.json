@@ -1,0 +1,124 @@
+{
+  "group": "overlays",
+  "elements": [
+    {
+      "id": "dateiregie/dialog",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Dialog",
+      "de": "Fenster",
+      "summary": "Schwebendes Fenster mittig über dem Abdunkeln mit Kopf auf der Leistenfläche, Titel und Knopf Schließen, Inhalt auf dem Seitengrund; Fokus bleibt im Fenster, Escape schließt, gesperrt bleibt es offen.",
+      "aliases": [
+        "Fenster",
+        "Dialog",
+        "Modal"
+      ],
+      "component": "Dialog"
+    },
+    {
+      "id": "dateiregie/backdrop",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Backdrop",
+      "de": "Abdunkeln",
+      "summary": "Fläche hinter Fenster und Schublade, im Hell warm 45 %, im Dunkel Schwarz 60 %, ohne Bewegung.",
+      "aliases": [
+        "Abdunkeln",
+        "Backdrop",
+        "Overlay",
+        "Scrim"
+      ],
+      "component": "Backdrop"
+    },
+    {
+      "id": "dateiregie/confirm-delete",
+      "group": "overlays",
+      "kind": "dialog",
+      "name": "Delete confirmation",
+      "de": "Löschbestätigung",
+      "summary": "Tafel in Gefahrfarbe mit Frage, Folge, Liste der betroffenen Objekte samt Pfad, Ablageort und Hinweis auf Endgültigkeit; Behalten steht zuerst, erst der Gefahrknopf löscht.",
+      "aliases": [
+        "Löschbestätigung",
+        "Rückfrage",
+        "Confirm",
+        "Delete confirmation"
+      ],
+      "component": "ConfirmDelete"
+    },
+    {
+      "id": "dateiregie/drawer",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Drawer",
+      "de": "Schublade",
+      "summary": "Schublade von links mit der Seitenleiste auf dem Bereichsgrund, Kopf mit Schließen; Escape, Schließen und Tippen aufs Abdunkeln schließen, der Fokus kehrt zurück.",
+      "aliases": [
+        "Schublade",
+        "Drawer",
+        "Offcanvas",
+        "Seitentafel"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "dateiregie/sheet",
+      "group": "overlays",
+      "kind": "drawer",
+      "name": "Bottom sheet",
+      "de": "Tafel von unten",
+      "summary": "Tafel von unten mit Griff, Linie oben und oberen Ecken, höchstens 92 % hoch; Inhalt rollt, Kopf steht, Abdunkeln und Escape schließen.",
+      "aliases": [
+        "Tafel von unten",
+        "Bottom sheet",
+        "Blatt",
+        "Sheet"
+      ],
+      "component": "Drawer"
+    },
+    {
+      "id": "dateiregie/menu",
+      "group": "overlays",
+      "kind": "menu",
+      "name": "Menu",
+      "de": "Aufklappmenü",
+      "summary": "Knopf in 28, 36 oder 44 px öffnet eine schwebende Tafel unter oder über sich, je nach Platz, nie von Rollbereichen abgeschnitten; Einträge mit Kürzeln, Trennern und gefährlichem Eintrag, gesperrte nennen ihren Grund, Pfeiltasten wandern.",
+      "aliases": [
+        "Menü",
+        "Aufklappmenü",
+        "Menu",
+        "Dropdown",
+        "Kontextmenü"
+      ],
+      "component": "Menu"
+    },
+    {
+      "id": "dateiregie/tooltip",
+      "group": "overlays",
+      "kind": "tooltip",
+      "name": "Tooltip",
+      "de": "Kurzinfo",
+      "summary": "Dunkle Kurzinfo in Etikettgröße, erscheint bei Tastaturfokus sofort und bei Verweilen nach 400 ms, ohne Bewegung; trägt auch Sperrgründe gesperrter Knöpfe, erreichbar mit Tastatur und Zeiger.",
+      "aliases": [
+        "Kurzinfo",
+        "Tooltip",
+        "Hinweis",
+        "Sperrgrund"
+      ],
+      "component": "Tooltip"
+    },
+    {
+      "id": "dateiregie/popover",
+      "group": "overlays",
+      "kind": "popover",
+      "name": "Popover",
+      "de": "Infofenster",
+      "summary": "Schwebende Tafel 20rem breit am Auslöser mit Etikett, kurzem Text und Schließen; Escape und Klick außerhalb schließen.",
+      "aliases": [
+        "Infofenster",
+        "Popover",
+        "Erklärung"
+      ],
+      "component": "Popover"
+    }
+  ]
+}

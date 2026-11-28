@@ -1,0 +1,215 @@
+{
+  "group": "content",
+  "elements": [
+    {
+      "id": "dateiregie/heading",
+      "group": "content",
+      "kind": "headings",
+      "name": "Heading",
+      "de": "Überschrift",
+      "summary": "Überschriften in vier Ebenen: Seitentitel 20 px 700, Fenstertitel 16 px 700, Tafeltitel als Etikett mit Symbol, tiefer 14 px 600.",
+      "aliases": [
+        "Überschrift",
+        "Heading",
+        "Titel",
+        "h1"
+      ],
+      "component": "Heading"
+    },
+    {
+      "id": "dateiregie/display-heading",
+      "group": "content",
+      "kind": "display-heading",
+      "name": "Display heading",
+      "de": "Schauüberschrift",
+      "summary": "Große Überschrift 36 oder 48 px in Barlow 700, wahlweise mit Ordnersymbol davor; keine Großbuchstaben.",
+      "aliases": [
+        "Schauüberschrift",
+        "Display",
+        "Großer Titel",
+        "Hero-Titel"
+      ],
+      "component": "DisplayHeading"
+    },
+    {
+      "id": "dateiregie/eyebrow",
+      "group": "content",
+      "kind": "eyebrow",
+      "name": "Eyebrow",
+      "de": "Überzeile",
+      "summary": "Etikett 13 px 600 in Nebentext oder Akzent, wahlweise mit Symbol, ohne Großbuchstaben und Sperrung.",
+      "aliases": [
+        "Überzeile",
+        "Eyebrow",
+        "Etikett",
+        "Kicker"
+      ],
+      "component": "Eyebrow"
+    },
+    {
+      "id": "dateiregie/lead",
+      "group": "content",
+      "kind": "lead",
+      "name": "Lead",
+      "de": "Einleitung",
+      "summary": "Einleitender Satz in Grundschrift und Nebentext, höchstens 65 Zeichen breit.",
+      "aliases": [
+        "Einleitung",
+        "Lead",
+        "Vorspann",
+        "Untertitel"
+      ],
+      "component": "Lead"
+    },
+    {
+      "id": "dateiregie/inline-text",
+      "group": "content",
+      "kind": "inline-text",
+      "name": "Inline text",
+      "de": "Auszeichnung",
+      "summary": "Auszeichnungen im Text: stark, Zahl, Code und Pfad, klein, leise, Problem, Platzhalter, Treffer, betont, gestrichen.",
+      "aliases": [
+        "Auszeichnung",
+        "Inline",
+        "Hervorhebung",
+        "Textstil"
+      ],
+      "component": "InlineText"
+    },
+    {
+      "id": "dateiregie/code-inline",
+      "group": "content",
+      "kind": "code-inline",
+      "name": "Inline code",
+      "de": "Code im Text",
+      "summary": "Code und Pfade im Fließtext in der Systemschrift für Code auf Knopffläche, brechen an jeder Stelle um.",
+      "aliases": [
+        "Code",
+        "Inline code",
+        "Pfad",
+        "Muster"
+      ],
+      "component": "CodeInline"
+    },
+    {
+      "id": "dateiregie/code-block",
+      "group": "content",
+      "kind": "code-block",
+      "name": "Code block",
+      "de": "Codeblock",
+      "summary": "Block auf Feldgrund mit Feldrand, rollt waagrecht; wahlweise mit Kopf für Dateiname und Kopierknopf, der kurz Kopiert meldet.",
+      "aliases": [
+        "Codeblock",
+        "Code block",
+        "pre",
+        "Quelltext"
+      ],
+      "component": "CodeBlock"
+    },
+    {
+      "id": "dateiregie/kbd",
+      "group": "content",
+      "kind": "kbd",
+      "name": "Keyboard key",
+      "de": "Tastenkürzel",
+      "summary": "Tasten in Chakra Petch mit Rand unten, dicht oder mit Trenner; ein Kürzel bricht nie um.",
+      "aliases": [
+        "Taste",
+        "Tastenkürzel",
+        "kbd",
+        "Shortcut"
+      ],
+      "component": "Kbd"
+    },
+    {
+      "id": "dateiregie/blockquote",
+      "group": "content",
+      "kind": "blockquote",
+      "name": "Blockquote",
+      "de": "Zitat",
+      "summary": "Zitat auf Bereichsfläche mit Rand und Ecke 4 px, Quelle darunter; ohne Seitenlinie.",
+      "aliases": [
+        "Zitat",
+        "Blockquote",
+        "Auszug",
+        "Quelle"
+      ],
+      "component": "Blockquote"
+    },
+    {
+      "id": "dateiregie/list",
+      "group": "content",
+      "kind": "lists",
+      "name": "List",
+      "de": "Liste",
+      "summary": "Listen mit Punkten wie die Eingaben einer Vorlage, nummeriert in Chakra Petch, schlicht oder mit Symbol je Zeile.",
+      "aliases": [
+        "Liste",
+        "List",
+        "Aufzählung",
+        "Punkte"
+      ],
+      "component": "List"
+    },
+    {
+      "id": "dateiregie/description-list",
+      "group": "content",
+      "kind": "description-list",
+      "name": "Description list",
+      "de": "Begriffsliste",
+      "summary": "Bezeichnung links in fester Spalte, Wert rechts, auch als Pfad oder Zahl; im schmalen Feld untereinander.",
+      "aliases": [
+        "Begriffsliste",
+        "Description list",
+        "Angaben",
+        "dl"
+      ],
+      "component": "DescriptionList"
+    },
+    {
+      "id": "dateiregie/prose",
+      "group": "content",
+      "kind": "prose",
+      "name": "Prose",
+      "de": "Langtext",
+      "summary": "Langtext höchstens 68 Zeichen breit mit Zeilenhöhe 1,5, Zwischentiteln, Listen, Verweisen und Code im Text.",
+      "aliases": [
+        "Langtext",
+        "Prose",
+        "Fließtext",
+        "Artikel"
+      ],
+      "component": "Prose"
+    },
+    {
+      "id": "dateiregie/table",
+      "group": "content",
+      "kind": "table",
+      "name": "Table",
+      "de": "Tabelle",
+      "summary": "Tabelle mit klebendem Kopf, Linien zwischen den Zeilen, Hover, gewählten und ausgelassenen Zeilen und sortierbaren Spalten; rollt waagrecht statt abzuschneiden.",
+      "aliases": [
+        "Tabelle",
+        "Table",
+        "Daten",
+        "Liste"
+      ],
+      "component": "DataTable"
+    },
+    {
+      "id": "dateiregie/figure",
+      "group": "content",
+      "kind": "figure",
+      "name": "Figure",
+      "de": "Abbildung",
+      "summary": "Tafel mit Bild im festen Seitenverhältnis und Bildunterschrift darunter; ohne Bild ein Platzhalter.",
+      "aliases": [
+        "Abbildung",
+        "Figure",
+        "Bild",
+        "Grafik"
+      ],
+      "component": "Figure"
+    }
+  ]
+}

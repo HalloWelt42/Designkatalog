@@ -1,0 +1,475 @@
+{
+  "group": "forms",
+  "elements": [
+    {
+      "id": "dateiregie/field",
+      "group": "forms",
+      "kind": "field",
+      "name": "Field",
+      "de": "Feld mit Beschriftung",
+      "summary": "Bezeichnung oben, Feld, sichtbare Hilfe und Meldung darunter; das Feld verweist auf Hilfe und Meldung, Pflicht und freiwillig stehen als Wort.",
+      "aliases": [
+        "Feld",
+        "Field",
+        "Formularfeld",
+        "Beschriftung",
+        "Hilfe"
+      ],
+      "component": "Field"
+    },
+    {
+      "id": "dateiregie/form-row",
+      "group": "forms",
+      "kind": "field",
+      "name": "Form row",
+      "de": "Zeile der Formtabelle",
+      "summary": "Bezeichnung links in fester Spalte, Feld rechts mit sichtbarer Hilfe und Meldung; oben bündig für mehrzeilige Felder, über beide Spalten für Hinweise.",
+      "aliases": [
+        "Formzeile",
+        "Form row",
+        "Bezeichnung",
+        "Zeile"
+      ],
+      "component": "FormRow"
+    },
+    {
+      "id": "dateiregie/form-table",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Form table",
+      "de": "Formtabelle",
+      "summary": "Raster aus Bezeichnung (108 px) und Feld, alle Felder gleich breit; unter 20rem eigener Breite steht die Bezeichnung über dem Feld.",
+      "aliases": [
+        "Formtabelle",
+        "Formular",
+        "Form layout",
+        "Formularaufbau"
+      ],
+      "component": "FormTable"
+    },
+    {
+      "id": "dateiregie/text-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Text input",
+      "de": "Eingabefeld",
+      "summary": "Feld mit feinem Rand auf der Feldfläche in 28, 36 oder 44 px; Fokus als kräftigerer Grund, Fehler und Warnung als weicher Grund bei neutralem Rand, gesperrt leise; Zahlen in Chakra Petch.",
+      "aliases": [
+        "Eingabe",
+        "Textfeld",
+        "Input",
+        "Zahlenfeld"
+      ],
+      "component": "Input"
+    },
+    {
+      "id": "dateiregie/list-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "List input",
+      "de": "Listenfeld",
+      "summary": "Eingabefeld für Textteile mit Komma dazwischen; behält beim Tippen Komma und Leerzeichen und meldet die bereinigte Liste, Änderungen von außen kommen herein.",
+      "aliases": [
+        "Listenfeld",
+        "Liste",
+        "Tags",
+        "Mehrere Werte"
+      ],
+      "component": "ListInput"
+    },
+    {
+      "id": "dateiregie/password-input",
+      "group": "forms",
+      "kind": "text-input",
+      "name": "Password input",
+      "de": "Kennwortfeld",
+      "summary": "Eingabefeld mit Zeigen-Knopf dahinter, der gedrückt bleibt, solange das Kennwort sichtbar ist.",
+      "aliases": [
+        "Kennwort",
+        "Passwort",
+        "Password"
+      ],
+      "component": "PasswordInput"
+    },
+    {
+      "id": "dateiregie/textarea",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Textarea",
+      "de": "Textbereich",
+      "summary": "Mehrzeiliges Feld mit Zeilenhöhe 1,4, nur senkrecht ziehbar; Fokus, Fehler und gesperrt wie das Eingabefeld.",
+      "aliases": [
+        "Textbereich",
+        "Mehrzeilig",
+        "Textarea"
+      ],
+      "component": "Textarea"
+    },
+    {
+      "id": "dateiregie/select",
+      "group": "forms",
+      "kind": "select",
+      "name": "Select",
+      "de": "Auswahl",
+      "summary": "Auswahl mit eigenem flachem Pfeil statt Systempfeil, Gruppen für Profile und zuletzt genutzte Einträge, lange Werte mit Auslassung.",
+      "aliases": [
+        "Auswahl",
+        "Select",
+        "Dropdown",
+        "Liste"
+      ],
+      "component": "Select"
+    },
+    {
+      "id": "dateiregie/combobox",
+      "group": "forms",
+      "kind": "combobox",
+      "name": "Combobox",
+      "de": "Auswahl mit Suche",
+      "summary": "Feld mit Pfeil, das beim Tippen filtert; die Treffer schweben als Tafel darunter, Pfeile wählen, Enter übernimmt, Escape schließt.",
+      "aliases": [
+        "Combobox",
+        "Suche",
+        "Autocomplete",
+        "Auswahl mit Suche"
+      ],
+      "component": "Combobox"
+    },
+    {
+      "id": "dateiregie/checkbox",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox",
+      "de": "Haken",
+      "summary": "Kästchen 18 px mit Rand in der starken Linie; an als Akzentfläche mit Haken, teilweise als Strich, Fokus als weiche Fläche ohne Ring.",
+      "aliases": [
+        "Haken",
+        "Checkbox",
+        "Kästchen",
+        "Teilweise"
+      ],
+      "component": "Checkbox"
+    },
+    {
+      "id": "dateiregie/check-label",
+      "group": "forms",
+      "kind": "checkbox",
+      "name": "Checkbox with label",
+      "de": "Haken mit Beschriftung",
+      "summary": "Haken und Wort in einer Zeile 28 px, die ganze Beschriftung ist Klickfläche; Fokus färbt die Beschriftung, Hilfe als Satz darunter.",
+      "aliases": [
+        "Schalter",
+        "Haken mit Wort",
+        "Nur Auswahl",
+        "Option"
+      ],
+      "component": "CheckLabel"
+    },
+    {
+      "id": "dateiregie/radio",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio",
+      "de": "Optionsfeld",
+      "summary": "Rundes Feld wie der Haken; gewählt als Akzentfläche mit hellem Punkt statt Ring, mit Wort als ganze Klickfläche.",
+      "aliases": [
+        "Optionsfeld",
+        "Radio",
+        "Auswahlknopf"
+      ],
+      "component": "Radio"
+    },
+    {
+      "id": "dateiregie/radio-group",
+      "group": "forms",
+      "kind": "radio",
+      "name": "Radio group",
+      "de": "Optionsgruppe",
+      "summary": "Gruppe aus Optionsfeldern senkrecht oder waagrecht mit Satz je Option; genau eine gewählt, Pfeile wechseln, einzelne Optionen gesperrt.",
+      "aliases": [
+        "Optionsgruppe",
+        "Radio group",
+        "Einzelwahl"
+      ],
+      "component": "RadioGroup"
+    },
+    {
+      "id": "dateiregie/switch",
+      "group": "forms",
+      "kind": "switch",
+      "name": "Switch",
+      "de": "Schalter",
+      "summary": "Schiene mit kleiner Ecke statt Pille, aus mit Knopf links in der starken Linie, an als Akzentschiene mit hellem Knopf rechts; ohne Bewegung.",
+      "aliases": [
+        "Schalter",
+        "Switch",
+        "Kippschalter",
+        "An aus"
+      ],
+      "component": "Switch"
+    },
+    {
+      "id": "dateiregie/range",
+      "group": "forms",
+      "kind": "range",
+      "name": "Range",
+      "de": "Regler",
+      "summary": "Schiene 6 px mit Akzentfüllung bis zum Wert und eckigem Griff; Wert mit Einheit in Chakra Petch daneben, Grenzen wahlweise darunter mit Abstand, Fokus füllt den Griff.",
+      "aliases": [
+        "Regler",
+        "Schieberegler",
+        "Range",
+        "Slider"
+      ],
+      "component": "Range"
+    },
+    {
+      "id": "dateiregie/file-input",
+      "group": "forms",
+      "kind": "file-input",
+      "name": "File input",
+      "de": "Dateiauswahl",
+      "summary": "Ablegefläche mit gestricheltem Rand, Ordnersymbol und Knopf zur Systemauswahl; beim Ziehen weicher Akzent, gewählte Dateien als Liste mit Art und Größe.",
+      "aliases": [
+        "Dateiauswahl",
+        "Ablegen",
+        "Upload",
+        "Drop zone"
+      ],
+      "component": "FileInput"
+    },
+    {
+      "id": "dateiregie/floating-label",
+      "group": "forms",
+      "kind": "floating-label",
+      "name": "Floating label",
+      "de": "Beschriftung im Feld",
+      "summary": "Feld 44 px mit festem Etikett innen oben, ohne Bewegung, weil schwebende Beschriftungen dem ruhigen Stil fremd sind.",
+      "aliases": [
+        "Schwebende Beschriftung",
+        "Floating label",
+        "Etikett im Feld"
+      ],
+      "component": "FloatingLabel"
+    },
+    {
+      "id": "dateiregie/input-group",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Input group",
+      "de": "Feldzeile",
+      "summary": "Feld mit Knopf, Einheit oder Auswahl davor oder dahinter, je 8 px Abstand; bei Platzmangel rücken die Teile in die nächste Zeile.",
+      "aliases": [
+        "Feldzeile",
+        "Eingabegruppe",
+        "Input group",
+        "Einheit"
+      ],
+      "component": "InputGroup"
+    },
+    {
+      "id": "dateiregie/part-field",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Part field",
+      "de": "Teilfeld",
+      "summary": "Kurze Bezeichnung in fester Spalte 40 px vor einem Zahlenfeld, damit mehrere Teilfelder bündig stehen.",
+      "aliases": [
+        "Teilfeld",
+        "ab",
+        "Schritt",
+        "Stellen"
+      ],
+      "component": "PartField"
+    },
+    {
+      "id": "dateiregie/replacement",
+      "group": "forms",
+      "kind": "input-group",
+      "name": "Replacement",
+      "de": "Ersetzung",
+      "summary": "Suchen und Ersatz als Paar mit Pfeil, dahinter Muster und Entfernen; Muster und Entfernen rücken bei Platzmangel in die nächste Zeile.",
+      "aliases": [
+        "Ersetzung",
+        "Suchen und Ersetzen",
+        "Replace"
+      ],
+      "component": "Replacement"
+    },
+    {
+      "id": "dateiregie/field-message",
+      "group": "forms",
+      "kind": "validation",
+      "name": "Field message",
+      "de": "Feldmeldung",
+      "summary": "Satz unter dem Feld in der Gefahrfarbe mit Warndreieck oder als Warnung in Bernstein; das Feld verweist darauf und bekommt den weichen Gefahr- oder Warngrund, der Rand bleibt neutral.",
+      "aliases": [
+        "Prüfung",
+        "Fehler",
+        "Validation",
+        "Meldung"
+      ],
+      "component": "FieldMessage"
+    },
+    {
+      "id": "dateiregie/otp-input",
+      "group": "forms",
+      "kind": "otp-input",
+      "name": "One-time code",
+      "de": "Einmalcode",
+      "summary": "Sechs feste Quadrate 44 x 44 px mit Ziffern in Chakra Petch; Tippen springt weiter, Rücktaste zurück, Einfügen verteilt den Code.",
+      "aliases": [
+        "Einmalcode",
+        "Code",
+        "OTP",
+        "PIN"
+      ],
+      "component": "OtpInput"
+    },
+    {
+      "id": "dateiregie/password-strength",
+      "group": "forms",
+      "kind": "password-strength",
+      "name": "Password strength",
+      "de": "Kennwortstärke",
+      "summary": "Vier Balken 6 px in Gefahr, Warnung oder Gut, darunter Leuchte und Wort und wahlweise die Prüfpunkte mit Haken.",
+      "aliases": [
+        "Kennwortstärke",
+        "Passwortstärke",
+        "Stärke"
+      ],
+      "component": "PasswordStrength"
+    },
+    {
+      "id": "dateiregie/date-input",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Date input",
+      "de": "Datumsfeld",
+      "summary": "Feld TT.MM.JJJJ in Chakra Petch, das die Punkte selbst setzt, mit Kalenderknopf daneben; ein falsches Datum nennt den Grund.",
+      "aliases": [
+        "Datum",
+        "Datumsfeld",
+        "Date picker"
+      ],
+      "component": "DateInput"
+    },
+    {
+      "id": "dateiregie/calendar",
+      "group": "forms",
+      "kind": "date-input",
+      "name": "Calendar",
+      "de": "Kalender",
+      "summary": "Monatstafel mit stillen kleinen Tagesknöpfen in Chakra Petch, heute in Akzentschrift, gewählt als Primärknopf; Pfeile und Bild auf, Bild ab wandern.",
+      "aliases": [
+        "Kalender",
+        "Monat",
+        "Calendar"
+      ],
+      "component": "Calendar"
+    },
+    {
+      "id": "dateiregie/search-input",
+      "group": "forms",
+      "kind": "search-input",
+      "name": "Search input",
+      "de": "Suchfeld",
+      "summary": "Feld mit Lupe innen links und Leeren rechts in 28, 36 oder 44 px, wahlweise mit Trefferzahl; Escape leert.",
+      "aliases": [
+        "Suche",
+        "Suchfeld",
+        "Search",
+        "Filtern"
+      ],
+      "component": "SearchInput"
+    },
+    {
+      "id": "dateiregie/extension-tile",
+      "group": "forms",
+      "kind": "toggle-button",
+      "name": "Extension tile",
+      "de": "Endungskachel",
+      "summary": "Kachel 36 px mit Symbol in der Artfarbe, Endung und Anzahl; gewählt ohne Ring mit Tönung der Art, Schrift in der Artfarbe und ruhigem Schatten.",
+      "aliases": [
+        "Endung",
+        "Kachel",
+        "Dateiendung",
+        "Filterkachel"
+      ],
+      "component": "ExtensionTile"
+    },
+    {
+      "id": "dateiregie/extension-tiles",
+      "group": "forms",
+      "kind": "toggle-button",
+      "name": "Extension tiles",
+      "de": "Endungs-Schalter",
+      "summary": "Gleich große Endungskacheln, häufigste zuerst, mehrere wählbar; zugeklappt genau zwei Zeilen mit einer Kachel für die übrigen, gewählte bleiben immer sichtbar.",
+      "aliases": [
+        "Endungen",
+        "Endungs-Schalter",
+        "Kacheln",
+        "Mehrfachwahl"
+      ],
+      "component": "ExtensionTiles"
+    },
+    {
+      "id": "dateiregie/filter-fields",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Filter fields",
+      "de": "Filterfelder",
+      "summary": "Formtabelle mit Endungen, Name enthält, Enthält nicht und Beginnt mit; meldet den ganzen Filter 150 ms nach jeder Änderung, Hinweise über beide Spalten.",
+      "aliases": [
+        "Filter",
+        "Filterfelder",
+        "Auswahl"
+      ],
+      "component": "FilterFields"
+    },
+    {
+      "id": "dateiregie/template-picker",
+      "group": "forms",
+      "kind": "select",
+      "name": "Template picker",
+      "de": "Vorlagenwahl",
+      "summary": "Profil und Vorlage als Auswahl mit Lesezeichen daneben am Tafelkopf; in einer schmalen Tafel steht das Profil in eigener Zeile, Sperrgründe als Satz.",
+      "aliases": [
+        "Vorlagenwahl",
+        "Vorlagen",
+        "Profil",
+        "Lesezeichen"
+      ],
+      "component": "TemplatePicker"
+    },
+    {
+      "id": "dateiregie/instruction",
+      "group": "forms",
+      "kind": "textarea",
+      "name": "Instruction",
+      "de": "Anweisung",
+      "summary": "Textbereich in 16 px mit Knopf Umsetzen, der ohne Text oder Leitstelle gesperrt ist und den Grund nennt; während der Anfrage wird er zu Abbrechen.",
+      "aliases": [
+        "Anweisung",
+        "Leitstelle",
+        "Eingabe",
+        "Befehl"
+      ],
+      "component": "Instruction"
+    },
+    {
+      "id": "dateiregie/rule",
+      "group": "forms",
+      "kind": "form-layout",
+      "name": "Rule",
+      "de": "Regel",
+      "summary": "Formtabelle für den neuen Namen mit Platzhaltern, Ersetzungen, Nummer, Reihenfolge, Schreibweise und Endung; ruht gesperrt, wenn das Modell benennt.",
+      "aliases": [
+        "Regel",
+        "Umbenennen",
+        "Namensregel"
+      ],
+      "component": "Rule"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "dateiregie-kitchensink",
+  "private": true,
+  "type": "module",
+  "description": "Kitchensink des Designs Dateiregie: jedes Element mit Namen, alle Zustände, Hell und Dunkel",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@designkatalog/dateiregie": "*",
+    "@designkatalog/demo-kit": "file:../../../../tools/demo-kit",
+    "@designkatalog/demo-content": "file:../../../../tools/demo-content"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "svelte": "^5.59.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  },
+  "designkatalog": {
+    "title": "Kitchensink",
+    "summary": "Jedes Element mit Namen und Kennung, alle Varianten und Zustände, Hell und Dunkel"
+  }
+}

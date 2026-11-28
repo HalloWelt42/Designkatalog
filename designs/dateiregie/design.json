@@ -1,0 +1,35 @@
+{
+  "slug": "dateiregie",
+  "name": "Dateiregie",
+  "version": "0.1.0",
+  "id": "e6625c",
+  "summary": "Ruhiges Arbeitswerkzeug wie ein aufgeräumter Schreibtisch auf warmem Papier: flache, fast weiße Tafeln mit feinem Rand auf warmem Grund, wenig Rundung, ein strenges Raster aus drei Höhen und Farbe nur mit Bedeutung, in Hell und Dunkel.",
+  "bereich": "web",
+  "font": "Barlow · Chakra Petch",
+  "themes": [
+    "hell",
+    "dunkel"
+  ],
+  "darkClass": "dark",
+  "tags": [
+    "werkzeug",
+    "dateien",
+    "flach",
+    "warm",
+    "raster",
+    "hell",
+    "dunkel"
+  ],
+  "palette": [
+    { "name": "grund", "value": "#f4f2ee" },
+    { "name": "fläche", "value": "#fffdfa" },
+    { "name": "rand", "value": "#e0dad0" },
+    { "name": "text", "value": "#1f1c18" },
+    { "name": "akzent", "value": "#0c6b6d" },
+    { "name": "gut", "value": "#276f38" },
+    { "name": "gefahr", "value": "#b3261e" },
+    { "name": "ordner", "value": "#dfa63e" }
+  ],
+  "preview": "blog",
+  "copyright": "HalloWelt42"
+}

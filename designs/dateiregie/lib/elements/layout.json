@@ -1,0 +1,132 @@
+{
+  "group": "layout",
+  "elements": [
+    {
+      "id": "dateiregie/container",
+      "group": "layout",
+      "kind": "container",
+      "name": "Container",
+      "de": "Container",
+      "summary": "Inhaltsbreite schmal (34rem), Fenster (38rem, 60rem), Seite (71.25rem) oder voll, mittig mit 16 px Rand.",
+      "aliases": [
+        "Wrapper",
+        "Seitenbreite",
+        "Max width"
+      ],
+      "component": "Container"
+    },
+    {
+      "id": "dateiregie/grid",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Grid",
+      "de": "Raster",
+      "summary": "Raster mit minmax(0, 1fr), Spaltenzahl fest, je Feldbreite über Containerabfragen oder nach Mindestbreite; Einträge einer Reihe gleich hoch.",
+      "aliases": [
+        "Spalten",
+        "Grid",
+        "Columns"
+      ],
+      "component": "Grid"
+    },
+    {
+      "id": "dateiregie/raster",
+      "group": "layout",
+      "kind": "grid",
+      "name": "Whole-part grid",
+      "de": "Raster in ganzen Teilen",
+      "summary": "Zwei, drei oder vier gleich breite Spalten, die bei Platzmangel nur auf ganze Teilungen springen (vier, zwei, eine), nie 3 + 1; rechnet aus der eigenen Breite.",
+      "aliases": [
+        "Ganze Teile",
+        "Equal columns",
+        "Knopfraster",
+        "Raster"
+      ],
+      "component": "Raster"
+    },
+    {
+      "id": "dateiregie/gutters",
+      "group": "layout",
+      "kind": "gutters",
+      "name": "Gutters",
+      "de": "Spaltenabstände",
+      "summary": "Abstände zwischen Spalten aus der Abstandsreihe: 8 px im Raster, 12 px zwischen Tafeln und auf der Fläche, 16 px im Fensterinhalt.",
+      "aliases": [
+        "Gap",
+        "Gutter",
+        "Rinne"
+      ]
+    },
+    {
+      "id": "dateiregie/stack",
+      "group": "layout",
+      "kind": "stack",
+      "name": "Stack",
+      "de": "Stapel",
+      "summary": "Teile unter- oder nebeneinander mit gleichem Abstand aus der Abstandsreihe, wahlweise umbrechend.",
+      "aliases": [
+        "Stapel",
+        "Stack",
+        "Flex"
+      ],
+      "component": "Stack"
+    },
+    {
+      "id": "dateiregie/spacer",
+      "group": "layout",
+      "kind": "spacer",
+      "name": "Spacer",
+      "de": "Abstandshalter",
+      "summary": "Leerer Abstand von 4 bis 24 px ohne Fläche, nur wo gap nicht reicht; grow schiebt Folgendes an den Rand.",
+      "aliases": [
+        "Abstand",
+        "Spacer",
+        "Leerraum"
+      ],
+      "component": "Spacer"
+    },
+    {
+      "id": "dateiregie/divider",
+      "group": "layout",
+      "kind": "divider",
+      "name": "Divider",
+      "de": "Trenner",
+      "summary": "Linie mit 1 px in der Randfarbe, waagrecht mit 8 px Abstand, senkrecht oder mit Etikett davor.",
+      "aliases": [
+        "Trenner",
+        "Linie",
+        "Divider",
+        "hr"
+      ],
+      "component": "Divider"
+    },
+    {
+      "id": "dateiregie/aspect-ratio",
+      "group": "layout",
+      "kind": "aspect-ratio",
+      "name": "Aspect ratio",
+      "de": "Seitenverhältnis",
+      "summary": "Rahmen mit festem Seitenverhältnis, 1 px Rand und Ecke 4 px; das Bild füllt ihn, ohne Bild bleibt ein Platzhalter mit Symbol.",
+      "aliases": [
+        "Seitenverhältnis",
+        "Aspect ratio",
+        "Bildrahmen"
+      ],
+      "component": "AspectRatio"
+    },
+    {
+      "id": "dateiregie/section",
+      "group": "layout",
+      "kind": "section",
+      "name": "Section",
+      "de": "Abschnitt",
+      "summary": "Abschnitt mit Etikett und Symbol als Titel, rechts optional Knöpfe, ohne eigene Fläche; steht in Tafeln und Leisten.",
+      "aliases": [
+        "Abschnitt",
+        "Section",
+        "Gruppe"
+      ],
+      "component": "Section"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+/*
+ * Dateiregie - Marken (Design-Tokens), Vorgabe Abschnitt 1, Werte 1:1 aus der Vorlage.
+ * Vorsilbe überall: dr. Rohe Marken heißen --dr-<name>, als Tailwind-Klassen bg-dr-<name>, text-dr-<name> usw.
+ * Hell gilt immer auf :root, Dunkel überschreibt mit .dark (Katalog) oder data-schema="dunkel" (App) am Wurzelelement.
+ * .dr-hell und .dr-dunkel setzen ein Thema für einen Teilbaum (Vergleich beider Themen in einem Muster).
+ * Alle Maße in rem (16 px = 1rem): die Schriftgröße am html (75 bis 200 %) nimmt alles mit.
+ */
+
+@custom-variant dark (&:where(.dark, .dark *, [data-schema='dunkel'], [data-schema='dunkel'] *, .dr-dunkel, .dr-dunkel *));
+
+/* ---------- 1.9 bis 1.12 Schriften, Schriftstufen, Abstände, Höhen, Ecken (in beiden Themen gleich) ---------- */
+:root {
+  --dr-schrift: 'Barlow', system-ui, sans-serif;
+  --dr-schrift-zahl: 'Chakra Petch', 'Barlow', ui-monospace, monospace;
+  --dr-schrift-code: ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* 1.10 Schriftstufen */
+  --dr-gross: 1rem;
+  --dr-klein: 0.875rem;
+  --dr-marke: 0.8125rem;
+  --dr-titel: 1.25rem;
+  --dr-kennzahl: 1.5rem;
+
+  /* 1.11 Abstände */
+  --dr-a1: 0.25rem;
+  --dr-a2: 0.5rem;
+  --dr-a3: 0.75rem;
+  --dr-a4: 1rem;
+  --dr-a5: 1.5rem;
+
+  /* 1.11 Höhenleiter: alles Bedienbare hat eine dieser Höhen (28, 36, 44 px) */
+  --dr-h1: 1.75rem;
+  --dr-h2: 2.25rem;
+  --dr-h3: 2.75rem;
+
+  /* 1.11 feste Spalten: Bezeichnungen in Formtabellen, Bezeichnungen in Teilfeldern */
+  --dr-bez-b: 6.75rem;
+  --dr-teil-b: 2.5rem;
+
+  /* 1.12 Ecken */
+  --dr-r1: 3px;
+  --dr-r2: 4px;
+  --dr-r3: 6px;
+}
+
+/* 5.2 Tippflächen: bei grobem Zeiger hebt sich die Höhenleiter um eine Stufe (36, 44, 52 px) */
+@media (pointer: coarse) {
+  :root {
+    --dr-h1: 2.25rem;
+    --dr-h2: 2.75rem;
+    --dr-h3: 3.25rem;
+  }
+}
+
+/* ---------- 1.2 bis 1.8 Hell ---------- */
+:root,
+.dr-hell {
+  color-scheme: light;
+
+  /* 1.2 Flächen */
+  --dr-hg: #f4f2ee;
+  --dr-leiste: #fffdfa;
+  --dr-flaeche: #fffdfa;
+  --dr-flaeche-2: #f1ede6;
+  --dr-bereich: #f7f4ef;
+  --dr-karte-3: #e7e0d5;
+  --dr-feld: #fffdfa;
+  --dr-feld-aus: #f7f4ef;
+
+  /* 1.3 Text */
+  --dr-text: #1f1c18;
+  --dr-text-2: #524d46;
+  --dr-text-3: #68625a;
+
+  /* 1.4 Linien */
+  --dr-rand: #e0dad0;
+  --dr-rand-feld: #e0dad0;
+  --dr-rand-stark: #8a8276;
+
+  /* 1.5 Akzent und Zustand */
+  --dr-akzent: #0c6b6d;
+  --dr-auf-akzent: #ffffff;
+  --dr-akzent-weich: #e0f0ee;
+  --dr-fokus: #0c6b6d;
+  --dr-gut: #276f38;
+  --dr-gut-weich: #e4f1e5;
+  --dr-warn: #945600;
+  --dr-warn-weich: #f8ecd7;
+  --dr-gefahr: #b3261e;
+  --dr-gefahr-weich: #f8e3e1;
+  --dr-info: #3a5bbd;
+  --dr-info-weich: #e6ebf8;
+  --dr-ordner: #dfa63e;
+
+  /* 1.6 Dateiarten */
+  --dr-art-bild: #7a4fb5;
+  --dr-art-video: #a3346e;
+  --dr-art-audio: #b8542a;
+  --dr-art-dokument: #3a5bbd;
+  --dr-art-tabelle: #4f7a1f;
+  --dr-art-praesentation: #8f5a2b;
+  --dr-art-buch: #9a6400;
+  --dr-art-archiv: #6f6457;
+  --dr-art-code: #2f6f8f;
+  --dr-art-sonst: #68625a;
+
+  /* 1.7 Haken als Bild, Strich in --dr-auf-akzent */
+  --dr-haken: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  /* 1.8 Schatten und Abdunkeln */
+  --dr-schatten: 0 1px 1px rgba(40, 30, 20, 0.05);
+  --dr-schatten-schwebend: 0 10px 28px rgba(40, 30, 20, 0.14), 0 1px 3px rgba(40, 30, 20, 0.08);
+  --dr-abdunkeln: rgba(31, 28, 24, 0.45);
+}
+
+/* ---------- Dunkel ---------- */
+:root.dark,
+:root[data-schema='dunkel'],
+.dr-dunkel {
+  color-scheme: dark;
+
+  --dr-hg: #121110;
+  --dr-leiste: #1f1d1a;
+  --dr-flaeche: #282621;
+  --dr-flaeche-2: #37332d;
+  --dr-bereich: #1d1b18;
+  --dr-karte-3: #45403a;
+  --dr-feld: #1b1916;
+  --dr-feld-aus: #282621;
+
+  --dr-text: #f2eee8;
+  --dr-text-2: #c9c2b7;
+  --dr-text-3: #aaa397;
+
+  --dr-rand: #4f4a41;
+  --dr-rand-feld: #6e675c;
+  --dr-rand-stark: #958c7f;
+
+  --dr-akzent: #5cc4be;
+  --dr-auf-akzent: #0b1d1c;
+  --dr-akzent-weich: #163d3a;
+  --dr-fokus: #5cc4be;
+  --dr-gut: #66cc82;
+  --dr-gut-weich: #1c3822;
+  --dr-warn: #ebb257;
+  --dr-warn-weich: #3d3016;
+  --dr-gefahr: #f5877b;
+  --dr-gefahr-weich: #4a2420;
+  --dr-info: #94b1f5;
+  --dr-info-weich: #222d4a;
+  --dr-ordner: #e0ab52;
+
+  --dr-art-bild: #b79be6;
+  --dr-art-video: #e58ab8;
+  --dr-art-audio: #f0a07a;
+  --dr-art-dokument: #8aa9f2;
+  --dr-art-tabelle: #a5cf6a;
+  --dr-art-praesentation: #d9a77a;
+  --dr-art-buch: #e6ab4b;
+  --dr-art-archiv: #bfb3a3;
+  --dr-art-code: #7cc4e6;
+  --dr-art-sonst: #aaa397;
+
+  --dr-haken: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%230b1d1c' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+
+  --dr-schatten: none;
+  --dr-schatten-schwebend: 0 12px 30px rgba(0, 0, 0, 0.55);
+  /* Festlegung 7.4: im Dunkel kräftiger abdunkeln */
+  --dr-abdunkeln: rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Abgeleitete Flächen für Hover und Fokus (Ergänzung, in beiden Themen aus den Rollen gerechnet) ----------
+   Fokus zeigt sich nie als Ring, sondern als Flächenwechsel und Schrift (Festlegung des Nutzers). */
+:root,
+.dr-hell,
+:root.dark,
+:root[data-schema='dunkel'],
+.dr-dunkel {
+  /* gedrückter Knopf beim Überfahren (Festlegung 7.10): bleibt im Akzentgrund, eine Stufe kräftiger */
+  --dr-akzent-weich-2: color-mix(in srgb, var(--dr-akzent-weich) 80%, var(--dr-akzent) 20%);
+  /* Fokus auf einer Akzentfläche (Primärknopf): eine Stufe zur Schrift hin, Hell dunkler, Dunkel heller */
+  --dr-akzent-fokus: color-mix(in srgb, var(--dr-akzent) 78%, var(--dr-text) 22%);
+  /* Gefahrknopf beim Überfahren (Festlegung 7.5) und im Fokus */
+  --dr-gefahr-hover: color-mix(in srgb, var(--dr-gefahr) 22%, var(--dr-flaeche));
+  --dr-gefahr-fokus: color-mix(in srgb, var(--dr-gefahr) 34%, var(--dr-flaeche));
+  /* Feld im Fokus: etwas kräftigerer Grund, Rand in --dr-rand-stark */
+  --dr-feld-fokus: color-mix(in srgb, var(--dr-akzent-weich) 55%, var(--dr-feld));
+}
+
+/* ---------- Tailwind-Klassen aus den Marken (Vorgabe 0.3) ---------- */
+@theme inline {
+  --font-sans: var(--dr-schrift);
+  --font-mono: var(--dr-schrift-code);
+  --font-dr: var(--dr-schrift);
+  --font-dr-zahl: var(--dr-schrift-zahl);
+  --font-dr-code: var(--dr-schrift-code);
+
+  --color-dr-hg: var(--dr-hg);
+  --color-dr-leiste: var(--dr-leiste);
+  --color-dr-flaeche: var(--dr-flaeche);
+  --color-dr-flaeche-2: var(--dr-flaeche-2);
+  --color-dr-bereich: var(--dr-bereich);
+  --color-dr-karte-3: var(--dr-karte-3);
+  --color-dr-feld: var(--dr-feld);
+  --color-dr-feld-aus: var(--dr-feld-aus);
+  --color-dr-feld-fokus: var(--dr-feld-fokus);
+
+  --color-dr-text: var(--dr-text);
+  --color-dr-text-2: var(--dr-text-2);
+  --color-dr-text-3: var(--dr-text-3);
+
+  --color-dr-rand: var(--dr-rand);
+  --color-dr-rand-feld: var(--dr-rand-feld);
+  --color-dr-rand-stark: var(--dr-rand-stark);
+
+  --color-dr-akzent: var(--dr-akzent);
+  --color-dr-auf-akzent: var(--dr-auf-akzent);
+  --color-dr-akzent-weich: var(--dr-akzent-weich);
+  --color-dr-akzent-weich-2: var(--dr-akzent-weich-2);
+  --color-dr-akzent-fokus: var(--dr-akzent-fokus);
+  --color-dr-gut: var(--dr-gut);
+  --color-dr-gut-weich: var(--dr-gut-weich);
+  --color-dr-warn: var(--dr-warn);
+  --color-dr-warn-weich: var(--dr-warn-weich);
+  --color-dr-gefahr: var(--dr-gefahr);
+  --color-dr-gefahr-weich: var(--dr-gefahr-weich);
+  --color-dr-gefahr-hover: var(--dr-gefahr-hover);
+  --color-dr-gefahr-fokus: var(--dr-gefahr-fokus);
+  --color-dr-info: var(--dr-info);
+  --color-dr-info-weich: var(--dr-info-weich);
+  --color-dr-ordner: var(--dr-ordner);
+  --color-dr-abdunkeln: var(--dr-abdunkeln);
+
+  --color-dr-art-bild: var(--dr-art-bild);
+  --color-dr-art-video: var(--dr-art-video);
+  --color-dr-art-audio: var(--dr-art-audio);
+  --color-dr-art-dokument: var(--dr-art-dokument);
+  --color-dr-art-tabelle: var(--dr-art-tabelle);
+  --color-dr-art-praesentation: var(--dr-art-praesentation);
+  --color-dr-art-buch: var(--dr-art-buch);
+  --color-dr-art-archiv: var(--dr-art-archiv);
+  --color-dr-art-code: var(--dr-art-code);
+  --color-dr-art-sonst: var(--dr-art-sonst);
+
+  --text-dr-gross: var(--dr-gross);
+  --text-dr-klein: var(--dr-klein);
+  --text-dr-marke: var(--dr-marke);
+  --text-dr-titel: var(--dr-titel);
+  --text-dr-kennzahl: var(--dr-kennzahl);
+
+  /* Höhenleiter und feste Spalten als Maße: h-dr-h2, size-dr-h1, w-dr-bez-b */
+  --spacing-dr-h1: var(--dr-h1);
+  --spacing-dr-h2: var(--dr-h2);
+  --spacing-dr-h3: var(--dr-h3);
+  --spacing-dr-bez-b: var(--dr-bez-b);
+  --spacing-dr-teil-b: var(--dr-teil-b);
+
+  --radius-dr-r1: var(--dr-r1);
+  --radius-dr-r2: var(--dr-r2);
+  --radius-dr-r3: var(--dr-r3);
+
+  --shadow-dr-ruhig: var(--dr-schatten);
+  --shadow-dr-schwebend: var(--dr-schatten-schwebend);
+
+  /* 1.13 unbestimmter Balken */
+  --animate-dr-laufen: dr-laufen 1.2s linear infinite;
+}
+
+@keyframes dr-laufen {
+  from {
+    left: -30%;
+  }
+  to {
+    left: 100%;
+  }
+}

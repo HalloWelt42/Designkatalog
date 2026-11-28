@@ -1,0 +1,186 @@
+{
+  "elements": [
+    {
+      "id": "dateiregie/gaming-genre",
+      "kind": "page-part",
+      "name": "Genre badge",
+      "de": "Schildchen für das Genre",
+      "summary": "Neutrales Schildchen mit dem Symbol des Genres in seiner Kategoriefarbe (Farben der Dateiarten), nie als Fläche.",
+      "aliases": [
+        "Genre",
+        "Kategorie",
+        "Category badge"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-game-card",
+      "kind": "page-part",
+      "name": "Game card",
+      "de": "Spielkarte",
+      "summary": "Karte mit Titelbild, Genre, Titel als Verweis über die ganze Karte, Spielzeit, Fortschritt als Balken und im Fuß Spielen oder Beenden sowie Merken; Karten einer Reihe enden gleich hoch.",
+      "aliases": [
+        "Spielkachel",
+        "Game tile"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-continue",
+      "kind": "page-part",
+      "name": "Continue playing",
+      "de": "Tafel Weiterspielen",
+      "summary": "Tafel mit Titelbild des zuletzt gespielten Spiels, Genre, Titel, Kurztext, Fortschritt und den Knöpfen Weiterspielen oder Sitzung beenden und Zum Spiel.",
+      "aliases": [
+        "Weiterspielen",
+        "Continue",
+        "Hero"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-week",
+      "kind": "page-part",
+      "name": "Weekly play time",
+      "de": "Spielzeit der Woche",
+      "summary": "Tafel mit dem Titelbild des Themas und je Tag einer Zeile mit Kürzel, Balken und Dauer in Chakra Petch, heute im Akzent, darunter die Summe.",
+      "aliases": [
+        "Wochenrückblick",
+        "Play time chart"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-leaderboard",
+      "kind": "page-part",
+      "name": "Leaderboard",
+      "de": "Rangliste",
+      "summary": "Ab Tablet Tabelle mit Platz, Name mit Avatar, Punkten und Veränderung als Schildchen, eigene Zeile gewählt mit Schildchen Du; am Telefon Zeilen mit 44 px.",
+      "aliases": [
+        "Bestenliste",
+        "Ranking"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-achievements",
+      "kind": "page-part",
+      "name": "Achievement list",
+      "de": "Erfolgsliste",
+      "summary": "Statische Liste mit Titel, Bedingung und Seltenheit, der Stand als Leuchte: Kreis erreicht, Ring offen.",
+      "aliases": [
+        "Erfolge",
+        "Trophäen",
+        "Achievements"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-friends",
+      "kind": "page-part",
+      "name": "Friends list",
+      "de": "Freundesliste",
+      "summary": "Medienzeilen mit Avatar und Leuchte des Zustands, Name und Tätigkeit; rechts Einladen, sonst offline oder Eingeladen als Schildchen.",
+      "aliases": [
+        "Freunde",
+        "Kontakte",
+        "Friends"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-player-card",
+      "kind": "page-part",
+      "name": "Player panel",
+      "de": "Tafel Spielerin",
+      "summary": "Tafel mit Avatar, Name und Kennung, Stufe als Schildchen, Erfahrung als Balken und Spielzeit, Spiele und Erfolge als Begriffsliste.",
+      "aliases": [
+        "Profil",
+        "Spielerkarte",
+        "Player card"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-session-strip",
+      "kind": "page-part",
+      "name": "Session strip",
+      "de": "Sitzungsband",
+      "summary": "Band am Telefon über der unteren Leiste, solange ein Spiel läuft: Leuchte, Titel als Verweis, Uhr in Chakra Petch und Beenden in Gefahrfarbe mit 44 px.",
+      "aliases": [
+        "Laufende Sitzung",
+        "Now playing"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-start",
+      "kind": "page-part",
+      "name": "Gaming overview",
+      "de": "Übersicht der Spielhalle",
+      "summary": "Titelzeile, Weiterspielen, Aktionsleiste mit Kennzahlen, zuletzt gespielte Spiele, Spielzeit der Woche, Rangliste der Woche und neue Erfolge.",
+      "aliases": [
+        "Startseite",
+        "Dashboard"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-library",
+      "kind": "page-part",
+      "name": "Game library",
+      "de": "Bibliothek der Spielhalle",
+      "summary": "Filtertafel mit Suche, Stand und Sortierung, Aktionsleiste mit Treffern und Zurücksetzen, Spiele als Karten; ohne Treffer ein Leerzustand.",
+      "aliases": [
+        "Spielebibliothek",
+        "Library"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-game",
+      "kind": "page-part",
+      "name": "Game page",
+      "de": "Spielseite",
+      "summary": "Kopf mit Titelbild, Genre und Schlagwörtern, Aktionsleiste mit Spielzeit, Fortschritt, Erfolgen und Bewertung sowie Merken und Spielen, Reiter Erfolge, Rangliste und Angaben.",
+      "aliases": [
+        "Spieldetail",
+        "Game detail"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-ranks",
+      "kind": "page-part",
+      "name": "Leaderboards page",
+      "de": "Ranglisten",
+      "summary": "Zeitraum als Segment, Aktionsleiste mit eigenem Platz, Punkten und Abstand nach vorn, darunter die Rangliste.",
+      "aliases": [
+        "Bestenlisten",
+        "Rankings"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-trophies",
+      "kind": "page-part",
+      "name": "Achievements page",
+      "de": "Erfolge",
+      "summary": "Stand als Segment mit Zahlen, Aktionsleiste mit erreichten, offenen und seltenstem Erfolg, je Spiel eine Tafel mit der Erfolgsliste.",
+      "aliases": [
+        "Trophäen",
+        "Achievements"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-friends-view",
+      "kind": "page-part",
+      "name": "Friends page",
+      "de": "Freunde",
+      "summary": "Aktionsleiste mit online, abwesend und eingeladen, Umschalter Nur erreichbare und die Freundesliste; am Telefon zusätzlich die Tafel Spielerin.",
+      "aliases": [
+        "Freundesseite",
+        "Friends"
+      ]
+    },
+    {
+      "id": "dateiregie/gaming-session",
+      "kind": "page-part",
+      "name": "Session summary",
+      "de": "Auswertung der Sitzung",
+      "summary": "Letzte Sitzung mit Spiel, Dauer, Erfahrung und neuem Fortschritt sowie Noch eine Runde; gesperrt mit sichtbarem Grund, solange eine Sitzung läuft; ohne Sitzung ein Leerzustand.",
+      "aliases": [
+        "Auswertung",
+        "Ergebnis",
+        "Session summary"
+      ]
+    }
+  ]
+}

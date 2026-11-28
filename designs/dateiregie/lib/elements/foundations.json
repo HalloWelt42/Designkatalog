@@ -1,0 +1,214 @@
+{
+  "group": "foundations",
+  "elements": [
+    {
+      "id": "dateiregie/color-palette",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "Color palette",
+      "de": "Farben und Rollen",
+      "summary": "Flächen in fünf Stufen, drei Textstufen, drei Linien und der Petrol-Akzent mit ihren Werten in Hell und Dunkel; jede Farbe trägt eine Bedeutung.",
+      "aliases": [
+        "Farben",
+        "Palette",
+        "Colors",
+        "Rollen"
+      ]
+    },
+    {
+      "id": "dateiregie/color-modes",
+      "group": "foundations",
+      "kind": "color-modes",
+      "name": "Color modes",
+      "de": "Hell und Dunkel",
+      "summary": "Dieselben Rollen in beiden Themen nebeneinander: warmes Papier mit fast weißen Tafeln und gestufte Braunschwarztöne, in denen Flächen und Ränder die Tiefe tragen.",
+      "aliases": [
+        "Dark mode",
+        "Light mode",
+        "Themen",
+        "Farbschema"
+      ]
+    },
+    {
+      "id": "dateiregie/state-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "State colors",
+      "de": "Zustandsfarben",
+      "summary": "Gut, Warnung, Gefahr und Hinweis je als volle Farbe für Schrift und Symbol und als weiche Fläche dazu, dazu Ocker für Ordner.",
+      "aliases": [
+        "Statusfarben",
+        "Semantic colors",
+        "Zustand",
+        "Ampel"
+      ]
+    },
+    {
+      "id": "dateiregie/file-kind-colors",
+      "group": "foundations",
+      "kind": "colors",
+      "name": "File kind colors",
+      "de": "Farben der Dateiarten",
+      "summary": "Jede Dateiart hat Farbe, Symbol und Namen; die Farbe erscheint nur als Schrift, Symbol oder Tönung, nie als große Fläche.",
+      "aliases": [
+        "Dateiarten",
+        "Kategoriefarben",
+        "File types",
+        "Endungen"
+      ]
+    },
+    {
+      "id": "dateiregie/type-scale",
+      "group": "foundations",
+      "kind": "typography-scale",
+      "name": "Type scale",
+      "de": "Schriften und Schriftstufen",
+      "summary": "Barlow für Texte, Chakra Petch für Zahlen mit festen Ziffernbreiten, Systemschrift für Pfade; fünf Stufen in rem und die typografischen Muster Zahl, Code, Nebentext, Etikett und Problem.",
+      "aliases": [
+        "Typografie",
+        "Schrift",
+        "Fonts",
+        "Typography"
+      ]
+    },
+    {
+      "id": "dateiregie/spacing-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Spacing scale",
+      "de": "Abstände und feste Spalten",
+      "summary": "Fünf Abstände von 4 bis 24 px und die festen Spalten für Bezeichnungen in Formtabellen und Teilfeldern.",
+      "aliases": [
+        "Abstand",
+        "Spacing",
+        "Gap",
+        "Rhythmus"
+      ]
+    },
+    {
+      "id": "dateiregie/height-scale",
+      "group": "foundations",
+      "kind": "spacing-scale",
+      "name": "Height scale",
+      "de": "Höhenleiter",
+      "summary": "Alles Bedienbare hat eine von drei Höhen: 28, 36 oder 44 px; bei grobem Zeiger hebt sich die Leiter um eine Stufe.",
+      "aliases": [
+        "Höhen",
+        "Sizes",
+        "Tippflächen",
+        "Touch"
+      ]
+    },
+    {
+      "id": "dateiregie/radius-scale",
+      "group": "foundations",
+      "kind": "radius",
+      "name": "Radius scale",
+      "de": "Ecken",
+      "summary": "Drei kleine Rundungen: 3 px für Schildchen und Segmentteile, 4 px für Knöpfe und Felder, 6 px für Tafeln und Dialoge; rund nur die Leuchte.",
+      "aliases": [
+        "Rundung",
+        "Radius",
+        "Ecken",
+        "Border radius"
+      ]
+    },
+    {
+      "id": "dateiregie/line-styles",
+      "group": "foundations",
+      "kind": "rings",
+      "name": "Lines and borders",
+      "de": "Linien und Ränder",
+      "summary": "Echte Ränder mit 1 px in drei Stärken und wenige Innenlinien; Fokus und Wahl zeigen sich nie als Ring.",
+      "aliases": [
+        "Rand",
+        "Border",
+        "Linien",
+        "Rahmen"
+      ]
+    },
+    {
+      "id": "dateiregie/shadows",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Shadows",
+      "de": "Schatten",
+      "summary": "Ein kaum sichtbarer ruhiger Schatten für Tafeln, ein schwebender für Meldung und Dialog, dazu das Abdunkeln; im Dunkel tragen Flächen die Tiefe.",
+      "aliases": [
+        "Schatten",
+        "Elevation",
+        "Tiefe",
+        "Shadow"
+      ]
+    },
+    {
+      "id": "dateiregie/surface",
+      "group": "foundations",
+      "kind": "shadows",
+      "name": "Surface",
+      "de": "Fläche und Tafelgrund",
+      "summary": "Flache Flächen der Vorlage: Tafel mit Rand und ruhigem Schatten, schwebend, Leiste, Bereich und Grund; ohne Verlauf und ohne Breite.",
+      "aliases": [
+        "Tafel",
+        "Fläche",
+        "Panel",
+        "Surface"
+      ],
+      "component": "Surface"
+    },
+    {
+      "id": "dateiregie/icon",
+      "group": "foundations",
+      "kind": "icons",
+      "name": "Icon",
+      "de": "Symbol",
+      "summary": "Symbole aus Font Awesome Free in solid, regular nur für Ordner offen, Lesezeichen und Auge; immer mit Wort oder Namen, nie drehend.",
+      "aliases": [
+        "Symbole",
+        "Icons",
+        "Font Awesome"
+      ],
+      "component": "Icon"
+    },
+    {
+      "id": "dateiregie/motion-tokens",
+      "group": "foundations",
+      "kind": "motion",
+      "name": "Motion",
+      "de": "Bewegung",
+      "summary": "Keine Übergänge: Hover, Wahl und Fokus wechseln sofort; nur der unbestimmte Balken läuft und steht bei reduzierter Bewegung still.",
+      "aliases": [
+        "Animation",
+        "Übergang",
+        "Motion",
+        "Reduzierte Bewegung"
+      ]
+    },
+    {
+      "id": "dateiregie/breakpoints",
+      "group": "foundations",
+      "kind": "breakpoints",
+      "name": "Breakpoints",
+      "de": "Umbruchpunkte",
+      "summary": "Grenzen der Fensterbreite für Telefon, Tablet und Rechner und die Containerabfragen der Bauteile, die nach eigener Breite umstellen.",
+      "aliases": [
+        "Breakpoints",
+        "Responsive",
+        "Container queries"
+      ]
+    },
+    {
+      "id": "dateiregie/layers",
+      "group": "foundations",
+      "kind": "z-index",
+      "name": "Layers",
+      "de": "Ebenen",
+      "summary": "Ebenen von klebenden Köpfen über Meldungen und Schublade bis zum Dialog in der obersten Ebene.",
+      "aliases": [
+        "z-index",
+        "Ebenen",
+        "Stapelung"
+      ]
+    }
+  ]
+}

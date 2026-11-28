@@ -1,0 +1,259 @@
+{
+  "group": "navigation",
+  "elements": [
+    {
+      "id": "dateiregie/navbar",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Navbar",
+      "de": "Kopfleiste",
+      "summary": "Kopfleiste mit Zeichen und Name links, Zustand mit Leuchte und randlosen Werkzeugknöpfen rechts; unter 44rem eigener Breite nur Symbole, unter 28rem auch der Zustand nur als Leuchte.",
+      "aliases": [
+        "Kopf",
+        "Kopfleiste",
+        "Navbar",
+        "Header",
+        "App-Leiste"
+      ],
+      "component": "Navbar"
+    },
+    {
+      "id": "dateiregie/nav-dropdown",
+      "group": "navigation",
+      "kind": "nav-dropdown",
+      "name": "Nav dropdown",
+      "de": "Menü der Kopfleiste",
+      "summary": "Randloser Kopfknopf mit Pfeil öffnet eine schwebende Tafel mit Einträgen, Trennern, Wahlgruppe und Kürzeln rechts; Pfeiltasten wandern, Escape und Klick außerhalb schließen.",
+      "aliases": [
+        "Kopfmenü",
+        "Menüleiste",
+        "Nav dropdown",
+        "Dropdown"
+      ],
+      "component": "NavDropdown"
+    },
+    {
+      "id": "dateiregie/nav-item",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Nav item",
+      "de": "Eintrag",
+      "summary": "Zeile aus Symbol, Name und Zusatz mit 36 oder 44 px, eingerückt je Ebene; aktuell auf weichem Akzent in Akzentschrift, Hover Zweitfläche, Fokus als Fläche ohne Ring.",
+      "aliases": [
+        "Eintrag",
+        "Navigationseintrag",
+        "Nav item",
+        "Menüpunkt"
+      ],
+      "component": "NavItem"
+    },
+    {
+      "id": "dateiregie/folder-tree",
+      "group": "navigation",
+      "kind": "nav",
+      "name": "Folder tree",
+      "de": "Ordnerbaum",
+      "summary": "Weg vom Stammordner zum geöffneten Ordner mit offenen Ordnern, darunter die Unterordner; der geöffnete Ordner ist hinterlegt und liest bei Klick neu, die Unterordner rollen für sich.",
+      "aliases": [
+        "Ordnerbaum",
+        "Ordnerweg",
+        "Baum",
+        "Folder tree",
+        "Tree"
+      ],
+      "component": "FolderTree"
+    },
+    {
+      "id": "dateiregie/sidebar",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar",
+      "de": "Seitenleiste",
+      "summary": "Seitenleiste auf dem Bereichsgrund mit Linie rechts und Abschnitten untereinander; als Band oben stehen die Abschnitte nebeneinander, Pfad und Schritthöhe werden knapper.",
+      "aliases": [
+        "Seitenleiste",
+        "Sidebar",
+        "Band",
+        "Seitennavigation"
+      ],
+      "component": "Sidebar"
+    },
+    {
+      "id": "dateiregie/sidebar-section",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Sidebar section",
+      "de": "Abschnitt der Seitenleiste",
+      "summary": "Abschnitt mit Etikett und 4 px Abstand darunter, benennt seinen Inhalt auch für Vorleser.",
+      "aliases": [
+        "Abschnitt",
+        "Gruppe",
+        "Sidebar section"
+      ],
+      "component": "SidebarSection"
+    },
+    {
+      "id": "dateiregie/root-folder",
+      "group": "navigation",
+      "kind": "sidebar-nav",
+      "name": "Root folder card",
+      "de": "Stammordner-Karte",
+      "summary": "Karte mit großem Ordnersymbol, Name, vollem Pfad in Code-Schrift (bricht um statt zu kürzen) und Knopf Wechseln; ohne Stammordner \"Noch keiner gewählt\" mit Knopf Wählen.",
+      "aliases": [
+        "Stammordner",
+        "Stammkarte",
+        "Root folder",
+        "Arbeitsordner"
+      ],
+      "component": "RootFolder"
+    },
+    {
+      "id": "dateiregie/stepper",
+      "group": "navigation",
+      "kind": "stepper",
+      "name": "Stepper",
+      "de": "Ablaufschritte",
+      "summary": "Schritte mit Nummer, Name und Stand mit Leuchte, senkrecht oder waagrecht im Raster drei; der aktuelle Schritt auf weichem Akzent mit Akzentnummer, nicht erreichte gesperrt.",
+      "aliases": [
+        "Ablauf",
+        "Schritte",
+        "Stepper",
+        "Wizard",
+        "Schrittfolge"
+      ],
+      "component": "Stepper"
+    },
+    {
+      "id": "dateiregie/tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Tabs",
+      "de": "Reiter",
+      "summary": "Reiter als Segment über einer Tafel: gewählt auf der Tafelfläche in Akzentschrift ohne Ring, Pfeiltasten wechseln sofort, gesperrte Reiter werden übersprungen.",
+      "aliases": [
+        "Reiter",
+        "Tabs",
+        "Registerkarten"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "dateiregie/side-tabs",
+      "group": "navigation",
+      "kind": "tabs",
+      "name": "Side tabs",
+      "de": "Seitenreiter",
+      "summary": "Senkrechte Leiste aus eintragartigen Reitern links vom Inhalt, aktiv auf weichem Akzent; in schmalen Feldern steht die Leiste über dem Inhalt.",
+      "aliases": [
+        "Seitenreiter",
+        "Vertikale Reiter",
+        "Side tabs",
+        "Vertical tabs"
+      ],
+      "component": "Tabs"
+    },
+    {
+      "id": "dateiregie/breadcrumb",
+      "group": "navigation",
+      "kind": "breadcrumb",
+      "name": "Breadcrumb",
+      "de": "Pfad",
+      "summary": "Ordnerweg waagrecht aus kleinen stillen Knöpfen mit Pfeilen dazwischen, der letzte Teil in Akzentschrift; lange Wege brechen um oder fassen die Mitte hinter einem aufklappbaren Knopf zusammen.",
+      "aliases": [
+        "Pfad",
+        "Brotkrumen",
+        "Breadcrumb",
+        "Ordnerweg"
+      ],
+      "component": "Breadcrumb"
+    },
+    {
+      "id": "dateiregie/pagination",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Pagination",
+      "de": "Seitenwahl",
+      "summary": "Kleines Segment mit Seitenzahlen in Chakra Petch und Lücken, Pfeilknöpfe links und rechts, am Rand gesperrt; darunter auf Wunsch der Bereich der Zeilen.",
+      "aliases": [
+        "Seitenwahl",
+        "Seiten",
+        "Pagination",
+        "Blättern"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "dateiregie/pagination-compact",
+      "group": "navigation",
+      "kind": "pagination",
+      "name": "Compact pagination",
+      "de": "Knappe Seitenwahl",
+      "summary": "Pfeilknöpfe mit \"Seite 3 von 12\" dazwischen für enge Felder, am Rand gesperrt.",
+      "aliases": [
+        "Knappe Seitenwahl",
+        "Blättern",
+        "Compact pagination"
+      ],
+      "component": "Pagination"
+    },
+    {
+      "id": "dateiregie/toc",
+      "group": "navigation",
+      "kind": "toc",
+      "name": "Table of contents",
+      "de": "Inhaltsverzeichnis",
+      "summary": "Liste aus Einträgen ohne Symbol mit Einrückung je Ebene, der aktuelle Abschnitt auf weichem Akzent; lange Titel brechen um.",
+      "aliases": [
+        "Inhaltsverzeichnis",
+        "Inhalt",
+        "TOC",
+        "Table of contents"
+      ],
+      "component": "Toc"
+    },
+    {
+      "id": "dateiregie/phone-header",
+      "group": "navigation",
+      "kind": "navbar",
+      "name": "Phone header",
+      "de": "Kopf am Telefon",
+      "summary": "Kopf mit 52 px, wahlweise Zurück, Zeichen und Name links, Zustand als Leuchte im Quadratknopf und Knopf Mehr rechts, alle Knöpfe 44 px; klebt oben.",
+      "aliases": [
+        "Telefonkopf",
+        "Mobile header",
+        "App bar"
+      ],
+      "component": "PhoneHeader"
+    },
+    {
+      "id": "dateiregie/phone-tab-bar",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Phone tab bar",
+      "de": "Untere Leiste",
+      "summary": "Untere Leiste mit 64 px und gleich breiten Zielen: Ordner mit Symbol, Schritte mit Nummer; aktuell auf weichem Akzent, Stand als Leuchte oben rechts, nicht erreichbare gesperrt; bei großer Schrift brechen die Wörter um.",
+      "aliases": [
+        "Untere Leiste",
+        "Tab bar",
+        "Bottom navigation",
+        "Telefonleiste"
+      ],
+      "component": "PhoneTabBar"
+    },
+    {
+      "id": "dateiregie/phone-more",
+      "group": "navigation",
+      "kind": "mobile-menu",
+      "name": "Phone more menu",
+      "de": "Tafel Mehr",
+      "summary": "Inhalt der Tafel Mehr am Telefon: Einträge mit 44 px für Verlauf, Vorlagen und Einstellungen, darunter der Zustand der Leitstelle als Hinweis.",
+      "aliases": [
+        "Mehr",
+        "Telefonmenü",
+        "Mobile menu",
+        "Overflow menu"
+      ],
+      "component": "PhoneMore"
+    }
+  ]
+}
