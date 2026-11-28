@@ -2,16 +2,28 @@
   // Vollansicht des gewählten Designs auf der Startseite: füllt den Rest des Fensters. Laptop und Telefon zeigen die
   // echte Vorschauseite des Designs live (Gerätebühne); Hell und Dunkel folgen dem Erscheinungsbild des Katalogs und
   // lassen sich hier eigens umschalten. Neue Besucher sehen einmal den Hinweis, dass ein Klick auf das Gerät das Design öffnet.
-  import { prefs, isDark } from '@designkatalog/demo-kit';
+  import { onMount } from 'svelte';
+  import { prefs, isDark, onSystemThemeChange } from '@designkatalog/demo-kit';
   import DeviceStage from '../shared/DeviceStage.svelte';
   import FirstVisitHint from './FirstVisitHint.svelte';
 
   /** @type {{ design: any, version: string }} */
   let { design, version } = $props();
 
-  // eigene Wahl für die Vorschau; ohne Wahl gilt das Erscheinungsbild des Katalogs
+  // eigene Wahl für die Vorschau; ohne Wahl gilt das Erscheinungsbild des Katalogs. Schaltet jemand das
+  // Erscheinungsbild des Katalogs um, gilt wieder dieses (die eigene Wahl fällt weg), damit nie etwas hängen bleibt.
   let chosen = $state(/** @type {'light' | 'dark' | null} */ (null));
-  const mode = $derived(chosen ?? (void prefs.theme, isDark() ? 'dark' : 'light'));
+  let lastTheme = prefs.theme;
+  $effect(() => {
+    if (prefs.theme !== lastTheme) {
+      lastTheme = prefs.theme;
+      chosen = null;
+    }
+  });
+  // Wechsel des Geräts zwischen Hell und Dunkel (Erscheinungsbild "System") zählt auch
+  let systemWechsel = $state(0);
+  onMount(() => onSystemThemeChange(() => (systemWechsel += 1)));
+  const mode = $derived(chosen ?? (void prefs.theme, void systemWechsel, isDark() ? 'dark' : 'light'));
 
   const detailHref = $derived(`./design/?d=${design.slug}`);
   const firstDemo = $derived(design.demos.find((d) => d.slug === design.preview) ?? design.demos[0]);
@@ -46,7 +58,7 @@
             role="radio"
             aria-checked={mode === option.value}
             title="Vorschau {option.title.toLowerCase()}"
-            onclick={() => (chosen = option.value)}
+            onclick={() => (chosen = option.value === (isDark() ? 'dark' : 'light') ? null : option.value)}
           >
             <i class="fa-solid {option.icon}" aria-hidden="true"></i><span class="label">{option.title}</span>
           </button>
