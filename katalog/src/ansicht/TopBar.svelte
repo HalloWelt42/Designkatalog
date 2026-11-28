@@ -38,7 +38,7 @@
 
 <header class="bar">
   <div class="row">
-    <a class="tool home" href="../" title="Zum Katalog">
+    <a class="tool home" href={design ? `../?b=${design.bereich}&d=${design.slug}` : '../'} title="Zum Katalog">
       <i class="fa-solid fa-swatchbook" aria-hidden="true"></i>
       <span class="label">Katalog</span>
     </a>

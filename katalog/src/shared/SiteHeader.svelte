@@ -1,22 +1,25 @@
 <script>
   // Kopfleiste aller Katalogseiten: Marke, Bereiche (Designs, Elemente, Ansicht), Darstellung.
+  // Die Verweise folgen dem gewählten Design (kontext): Elemente gefiltert auf dieses Design, Ansicht mit seiner
+  // Vorschauseite, Designs mit diesem Design gewählt.
   import catalog from 'virtual:catalog';
   import PrefsControls from './PrefsControls.svelte';
+  import { kontext, startseiteDer } from './kontext.svelte.js';
 
   /** @type {{ root: string, active: 'designs' | 'elements' | 'design', children?: import('svelte').Snippet }} */
   let { root, active, children } = $props();
 
-  const first = catalog.designs[0];
-  const sections = [
-    { id: 'designs', title: 'Designs', icon: 'fa-swatchbook', href: `${root}` },
-    { id: 'elements', title: 'Elemente', icon: 'fa-tags', href: `${root}elemente/` },
+  const design = $derived(catalog.designs.find((d) => d.slug === kontext.design));
+  const sections = $derived([
+    { id: 'designs', title: 'Designs', icon: 'fa-swatchbook', href: design ? `${root}?b=${design.bereich}&d=${design.slug}` : `${root}` },
+    { id: 'elements', title: 'Elemente', icon: 'fa-tags', href: design ? `${root}elemente/?d=${design.slug}` : `${root}elemente/` },
     {
       id: 'viewer',
       title: 'Ansicht',
       icon: 'fa-display',
-      href: first ? `${root}ansicht/?design=${first.slug}&demo=${first.demos[0]?.slug ?? ''}` : `${root}ansicht/`,
+      href: design ? `${root}ansicht/?design=${design.slug}&demo=${startseiteDer(design)}` : `${root}ansicht/`,
     },
-  ];
+  ]);
 </script>
 
 <header class="site-head">

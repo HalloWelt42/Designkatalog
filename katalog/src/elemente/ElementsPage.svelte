@@ -4,10 +4,16 @@
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';
   import ElementDirectory from '../shared/ElementDirectory.svelte';
+  import { kontext, setzeDesign } from '../shared/kontext.svelte.js';
 
   const params = new URLSearchParams(location.search);
   let query = $state(params.get('q') ?? '');
-  let designFilter = $state(params.get('d'));
+  // ohne Angabe in der Adresse gilt das zuletzt gewählte Design; "Alle Designs" hebt den Filter auf
+  let designFilter = $state(params.has('d') ? params.get('d') || null : kontext.design || null);
+  $effect(() => {
+    if (designFilter) setzeDesign(designFilter);
+    history.replaceState(null, '', designFilter ? `?d=${designFilter}` : '?d=');
+  });
 </script>
 
 <SiteHeader root="../" active="elements" />

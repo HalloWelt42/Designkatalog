@@ -5,10 +5,12 @@
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';
   import PageCard from '../shared/PageCard.svelte';
+  import { setzeDesign } from '../shared/kontext.svelte.js';
 
   const slug = new URLSearchParams(location.search).get('d');
   const design = catalog.designs.find((d) => d.slug === slug) ?? catalog.designs[0];
   if (design) document.title = `${design.name} - Designkatalog`;
+  setzeDesign(design?.slug);
 
   const view = (demo) => `../ansicht/?design=${design.slug}&demo=${demo.slug}`;
 

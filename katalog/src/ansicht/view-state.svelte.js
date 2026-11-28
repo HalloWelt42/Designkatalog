@@ -2,13 +2,19 @@
 // ansicht/?design=mirage&demo=blog&geraet=phone&quer=1&el=mirage/button-primary
 
 import catalog from 'virtual:catalog';
+import { kontext, setzeDesign, startseiteDer } from '../shared/kontext.svelte.js';
 
 export const DEVICE_IDS = [...catalog.devices.map((d) => d.id), 'all'];
 
 function fromUrl() {
   const params = new URLSearchParams(location.search);
-  const design = catalog.designs.find((d) => d.slug === params.get('design')) ?? catalog.designs[0];
-  const demo = design?.demos.find((d) => d.slug === params.get('demo')) ?? design?.demos[0];
+  // ohne Angabe: das zuletzt gewählte Design (Zusammenhang aus den anderen Katalogseiten)
+  const design =
+    catalog.designs.find((d) => d.slug === params.get('design')) ??
+    catalog.designs.find((d) => d.slug === kontext.design) ??
+    catalog.designs[0];
+  // ohne Angabe die Vorschauseite des Designs (wie auf der Startseite), sonst die erste
+  const demo = design?.demos.find((d) => d.slug === params.get('demo')) ?? design?.demos.find((d) => d.slug === startseiteDer(design));
   const device = DEVICE_IDS.includes(params.get('geraet') ?? '') ? params.get('geraet') : 'desktop';
   return {
     design: design?.slug ?? '',
@@ -20,6 +26,7 @@ function fromUrl() {
 }
 
 export const view = $state(fromUrl());
+setzeDesign(view.design);
 
 export function currentDesign() {
   return catalog.designs.find((d) => d.slug === view.design);
@@ -34,6 +41,7 @@ export function selectDesign(slug) {
   const design = catalog.designs.find((d) => d.slug === slug);
   if (!design) return;
   view.design = slug;
+  setzeDesign(slug);
   if (!design.demos.some((d) => d.slug === view.demo)) view.demo = design.demos[0]?.slug ?? '';
   view.el = '';
 }

@@ -7,6 +7,7 @@
   import SiteHeader from '../shared/SiteHeader.svelte';
   import DesignThumb from './DesignThumb.svelte';
   import DesignStage from './DesignStage.svelte';
+  import { setzeDesign } from '../shared/kontext.svelte.js';
 
   const params = new URLSearchParams(location.search);
   const bereichAusAdresse = () => {
@@ -33,6 +34,9 @@
     }),
   );
   const current = $derived(catalog.designs.find((d) => d.slug === selected));
+
+  // das gewählte Design ist der Zusammenhang für Elemente und Ansicht in der Kopfleiste
+  $effect(() => setzeDesign(selected));
 
   function schreibeAdresse() {
     history.replaceState(null, '', selected ? `?b=${bereich}&d=${selected}` : `?b=${bereich}`);

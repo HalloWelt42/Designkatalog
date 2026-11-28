@@ -119,3 +119,8 @@ code,
   background: var(--accent);
   color: var(--accent-fg);
 }
+/* gedämpfte Zusätze (Anzahl) im gewählten Chip in dessen Schriftfarbe, sonst blau auf blau */
+.chip.active .muted {
+  color: inherit;
+  opacity: 0.8;
+}

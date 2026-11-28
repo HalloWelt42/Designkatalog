@@ -9,6 +9,10 @@
 
   const normalize = (text) => text.toLocaleLowerCase('de');
 
+  // eine Breite der Kennungsspalte für alle Zeilen, gemessen an der längsten Kennung (Mono: 1ch je Zeichen),
+  // dazu Symbol, Abstand und Rand; so beginnt der Text jeder Zeile an derselben Stelle
+  const idSpalte = $derived(`calc(${Math.max(0, ...designs.flatMap((d) => d.elements.map((el) => el.id.length)))}ch + 3rem)`);
+
   const rows = $derived.by(() => {
     const q = normalize(query.trim());
     return designs
@@ -65,7 +69,7 @@
       <h3>{row.design.name} <span class="muted">({row.count})</span></h3>
       {#each row.groups as group (group.id)}
         <h4>{group.name}</h4>
-        <ul class="list">
+        <ul class="list" style:--id-spalte={idSpalte}>
           {#each group.elements as el (el.id)}
             <li class="row">
               <button type="button" class="id mono" title="Kennung kopieren" onclick={() => copy(el.id)}>
@@ -142,7 +146,8 @@
   }
   .row {
     display: grid;
-    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr) auto;
+    /* erste Spalte so breit wie die längste Kennung: Kennungen brechen nie mitten im Wert */
+    grid-template-columns: var(--id-spalte, 18rem) minmax(0, 1fr) auto;
     align-items: start;
     gap: 0.5rem 1rem;
     padding: 0.6rem 0.75rem;
@@ -161,7 +166,7 @@
     background: var(--surface-2);
     color: var(--code);
     text-align: left;
-    word-break: break-all;
+    white-space: nowrap;
     cursor: copy;
   }
   .text p {
@@ -191,6 +196,11 @@
   @media (max-width: 48rem) {
     .row {
       grid-template-columns: minmax(0, 1fr) auto;
+    }
+    /* schmal: nur am Schrägstrich umbrechen, wenn die Kennung nicht in die Zeile passt */
+    .id {
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
     .text {
       grid-column: 1 / -1;
