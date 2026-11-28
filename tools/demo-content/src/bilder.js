@@ -15,8 +15,17 @@ export function bildUrl(datei) {
   return new URL(`../../../bilder/${datei}`, document.baseURI).href;
 }
 
-/** Angaben eines Bildes (Maße, Beschreibung als Alternativtext, Thema, Farben). */
-export const bild = (datei) => nachDatei.get(datei) ?? null;
+// Bildpunkt, der beim Beschneiden (object-fit: cover) sichtbar bleiben soll, als object-position. Nur für Bilder, deren
+// Mitte nicht das Wesentliche zeigt, etwa Hochformate, die in breite Flächen gesetzt werden. Ohne Eintrag gilt die Mitte.
+const FOKUS = {
+  'natur-45826123.webp': '50% 27%', // Eissee: Baumreihe und Sonne über dem Nebel
+};
+
+/** Angaben eines Bildes (Maße, Beschreibung als Alternativtext, Thema, Farben, Bildpunkt fürs Beschneiden). */
+export function bild(datei) {
+  const angaben = nachDatei.get(datei);
+  return angaben ? { ...angaben, fokus: FOKUS[datei] ?? 'center' } : null;
+}
 
 // Inhalt (Kennung aus den Beispielinhalten) -> Bild. Gewählt nach dem, was der Inhalt erzählt.
 const PLAN = {
