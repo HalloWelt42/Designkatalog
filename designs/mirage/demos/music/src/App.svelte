@@ -9,6 +9,7 @@
   import own from '../elements.json';
   import { library, toasts } from './lib/library.svelte.js';
   import { player } from './lib/player.svelte.js';
+  import { ausgabe, verbindeTon } from './lib/output.svelte.js';
   import { hrefFor, navigate, route, watchRoute } from './lib/router.svelte.js';
   import { watchTheme } from './lib/theme.svelte.js';
   import BottomNav from './parts/BottomNav.svelte';
@@ -46,9 +47,14 @@
   $effect(() => watchRoute());
   $effect(() => watchTheme());
 
-  // Wiedergabe: die Zeit läuft nur, solange abgespielt wird; Aufräumen beim Anhalten
+  // Wiedergabe mit Ton: die Tonausgabe gibt die Zeit vor. Ohne Ton (Störung) läuft sie über einen Takt, nur solange
+  // abgespielt wird; Aufräumen beim Anhalten.
+  verbindeTon(player);
   $effect(() => {
-    if (!player.playing) return;
+    if (ausgabe.stoerung) toasts.push({ tone: 'warning', title: 'Kein Ton', text: ausgabe.stoerung });
+  });
+  $effect(() => {
+    if (!player.playing || ausgabe.aktiv) return;
     const timer = setInterval(() => player.tick(TICK), TICK * 1000);
     return () => clearInterval(timer);
   });

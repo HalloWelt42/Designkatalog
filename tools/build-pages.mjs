@@ -3,13 +3,14 @@
 //   _site/                       Katalog (Startseite)
 //   _site/catalog.json           maschinenlesbares Verzeichnis aller Designs, Demos und Elemente
 //   _site/designs/<d>/<demo>/    jede Demo für sich gebaut
-//   _site/bilder/                gemeinsame Bilder aller Demos, einmal abgelegt
+//   _site/bilder/, _site/ton/    gemeinsame Medien aller Demos, einmal abgelegt (tools/demo-content/medien.mjs)
 // Jede Demo baut in ihrem eigenen Arbeitsbereich; fällt eine aus, bricht der Bau ab.
 
 import { execSync } from 'node:child_process';
 import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readDesigns, collectCatalog, demoPath } from './designs.mjs';
+import { MEDIEN, medienPfad } from './demo-content/medien.mjs';
 
 const SITE = join(ROOT, '_site');
 const run = (cmd, cwd) => execSync(cmd, { cwd, stdio: 'inherit' });
@@ -31,11 +32,10 @@ for (const { slug, base, demos } of readDesigns()) {
   }
 }
 
-// Gemeinsame Bilder aller Demos einmal ablegen (tools/demo-content/bilder, freigegeben in HELF-290)
-cpSync(join(ROOT, 'tools', 'demo-content', 'bilder'), join(SITE, 'bilder'), {
-  recursive: true,
-  filter: (quelle) => !quelle.endsWith('.json'),
-});
+// Gemeinsame Medien aller Demos einmal ablegen (Bilder HELF-290, Ton HELF-292); das Verzeichnis bleibt im Quellcode
+for (const { ordner } of MEDIEN) {
+  cpSync(medienPfad(ordner), join(SITE, ordner), { recursive: true, filter: (quelle) => !quelle.endsWith('.json') });
+}
 
 writeFileSync(join(SITE, 'catalog.json'), JSON.stringify(collectCatalog(), null, 2));
 writeFileSync(join(SITE, '.nojekyll'), '');
