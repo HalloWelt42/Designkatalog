@@ -3,9 +3,9 @@
 // Fokus im Hauptakzent Violett (Rahmen plus 1 px Ring aus dem Formular-Plugin), Fehler rot, Erfolg smaragd.
 // Schrift 16 px auf Telefonen (kein Zoom beim Antippen), ab sm 14 px.
 
-/** Fläche, Rahmen, Schrift und Zustände eines Feldes, ohne Rundung, Schatten und Maße. */
-export const CONTROL_SURFACE = [
-  'block w-full min-w-0 appearance-none border bg-white text-zinc-700 placeholder-zinc-400 transition duration-200',
+/** Fläche, Rahmen, Schrift und Zustände eines Feldes, ohne Breite, Rundung, Schatten und Maße. */
+export const CONTROL_BASE = [
+  'appearance-none border bg-white text-zinc-700 placeholder-zinc-400 transition duration-200',
   'border-zinc-200 border-b-zinc-300/80',
   'focus:border-violet-400 focus:ring-violet-400 focus:outline-none',
   'disabled:cursor-not-allowed disabled:border-b-zinc-200 disabled:text-zinc-500 disabled:placeholder-zinc-400/70',
@@ -15,6 +15,9 @@ export const CONTROL_SURFACE = [
   'dark:disabled:border-white/5 dark:disabled:bg-white/[7%] dark:disabled:text-zinc-400 dark:disabled:placeholder-zinc-500',
   'dark:aria-invalid:border-red-500 dark:data-valid:border-emerald-500',
 ].join(' ');
+
+/** Feld über die volle Breite seines Behälters: Fläche wie CONTROL_BASE. Feste Größen (Einmalcode) nehmen CONTROL_BASE. */
+export const CONTROL_SURFACE = `block w-full min-w-0 ${CONTROL_BASE}`;
 
 /** Schriftgröße der Felder: 16 px auf Telefonen, ab sm 14 px. */
 export const CONTROL_TEXT = 'text-base sm:text-sm';

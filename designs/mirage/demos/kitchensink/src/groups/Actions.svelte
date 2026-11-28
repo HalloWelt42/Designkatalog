@@ -148,7 +148,7 @@
       ]}
     />
     <ButtonGroup size="sm" label="Ansicht" items={[{ label: 'Tag' }, { label: 'Woche' }, { label: 'Monat' }]} />
-    <p class="text-xs text-gray-500 dark:text-zinc-400">Ausrichtung: {align}</p>
+    <p class="text-xs text-gray-500 dark:text-zinc-400">Ausrichtung: {({ left: 'links', center: 'Mitte', right: 'rechts' })[align]}</p>
   </div>
 </Specimen>
 
@@ -181,7 +181,7 @@
         { value: 'map', label: 'Karte', disabled: true },
       ]}
     />
-    <p class="text-xs text-gray-500 dark:text-zinc-400">Gewählt: {period}</p>
+    <p class="text-xs text-gray-500 dark:text-zinc-400">Gewählt: {period === 'month' ? 'Monatlich' : 'Jährlich'}</p>
   </div>
 </Specimen>
 

@@ -15,9 +15,11 @@
   const shown = $derived(people.slice(0, max));
   const rest = $derived(people.length - shown.length);
   const restSize = { xs: 'size-7 text-xs', sm: 'size-10 text-sm' };
+  // Überlappung je Größe: bei 28 px nur 4 px, damit die Initialen frei bleiben
+  const overlap = { xs: '-space-x-1', sm: '-space-x-2' };
 </script>
 
-<div data-el="mirage/avatar-group" class={['flex items-center -space-x-2', className]}>
+<div data-el="mirage/avatar-group" class={['flex items-center', overlap[size], className]}>
   {#each shown as person (person.name)}
     <Avatar name={person.name} tone={person.tone} {size} class="ring-2 ring-white dark:ring-night" />
   {/each}

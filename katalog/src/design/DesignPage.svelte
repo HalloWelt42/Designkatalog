@@ -1,16 +1,14 @@
 <script>
-  // Seite eines Designs: Beispielseiten mit Vorschau, Farben, Abdeckung des Baukastens, Elemente.
+  // Seite eines Designs: Beispielseiten mit Vorschau, Farben, Abdeckung des Baukastens. Die Elemente zeigt der Kitchensink,
+  // die Suche über alle Kennungen die Seite elemente/.
   import catalog from 'virtual:catalog';
   import SiteHeader from '../shared/SiteHeader.svelte';
   import SiteFooter from '../shared/SiteFooter.svelte';
   import PageCard from '../shared/PageCard.svelte';
-  import ElementDirectory from '../shared/ElementDirectory.svelte';
 
   const slug = new URLSearchParams(location.search).get('d');
   const design = catalog.designs.find((d) => d.slug === slug) ?? catalog.designs[0];
   if (design) document.title = `${design.name} - Designkatalog`;
-
-  let query = $state('');
 
   const view = (demo) => `../ansicht/?design=${design.slug}&demo=${demo.slug}`;
 
@@ -87,15 +85,6 @@
       </div>
     </section>
 
-    <section aria-labelledby="el-title">
-      <h2 id="el-title">Elemente</h2>
-      <label class="search">
-        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        <span class="sr">Elemente von {design.name} suchen</span>
-        <input type="search" placeholder="Element suchen" bind:value={query} />
-      </label>
-      <ElementDirectory root="../" designs={[design]} {query} designFilter={design.slug} showHeading={false} />
-    </section>
   </main>
 {:else}
   <main class="wrap"><p class="muted">Dieses Design gibt es nicht.</p></main>
@@ -213,30 +202,6 @@
     display: block;
     height: 100%;
     background: var(--accent);
-  }
-  .search {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    max-width: 32rem;
-    margin-bottom: 0.5rem;
-    padding: 0 0.75rem;
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    background: var(--surface);
-  }
-  .search input {
-    flex: 1;
-    min-width: 0;
-    min-height: 2.75rem;
-    border: 0;
-    background: transparent;
-    color: inherit;
-    font: inherit;
-    font-size: max(1rem, 16px);
-  }
-  .search input:focus {
-    outline: none;
   }
   @media (max-width: 40rem) {
     .cov-row {

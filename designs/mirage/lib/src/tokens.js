@@ -103,7 +103,7 @@ export const OWN_COLORS = [
 ];
 
 // Farbrollen hell und dunkel (Vorgabe 1.2.3). light/dark sind feste Klassen ohne dark:-Variante,
-// damit das Muster beide Modi nebeneinander zeigen kann.
+// damit das Muster beide Modi nebeneinander zeigen kann. ink: eigene Schriftfarbe, wenn die Fläche in beiden Modi gleich bleibt.
 export const COLOR_ROLES = [
   { role: 'Seitengrund', light: 'bg-white', dark: 'bg-night' },
   { role: 'Standardkarte', light: 'bg-gray-100', dark: 'bg-mirage' },
@@ -111,7 +111,7 @@ export const COLOR_ROLES = [
   { role: 'Innenfläche', light: 'bg-white/50', dark: 'bg-slate-950/30' },
   { role: 'Hover-Fläche', light: 'bg-gray-200/70', dark: 'bg-haiti' },
   { role: 'Glas (Menü)', light: 'bg-gray-200/50', dark: 'bg-black/50' },
-  { role: 'Codeblock', light: 'bg-torchlight-surface', dark: 'bg-torchlight-surface' },
+  { role: 'Codeblock', light: 'bg-torchlight-surface', dark: 'bg-torchlight-surface', ink: 'text-torchlight-text' },
 ];
 
 export const TEXT_ROLES = [

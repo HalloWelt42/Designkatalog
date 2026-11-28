@@ -301,7 +301,7 @@
     <Radio bind:group={delivery} value="standard" name="demo-delivery" label="Standard" description="Drei bis fünf Werktage." />
     <Radio bind:group={delivery} value="express" name="demo-delivery" label="Schnell" description="Am nächsten Werktag." />
     <Radio bind:group={delivery} value="pickup" name="demo-delivery" label="Abholung" disabled />
-    <p class={note}>Gewählt: {delivery}</p>
+    <p class={note}>Gewählt: {({ standard: 'Standard', express: 'Schnell', pickup: 'Abholung' })[delivery]}</p>
   </div>
 </Specimen>
 

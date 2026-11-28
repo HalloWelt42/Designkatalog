@@ -33,7 +33,7 @@
         <p class={['mb-3 text-xs font-semibold tracking-wider uppercase', mode === 'light' ? 'text-gray-500' : 'text-gray-400']}>{label}</p>
         <div class="space-y-2">
           {#each COLOR_ROLES as item (item.role)}
-            <div class={['flex flex-wrap items-center justify-between rounded-lg px-3 py-2 text-sm', item[mode], mode === 'light' ? 'text-gray-800 ring-1 ring-black/5' : 'text-white ring-1 ring-white/10']}>
+            <div class={['flex flex-wrap items-center justify-between rounded-lg px-3 py-2 text-sm', item[mode], mode === 'light' ? 'ring-1 ring-black/5' : 'ring-1 ring-white/10', item.ink ?? (mode === 'light' ? 'text-gray-800' : 'text-white')]}>
               <span>{item.role}</span><code class="text-xs opacity-60">{item[mode]}</code>
             </div>
           {/each}
@@ -113,7 +113,7 @@
   <div data-el="mirage/shadow-scale" class="grid grid-cols-2 gap-6 sm:grid-cols-5">
     {#each SHADOWS as shadow (shadow.token)}
       <div class="flex flex-col gap-3">
-        <div class="h-20 rounded-2xl bg-white dark:bg-mirage {shadow.token} dark:shadow-black/40"></div>
+        <div class="h-20 rounded-2xl bg-white dark:bg-zinc-700 {shadow.token} dark:shadow-black/60"></div>
         <code class={code}>{shadow.token}</code>
         <span class="text-xs text-gray-600 dark:text-zinc-400">{shadow.use}</span>
       </div>
@@ -126,7 +126,7 @@
     {#each BREAKPOINTS as bp (bp.token)}
       <div class="flex items-center gap-4">
         <code class="{code} w-10 shrink-0">{bp.token}</code>
-        <code class="{code} w-28 shrink-0">ab {bp.min} · {bp.px} px</code>
+        <code class="{code} w-36 shrink-0 whitespace-nowrap">ab {bp.min} · {bp.px} px</code>
         <div class="h-2 min-w-0 rounded-full bg-cyan-400/40" style:width="{(bp.px / 1536) * 100}%"></div>
       </div>
     {/each}

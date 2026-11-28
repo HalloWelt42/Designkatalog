@@ -8,7 +8,7 @@
 <Specimen id="mirage/container">
   <div class="space-y-3 overflow-hidden">
     {#each [['default', 'mirage/container'], ['narrow', 'mirage/container-narrow'], ['prose', 'mirage/container-prose'], ['full', 'mirage/container-full']] as [size, id] (size)}
-      <Container size={size}>
+      <Container size={size} class="outline-1 outline-violet-400/40 outline-dashed">
         <div class={box}>{id} · size="{size}"</div>
       </Container>
     {/each}

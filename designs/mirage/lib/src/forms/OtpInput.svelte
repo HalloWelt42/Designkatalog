@@ -2,7 +2,7 @@
   // mirage/otp-input - Einmalcode: einzelne Kästchen 48 px in der Machart des Eingabefelds, Ziffern groß und
   // mittig. Tippen rückt weiter, Rücktaste zurück, Pfeile wandern, Einfügen verteilt den ganzen Code.
   // Fehler rot, Erfolg smaragd, gesperrt gedämpft.
-  import { CONTROL_SURFACE, CONTROL_SHAPE } from './classes.js';
+  import { CONTROL_BASE, CONTROL_SHAPE } from './classes.js';
 
   /**
    * @type {{
@@ -102,7 +102,7 @@
       onkeydown={(e) => onkeydown(e, i)}
       onpaste={(e) => onpaste(e, i)}
       onfocus={(e) => e.currentTarget.select()}
-      class={[CONTROL_SURFACE, CONTROL_SHAPE, 'size-12 p-0 text-center text-lg font-semibold tabular-nums']}
+      class={[CONTROL_BASE, CONTROL_SHAPE, 'block size-12 shrink-0 p-0 text-center text-lg font-semibold tabular-nums']}
     />
   {/each}
 </div>

@@ -10,16 +10,22 @@
    *   plain?: boolean,
    *   ratio?: 'video' | 'square' | 'wide' | 'photo',
    *   tone?: 'gray' | 'violet' | 'cyan' | 'emerald' | 'amber' | 'sky' | 'rose',
-   *   class?: string
+   *   class?: string,
+   *   cover?: import('svelte').Snippet
    * }}
    */
-  let { label, caption = '', plain = false, ratio = 'video', tone = 'gray', class: className = '' } = $props();
+  // cover: eigenes Bild als Snippet (füllt die Fläche im gewählten Verhältnis); ohne cover der Platzhalter im Ton.
+  let { label, caption = '', plain = false, ratio = 'video', tone = 'gray', class: className = '', cover } = $props();
 
   const ratios = { video: 'aspect-video', square: 'aspect-square', wide: 'aspect-[21/9]', photo: 'aspect-[4/3]' };
 </script>
 
 <figure data-el={plain ? 'mirage/figure-plain' : 'mirage/figure'} class={['not-prose my-6', className]}>
-  <Placeholder shape="image" {tone} {label} class={['w-full', ratios[ratio], plain ? 'no-format' : 'rounded-xl shadow-md']} />
+  {#if cover}
+    <div class={['w-full overflow-hidden', ratios[ratio], plain ? 'no-format' : 'rounded-xl shadow-md']}>{@render cover()}</div>
+  {:else}
+    <Placeholder shape="image" {tone} {label} class={['w-full', ratios[ratio], plain ? 'no-format' : 'rounded-xl shadow-md']} />
+  {/if}
   {#if caption}
     <figcaption class="mt-3 text-center text-sm text-gray-500 dark:text-gray-400">{caption}</figcaption>
   {/if}

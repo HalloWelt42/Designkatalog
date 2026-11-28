@@ -17,10 +17,12 @@
    *   action?: string,
    *   href?: string,
    *   class?: string,
-   *   children?: import('svelte').Snippet
+   *   children?: import('svelte').Snippet,
+   *   slide?: import('svelte').Snippet<[{ label: string, tone?: string }, number]>
    * }}
    */
-  let { title, category = '', badge = '', slides = [{ label: 'Ansicht 1' }], tone = 'sky', action = '', href = '#', class: className = '', children } = $props();
+  // slide: eigenes Bild je Folie, wird an das Karussell weitergereicht; ohne slide Platzhalterflächen.
+  let { title, category = '', badge = '', slides = [{ label: 'Ansicht 1' }], tone = 'sky', action = '', href = '#', class: className = '', children, slide } = $props();
 </script>
 
 <article
@@ -30,7 +32,7 @@
   {#if badge}
     <div class="absolute top-4 left-4 z-20"><Badge variant="highlight">{badge}</Badge></div>
   {/if}
-  <Carousel {slides} label={`Bilder: ${title}`} />
+  <Carousel {slides} {slide} label={`Bilder: ${title}`} />
   <div class="p-6">
     <div class="flex items-center gap-4">
       <Placeholder shape="image" {tone} class="size-14 shrink-0 rounded-xl shadow-sm" />

@@ -38,7 +38,8 @@
   <div
     class={[
       'overflow-hidden rounded-2xl ring-1 ring-zinc-200/80 dark:ring-white/10',
-      bleed ? '' : 'bg-gray-100 p-6 dark:bg-mirage',
+      // Musterfläche im Seitengrund der Vorlage (weiß, dunkel night), damit Karten und Flächen wie auf einer Seite stehen
+      bleed ? '' : 'bg-white p-6 dark:bg-night',
     ]}
   >
     {@render children()}

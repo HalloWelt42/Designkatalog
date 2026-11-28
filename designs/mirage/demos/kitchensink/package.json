@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "@designkatalog/mirage": "*",
-    "@designkatalog/demo-kit": "file:../../../../tools/demo-kit"
+    "@designkatalog/demo-kit": "file:../../../../tools/demo-kit",
+    "@designkatalog/demo-content": "file:../../../../tools/demo-content"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.2",

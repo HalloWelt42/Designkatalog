@@ -1,4 +1,6 @@
 <script>
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import {
     Card,
     CardTinted,
@@ -63,7 +65,7 @@
   let chips = $state(['Auswahl eins', 'Auswahl zwei', 'Auswahl drei']);
   let accordionOpen = $state([0]);
   let collapseOpen = $state(false);
-  let slide = $state(0);
+  let folie = $state(0);
 </script>
 
 <Specimen id="mirage/card">
@@ -220,7 +222,10 @@
 
 <Specimen id="mirage/card-blog">
   <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
-    <CardBlog title="Titel des Beitrags über zwei Zeilen hinweg" date="12.03.2026" datetime="2026-03-12" tone="violet">{text} Noch ein Satz für den Teaser.</CardBlog>
+    <CardBlog title="Titel des Beitrags über zwei Zeilen hinweg" date="12.03.2026" datetime="2026-03-12" tone="violet">
+      {#snippet cover()}<Bild bild={bildFuer('b2')} />{/snippet}
+      {text} Noch ein Satz für den Teaser.
+    </CardBlog>
     <CardBlog title="Ohne Titelbild" date="02.02.2026" image={false}>{text}</CardBlog>
   </div>
 </Specimen>
@@ -423,15 +428,17 @@
 <Specimen id="mirage/carousel">
   <div class="mx-auto max-w-xl space-y-3">
     <Carousel
-      bind:index={slide}
+      bind:index={folie}
       class="rounded-2xl"
       slides={[
         { label: 'Ansicht eins', tone: 'violet' },
         { label: 'Ansicht zwei', tone: 'cyan' },
         { label: 'Ansicht drei', tone: 'amber' },
       ]}
-    />
-    <p class="text-center text-sm text-gray-500 dark:text-zinc-400">Folie {slide + 1} von 3 · Pfeiltasten auf der Bildfläche</p>
+    >
+      {#snippet slide(_, i)}<Bild bild={bildFuer(['v1', 'v3', 'v5'][i])} />{/snippet}
+    </Carousel>
+    <p class="text-center text-sm text-gray-500 dark:text-zinc-400">Folie {folie + 1} von 3 · Pfeiltasten auf der Bildfläche</p>
   </div>
 </Specimen>
 
@@ -445,17 +452,26 @@
         { label: 'Ansicht eins', tone: 'sky' },
         { label: 'Ansicht zwei', tone: 'violet' },
       ]}
-      action="Ansehen">{text}</CardShowcase
+      action="Ansehen"
     >
+      {#snippet slide(_, i)}<Bild bild={bildFuer(['g2', 'g7'][i])} />{/snippet}
+      {text}
+    </CardShowcase>
     <CardShowcase title="Ohne Marke" tone="emerald" slides={[{ label: 'Einzige Ansicht', tone: 'emerald' }]}>{text}</CardShowcase>
   </div>
 </Specimen>
 
 <Specimen id="mirage/card-photo">
   <div class="columns-2 gap-3 sm:columns-4">
-    <CardPhoto title="Titel" caption="Ort" tone="violet" href="#" />
-    <CardPhoto title="Quadrat" ratio="square" tone="cyan" />
-    <CardPhoto title="Hervorgehoben" highlight tone="sky" href="#" />
+    <CardPhoto title="Titel" caption="Ort" tone="violet" href="#">
+      {#snippet cover()}<Bild bild={bildFuer('s4-1')} />{/snippet}
+    </CardPhoto>
+    <CardPhoto title="Quadrat" ratio="square" tone="cyan">
+      {#snippet cover()}<Bild bild={bildFuer('s4-2')} />{/snippet}
+    </CardPhoto>
+    <CardPhoto title="Hervorgehoben" highlight tone="sky" href="#">
+      {#snippet cover()}<Bild bild={bildFuer('s1')} />{/snippet}
+    </CardPhoto>
     <CardPhoto title="Lädt" loading />
   </div>
 </Specimen>

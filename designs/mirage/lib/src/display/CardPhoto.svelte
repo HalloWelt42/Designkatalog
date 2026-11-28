@@ -17,10 +17,12 @@
    *   href?: string,
    *   linkLabel?: string,
    *   loading?: boolean,
-   *   class?: string
+   *   class?: string,
+   *   cover?: import('svelte').Snippet
    * }}
    */
-  let { title, caption = '', tone = 'gray', ratio = 'tall', highlight = false, href = '', linkLabel = 'Öffnen', loading = false, class: className = '' } = $props();
+  // cover: eigenes Bild als Snippet (füllt die Bildfläche); ohne cover der Platzhalter im Ton.
+  let { title, caption = '', tone = 'gray', ratio = 'tall', highlight = false, href = '', linkLabel = 'Öffnen', loading = false, class: className = '', cover } = $props();
 
   const ratios = { tall: 'aspect-[1/1.3] xl:aspect-[1/1.5]', square: 'aspect-square' };
 </script>
@@ -42,6 +44,8 @@
     {/if}
     {#if loading}
       <div class={['relative z-10 w-full [grid-area:1/-1]', ratios[ratio]]} role="status" aria-label="Lädt"></div>
+    {:else if cover}
+      <div class={['relative z-10 w-full overflow-hidden brightness-80 transition duration-300 [grid-area:1/-1] group-hover:brightness-100', ratios[ratio]]}>{@render cover()}</div>
     {:else}
       <Placeholder shape="image" {tone} label={title} class={['relative z-10 w-full brightness-80 transition duration-300 [grid-area:1/-1] group-hover:brightness-100', ratios[ratio]]} />
     {/if}

@@ -40,12 +40,14 @@
     <div class="relative -z-16 flex flex-col-reverse gap-7">
       <HeroDeviceStage {windowTitle} {screen} />
       {#if features.length}
+        <!-- senkrecht nur, wenn die Kopfkarte selbst breit genug ist (Containerbreite statt Fensterbreite),
+             sonst liegt das Laufband unter dem Laptop; darunter das waagrechte Laufband über den Geräten -->
         <FeatureMarquee
           items={features}
           orientation="vertical"
-          class="absolute top-0 left-5 hidden lg:block xl:left-1/7 2xl:left-1/7"
+          class="absolute top-0 left-5 hidden @6xl:block @7xl:left-1/7"
         />
-        <FeatureMarquee items={features} orientation="horizontal" class="z-1 block lg:hidden" />
+        <FeatureMarquee items={features} orientation="horizontal" class="z-1 block @6xl:hidden" />
       {/if}
     </div>
 

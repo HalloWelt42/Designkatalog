@@ -1,4 +1,6 @@
 <script>
+  import { Bild } from '@designkatalog/demo-kit';
+  import { bildFuer } from '@designkatalog/demo-content';
   import {
     Heading,
     HeadingAccent,
@@ -238,7 +240,9 @@ npm run bauen`;
   </ol>
   <blockquote><p>Ein kurzer Hinweis als Zitat.</p></blockquote>
   <CodeBlock code={sampleBash} lang="bash" />
-  <Figure label="Beispielansicht" caption="Bildunterschrift zur Abbildung" tone="sky" />
+  <Figure label="Beispielansicht" caption="Bildunterschrift zur Abbildung" tone="sky">
+    {#snippet cover()}<Bild bild={bildFuer('b3')} />{/snippet}
+  </Figure>
   <h4>Übersicht</h4>
   <table>
     <thead><tr><th>Name</th><th>Ort</th><th>Stand</th></tr></thead>
@@ -266,7 +270,9 @@ npm run bauen`;
 <Specimen id="mirage/prose-gallery">
   <Prose>
     <p>Galerie im Langtext:</p>
-    <ProseGallery items={[{ label: 'Bild eins', tone: 'violet' }, { label: 'Bild zwei', tone: 'cyan' }, { label: 'Bild drei', tone: 'amber' }]} />
+    <ProseGallery items={[{ label: 'Bild eins', tone: 'violet' }, { label: 'Bild zwei', tone: 'cyan' }, { label: 'Bild drei', tone: 'amber' }]}>
+      {#snippet cover(_, i)}<Bild bild={bildFuer(['b5', 'm2', 'g8'][i])} />{/snippet}
+    </ProseGallery>
   </Prose>
 </Specimen>
 
@@ -323,13 +329,20 @@ npm run bauen`;
 
 <Specimen id="mirage/figure">
   <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-    <Figure label="Beispielansicht" caption="Bildunterschrift" tone="violet" />
-    <Figure label="Quadratische Ansicht" ratio="square" tone="emerald" />
+    <Figure label="Beispielansicht" caption="Bildunterschrift" tone="violet">
+      {#snippet cover()}<Bild bild={bildFuer('b1')} />{/snippet}
+    </Figure>
+    <Figure label="Quadratische Ansicht" ratio="square" tone="emerald">
+      {#snippet cover()}<Bild bild={bildFuer('g1')} />{/snippet}
+    </Figure>
+    <Figure label="Ohne Bild" caption="Ohne Bild: Platzhalter im Ton" tone="emerald" />
   </div>
 </Specimen>
 
 <Specimen id="mirage/figure-plain">
-  <Figure label="Schlichte Abbildung" caption="Ohne Rundung und Schatten" plain tone="gray" />
+  <Figure label="Schlichte Abbildung" caption="Ohne Rundung und Schatten" plain tone="gray">
+    {#snippet cover()}<Bild bild={bildFuer('n2')} />{/snippet}
+  </Figure>
 </Specimen>
 
 <Specimen id="mirage/rule-diamond">
@@ -345,7 +358,9 @@ npm run bauen`;
 </Specimen>
 
 <Specimen id="mirage/article-header">
-  <ArticleHeader title="Ein Artikel über ein spannendes Thema" date="12.03.2026" datetime="2026-03-12" backLabel="Alle Artikel" />
+  <ArticleHeader title="Ein Artikel über ein spannendes Thema" date="12.03.2026" datetime="2026-03-12" backLabel="Alle Artikel">
+    {#snippet cover()}<Bild bild={bildFuer('b4')} />{/snippet}
+  </ArticleHeader>
 </Specimen>
 
 <Specimen id="mirage/extension-header">

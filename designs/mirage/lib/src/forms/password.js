@@ -18,7 +18,7 @@ export function ratePassword(value) {
   const passed = new Set(PASSWORD_RULES.filter((r) => r.test(value)).map((r) => r.id));
   if (!value) return { score: 0, passed };
   // kurze Kennwörter bleiben schwach, egal wie gemischt
-  const raw = passed.size - 1;
+  const raw = Math.max(0, passed.size - 1);
   const score = /** @type {0 | 1 | 2 | 3 | 4} */ (passed.has('length') ? Math.max(1, Math.min(4, raw)) : Math.min(1, raw));
   return { score, passed };
 }

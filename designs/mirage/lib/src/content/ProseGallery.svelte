@@ -6,14 +6,20 @@
   /**
    * @type {{
    *   items: Array<{ label: string, tone?: 'gray' | 'violet' | 'cyan' | 'emerald' | 'amber' | 'sky' | 'rose' }>,
-   *   class?: string
+   *   class?: string,
+   *   cover?: import('svelte').Snippet<[{ label: string, tone?: string }, number]>
    * }}
    */
-  let { items, class: className = '' } = $props();
+  // cover: eigenes Bild je Eintrag als Snippet (Eintrag, Stelle); ohne cover Platzhalterflächen.
+  let { items, class: className = '', cover } = $props();
 </script>
 
 <div data-el="mirage/prose-gallery" class={['not-prose my-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3', className]}>
-  {#each items as item (item.label)}
-    <Placeholder shape="image" tone={item.tone ?? 'gray'} label={item.label} class="aspect-[4/3] w-full" />
+  {#each items as item, i (item.label)}
+    {#if cover}
+      <div class="aspect-[4/3] w-full overflow-hidden">{@render cover(item, i)}</div>
+    {:else}
+      <Placeholder shape="image" tone={item.tone ?? 'gray'} label={item.label} class="aspect-[4/3] w-full" />
+    {/if}
   {/each}
 </div>

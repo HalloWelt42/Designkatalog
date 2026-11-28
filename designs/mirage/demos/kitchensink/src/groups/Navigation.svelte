@@ -112,7 +112,7 @@
 
   const tocItems = [
     { id: 'muster-abschnitt-1', title: 'Paket einbinden', level: 2 },
-    { id: 'muster-abschnitt-2', title: 'Hinweise für Windows', level: 3 },
+    { id: 'muster-abschnitt-2', title: 'Hinweise für den Rechner', level: 3 },
     { id: 'muster-abschnitt-3', title: 'Einrichtung starten', level: 2 },
     { id: 'muster-abschnitt-4', title: 'Auf dem Gerät testen', level: 3 },
   ];
@@ -205,7 +205,7 @@
           {/each}
         </div>
       </div>
-      <p class="mt-2 text-sm text-gray-600 dark:text-zinc-400">Menü: {menuOpen ? 'offen' : 'zu'} · Darstellung: {theme}</p>
+      <p class="mt-2 text-sm text-gray-600 dark:text-zinc-400">Menü: {menuOpen ? 'offen' : 'zu'} · Darstellung: {({ light: 'Hell', system: 'System', dark: 'Dunkel' })[theme]}</p>
     </div>
   </div>
 </Specimen>
@@ -301,7 +301,7 @@
 <Specimen id="mirage/theme-switch">
   <div class="flex flex-wrap items-center gap-4">
     <ThemeSwitch value={theme} onchange={(value) => (theme = value)} />
-    <span class="text-sm text-gray-600 dark:text-zinc-400">Wert von außen: {theme}</span>
+    <span class="text-sm text-gray-600 dark:text-zinc-400">Wert von außen: {({ light: 'Hell', system: 'System', dark: 'Dunkel' })[theme]}</span>
   </div>
 </Specimen>
 
@@ -324,7 +324,7 @@
         { value: 'map', label: 'Karte', disabled: true },
       ]}
     />
-    <span class="text-sm text-gray-600 dark:text-zinc-400">Gewählt: {billing}</span>
+    <span class="text-sm text-gray-600 dark:text-zinc-400">Gewählt: {billing === 'monthly' ? 'Monatlich' : 'Jährlich'}</span>
   </div>
 </Specimen>
 
@@ -337,7 +337,7 @@
       { value: 'desktop', label: 'Desktop-App', accent: 'violet' },
     ]}
   />
-  <p class="mt-4 text-center text-sm text-gray-600 dark:text-zinc-400">Gewählt: {platform}</p>
+  <p class="mt-4 text-center text-sm text-gray-600 dark:text-zinc-400">Gewählt: {platform === 'mobile' ? 'Telefon-App' : 'Desktop-App'}</p>
 </Specimen>
 
 <Specimen id="mirage/tabs">
@@ -424,7 +424,7 @@
   <div class="flex flex-wrap items-start gap-8">
     <div class="min-h-72 w-72">
       <p class={caption}>Feste Liste</p>
-      <DocsToc sticky={false} items={tocItems} />
+      <DocsToc sticky={false} items={tocItems} open />
     </div>
     <div class="min-h-72 w-72">
       <p class={caption}>Aus dem Artikel gelesen</p>
@@ -468,7 +468,7 @@
       <div class="space-y-4 leading-7 text-gray-600 dark:text-gray-400">
         <h2 id="muster-abschnitt-1" class="text-xl font-bold text-gray-800 dark:text-white">Paket einbinden</h2>
         <p>Ein kurzer Hinweistext beschreibt den ersten Schritt. Die Navigation links klebt ab lg, die Meta-Spalte steht ab xl rechts.</p>
-        <h3 id="muster-abschnitt-2" class="text-lg font-semibold text-gray-800 dark:text-white">Hinweise für Windows</h3>
+        <h3 id="muster-abschnitt-2" class="text-lg font-semibold text-gray-800 dark:text-white">Hinweise für den Rechner</h3>
         <p>Unter lg klappt das Doku-Menü über dem Artikel auf, die Meta-Teile wandern unter den Artikel.</p>
         <h2 id="muster-abschnitt-3" class="text-xl font-bold text-gray-800 dark:text-white">Einrichtung starten</h2>
         <p>Weiterer Text in Lesebreite.</p>
