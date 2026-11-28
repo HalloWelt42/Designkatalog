@@ -3,6 +3,7 @@
 //   _site/                       Katalog (Startseite)
 //   _site/catalog.json           maschinenlesbares Verzeichnis aller Designs, Demos und Elemente
 //   _site/designs/<d>/<demo>/    jede Demo für sich gebaut
+//   _site/bilder/                gemeinsame Bilder aller Demos, einmal abgelegt
 // Jede Demo baut in ihrem eigenen Arbeitsbereich; fällt eine aus, bricht der Bau ab.
 
 import { execSync } from 'node:child_process';
@@ -29,6 +30,12 @@ for (const { slug, base, demos } of readDesigns()) {
     cpSync(join(dir, 'dist'), target, { recursive: true });
   }
 }
+
+// Gemeinsame Bilder aller Demos einmal ablegen (tools/demo-content/bilder, freigegeben in HELF-290)
+cpSync(join(ROOT, 'tools', 'demo-content', 'bilder'), join(SITE, 'bilder'), {
+  recursive: true,
+  filter: (quelle) => !quelle.endsWith('.json'),
+});
 
 writeFileSync(join(SITE, 'catalog.json'), JSON.stringify(collectCatalog(), null, 2));
 writeFileSync(join(SITE, '.nojekyll'), '');
