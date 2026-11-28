@@ -48,17 +48,9 @@ npm run dev --prefix designs/mirage
 node tools/build-pages.mjs
 ```
 
-## Gesamtbild je Design
+## Gesamtansicht je Design
 
-Die Startseite zeigt je Design genau ein gebautes Bild, hell und dunkel: die Vorschauseite (`preview` in `design.json`) auf Laptop und Telefon in Metalloptik. Das Bild liegt als `designs/<design>/preview-dark.png und preview-light.png` im Repo und wird neu gebaut mit:
-
-```bash
-node tools/build-pages.mjs
-```
-
-```bash
-node tools/preview/build-previews.mjs <design>
-```
+Die Startseite zeigt je Design Laptop und Telefon in Metalloptik. Die Geräte sind ein Bauteil des Katalogs (`katalog/src/shared/DeviceStage.svelte`), in ihren Bildschirmen läuft die Vorschauseite des Designs (`preview` in `design.json`) live. Ändert sich ein Design, zeigt die Startseite sofort den neuen Stand, es muss kein Bild gebaut werden.
 
 ## Versionen
 

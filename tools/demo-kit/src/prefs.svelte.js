@@ -51,8 +51,17 @@ export function setNames(on) {
 
 const media = typeof matchMedia === 'function' ? matchMedia('(prefers-color-scheme: dark)') : null;
 
-/** Liefert, ob gerade dunkel gilt (System folgt dem Gerät). */
-export function isDark(theme = prefs.theme) {
+/**
+ * Erscheinungsbild aus der Adresse (?thema=light|dark): für eingebettete Vorschauen, die unabhängig vom
+ * gespeicherten Erscheinungsbild hell oder dunkel zeigen sollen (Gerätebühne des Katalogs).
+ */
+const forcedTheme = () => {
+  const t = typeof location === 'undefined' ? null : new URLSearchParams(location.search).get('thema');
+  return t === 'light' || t === 'dark' ? t : null;
+};
+
+/** Liefert, ob gerade dunkel gilt (System folgt dem Gerät, die Adresse geht vor). */
+export function isDark(theme = forcedTheme() ?? prefs.theme) {
   return theme === 'dark' || (theme === 'system' && !!media?.matches);
 }
 

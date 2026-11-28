@@ -6,7 +6,7 @@
 // Jede Demo baut in ihrem eigenen Arbeitsbereich; fällt eine aus, bricht der Bau ab.
 
 import { execSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readDesigns, collectCatalog, demoPath } from './designs.mjs';
 
@@ -20,13 +20,6 @@ run('npm run build -w katalog', ROOT);
 cpSync(join(ROOT, 'katalog', 'dist'), SITE, { recursive: true });
 
 for (const { slug, base, demos } of readDesigns()) {
-  // Gesamtbilder des Designs, hell und dunkel (gebaut mit tools/preview/build-previews.mjs, liegen im Repo)
-  for (const thema of ['dark', 'light']) {
-    const bild = join(base, `preview-${thema}.png`);
-    if (!existsSync(bild)) continue;
-    mkdirSync(join(SITE, 'designs', slug), { recursive: true });
-    cpSync(bild, join(SITE, 'designs', slug, `preview-${thema}.png`));
-  }
   for (const demo of demos) {
     console.log(`== Demo ${slug}/${demo}`);
     const dir = join(base, 'demos', demo);

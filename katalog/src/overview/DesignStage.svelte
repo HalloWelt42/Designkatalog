@@ -1,7 +1,10 @@
 <script>
-  // Vollansicht des gewählten Designs auf der Startseite: füllt den Rest des Fensters. Das Gesamtbild passt sich der
-  // Höhe an; Hell und Dunkel folgen dem eingestellten Erscheinungsbild und lassen sich hier eigens umschalten.
+  // Vollansicht des gewählten Designs auf der Startseite: füllt den Rest des Fensters. Laptop und Telefon zeigen die
+  // echte Vorschauseite des Designs live (Gerätebühne); Hell und Dunkel folgen dem Erscheinungsbild des Katalogs und
+  // lassen sich hier eigens umschalten. Neue Besucher sehen einmal den Hinweis, dass ein Klick auf das Gerät das Design öffnet.
   import { prefs, isDark } from '@designkatalog/demo-kit';
+  import DeviceStage from '../shared/DeviceStage.svelte';
+  import FirstVisitHint from './FirstVisitHint.svelte';
 
   /** @type {{ design: any, version: string }} */
   let { design, version } = $props();
@@ -9,10 +12,10 @@
   // eigene Wahl für die Vorschau; ohne Wahl gilt das Erscheinungsbild des Katalogs
   let chosen = $state(/** @type {'light' | 'dark' | null} */ (null));
   const mode = $derived(chosen ?? (void prefs.theme, isDark() ? 'dark' : 'light'));
-  const image = $derived(design.previewImages?.[mode] ?? design.previewImages?.dark ?? design.previewImages?.light);
 
   const detailHref = $derived(`./design/?d=${design.slug}`);
   const firstDemo = $derived(design.demos.find((d) => d.slug === design.preview) ?? design.demos[0]);
+  const previewSrc = $derived(firstDemo ? `./${firstDemo.path}` : '');
   const modes = [
     { value: 'light', title: 'Hell', icon: 'fa-sun' },
     { value: 'dark', title: 'Dunkel', icon: 'fa-moon' },
@@ -20,10 +23,13 @@
 </script>
 
 <section class="stage" aria-labelledby="stage-title">
-  <a class="shot" href={detailHref} aria-label="{design.name}: alle Seiten ansehen">
-    {#if image}
-      <img src="./{image}" alt="{design.name} auf Laptop und Telefon, {mode === 'dark' ? 'dunkel' : 'hell'}" />
+  <a class="shot" href={detailHref} aria-label="{design.name} ansehen: alle Seiten">
+    {#if previewSrc}
+      {#key `${design.slug}-${chosen}`}
+        <DeviceStage src={previewSrc} theme={chosen} title={design.name} />
+      {/key}
     {/if}
+    <FirstVisitHint />
   </a>
   <div class="info">
     <div class="text">
@@ -73,20 +79,18 @@
     border-radius: calc(var(--radius) * 2);
     background: radial-gradient(70% 80% at 50% 40%, var(--surface), var(--surface-2));
   }
-  /* Bild füllt die verfügbare Höhe, bleibt ganz sichtbar */
+  /* Bühne füllt die verfügbare Höhe und Breite, bleibt ganz sichtbar */
   .shot {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    justify-content: center;
-    min-height: 0;
-    padding: 1rem 1rem 0;
-  }
-  img {
+    position: relative;
     display: block;
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: contain;
+    flex: 1;
+    min-height: 0;
+    margin: 1rem 1rem 0;
+    cursor: pointer;
+  }
+  .shot:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
   }
   .info {
     display: flex;

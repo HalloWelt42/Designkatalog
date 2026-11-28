@@ -104,12 +104,6 @@ export function collectCatalog() {
         groups: registry.groups,
         elements: registry.elements,
         coverage: coverage(registry, inventory),
-        // Gesamtbilder für die Startseite (tools/preview/build-previews.mjs), hell und dunkel, relativ zur Startseite
-        previewImages: Object.fromEntries(
-          ['dark', 'light']
-            .filter((thema) => existsSync(join(base, `preview-${thema}.png`)))
-            .map((thema) => [thema, `designs/${slug}/preview-${thema}.png`]),
-        ),
       };
     }),
   };
