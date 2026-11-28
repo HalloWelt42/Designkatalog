@@ -14,3 +14,5 @@ export {
   SCALE,
 } from './prefs.svelte.js';
 export { default as Bild } from './Bild.svelte';
+export { default as Schnellsuche } from './Schnellsuche.svelte';
+export { springeZu, hebeHervor } from './springe.js';

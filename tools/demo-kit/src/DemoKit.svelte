@@ -20,6 +20,7 @@
     SCALE,
   } from './prefs.svelte.js';
   import NameInspector from './NameInspector.svelte';
+  import { springeZu } from './springe.js';
 
   /**
    * @type {{
@@ -74,32 +75,10 @@
     applyPrefs({ darkClass });
   });
 
-  // ?el=<kennung> springt zum Element und hebt es kurz hervor (Verweise aus Katalog und Elementsuche).
-  // Zuerst ein Musterblock mit Anker (Kitchensink), sonst das erste Element mit dieser Kennung.
-  // Seiten, die ihren Inhalt nach und nach aufbauen, bekommen bis zu 15 s Zeit, bis das Element da ist.
+  // ?el=<kennung> springt zum Element und hebt es kurz hervor (Verweise aus Katalog und Elementsuche)
   function jumpToElement() {
     const id = new URLSearchParams(location.search).get('el');
-    if (!id) return;
-    const find = () =>
-      document.getElementById(`el-${id.replace('/', '-')}`) ?? document.querySelector(`[data-el="${CSS.escape(id)}"]`);
-    const found = find();
-    if (found) return highlight(found);
-    const observer = new MutationObserver(() => {
-      const target = find();
-      if (!target) return;
-      observer.disconnect();
-      highlight(target);
-    });
-    observer.observe(document.body, { childList: true, subtree: true });
-    setTimeout(() => observer.disconnect(), 15000);
-  }
-
-  function highlight(target) {
-    target.scrollIntoView({ block: 'center' });
-    target.animate([{ outline: '3px solid #6aa1ff', outlineOffset: '4px' }, { outline: '3px solid transparent', outlineOffset: '4px' }], {
-      duration: 2000,
-      easing: 'ease-out',
-    });
+    if (id) springeZu(id);
   }
 
   onMount(() => {

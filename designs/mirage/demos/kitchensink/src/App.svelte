@@ -1,6 +1,6 @@
 <script>
   import { onMount, tick } from 'svelte';
-  import { DemoKit } from '@designkatalog/demo-kit';
+  import { DemoKit, Schnellsuche, springeZu } from '@designkatalog/demo-kit';
   import { registry, design, designVersion, anchorFor } from './registry.js';
   import { groupViews } from './groups/index.js';
 
@@ -37,8 +37,11 @@
   elements={registry.elements}
 />
 
-<div class="mx-auto flex max-w-7xl gap-10 px-4 py-10 sm:px-6 lg:px-8">
-  <nav class="sticky top-6 hidden h-[calc(100vh-3rem)] w-56 shrink-0 overflow-y-auto lg:block" aria-label="Inhalt">
+<!-- oben in der Mitte: springt sofort zum Element, auch wenn seine Gruppe noch aufgebaut wird -->
+<Schnellsuche elements={registry.elements} groups={registry.groups} />
+
+<div class="mx-auto flex max-w-7xl gap-10 px-4 pt-20 pb-10 sm:px-6 lg:px-8">
+  <nav class="sticky top-20 hidden h-[calc(100vh-6rem)] w-56 shrink-0 overflow-y-auto lg:block" aria-label="Inhalt">
     <p class="mb-4 text-xs font-semibold tracking-wider text-gray-500 uppercase dark:text-zinc-400">{design.name}</p>
     {#each groups as group (group.id)}
       <p class="mt-5 mb-1.5 text-sm font-semibold text-gray-900 dark:text-white">{group.name}</p>
@@ -47,6 +50,10 @@
           <li>
             <a
               href="#{anchorFor(el.id)}"
+              onclick={(e) => {
+                e.preventDefault();
+                springeZu(el.id);
+              }}
               class="-ml-px block border-l border-transparent py-0.5 pl-3 text-sm text-gray-600 transition hover:border-gray-400 hover:text-gray-900 dark:text-zinc-400 dark:hover:border-white/40 dark:hover:text-white"
             >
               {el.name}
