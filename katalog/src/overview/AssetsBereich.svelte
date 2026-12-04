@@ -20,6 +20,8 @@
   let sortierung = $state('vorgabe');
   /** gewählte Werte je Achse */
   let filter = $state(/** @type {Record<string, string[]>} */ ({}));
+  /** aufgeklappte Auswahl (Achse) oder keine; ein Klick daneben oder Escape klappt sie zu */
+  let offen = $state(/** @type {string | null} */ (null));
 
   function waehleArt(id) {
     art = id;
@@ -64,12 +66,31 @@
       .sort(vergleich),
   );
 
+  // Nachladen: zuerst SCHRITT Stücke, je weitere SCHRITT, sobald das Ende der Liste in Sicht kommt; jede Änderung an
+  // Art, Suche, Filter oder Sortierung beginnt wieder vorn
+  const SCHRITT = 48;
+  let sichtbar = $state(SCHRITT);
+  $effect(() => {
+    void [art, suche, sortierung, JSON.stringify(filter)];
+    sichtbar = SCHRITT;
+  });
+  const gezeigteListe = $derived(liste.slice(0, sichtbar));
+
+  /** Beobachtet die Marke am Ende der Liste und lädt weitere Stücke nach */
+  function nachladen(marke) {
+    const beobachter = new IntersectionObserver((e) => {
+      if (e[0].isIntersecting) sichtbar += SCHRITT;
+    }, { rootMargin: '600px' });
+    beobachter.observe(marke);
+    return { destroy: () => beobachter.disconnect() };
+  }
+
   // Gruppen nach der ersten Achse der Sortierung (bei Sortierung nach Titel eine einzige Gruppe)
   const gruppenAchse = $derived(sortierung === 'vorgabe' ? typ?.achsen.find((a) => a.id === typ.sortierung[0]) : null);
   const gruppen = $derived.by(() => {
-    if (!gruppenAchse) return [{ titel: null, stuecke: liste }];
+    if (!gruppenAchse) return [{ titel: null, stuecke: gezeigteListe }];
     const aus = [];
-    for (const s of liste) {
+    for (const s of gezeigteListe) {
       const titel = wertTitel(gruppenAchse.id, s.achsen[gruppenAchse.id]?.[0] ?? '');
       if (aus.at(-1)?.titel !== titel) aus.push({ titel, stuecke: [] });
       aus.at(-1).stuecke.push(s);
@@ -86,6 +107,8 @@
   const artName = { symbole: 'Symbol', bilder: 'Bild', toene: 'Ton' };
 </script>
 
+<svelte:window onclick={() => (offen = null)} onkeydown={(e) => e.key === 'Escape' && (offen = null)} />
+
 <section class="assets" aria-label="Assets">
   <div class="arten" role="tablist" aria-label="Art">
     {#each arten as t (t.id)}
@@ -99,39 +122,48 @@
   </div>
 
   {#if typ}
+    <!-- eine Zeile Werkzeuge, wie viele Werte eine Achse auch hat: je Achse eine Auswahl, die erst auf Wunsch aufklappt -->
     <div class="werkzeuge">
       <label class="suche">
         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
         <span class="sr">{typ.title} suchen</span>
-        <input type="search" placeholder="Titel, App oder Beschreibung" bind:value={suche} />
+        <input type="search" placeholder="Suchen" bind:value={suche} />
       </label>
-      <label class="sortierung">
-        <span class="muted">Sortierung</span>
-        <select bind:value={sortierung}>
-          <option value="vorgabe">nach {typ.achsen.find((a) => a.id === typ.sortierung[0])?.title ?? 'Vorgabe'}</option>
-          <option value="titel">nach Titel</option>
-        </select>
-      </label>
-    </div>
-
-    <div class="filter">
       {#each typ.achsen as achse (achse.id)}
         {@const alle = werte(achse)}
-        {#if alle.length}
-          <div class="achse" role="group" aria-label={achse.title}>
-            <span class="achse-titel">{achse.title}</span>
-            {#each alle as { wert, anzahl } (wert)}
-              <button type="button" class="wert" aria-pressed={filter[achse.id]?.includes(wert) ?? false} onclick={() => umschalten(achse.id, wert)}>
-                {wertTitel(achse.id, wert)}<span class="zahl">{anzahl}</span>
-              </button>
-            {/each}
+        {@const gewaehlt = filter[achse.id] ?? []}
+        {#if alle.length > 1}
+          <div class="auswahl">
+            <button type="button" class="auswahl-knopf" class:aktiv={gewaehlt.length} aria-expanded={offen === achse.id}
+              onclick={(e) => { e.stopPropagation(); offen = offen === achse.id ? null : achse.id; }}>
+              <span class="muted">{achse.title}</span>
+              <span>{gewaehlt.length === 0 ? 'alle' : gewaehlt.length === 1 ? wertTitel(achse.id, gewaehlt[0]) : `${gewaehlt.length} gewählt`}</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </button>
+            {#if offen === achse.id}
+              <div class="auswahl-liste" role="group" aria-label={achse.title}>
+                {#each alle as { wert, anzahl } (wert)}
+                  <button type="button" class="wert" aria-pressed={gewaehlt.includes(wert)} onclick={(e) => { e.stopPropagation(); umschalten(achse.id, wert); }}>
+                    <i class={gewaehlt.includes(wert) ? 'fa-solid fa-square-check' : 'fa-regular fa-square'} aria-hidden="true"></i>
+                    <span class="wert-name">{wertTitel(achse.id, wert)}</span><span class="zahl">{anzahl}</span>
+                  </button>
+                {/each}
+              </div>
+            {/if}
           </div>
         {/if}
       {/each}
+      <select bind:value={sortierung} aria-label="Sortierung">
+        <option value="vorgabe">nach {typ.achsen.find((a) => a.id === typ.sortierung[0])?.title ?? 'Vorgabe'}</option>
+        <option value="titel">nach Titel</option>
+      </select>
+      <span class="muted treffer">{liste.length} von {vonArt(art).length}</span>
+      {#if Object.values(filter).some((w) => w.length)}
+        <button type="button" class="loesen" onclick={() => (filter = {})}><i class="fa-solid fa-xmark" aria-hidden="true"></i>Filter lösen</button>
+      {/if}
     </div>
 
     <div class="liste">
-      <p class="muted treffer">{liste.length} von {vonArt(art).length}</p>
       {#each gruppen as g (g.titel)}
         <section class="gruppe" aria-label={g.titel ?? typ.title}>
           {#if g.titel}<h2>{g.titel}</h2>{/if}
@@ -169,6 +201,9 @@
       {:else}
         <p class="muted">Kein Stück passt zu Suche und Filtern.</p>
       {/each}
+      {#if sichtbar < liste.length}
+        {#key sichtbar}<div class="marke" use:nachladen aria-hidden="true"></div>{/key}
+      {/if}
     </div>
   {/if}
 </section>
@@ -182,8 +217,7 @@
     min-height: 0;
   }
   .arten,
-  .werkzeuge,
-  .achse {
+  .werkzeuge {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -235,8 +269,8 @@
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    flex: 1 1 14rem;
-    max-width: 26rem;
+    flex: 0 1 14rem;
+    min-width: 9rem;
     padding: 0 0.75rem;
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -259,26 +293,89 @@
   select:focus {
     outline: none;
   }
-  .sortierung {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
   select {
     padding: 0 0.5rem;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--surface);
   }
-  .filter {
+  .auswahl {
+    position: relative;
+  }
+  .auswahl-knopf,
+  .loesen {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.25rem;
+    padding: 0 0.6rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  .auswahl-knopf i {
+    font-size: 0.7em;
+    color: var(--muted);
+  }
+  .auswahl-knopf.aktiv {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-fg);
+  }
+  .auswahl-knopf.aktiv .muted,
+  .auswahl-knopf.aktiv i {
+    color: inherit;
+    opacity: 0.8;
+  }
+  .auswahl-knopf:focus-visible,
+  .loesen:focus-visible {
+    outline: none;
+    background: var(--surface-2);
+  }
+  .loesen {
+    border-color: transparent;
+    background: transparent;
+    color: var(--muted);
+  }
+  .auswahl-liste {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 0.25rem);
+    left: 0;
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
+    min-width: 13rem;
+    max-width: min(20rem, 80vw);
+    max-height: 18rem;
+    overflow: auto;
+    padding: 0.25rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 0.25);
   }
-  .achse-titel {
-    min-width: 4.5rem;
-    color: var(--muted);
-    font-size: 0.9rem;
+  .auswahl-liste .wert {
+    justify-content: flex-start;
+    min-height: 2rem;
+    background: transparent;
+  }
+  .auswahl-liste .wert:hover {
+    background: var(--surface-2);
+  }
+  .auswahl-liste .wert[aria-pressed='true'] {
+    background: var(--surface-2);
+    color: inherit;
+    font-weight: 600;
+  }
+  .auswahl-liste .wert i {
+    color: var(--accent);
+  }
+  .wert-name {
+    flex: 1;
+    text-align: left;
   }
   .liste {
     flex: 1;
@@ -287,8 +384,8 @@
     padding-bottom: 1rem;
   }
   .treffer {
-    margin: 0.25rem 0;
     font-size: 0.9rem;
+    white-space: nowrap;
   }
   h2 {
     margin: 0.75rem 0 0.5rem;
