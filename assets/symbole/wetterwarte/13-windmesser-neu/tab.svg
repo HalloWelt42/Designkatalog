@@ -1,11 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 <title>Windmesser neu</title>
 <defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
-<path d="M32 22V60" stroke="#dbe0e8" stroke-width="4"/>
-<path d="M32 22L13 17M32 22L51 17M32 22V30" stroke="#dbe0e8" stroke-width="3" stroke-linecap="round"/>
-<path d="M12 10A7 7 0 0 1 12 24Z" fill="#eef1f5"/><ellipse cx="12" cy="17" rx="3" ry="7" fill="#3a404c"/>
-<path d="M52 10A7 7 0 0 1 52 24Z" fill="#eef1f5"/>
-<path d="M32 26A7 7 0 0 1 32 40Z" fill="#eef1f5"/><ellipse cx="32" cy="33" rx="2.500" ry="7" fill="#3a404c"/>
+<path d="M32 20L16 16M32 20L50 18" stroke="#dbe0e8" stroke-width="3" stroke-linecap="round"/>
+<path d="M16 8A8 8 0 0 0 16 24A7 8 0 0 0 16 8Z" fill="#eef1f5"/>
+<path d="M16 8A7 8 0 0 1 16 24" fill="none" stroke="#9aa3b0" stroke-width="1.500"/>
+<path d="M50 10A8 8 0 0 0 50 26A7 8 0 0 0 50 10Z" fill="#eef1f5"/>
+<ellipse cx="50" cy="18" rx="7" ry="8" fill="#3a404c" stroke="#eef1f5" stroke-width="1.500"/>
+<path d="M32 20V60" stroke="#dbe0e8" stroke-width="4"/>
+<rect x="29" y="17" width="6" height="6" rx="1.500" fill="#eef1f5"/>
+<path d="M32 21L29 28" stroke="#dbe0e8" stroke-width="3" stroke-linecap="round"/>
+<path d="M29 19.500A8.500 8.500 0 0 1 29 36.500A2.500 8.500 0 0 1 29 19.500Z" fill="#eef1f5"/>
+<ellipse cx="29" cy="28" rx="2.500" ry="8.500" fill="#3a404c" stroke="#eef1f5" stroke-width="1.200"/>
 <path d="M14 46H50" stroke="#dbe0e8" stroke-width="3"/>
 <path d="M56 46L48 41V51Z" fill="#e53935"/><path d="M8 40L18 43V49L8 52L11 46Z" fill="#e53935"/>
 </svg>
