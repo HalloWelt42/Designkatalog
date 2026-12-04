@@ -1,0 +1,36 @@
+{
+  "titel": "Tempelmünze",
+  "beschreibung": "Eine schwere Medaille aus Bronze mit Perlrand, darauf als Relief die Säulenhalle der Bibliothek, mit Licht und Schatten geprägt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

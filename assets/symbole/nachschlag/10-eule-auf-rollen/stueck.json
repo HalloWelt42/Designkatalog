@@ -1,0 +1,36 @@
+{
+  "titel": "Eule auf den Rollen",
+  "beschreibung": "Die Eule der Athene sitzt oben auf einem Stapel aus drei Schriftrollen: Weisheit auf einem Berg von Wissen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 10,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "titel": "Rollenfächer",
+  "beschreibung": "Ein Regal aus Zedernholz mit neun Fächern voller Schriftrollen, wie in der Bibliothek von Alexandria; eine Rolle mit rotem Band liegt herausgezogen davor.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

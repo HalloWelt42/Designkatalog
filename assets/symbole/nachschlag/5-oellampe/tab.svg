@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Öllampe</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="6" y="40" width="52" height="15" fill="#efdcab"/><rect x="4" y="38" width="6" height="19" rx="3" fill="#d9bd7f"/><rect x="54" y="38" width="6" height="19" rx="3" fill="#d9bd7f"/>
+<path d="M14 32C14 26 21 24 29 24C37 24 43 26 47 28C50 29 50 32 47 33C44 37 37 39 29 39C21 39 14 37 14 32Z" fill="#d8763a"/>
+<ellipse cx="29" cy="27" rx="7" ry="2" fill="#6b2f10"/>
+<path d="M48 29C45 24 45 18 49 11C50 17 54 20 53 25C52 27 50 29 48 29Z" fill="#ffb43a"/><path d="M48.500 28C47 25 47.500 22 49 19C50 22 51 24 50 26Z" fill="#fffbe6"/>
+</svg>

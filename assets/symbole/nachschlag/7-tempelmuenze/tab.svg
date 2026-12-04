@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Tempelmünze</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="32" cy="32" r="27" fill="#b97a36"/><circle cx="32" cy="32" r="23" fill="#8a5420"/>
+<g fill="#f2c27e"><path d="M18 25L32 17L46 25Z"/><rect x="19" y="26" width="26" height="3"/><rect x="20" y="31" width="4" height="12"/><rect x="30" y="31" width="4" height="12"/><rect x="40" y="31" width="4" height="12"/><rect x="17" y="44" width="30" height="3"/></g>
+</svg>

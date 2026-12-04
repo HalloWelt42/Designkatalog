@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Eule im Medaillon</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="32" cy="32" r="28" fill="#b97a36"/><circle cx="32" cy="32" r="24" fill="#0a3d46"/>
+<path d="M14 18L20 26L24 21ZM50 18L44 26L40 21Z" fill="#c99a66"/>
+<path d="M32 18C42 18 49 25 49 36C49 46 42 54 32 56C22 54 15 46 15 36C15 25 22 18 32 18Z" fill="#a06c3e"/>
+<circle cx="25" cy="31" r="7" fill="#f3e3c6"/><circle cx="39" cy="31" r="7" fill="#f3e3c6"/>
+<circle cx="25" cy="31" r="4.300" fill="#f2b51c"/><circle cx="39" cy="31" r="4.300" fill="#f2b51c"/>
+<circle cx="25.200" cy="31.200" r="2.200" fill="#120b05"/><circle cx="39.200" cy="31.200" r="2.200" fill="#120b05"/>
+<path d="M30.500 36H33.500L32 40Z" fill="#2a1d12"/>
+</svg>

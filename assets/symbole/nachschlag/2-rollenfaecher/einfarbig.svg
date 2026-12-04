@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Rollenfächer</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<path fill-rule="evenodd" d="M236 214H788V734H236ZM262 240V398H418V240ZM444 240V398H580V240ZM606 240V398H762V240ZM262 424V560H418V424ZM444 424V560H580V424ZM606 424V560H762V424ZM262 586V708H418V586ZM444 586V708H580V708V586ZM606 586V708H762V586Z"/>
+<g><circle cx="300" cy="340" r="26"/><circle cx="300" cy="510" r="26"/><circle cx="300" cy="664" r="26"/><circle cx="380" cy="340" r="26"/><circle cx="380" cy="510" r="26"/><circle cx="380" cy="664" r="26"/><circle cx="482" cy="340" r="26"/><circle cx="482" cy="510" r="26"/><circle cx="482" cy="664" r="26"/><circle cx="542" cy="340" r="26"/><circle cx="542" cy="510" r="26"/><circle cx="542" cy="664" r="26"/><circle cx="644" cy="340" r="26"/><circle cx="644" cy="510" r="26"/><circle cx="644" cy="664" r="26"/><circle cx="724" cy="340" r="26"/><circle cx="724" cy="510" r="26"/><circle cx="724" cy="664" r="26"/></g>
+</g>
+</svg>

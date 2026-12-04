@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Eule auf den Rollen</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 47.68)">
+<g transform="translate(512 420) scale(0.86) translate(-512 -470)" fill="currentColor"><path fill-rule="evenodd" d="M512 230C620 230 676 320 676 440C676 580 610 690 512 690C414 690 348 580 348 440C348 320 404 230 512 230ZM384 380A60 60 0 1 0 504 380A60 60 0 1 0 384 380ZM520 380A60 60 0 1 0 640 380A60 60 0 1 0 520 380Z"/><path d="M376 258L404 312L444 282ZM648 258L620 312L580 282Z"/><circle cx="447" cy="383" r="26"/><circle cx="583" cy="383" r="26"/></g>
+<rect x="300" y="660" width="430" height="92" rx="46"/><rect x="186" y="760" width="340" height="92" rx="46"/><rect x="500" y="760" width="340" height="92" rx="46"/>
+</g>
+</svg>

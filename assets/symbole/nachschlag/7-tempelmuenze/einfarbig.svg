@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Tempelmünze</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M190 512A322 322 0 1 0 834 512A322 322 0 1 0 190 512ZM226 512A286 286 0 1 0 798 512A286 286 0 1 0 226 512Z"/>
+<g fill="currentColor" transform="translate(0 0)"><path d="M332 418L512 330L692 418Z"/><rect x="344" y="426" width="336" height="26"/><rect x="364" y="462" width="34" height="164"/><rect x="436" y="462" width="34" height="164"/><rect x="554" y="462" width="34" height="164"/><rect x="626" y="462" width="34" height="164"/><rect x="340" y="634" width="344" height="18"/><rect x="318" y="658" width="388" height="22"/></g>
+</g>
+</svg>

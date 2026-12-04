@@ -1,0 +1,36 @@
+{
+  "titel": "Eule auf der Säule",
+  "beschreibung": "Die Eule der Athene wacht auf einer kannelierten Marmorsäule, wie auf dem Weihgeschenk vor einem Tempel.",
+  "set": "app-symbole-2026-12",
+  "nummer": 9,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Lesende Eule</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<g transform="translate(32 26) scale(0.064) translate(-512 -470)" fill="#c99a66"><path fill-rule="evenodd" d="M512 230C620 230 676 320 676 440C676 580 610 690 512 690C414 690 348 580 348 440C348 320 404 230 512 230ZM384 380A60 60 0 1 0 504 380A60 60 0 1 0 384 380ZM520 380A60 60 0 1 0 640 380A60 60 0 1 0 520 380Z"/><path d="M376 258L404 312L444 282ZM648 258L620 312L580 282Z"/><circle cx="447" cy="383" r="26"/><circle cx="583" cy="383" r="26"/></g>
+<circle cx="28.400" cy="22.200" r="2.900" fill="#f2b51c"/><circle cx="37" cy="22.200" r="2.900" fill="#f2b51c"/>
+<rect x="9" y="40" width="46" height="16" fill="#efdcab"/><rect x="5" y="38" width="7" height="20" rx="3.500" fill="#d9bd7f"/><rect x="52" y="38" width="7" height="20" rx="3.500" fill="#d9bd7f"/>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "titel": "Eule mit Lupe",
+  "beschreibung": "Die Eule der Athene hält eine Lupe aus Bronze vors Auge, das darin groß und golden erscheint; sie sitzt auf einer Schriftrolle: genau hinsehen und nachschlagen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 13,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

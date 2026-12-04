@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Eule der Athene</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M32 9C42 9 47 17 47 28C47 41 41 50 32 50C23 50 17 41 17 28C17 17 22 9 32 9Z" fill="#a06c3e"/>
+<path d="M17 10L21 18L25 14Z" fill="#a06c3e"/><path d="M47 10L43 18L39 14Z" fill="#a06c3e"/>
+<circle cx="25.500" cy="24" r="7" fill="#f3e3c6"/><circle cx="38.500" cy="24" r="7" fill="#f3e3c6"/>
+<circle cx="25.500" cy="24" r="4.300" fill="#f2b51c"/><circle cx="38.500" cy="24" r="4.300" fill="#f2b51c"/>
+<circle cx="25.700" cy="24.200" r="2.200" fill="#120b05"/><circle cx="38.700" cy="24.200" r="2.200" fill="#120b05"/>
+<path d="M30.500 29H33.500L32 33Z" fill="#2a1d12"/>
+<rect x="9" y="49" width="46" height="8" rx="4" fill="#efdcab"/>
+</svg>

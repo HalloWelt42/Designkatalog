@@ -1,0 +1,36 @@
+{
+  "titel": "Ionische Rolle",
+  "beschreibung": "Eine ionische Säule aus Marmor, deren Schnecken am Kapitell zwei eingerollte Papyrusrollen sind: Baukunst und Schrift in einem Zeichen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

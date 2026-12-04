@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Säulenhalle</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M8 22L32 10L56 22Z" fill="#f3efe6"/><rect x="10" y="22" width="44" height="5" fill="#f3efe6"/>
+<g fill="#f3efe6"><rect x="12" y="29" width="7" height="19"/><rect x="28.5" y="29" width="7" height="19"/><rect x="45" y="29" width="7" height="19"/>
+<rect x="8" y="49" width="48" height="5"/></g>
+</svg>

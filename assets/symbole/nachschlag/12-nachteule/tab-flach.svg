@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Nachschlag</title>
+<g transform="translate(32 33) scale(0.125) translate(-512 -470)"><path d="M376 258L404 312L444 282ZM648 258L620 312L580 282Z" fill="#7a4a24"/><path d="M512 230C620 230 676 320 676 440C676 580 610 690 512 690C414 690 348 580 348 440C348 320 404 230 512 230Z" fill="#a06c3e"/><path d="M420 490C440 470 584 470 604 490C620 560 600 650 512 668C424 650 404 560 420 490Z" fill="#d8b98c"/></g><circle cx="23.50" cy="21.75" r="7.600" fill="#f3e3c6"/><circle cx="23.50" cy="21.75" r="5.600" fill="#f2b51c"/><circle cx="23.80" cy="22.05" r="2.900" fill="#120b05"/><circle cx="40.50" cy="21.75" r="7.600" fill="#f3e3c6"/><circle cx="40.50" cy="21.75" r="5.600" fill="#f2b51c"/><circle cx="40.80" cy="22.05" r="2.900" fill="#120b05"/><path d="M30.25 26.75H33.75L32.00 32.00Z" fill="#2a1d12"/>
+</svg>

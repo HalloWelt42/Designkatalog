@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Öllampe</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 41.2)">
+<path d="M218 610H806V806H218Z"/><rect x="184" y="588" width="68" height="240" rx="34"/><rect x="772" y="588" width="68" height="240" rx="34"/>
+<path d="M300 470C300 410 380 380 470 380C560 380 626 400 676 420C700 430 716 448 708 466C700 484 676 490 650 488C620 530 550 556 470 556C380 556 300 530 300 470Z"/>
+<path d="M300 462C260 440 238 470 252 494C262 512 288 506 300 492" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<path d="M690 440C656 390 650 330 692 250C700 320 742 350 730 400C724 424 708 438 690 440Z"/>
+</g>
+</svg>

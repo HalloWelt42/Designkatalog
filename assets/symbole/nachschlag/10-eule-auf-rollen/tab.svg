@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Eule auf den Rollen</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<g transform="translate(32 22) scale(0.058) translate(-512 -470)" fill="#c99a66"><path fill-rule="evenodd" d="M512 230C620 230 676 320 676 440C676 580 610 690 512 690C414 690 348 580 348 440C348 320 404 230 512 230ZM384 380A60 60 0 1 0 504 380A60 60 0 1 0 384 380ZM520 380A60 60 0 1 0 640 380A60 60 0 1 0 520 380Z"/><path d="M376 258L404 312L444 282ZM648 258L620 312L580 282Z"/><circle cx="447" cy="383" r="26"/><circle cx="583" cy="383" r="26"/></g>
+<circle cx="29.300" cy="18.600" r="2.600" fill="#f2b51c"/><circle cx="37.200" cy="18.600" r="2.600" fill="#f2b51c"/>
+<rect x="15" y="41" width="34" height="8" rx="4" fill="#efdcab"/><rect x="6" y="50" width="25" height="8" rx="4" fill="#efdcab"/><rect x="33" y="50" width="25" height="8" rx="4" fill="#efdcab"/>
+</svg>

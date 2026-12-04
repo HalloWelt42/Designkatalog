@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Ionische Rolle</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="10" y="12" width="44" height="6" rx="1" fill="#f3efe6"/>
+<path d="M16 19H48Q46 27 40 28H24Q18 27 16 19Z" fill="#efdcab"/>
+<circle cx="15" cy="25" r="8" fill="#efdcab"/><circle cx="49" cy="25" r="8" fill="#efdcab"/>
+<circle cx="15" cy="25" r="3.500" fill="none" stroke="#7a5c2a" stroke-width="1.800"/><circle cx="49" cy="25" r="3.500" fill="none" stroke="#7a5c2a" stroke-width="1.800"/>
+<path d="M24 30L25 52H39L40 30Z" fill="#f3efe6"/><rect x="22" y="52" width="20" height="4" fill="#f3efe6"/>
+</svg>

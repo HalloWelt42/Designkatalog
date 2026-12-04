@@ -1,0 +1,48 @@
+{
+  "titel": "Nachteule",
+  "beschreibung": "Die Eule der Athene vor einer goldenen Mondsichel und Sternen, auf einer Schriftrolle: wer nachts noch nachschlägt, liest mit der Eule.",
+  "set": "app-symbole-2026-12",
+  "nummer": 12,
+  "achsen": {
+    "app": [
+      "Nachschlag"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Freigestellt",
+      "datei": "freigestellt.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

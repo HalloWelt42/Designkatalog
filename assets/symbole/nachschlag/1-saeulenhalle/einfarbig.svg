@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Säulenhalle</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<path d="M212 338L512 204L812 338Z"/><rect x="226" y="350" width="572" height="40"/>
+<path d="M267 404H333L330 700H270ZM404 404H470L467 700H407ZM554 404H620L617 700H557ZM691 404H757L754 700H694Z"/>
+<rect x="236" y="712" width="552" height="22"/><rect x="192" y="748" width="640" height="30"/>
+</g>
+</svg>

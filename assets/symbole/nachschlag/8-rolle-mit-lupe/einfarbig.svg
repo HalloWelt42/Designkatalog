@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Rolle mit Lupe</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 51.68)">
+<path fill-rule="evenodd" d="M196 300H828V700H196ZM290 470A180 180 0 1 0 650 470A180 180 0 1 0 290 470Z"/>
+<rect x="156" y="276" width="80" height="448" rx="40"/><rect x="788" y="276" width="80" height="448" rx="40"/>
+<path fill-rule="evenodd" d="M293 470A177 177 0 1 0 647 470A177 177 0 1 0 293 470ZM323 470A147 147 0 1 0 617 470A147 147 0 1 0 323 470Z"/>
+<path d="M588 588L760 760" stroke="currentColor" stroke-width="62" stroke-linecap="round"/>
+</g>
+</svg>

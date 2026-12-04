@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Rolle mit Lupe</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#137080"/><stop offset="1" stop-color="#021216"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="7" y="16" width="50" height="32" fill="#efdcab"/><rect x="4" y="13" width="7" height="38" rx="3.500" fill="#d9bd7f"/><rect x="53" y="13" width="7" height="38" rx="3.500" fill="#d9bd7f"/>
+<path d="M36 36L48 48" stroke="#b97a36" stroke-width="6" stroke-linecap="round"/>
+<circle cx="29" cy="29" r="11" fill="#bfeef5"/><circle cx="29" cy="29" r="11" fill="none" stroke="#b97a36" stroke-width="3.500"/>
+</svg>
