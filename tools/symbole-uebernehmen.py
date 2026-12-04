@@ -22,7 +22,8 @@ from pathlib import Path
 
 ZIEL = Path(__file__).resolve().parent.parent / "assets" / "symbole"
 FASSUNGEN = {"symbol.svg": "Symbol", "maskierbar.svg": "Maskierbar", "mac.svg": "Mac", "tab.svg": "Tab",
-             "einfarbig.svg": "Einfarbig", "freigestellt.svg": "Freigestellt"}
+             "einfarbig.svg": "Einfarbig", "freigestellt.svg": "Freigestellt", "tab-flach.svg": "Tab flach",
+             "tab-flach-16.svg": "Tab flach 16"}
 
 
 def kennung(text: str) -> str:

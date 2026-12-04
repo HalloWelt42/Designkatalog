@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ordner mit Wolke</title>
+<defs>
+<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="820"><stop offset="0" stop-color="#2f4a7a"/><stop offset="0.5" stop-color="#16233d"/><stop offset="1" stop-color="#070b14"/></radialGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="620"><stop offset="0" stop-color="#5fa6f5" stop-opacity="0.16"/><stop offset="0.15" stop-color="#5fa6f5" stop-opacity="0.144"/><stop offset="0.3" stop-color="#5fa6f5" stop-opacity="0.109"/><stop offset="0.45" stop-color="#5fa6f5" stop-opacity="0.07"/><stop offset="0.6" stop-color="#5fa6f5" stop-opacity="0.038"/><stop offset="0.75" stop-color="#5fa6f5" stop-opacity="0.016"/><stop offset="0.88" stop-color="#5fa6f5" stop-opacity="0.004"/><stop offset="1" stop-color="#5fa6f5" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="wo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fa6f5"/><stop offset="1" stop-color="#1a4f9e"/></linearGradient>
+<linearGradient id="ok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d99a3c"/><stop offset="1" stop-color="#8a5a18"/></linearGradient>
+<linearGradient id="vo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf6a"/><stop offset="0.6" stop-color="#f0a93a"/><stop offset="1" stop-color="#b8741c"/></linearGradient>
+<linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe4ea"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(0.82 0 0 0.82 92.16 68.16)">
+<ellipse cx="512" cy="860" rx="380" ry="36" fill="url(#sch)"/>
+<path d="M170 420Q170 390 200 390H400L440 440H824Q854 440 854 470V800Q854 830 824 830H200Q170 830 170 800Z" fill="url(#rk)"/>
+<rect x="250" y="400" width="520" height="300" rx="14" fill="url(#pa)" transform="rotate(-4 510 550)"/>
+<path d="M340.4 560.0A85.8 85.8 0 0 1 317.0 404.0A101.4 101.4 0 0 1 465.2 333.8A132.6 132.6 0 0 1 668.0 388.4A93.6 93.6 0 0 1 691.4 560.0Z" fill="url(#wt)" transform="translate(0 12)" opacity=".7"/>
+<path d="M340.4 560.0A85.8 85.8 0 0 1 317.0 404.0A101.4 101.4 0 0 1 465.2 333.8A132.6 132.6 0 0 1 668.0 388.4A93.6 93.6 0 0 1 691.4 560.0Z" fill="url(#wo)"/>
+<path d="M150 560Q146 530 176 530H848Q878 530 874 560L850 806Q846 836 816 836H208Q178 836 174 806Z" fill="url(#vo)"/>
+<path d="M186 560H838" stroke="url(#ok)" stroke-width="14" stroke-linecap="round"/>
+</g>
+</svg>

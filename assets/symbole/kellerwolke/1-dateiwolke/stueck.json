@@ -1,0 +1,48 @@
+{
+  "titel": "Dateiwolke",
+  "beschreibung": "Eine glänzende himmelblaue Wolke, unter ihr drei Dateiblätter in Rot, Gelb und Grün: das vertraute Bild der Kellerwolke, neu und plastisch.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Kellerwolke"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Freigestellt",
+      "datei": "freigestellt.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Wolke mit Schloss</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M10.0 52.0A11.0 11.0 0 0 1 7.0 32.0A13.0 13.0 0 0 1 26.0 23.0A17.0 17.0 0 0 1 52.0 30.0A12.0 12.0 0 0 1 55.0 52.0Z" fill="url(#w)"/>
+<path d="M27 36V32A5 5 0 0 1 37 32V36" fill="none" stroke="#c3c9d0" stroke-width="3"/>
+<rect x="24" y="35" width="16" height="14" rx="3" fill="#f4c64e"/>
+</svg>

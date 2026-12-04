@@ -1,0 +1,36 @@
+{
+  "titel": "Kellergewölbe",
+  "beschreibung": "Ein Kellergewölbe aus warmen Ziegeln, im dunklen Bogen schwebt eine leuchtende Wolke: die Wolke wohnt im eigenen Keller.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Kellerwolke"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Heimserver</title>
+<path d="M322.8 430.0A94.6 94.6 0 0 1 297.0 258.0A111.8 111.8 0 0 1 460.4 180.6A146.2 146.2 0 0 1 684.0 240.8A103.2 103.2 0 0 1 709.8 430.0Z"/>
+<path d="M512 450V560" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-dasharray="8 30"/>
+<path fill-rule="evenodd" d="M302 570H722Q748 570 748 596V794Q748 820 722 820H302Q276 820 276 794V596Q276 570 302 570ZM324 626V650H544V626ZM324 722V746H544V722Z"/>
+</svg>

@@ -5,13 +5,13 @@
       "id": "symbole",
       "title": "Symbole",
       "icon": "fa-icons",
-      "summary": "App-Symbole in allen Fassungen: Startbildschirm, maskierbar, Mac, Tab, einfarbig, freigestellt",
+      "summary": "App-Symbole in allen Fassungen: Startbildschirm, maskierbar, Mac, Tab, einfarbig, freigestellt, flacher Tab",
       "vorschau": "bild",
       "achsen": [
         { "id": "set", "title": "Set" },
         { "id": "app", "title": "App" },
         { "id": "status", "title": "Status", "reihenfolge": ["gewählt", "archiviert"] },
-        { "id": "fassung", "title": "Fassung", "reihenfolge": ["Symbol", "Maskierbar", "Mac", "Tab", "Einfarbig", "Freigestellt"] }
+        { "id": "fassung", "title": "Fassung", "reihenfolge": ["Symbol", "Maskierbar", "Mac", "Tab", "Einfarbig", "Freigestellt", "Tab flach", "Tab flach 16"] }
       ],
       "sortierung": ["app", "status", "nummer"]
     },

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Haus mit Wolkenkeller</title>
+<g transform="matrix(0.8 0 0 0.8 102.4 102.4)">
+<path d="M512 150L860 420H164Z"/>
+<path fill-rule="evenodd" d="M224 410H800V610H224ZM290 450V560H400V450ZM624 450V560H734V450Z"/>
+<rect x="150" y="620" width="724" height="24"/>
+<path fill-rule="evenodd" d="M224 660H800V874H224ZM397.6 830.0A57.2 57.2 0 0 1 382.0 726.0A67.6 67.6 0 0 1 480.8 679.2A88.4 88.4 0 0 1 616.0 715.6A62.4 62.4 0 0 1 631.6 830.0Z"/>
+</g>
+</svg>

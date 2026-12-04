@@ -1,0 +1,36 @@
+{
+  "titel": "Ordner mit Wolke",
+  "beschreibung": "Ein warmer Kartonordner, aus dem eine glänzende Wolke aufsteigt: Dateien ablegen und überall wiederfinden.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "Kellerwolke"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

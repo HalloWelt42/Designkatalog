@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Haus mit Wolkenkeller</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4794a"/><stop offset="0.5" stop-color="#b5552a"/><stop offset="1" stop-color="#62260f"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M32 4L60 26H4Z" fill="url(#z)"/>
+<rect x="9" y="26" width="46" height="12" fill="#efe9de"/>
+<rect x="9" y="40" width="46" height="21" rx="3" fill="#0d1526"/>
+<path d="M18.8 58.0A6.6 6.6 0 0 1 17.0 46.0A7.8 7.8 0 0 1 28.4 40.6A10.2 10.2 0 0 1 44.0 44.8A7.2 7.2 0 0 1 45.8 58.0Z" fill="url(#w)"/>
+</svg>

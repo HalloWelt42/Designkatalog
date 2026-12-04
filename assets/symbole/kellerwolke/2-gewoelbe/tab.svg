@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Kellergewölbe</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="z" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4794a"/><stop offset="0.5" stop-color="#b5552a"/><stop offset="1" stop-color="#62260f"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M6 60V30A26 26 0 0 1 58 30V60H48V31A16 16 0 0 0 16 31V60Z" fill="url(#z)"/>
+<path d="M21.0 52.0A5.5 5.5 0 0 1 19.5 42.0A6.5 6.5 0 0 1 29.0 37.5A8.5 8.5 0 0 1 42.0 41.0A6.0 6.0 0 0 1 43.5 52.0Z" fill="url(#w)"/>
+</svg>

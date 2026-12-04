@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Dateiwolke</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M13.3 38.0A9.4 9.4 0 0 1 10.8 21.0A11.1 11.1 0 0 1 26.9 13.3A14.5 14.5 0 0 1 49.0 19.3A10.2 10.2 0 0 1 51.5 38.0Z" fill="url(#w)"/>
+<rect x="14" y="42" width="10" height="14" rx="2" fill="#e5484d"/><rect x="27" y="45" width="10" height="14" rx="2" fill="#f5b400"/><rect x="40" y="42" width="10" height="14" rx="2" fill="#3fae5a"/>
+</svg>

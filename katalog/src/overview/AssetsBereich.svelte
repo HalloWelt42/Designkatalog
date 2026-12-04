@@ -139,12 +139,12 @@
             {#each g.stuecke as s (s.id)}
               {@const d = datei(s)}
               <article class="karte">
-                <div class="buehne fassung-{d.fassung.toLowerCase()}">
+                <div class="buehne fassung-{d.fassung.toLowerCase().replaceAll(' ', '-')}">
                   <img src={adresse(d)} alt="{s.titel}, Fassung {d.fassung}" loading="lazy" />
                 </div>
                 <div class="fassungen" role="radiogroup" aria-label="Fassung">
                   {#each s.dateien as f (f.fassung)}
-                    <button type="button" class="fassung fassung-{f.fassung.toLowerCase()}" role="radio" aria-checked={f === d}
+                    <button type="button" class="fassung fassung-{f.fassung.toLowerCase().replaceAll(' ', '-')}" role="radio" aria-checked={f === d}
                       title={f.fassung} onclick={() => (gezeigt = { ...gezeigt, [s.id]: f.fassung })}>
                       <img src={adresse(f)} alt={f.fassung} loading="lazy" />
                     </button>
@@ -328,7 +328,7 @@
   }
   .fassungen {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(2.25rem, 1fr));
     gap: 0.25rem;
   }
   .fassung {
@@ -344,6 +344,11 @@
   }
   .fassung:hover img {
     opacity: 1;
+  }
+  /* die 16er-Fassung pixelgenau vergrößern statt weichzeichnen */
+  .fassung-tab-flach-16 img,
+  .buehne.fassung-tab-flach-16 img {
+    image-rendering: pixelated;
   }
   .fassung img {
     width: 100%;

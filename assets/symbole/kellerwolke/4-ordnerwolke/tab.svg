@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Ordner mit Wolke</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M6 22Q6 19 9 19H24L28 24H55Q58 24 58 27V55Q58 58 55 58H9Q6 58 6 55Z" fill="#a8701e"/>
+<path d="M16.6 38.0A7.7 7.7 0 0 1 14.5 24.0A9.1 9.1 0 0 1 27.8 17.7A11.9 11.9 0 0 1 46.0 22.6A8.4 8.4 0 0 1 48.1 38.0Z" fill="url(#w)"/>
+<path d="M4 36Q4 33 7 33H57Q60 33 60 36L57 56Q57 59 54 59H10Q7 59 7 56Z" fill="#f5b041"/>
+</svg>

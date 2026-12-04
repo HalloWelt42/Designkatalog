@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Heimserver</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M14.4 30.0A8.8 8.8 0 0 1 12.0 14.0A10.4 10.4 0 0 1 27.2 6.8A13.6 13.6 0 0 1 48.0 12.4A9.6 9.6 0 0 1 50.4 30.0Z" fill="url(#w)"/>
+<rect x="14" y="36" width="36" height="24" rx="4" fill="#262d3a"/>
+<rect x="17" y="39" width="30" height="8" rx="2" fill="#c3c9d0"/><rect x="17" y="49" width="30" height="8" rx="2" fill="#c3c9d0"/>
+<circle cx="42" cy="43" r="1.800" fill="#3fdc7a"/><circle cx="42" cy="53" r="1.800" fill="#3fdc7a"/>
+</svg>

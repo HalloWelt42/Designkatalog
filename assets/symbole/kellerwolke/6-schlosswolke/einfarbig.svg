@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wolke mit Schloss</title>
+<path fill-rule="evenodd" d="M252.4 700.0A129.8 129.8 0 0 1 217.0 464.0A153.4 153.4 0 0 1 441.2 357.8A200.6 200.6 0 0 1 748.0 440.4A141.6 141.6 0 0 1 783.4 700.0ZM430 560H594Q624 560 624 590V710Q624 740 594 740H430Q400 740 400 710V590Q400 560 430 560Z"/>
+<path d="M440 560V500A72 72 0 0 1 584 500V540" fill="none" stroke="currentColor" stroke-width="34"/>
+<path fill-rule="evenodd" d="M430 580H594Q604 580 604 590V710Q604 720 594 720H430Q420 720 420 710V590Q420 580 430 580ZM488 626A24 24 0 1 0 536 626A24 24 0 1 0 488 626Z"/>
+</svg>

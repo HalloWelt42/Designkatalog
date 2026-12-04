@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Wolke mit Schloss</title>
+<defs>
+<radialGradient id="g" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="820"><stop offset="0" stop-color="#2f4a7a"/><stop offset="0.5" stop-color="#16233d"/><stop offset="1" stop-color="#070b14"/></radialGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="620"><stop offset="0" stop-color="#5fa6f5" stop-opacity="0.16"/><stop offset="0.15" stop-color="#5fa6f5" stop-opacity="0.144"/><stop offset="0.3" stop-color="#5fa6f5" stop-opacity="0.109"/><stop offset="0.45" stop-color="#5fa6f5" stop-opacity="0.07"/><stop offset="0.6" stop-color="#5fa6f5" stop-opacity="0.038"/><stop offset="0.75" stop-color="#5fa6f5" stop-opacity="0.016"/><stop offset="0.88" stop-color="#5fa6f5" stop-opacity="0.004"/><stop offset="1" stop-color="#5fa6f5" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="wo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fa6f5"/><stop offset="1" stop-color="#1a4f9e"/></linearGradient>
+<linearGradient id="go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset="0.35" stop-color="#f4c64e"/><stop offset="0.7" stop-color="#c98d16"/><stop offset="1" stop-color="#7a5206"/></linearGradient>
+<linearGradient id="bu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef1f5"/><stop offset="0.5" stop-color="#8d95a3"/><stop offset="1" stop-color="#dbe0e8"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 0 -20)">
+<ellipse cx="512" cy="840" rx="340" ry="34" fill="url(#sch)"/>
+<path d="M252.4 700.0A129.8 129.8 0 0 1 217.0 464.0A153.4 153.4 0 0 1 441.2 357.8A200.6 200.6 0 0 1 748.0 440.4A141.6 141.6 0 0 1 783.4 700.0Z" fill="url(#wt)" transform="translate(0 16)" opacity=".7"/>
+<path d="M252.4 700.0A129.8 129.8 0 0 1 217.0 464.0A153.4 153.4 0 0 1 441.2 357.8A200.6 200.6 0 0 1 748.0 440.4A141.6 141.6 0 0 1 783.4 700.0Z" fill="url(#wo)"/>
+<path d="M440 560V500A72 72 0 0 1 584 500V560" fill="none" stroke="url(#bu)" stroke-width="34"/>
+<rect x="400" y="550" width="224" height="190" rx="30" fill="#000" opacity=".3" transform="translate(0 10)"/>
+<rect x="400" y="550" width="224" height="190" rx="30" fill="url(#go)"/>
+<path d="M488 626A24 24 0 1 0 536 626A24 24 0 1 0 488 626Z" fill="#4a3004"/>
+<path d="M500 640H524L530 692H494Z" fill="#4a3004"/>
+<rect x="416" y="560" width="192" height="18" rx="9" fill="#fff" opacity=".45"/>
+</g>
+</svg>
