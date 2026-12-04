@@ -40,7 +40,7 @@ def main() -> None:
     app = runde.name.rsplit(" ", 1)[0]
     sys.path.insert(0, str(runde / "quelle"))
     sys.dont_write_bytecode = True
-    for quelle in sorted((runde / "quelle").glob("e[0-9]_*.py")):
+    for quelle in sorted((runde / "quelle").glob("e[0-9]*_*.py"), key=lambda p: int(p.stem[1:].split("_")[0])):
         e = importlib.import_module(quelle.stem).ENTWURF
         ordner, status = runde / e.ordner, "gewählt"
         if not ordner.exists():
