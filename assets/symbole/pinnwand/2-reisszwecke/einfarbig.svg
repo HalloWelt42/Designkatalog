@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Pinnnadel</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M232 286H792V816H232ZM372 456A140 140 0 1 0 652 456A140 140 0 1 0 372 456Z" transform="rotate(-5 512 551)"/>
+<path d="M392 470V448A120 42 0 0 1 632 448V470A120 42 0 0 1 392 470Z"/>
+<path d="M458 448L476 322H548L566 448Z"/>
+<path d="M416 322V262A96 34 0 0 1 608 262V322A96 34 0 0 1 416 322Z"/>
+</g>
+</svg>

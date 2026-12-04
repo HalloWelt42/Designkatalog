@@ -1,0 +1,36 @@
+{
+  "titel": "Vier Zettel",
+  "beschreibung": "Vier Zettel in Bernstein, Weiß, Blau und Grün im Raster, leicht verdreht und mit Bernsteinnadeln angepinnt, direkt auf dem dunklen Grund der App.",
+  "set": "app-symbole-2026-12",
+  "nummer": 8,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Vier Zettel</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="7" y="7" width="23" height="23" rx="3" fill="#ffc566" transform="rotate(-3 18.500 18.500)"/>
+<rect x="34" y="7" width="23" height="23" rx="3" fill="#eef2f7" transform="rotate(3 45.500 18.500)"/>
+<rect x="7" y="34" width="23" height="23" rx="3" fill="#9fd0ff" transform="rotate(2 18.500 45.500)"/>
+<rect x="34" y="34" width="23" height="23" rx="3" fill="#a8eeb4" transform="rotate(-2 45.500 45.500)"/>
+<circle cx="18.500" cy="10" r="2.600" fill="#c8800f"/><circle cx="45.500" cy="10" r="2.600" fill="#c8800f"/>
+<circle cx="18.500" cy="37" r="2.600" fill="#c8800f"/><circle cx="45.500" cy="37" r="2.600" fill="#c8800f"/>
+</svg>

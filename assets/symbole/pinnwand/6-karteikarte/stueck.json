@@ -1,0 +1,36 @@
+{
+  "titel": "Karteikarte",
+  "beschreibung": "Eine weiße Karteikarte mit rotem Kopf und blauen Linien über einer blauen Karte, mit Bernsteinnadel angepinnt; ein grüner Haken sagt: erledigt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

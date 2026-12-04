@@ -1,0 +1,36 @@
+{
+  "titel": "Kartentafel",
+  "beschreibung": "Eine Tafel mit drei Spalten in Bernstein, Blau und Grün und weißen Karten; eine Karte in Bernstein wird gerade in die nächste Spalte gezogen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

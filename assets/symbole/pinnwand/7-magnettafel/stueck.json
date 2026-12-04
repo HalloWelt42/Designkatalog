@@ -1,0 +1,36 @@
+{
+  "titel": "Magnettafel",
+  "beschreibung": "Eine weiße Magnettafel im Aluminiumrahmen mit Karten unter runden Magneten, zwei Strichen Tafelschrift und einem Stift in der Ablage.",
+  "set": "app-symbole-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

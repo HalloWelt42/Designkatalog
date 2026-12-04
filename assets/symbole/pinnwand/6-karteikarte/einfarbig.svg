@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Karteikarte</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M222 286H802V706H222ZM262 444H762V456H262ZM262 500H762V512H262ZM262 556H762V568H262ZM262 612H762V624H262ZM262 668H762V680H262Z" transform="rotate(3 512 496)"/>
+<path fill-rule="evenodd" d="M628 690A104 104 0 1 0 836 690A104 104 0 1 0 628 690ZM640 690A92 92 0 1 0 824 690A92 92 0 1 0 640 690Z" fill="#fff"/>
+<path fill-rule="evenodd" d="M640 690A92 92 0 1 0 824 690A92 92 0 1 0 640 690ZM680 694L718 732L790 650L772 634L718 696L698 676Z"/>
+</g>
+</svg>

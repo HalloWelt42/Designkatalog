@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Haftzettel</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<g transform="rotate(-4 32 34)">
+<path d="M9 11H55V45L46 54H9Z" fill="#ffe45c"/><path d="M46 54L55 45H48Q46 45 46 47Z" fill="#d6b020"/>
+<path d="M15 24L18 27L23 20M15 36L18 39L23 32" fill="none" stroke="#2fb35a" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M27 25H48M27 37H44M15 47H40" stroke="#3a4256" stroke-opacity=".6" stroke-width="2.600" stroke-linecap="round"/>
+</g>
+<circle cx="32" cy="12" r="4" fill="#e0322a"/>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "titel": "Fädenwand",
+  "beschreibung": "Eine Korkwand mit fünf bunten Zetteln, deren Nadeln rote Fäden zu einem Netz verbinden, wie eine Wand, an der man Zusammenhänge ordnet.",
+  "set": "app-symbole-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

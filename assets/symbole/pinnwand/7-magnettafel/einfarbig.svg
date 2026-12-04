@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Magnettafel</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M190 226H834Q856 226 856 248V724Q856 746 834 746H190Q168 746 168 724V248Q168 226 190 226ZM202 252H822Q830 252 830 260V712Q830 720 822 720H202Q194 720 194 712V260Q194 252 202 252Z"/>
+<rect x="236" y="300" width="200" height="170" rx="10"/><rect x="472" y="290" width="200" height="150" rx="10"/>
+<rect x="300" y="510" width="240" height="160" rx="10"/><rect x="690" y="310" width="110" height="120" rx="10"/>
+<rect x="290" y="744" width="444" height="30" rx="10"/>
+</g>
+</svg>

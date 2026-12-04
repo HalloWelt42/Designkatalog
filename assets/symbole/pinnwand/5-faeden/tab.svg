@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Fädenwand</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="6" y="8" width="52" height="48" rx="5" fill="#c9965a"/>
+<rect x="10" y="12" width="14" height="11" rx="1" fill="#fff" transform="rotate(-5 17 17.500)"/>
+<rect x="40" y="12" width="14" height="11" rx="1" fill="#ffe45c" transform="rotate(4 47 17.500)"/>
+<rect x="25" y="26" width="14" height="11" rx="1" fill="#9fd0ff"/>
+<rect x="10" y="41" width="14" height="11" rx="1" fill="#ffc566"/>
+<rect x="40" y="41" width="14" height="11" rx="1" fill="#a8eeb4"/>
+<path d="M17 13L32 27L47 13M32 27L17 42M32 27L47 42" fill="none" stroke="#d0302a" stroke-width="1.600" stroke-linecap="round"/>
+<circle cx="17" cy="13" r="2" fill="#e0322a"/><circle cx="47" cy="13" r="2" fill="#e0322a"/><circle cx="32" cy="27" r="2" fill="#e0322a"/>
+<circle cx="17" cy="42" r="2" fill="#e0322a"/><circle cx="47" cy="42" r="2" fill="#e0322a"/>
+</svg>

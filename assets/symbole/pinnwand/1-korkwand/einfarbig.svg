@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Korkwand</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M212 216H812Q852 216 852 256V776Q852 816 812 816H212Q172 816 172 776V256Q172 216 212 216ZM230 258H794Q810 258 810 274V758Q810 774 794 774H230Q214 774 214 758V274Q214 258 230 258Z"/>
+<rect x="258" y="300" width="230" height="210" rx="10" transform="rotate(-6 373 405)"/>
+<rect x="530" y="290" width="236" height="170" rx="10" transform="rotate(4 648 375)"/>
+<rect x="270" y="548" width="210" height="180" rx="10" transform="rotate(3 375 638)"/>
+<rect x="528" y="500" width="240" height="230" rx="10" transform="rotate(-3 648 615)"/>
+</g>
+</svg>

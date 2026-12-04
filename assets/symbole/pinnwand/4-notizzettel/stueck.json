@@ -1,0 +1,36 @@
+{
+  "titel": "Haftzettel",
+  "beschreibung": "Ein gelber Haftzettel mit Aufgabenliste, zwei Punkte grün abgehakt, oben mit roter Nadel angepinnt, unten rechts mit gewellter Ecke.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

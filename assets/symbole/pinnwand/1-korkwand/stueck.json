@@ -1,0 +1,48 @@
+{
+  "titel": "Korkwand",
+  "beschreibung": "Eine Korkwand im Nussbaumrahmen, darauf vier Zettel in Gelb, Weiß, Blau und Bernstein, jeder von einer bunten Stecknadel gehalten.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Pinnwand"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Freigestellt",
+      "datei": "freigestellt.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

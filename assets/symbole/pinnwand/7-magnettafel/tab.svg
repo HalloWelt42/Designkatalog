@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Magnettafel</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="5" y="9" width="54" height="42" rx="3" fill="#c3c9d0"/>
+<rect x="8" y="12" width="48" height="36" rx="1" fill="#ffffff"/>
+<rect x="11" y="15" width="16" height="13" rx="1" fill="#ffe45c"/><rect x="31" y="15" width="16" height="12" rx="1" fill="#9fd0ff"/>
+<rect x="15" y="31" width="19" height="13" rx="1" fill="#ffc566"/>
+<path d="M38 36Q42 33 46 36T53 36" fill="none" stroke="#2f7ce0" stroke-width="1.600"/>
+<circle cx="19" cy="16" r="2.400" fill="#e0322a"/><circle cx="39" cy="16" r="2.400" fill="#f0a92e"/><circle cx="24" cy="32" r="2.400" fill="#2f7ce0"/>
+<rect x="16" y="52" width="32" height="3" rx="1.500" fill="#c3c9d0"/>
+</svg>
