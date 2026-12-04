@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Röhrenfernseher</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 59.2)">
+<path d="M512 290L384 140M512 290L656 124" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<circle cx="384" cy="140" r="22"/><circle cx="656" cy="124" r="22"/>
+<path fill-rule="evenodd" d="M268 286H756Q828 286 828 358V696Q828 768 756 768H268Q196 768 196 696V358Q196 286 268 286ZM300 330H614Q674 330 674 390V664Q674 724 614 724H300Q240 724 240 664V390Q240 330 300 330ZM724 406A34 34 0 1 0 792 406A34 34 0 1 0 724 406ZM732 508A26 26 0 1 0 784 508A26 26 0 1 0 732 508Z"/>
+<path d="M421.0 443.9L565.0 527.0L421.0 610.1Z" stroke="currentColor" stroke-width="22" stroke-linejoin="round"/>
+<path d="M268 760L282 806H332L342 760ZM682 760L692 806H742L756 760Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Studiomikrofon</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#342d78"/><stop offset="1" stop-color="#04040c"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs></defs>
+<rect x="22" y="6" width="20" height="34" rx="10" fill="#dbe0e8"/>
+<rect x="22" y="22" width="20" height="5" fill="#ffb23e"/>
+<path d="M15 26Q15 46 32 46Q49 46 49 26" fill="none" stroke="#dbe0e8" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M32 46V56M22 58H42" stroke="#dbe0e8" stroke-width="4" stroke-linecap="round"/>
+</svg>

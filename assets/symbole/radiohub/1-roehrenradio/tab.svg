@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Röhrenradio</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#342d78"/><stop offset="1" stop-color="#04040c"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93582a"/><stop offset="1" stop-color="#4a220c"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#54432f"/><stop offset="1" stop-color="#2a2018"/></linearGradient><linearGradient id="k" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d27a0c"/><stop offset="0.3" stop-color="#ffd37a"/><stop offset="0.5" stop-color="#fff1c9"/><stop offset="0.7" stop-color="#ffd37a"/><stop offset="1" stop-color="#d27a0c"/></linearGradient></defs>
+<rect x="5" y="14" width="54" height="40" rx="7" fill="url(#h)"/>
+<rect x="10" y="18" width="44" height="19" rx="3" fill="url(#s)" stroke="#e0ae4c" stroke-width="1.400"/>
+<rect x="17" y="41" width="30" height="8" rx="2" fill="url(#k)"/>
+<path d="M33 41V49" stroke="#c4161c" stroke-width="1.600"/>
+<circle cx="10.500" cy="45" r="3" fill="#e6e9ee"/><circle cx="53.500" cy="45" r="3" fill="#e6e9ee"/>
+</svg>

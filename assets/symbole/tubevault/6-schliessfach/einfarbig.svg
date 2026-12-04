@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Offenes Schließfach</title>
+<g transform="matrix(0.88 0 0 0.88 81.44 65.44)">
+<path fill-rule="evenodd" d="M288 290H746Q752 290 752 296V754Q752 760 746 760H288Q282 760 282 754V296Q282 290 288 290ZM338 336H696Q706 336 706 346V704Q706 714 696 714H338Q328 714 328 704V346Q328 336 338 336Z"/>
+<path d="M487.0 445.3L625.0 525.0L487.0 604.7Z" stroke="currentColor" stroke-width="24" stroke-linejoin="round"/>
+<path d="M264.0 296.0L132.0 264.0L132.0 790.0L264.0 754.0Z"/>
+<path d="M766.0 284.0L804.0 252.0L804.0 726.0L766.0 750.0Z"/>
+</g>
+</svg>

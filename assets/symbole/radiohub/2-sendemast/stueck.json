@@ -1,0 +1,36 @@
+{
+  "titel": "Sendemast",
+  "beschreibung": "Ein Sendemast aus Chrom auf nachtblauem Grund, an der Spitze ein Bernsteinlicht, von dem nach beiden Seiten drei Funkwellen ausgehen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "RadioHub"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Kristall in der Schale</title>
+<g transform="matrix(0.98 0 0 0.98 10.24 10.24)">
+<path fill-rule="evenodd" d="M190 496A322 322 0 1 0 834 496A322 322 0 1 0 190 496ZM224 496A288 288 0 1 0 800 496A288 288 0 1 0 224 496Z"/>
+<path d="M512.0 240.0A256 256 0 1 1 271.4 583.6" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<path d="M420 338L682 496L420 654Z" stroke="currentColor" stroke-width="52" stroke-linejoin="round"/>
+</g>
+</svg>

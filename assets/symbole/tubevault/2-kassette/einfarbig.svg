@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Videokassette</title>
+<g transform="matrix(0.98 0 0 0.98 10.24 10.24)">
+<g transform="rotate(-6 512 520)">
+<path fill-rule="evenodd" d="M230 318H794Q828 318 828 352V684Q828 718 794 718H230Q196 718 196 684V352Q196 318 230 318ZM250 348H774Q784 348 784 358V468Q784 478 774 478H250Q240 478 240 468V358Q240 348 250 348ZM342 506H682Q706 506 706 530V640Q706 664 682 664H342Q318 664 318 640V530Q318 506 342 506Z"/>
+<path d="M696.0 381.4L756.0 416.0L696.0 450.6Z"/>
+<path d="M278 413H576" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+<path fill-rule="evenodd" d="M366 585A58 58 0 1 0 482 585A58 58 0 1 0 366 585ZM394 585A30 30 0 1 0 454 585A30 30 0 1 0 394 585Z"/>
+<path fill-rule="evenodd" d="M542 585A58 58 0 1 0 658 585A58 58 0 1 0 542 585ZM570 585A30 30 0 1 0 630 585A30 30 0 1 0 570 585Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Sendemast</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 81.2)">
+<path d="M512 330L392 800H440L512 470L584 800H632Z"/>
+<path d="M435.0 223.0A110 110 0 0 0 435.0 377.0M589.0 223.0A110 110 0 0 1 589.0 377.0M365.0 153.0A210 210 0 0 0 365.0 447.0M659.0 153.0A210 210 0 0 1 659.0 447.0" fill="none" stroke="currentColor" stroke-width="44" stroke-linecap="round"/>
+<path d="M460 300A52 52 0 1 0 564 300A52 52 0 1 0 460 300Z"/>
+<rect x="352" y="790" width="320" height="40" rx="14"/>
+</g>
+</svg>

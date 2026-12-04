@@ -1,0 +1,36 @@
+{
+  "titel": "Offenes Schließfach",
+  "beschreibung": "Ein Schließfach aus Stahl mit aufgeschwenkter Tür und Riegeln; innen schwebt das Abspielzeichen in Minze und sein Licht fällt nach vorn.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "TubeVault"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

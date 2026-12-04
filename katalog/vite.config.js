@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite';
 import { svelte } from '@sveltejs/vite-plugin-svelte';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { extname, join } from 'node:path';
 import { collectCatalog } from '../tools/designs.mjs';
+import { ASSETS } from '../tools/assets.mjs';
 
 // Pfad, unter dem der Katalog liegt (Pages-Projektseite); alle Adressen beginnen damit (src/shared/adressen.js)
 const BASIS = JSON.parse(readFileSync(new URL('../tools/pages.json', import.meta.url), 'utf8')).basis;
@@ -25,6 +27,26 @@ function ordnerAdressen() {
   };
 }
 
+// Entwicklungsserver: Dateien des Bereichs Assets unter <basis>assets/ aus dem Ordner assets/ (wie der Seitenbau)
+function assetDateien() {
+  const TYPEN = { '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.mp3': 'audio/mpeg' };
+  return {
+    name: 'asset-dateien',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const pfad = decodeURIComponent((req.url ?? '').split('?')[0]);
+        const vorne = `${BASIS}assets/`;
+        const endung = extname(pfad);
+        if (!pfad.startsWith(vorne) || !endung || pfad.includes('..')) return next();
+        const datei = join(ASSETS, pfad.slice(vorne.length));
+        if (!existsSync(datei)) return next();
+        res.setHeader('Content-Type', TYPEN[endung] ?? 'application/octet-stream');
+        res.end(readFileSync(datei));
+      });
+    },
+  };
+}
+
 // virtual:catalog liefert dieselben Daten wie _site/catalog.json (eine Quelle: tools/designs.mjs).
 function catalogData() {
   const id = 'virtual:catalog';
@@ -36,8 +58,9 @@ function catalogData() {
     configureServer(server) {
       // Änderungen an design.json, elements.json oder Demo-Angaben laden den Katalog neu
       server.watcher.add('../designs');
+      server.watcher.add('../assets');
       server.watcher.on('change', (file) => {
-        if (/design\.json$|elements\.json$|demos\/[^/]+\/package\.json$|version\.json$/.test(file)) {
+        if (/stueck\.json$|typen\.json$|sets\.json$|design\.json$|elements\.json$|demos\/[^/]+\/package\.json$|version\.json$/.test(file)) {
           const mod = server.moduleGraph.getModuleById(resolved);
           if (mod) server.moduleGraph.invalidateModule(mod);
           server.ws.send({ type: 'full-reload' });
@@ -49,7 +72,7 @@ function catalogData() {
 
 export default defineConfig({
   base: BASIS,
-  plugins: [svelte(), catalogData(), ordnerAdressen()],
+  plugins: [svelte(), catalogData(), assetDateien(), ordnerAdressen()],
   server: { fs: { allow: ['..'] } },
   build: {
     outDir: 'dist',

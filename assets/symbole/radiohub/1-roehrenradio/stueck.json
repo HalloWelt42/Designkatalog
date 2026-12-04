@@ -1,0 +1,36 @@
+{
+  "titel": "Röhrenradio",
+  "beschreibung": "Ein Röhrenradio im Nussbaumgehäuse mit Stoffbespannung im Goldrahmen, leuchtender Senderskala mit rotem Zeiger und Chromknöpfen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "RadioHub"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

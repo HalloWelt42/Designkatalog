@@ -1,0 +1,36 @@
+{
+  "titel": "Kopfhörer",
+  "beschreibung": "Ein HiFi-Kopfhörer mit Chrombügel und Lederpolster, die Muscheln mit einem warm leuchtenden Bernsteinring.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "RadioHub"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

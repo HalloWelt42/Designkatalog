@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Archivschublade</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1a5a55"/><stop offset="1" stop-color="#020a09"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.12" stop-color="#e9eef0"/><stop offset="0.34" stop-color="#aeb8bd"/><stop offset="0.48" stop-color="#5f6b72"/><stop offset="0.56" stop-color="#8b979e"/><stop offset="0.8" stop-color="#d7dee1"/><stop offset="1" stop-color="#f4f7f8"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4fff3"/><stop offset="0.28" stop-color="#93ffe4"/><stop offset="0.55" stop-color="#4dffd2"/><stop offset="0.85" stop-color="#0fb08c"/><stop offset="1" stop-color="#05604d"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3d3a"/><stop offset="1" stop-color="#020b0b"/></linearGradient></defs>
+<rect x="14" y="7" width="36" height="30" rx="3" fill="#7a3346"/>
+<rect x="11" y="12" width="42" height="30" rx="3" fill="url(#v)" stroke="#4dffd2" stroke-width="1.200"/>
+<path d="M30.0 16.4L40.5 22.5L30.0 28.6Z" fill="url(#m)" stroke="#4dffd2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="7" y="33" width="50" height="24" rx="4" fill="url(#s)"/>
+<rect x="24" y="47" width="16" height="5" rx="2.500" fill="#1e262b"/>
+</svg>

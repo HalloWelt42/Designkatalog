@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Kopfhörer</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#342d78"/><stop offset="1" stop-color="#04040c"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd37a"/><stop offset="1" stop-color="#d27a0c"/></linearGradient></defs>
+<path d="M12 36V28Q12 8 32 8Q52 8 52 28V36" fill="none" stroke="#dbe0e8" stroke-width="4.500" stroke-linecap="round"/>
+<rect x="6" y="32" width="15" height="24" rx="7" fill="#3a2216" stroke="url(#a)" stroke-width="2.500"/>
+<rect x="43" y="32" width="15" height="24" rx="7" fill="#3a2216" stroke="url(#a)" stroke-width="2.500"/>
+</svg>

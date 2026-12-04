@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Kristall in der Schale</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1a5a55"/><stop offset="1" stop-color="#020a09"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="a" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.12" stop-color="#e9eef0"/><stop offset="0.34" stop-color="#aeb8bd"/><stop offset="0.48" stop-color="#5f6b72"/><stop offset="0.56" stop-color="#8b979e"/><stop offset="0.8" stop-color="#d7dee1"/><stop offset="1" stop-color="#f4f7f8"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#d4fff3"/><stop offset="0.5" stop-color="#4dffd2"/><stop offset="1" stop-color="#0fb08c"/></linearGradient></defs>
+<circle cx="32" cy="32" r="26" fill="url(#a)"/>
+<circle cx="32" cy="32" r="22.500" fill="#04191a"/>
+<path d="M32 13.500A18.500 18.500 0 1 1 15.200 39.700" fill="none" stroke="#4dffd2" stroke-width="2.600" stroke-linecap="round"/>
+<path d="M27 22L42.500 32L27 42Z" fill="url(#m)" stroke="url(#m)" stroke-width="4" stroke-linejoin="round"/>
+</svg>

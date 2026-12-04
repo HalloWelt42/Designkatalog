@@ -58,6 +58,16 @@ Jedes Design gehört zu einem Bereich (`bereich` in `design.json`, Liste in `too
 
 Werkzeuge und Katalogseiten lesen das nur dort; ein Bereich ohne Designs darf leer bleiben.
 
+## Assets
+
+Der Bereich Assets zeigt eigene Bausteine statt Designs: je Art (Symbole, Bilder, Töne, Sonstiges) ein Reiter mit der Gesamtliste, filterbar nach den Achsen der Art. Ein Stück kann unter mehreren Kategorien zugleich stehen.
+
+- `assets/typen.json`: die Arten mit ihren Achsen, ihrer Vorschau und ihrer Vorgabe-Sortierung; eine neue Art ist nur ein Eintrag,
+- `assets/sets.json`: die Sets, in denen veröffentlicht wird,
+- `assets/<art>/**/stueck.json`: je Stück die Beschreibung, seine Dateien liegen daneben.
+
+Eine Symbolrunde aus den Entwürfen kommt mit `python3 tools/symbole-uebernehmen.py "<Runde>" --set <set>` herein. Für die Assets gilt eine eigene Lizenz: Nutzung mit Namensnennung und direktem Link zur Quelle, siehe [assets/LIZENZ.md](assets/LIZENZ.md).
+
 ## Gesamtansicht je Design
 
 Die Startseite zeigt je Design die Geräte seines Bereichs in Metalloptik: Notebook und Telefon für Webdesigns, einen freistehenden Monitor für Desktop. Die Rahmen sind Bauteile des Katalogs (`katalog/src/shared/geraete/`, zusammengestellt in `szenen.js` und gezeigt von `katalog/src/shared/DeviceStage.svelte`), in ihren Bildschirmen läuft die Vorschauseite des Designs (`preview` in `design.json`) live. Ändert sich ein Design, zeigt die Startseite sofort den neuen Stand, es muss kein Bild gebaut werden.

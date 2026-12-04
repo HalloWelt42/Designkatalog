@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Videokassette</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1a5a55"/><stop offset="1" stop-color="#020a09"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d464e"/><stop offset="0.15" stop-color="#1a2025"/><stop offset="1" stop-color="#050708"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#ddd1b6"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4fff3"/><stop offset="0.28" stop-color="#93ffe4"/><stop offset="0.55" stop-color="#4dffd2"/><stop offset="0.85" stop-color="#0fb08c"/><stop offset="1" stop-color="#05604d"/></linearGradient></defs>
+<g transform="rotate(-6 32 32)">
+<rect x="6" y="15" width="52" height="34" rx="4" fill="url(#k)"/>
+<rect x="11" y="18" width="42" height="12" rx="1.500" fill="url(#p)"/>
+<rect x="11" y="18" width="42" height="3" fill="#4dffd2"/>
+<path d="M42.7 21.9L48.1 25.0L42.7 28.1Z" fill="url(#m)" stroke="#0fb08c" stroke-width=".8" stroke-linejoin="round"/>
+<path d="M15 25.500H33" stroke="#1d2b33" stroke-width="2" stroke-linecap="round"/>
+<rect x="17" y="33" width="30" height="12" rx="3" fill="#0a2a2b"/>
+<circle cx="25" cy="39" r="4" fill="#f4f6f7"/><circle cx="39" cy="39" r="4" fill="#f4f6f7"/>
+</g>
+</svg>

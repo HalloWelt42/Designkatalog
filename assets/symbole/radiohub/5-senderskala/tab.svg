@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Senderskala</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#342d78"/><stop offset="1" stop-color="#04040c"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><radialGradient id="s" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#fff1c9"/><stop offset="0.6" stop-color="#ffd37a"/><stop offset="1" stop-color="#d27a0c"/></radialGradient></defs>
+<circle cx="32" cy="32" r="27" fill="#dbe0e8"/>
+<circle cx="32" cy="32" r="23" fill="url(#s)"/>
+<path d="M14 40A19 19 0 1 1 50 40" fill="none" stroke="#7a3f02" stroke-width="3" stroke-dasharray="2 4"/>
+<path d="M32 32L41 15" stroke="#c4161c" stroke-width="3.500" stroke-linecap="round"/>
+<circle cx="32" cy="32" r="5" fill="#e6e9ee"/>
+</svg>

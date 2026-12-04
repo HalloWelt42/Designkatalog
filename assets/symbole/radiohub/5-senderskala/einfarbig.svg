@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Senderskala</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<path fill-rule="evenodd" d="M168 512A344 344 0 1 0 856 512A344 344 0 1 0 168 512ZM196 512A316 316 0 1 0 828 512A316 316 0 1 0 196 512Z"/>
+<path d="M248.9 607.8L305.3 587.2M248.9 416.2L305.3 436.8M372.0 269.5L402.0 321.5M560.6 236.3L550.2 295.3M726.5 332.0L680.5 370.6M792.0 512.0L732.0 512.0M512 512L635.0 280.7" stroke="currentColor" stroke-width="30" stroke-linecap="round"/>
+<path d="M450 512A62 62 0 1 0 574 512A62 62 0 1 0 450 512Z"/>
+</g>
+</svg>

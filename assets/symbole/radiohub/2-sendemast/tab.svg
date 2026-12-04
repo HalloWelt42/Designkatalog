@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Sendemast</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#342d78"/><stop offset="1" stop-color="#04040c"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd37a"/><stop offset="1" stop-color="#d27a0c"/></linearGradient></defs>
+<path d="M32 22L22 58H27L32 36L37 58H42Z" fill="#dbe0e8"/>
+<path d="M22 8A14 14 0 0 0 22 30M42 8A14 14 0 0 1 42 30M15 3A22 22 0 0 0 15 35M49 3A22 22 0 0 1 49 35" fill="none" stroke="url(#w)" stroke-width="4" stroke-linecap="round"/>
+<circle cx="32" cy="19" r="5" fill="#fff1c9"/>
+</svg>

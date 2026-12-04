@@ -1,0 +1,46 @@
+{
+  "summary": "Arten von Assets im Bereich Assets. Jede Art ist ein Reiter mit eigener Gesamtliste. achsen sind die Kategorien, nach denen sich die Liste filtern lässt; ein Stück trägt je Achse einen oder mehrere Werte. vorschau sagt, wie ein Stück gezeigt wird (bild, ton, datei). sortierung nennt Achsen und Felder der Vorgabe-Reihenfolge. Was keiner Art zugeordnet ist, steht unter sonstiges. Eine neue Art ist nur ein Eintrag hier.",
+  "typen": [
+    {
+      "id": "symbole",
+      "title": "Symbole",
+      "icon": "fa-icons",
+      "summary": "App-Symbole in allen Fassungen: Startbildschirm, maskierbar, Mac, Tab, einfarbig, freigestellt",
+      "vorschau": "bild",
+      "achsen": [
+        { "id": "set", "title": "Set" },
+        { "id": "app", "title": "App" },
+        { "id": "status", "title": "Status", "reihenfolge": ["gewählt", "archiviert"] },
+        { "id": "fassung", "title": "Fassung", "reihenfolge": ["Symbol", "Maskierbar", "Mac", "Tab", "Einfarbig", "Freigestellt"] }
+      ],
+      "sortierung": ["app", "status", "nummer"]
+    },
+    {
+      "id": "bilder",
+      "title": "Bilder",
+      "icon": "fa-image",
+      "summary": "Eigene Bilder für Inhalte und Hintergründe",
+      "vorschau": "bild",
+      "achsen": [{ "id": "set", "title": "Set" }, { "id": "thema", "title": "Thema" }, { "id": "format", "title": "Format" }],
+      "sortierung": ["thema", "titel"]
+    },
+    {
+      "id": "toene",
+      "title": "Töne",
+      "icon": "fa-music",
+      "summary": "Eigene Klänge und Musik",
+      "vorschau": "ton",
+      "achsen": [{ "id": "set", "title": "Set" }, { "id": "art", "title": "Art" }],
+      "sortierung": ["art", "titel"]
+    },
+    {
+      "id": "sonstiges",
+      "title": "Sonstiges",
+      "icon": "fa-box-open",
+      "summary": "Alles, wofür es noch keine eigene Art gibt",
+      "vorschau": "datei",
+      "achsen": [{ "id": "set", "title": "Set" }],
+      "sortierung": ["titel"]
+    }
+  ]
+}

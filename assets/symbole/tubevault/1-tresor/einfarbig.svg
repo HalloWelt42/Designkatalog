@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Tresortür</title>
+<g transform="matrix(0.98 0 0 0.98 10.24 10.24)">
+<path fill-rule="evenodd" d="M166 488A346 346 0 1 0 858 488A346 346 0 1 0 166 488ZM200 488A312 312 0 1 0 824 488A312 312 0 1 0 200 488Z"/>
+<path fill-rule="evenodd" d="M222 488A290 290 0 1 0 802 488A290 290 0 1 0 222 488ZM254 488A258 258 0 1 0 770 488A258 258 0 1 0 254 488Z"/>
+<rect x="492" y="266" width="40" height="102" rx="20" transform="rotate(0 512 488)"/><circle cx="512.0" cy="266.0" r="36"/><rect x="492" y="266" width="40" height="102" rx="20" transform="rotate(120 512 488)"/><circle cx="704.3" cy="599.0" r="36"/><rect x="492" y="266" width="40" height="102" rx="20" transform="rotate(240 512 488)"/><circle cx="319.7" cy="599.0" r="36"/>
+<path fill-rule="evenodd" d="M382 488A130 130 0 1 0 642 488A130 130 0 1 0 382 488ZM489.0 430.8L588.0 488.0L489.0 545.2Z"/>
+</g>
+</svg>

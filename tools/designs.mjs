@@ -8,6 +8,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readAssets } from './assets.mjs';
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -121,6 +122,7 @@ export function collectCatalog() {
   return {
     version: repo.voll,
     bereiche,
+    assets: readAssets(),
     inventories,
     themes,
     devices,

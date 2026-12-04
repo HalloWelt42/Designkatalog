@@ -4,6 +4,7 @@
 //                                <bereich>/, <bereich>/<design>/, <bereich>/<design>/seiten/, ansicht/<design>/<seite>/
 //   _site/catalog.json           maschinenlesbares Verzeichnis aller Designs, Demos und Elemente
 //   _site/designs/<d>/<demo>/    jede Demo für sich gebaut
+//   _site/assets/<art>/          Dateien des Bereichs Assets (tools/assets.mjs)
 //   _site/bilder/, _site/ton/    gemeinsame Medien aller Demos, einmal abgelegt (tools/demo-content/medien.mjs)
 // Jede Demo baut in ihrem eigenen Arbeitsbereich; fällt eine aus, bricht der Bau ab.
 
@@ -12,6 +13,7 @@ import { copyFileSync, cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path';
 import { ROOT, readDesigns, collectCatalog, demoPath } from './designs.mjs';
 import { MEDIEN, medienPfad } from './demo-content/medien.mjs';
+import { ASSETS } from './assets.mjs';
 
 const SITE = join(ROOT, '_site');
 const run = (cmd, cwd) => execSync(cmd, { cwd, stdio: 'inherit' });
@@ -58,6 +60,8 @@ function ordnerSeiten(katalog) {
 
 const katalog = collectCatalog();
 ordnerSeiten(katalog);
+// Dateien des Bereichs Assets neben seine Seite (_site/assets/<art>/...), die Beschreibungen stehen in catalog.json
+cpSync(ASSETS, join(SITE, 'assets'), { recursive: true, filter: (quelle) => !quelle.endsWith('.json') });
 writeFileSync(join(SITE, 'catalog.json'), JSON.stringify(katalog, null, 2));
 writeFileSync(join(SITE, '.nojekyll'), '');
 console.log(`\nFertig: ${SITE}`);

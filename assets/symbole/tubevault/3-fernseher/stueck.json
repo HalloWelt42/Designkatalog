@@ -1,0 +1,40 @@
+{
+  "titel": "Röhrenfernseher",
+  "beschreibung": "Ein Röhrenfernseher im Nussbaumgehäuse mit Antennen, Drehknöpfen und gewölbter Bildröhre, auf der das Abspielzeichen in Minze leuchtet.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "TubeVault"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Freigestellt",
+      "datei": "freigestellt.svg"
+    }
+  ]
+}

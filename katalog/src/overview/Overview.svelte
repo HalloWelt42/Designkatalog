@@ -8,11 +8,14 @@
   import SiteHeader from '../shared/SiteHeader.svelte';
   import DesignThumb from './DesignThumb.svelte';
   import DesignStage from './DesignStage.svelte';
+  import AssetsBereich from './AssetsBereich.svelte';
   import { setzeDesign } from '../shared/kontext.svelte.js';
   import { leseStart, startAdresse, bereichAdresse, schreibe, BASIS } from '../shared/adressen.js';
 
   const adresse = leseStart();
   const imBereich = (id) => catalog.designs.filter((d) => d.bereich === id);
+  // der Bereich Assets zeigt statt Designs die Stücke aus assets/ (AssetsBereich)
+  const anzahlIn = (id) => (id === 'assets' ? catalog.assets.stuecke.length : imBereich(id).length);
   const ersteImBereich = (id) => imBereich(id)[0]?.slug;
   let bereich = $state(adresse.bereich ?? catalog.bereiche[0].id);
   let selected = $state(imBereich(bereich).some((d) => d.slug === adresse.design) ? adresse.design : ersteImBereich(bereich));
@@ -80,7 +83,7 @@
       <h1 class="sr">Designkatalog</h1>
       <div class="tabs" role="tablist" aria-label="Bereich" tabindex="-1" onkeydown={reiterTasten}>
         {#each catalog.bereiche as b (b.id)}
-          {@const anzahl = imBereich(b.id).length}
+          {@const anzahl = anzahlIn(b.id)}
           <button
             type="button"
             role="tab"
@@ -107,6 +110,9 @@
     </div>
 
     <div id="bereich-inhalt" class="bereich" role="tabpanel" aria-labelledby="reiter-{bereich}">
+      {#if bereich === 'assets'}
+        <AssetsBereich assets={catalog.assets} />
+      {:else}
       <!-- Band: Kontext zum Reiter, die Designs dieses Bereichs als kleine Kacheln -->
       <div class="band">
         <p class="band-text"><strong>{aktuellerBereich?.title}</strong> <span class="muted">{aktuellerBereich?.summary}</span></p>
@@ -129,6 +135,7 @@
           <h2>{aktuellerBereich?.title}</h2>
           <p class="muted">{aktuellerBereich?.summary}</p>
         </section>
+      {/if}
       {/if}
     </div>
   </main>
