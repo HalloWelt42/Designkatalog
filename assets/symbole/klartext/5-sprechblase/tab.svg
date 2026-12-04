@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Sprechblase</title>
+<defs><radialGradient id="g" cx="0.4" cy="0.3" r="0.9"><stop offset="0" stop-color="#163257"/><stop offset="1" stop-color="#03060c"/></radialGradient><linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e2ddd2"/></linearGradient>
+<linearGradient id="r" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#b3bcc8"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M14 11H43L56 24V39Q56 45 50 45H29C26 49 21 53 15 55C17 51 18 48 18 45H14Q8 45 8 39V17Q8 11 14 11Z" fill="url(#p)"/>
+<path d="M43 11L56 24H43Z" fill="url(#r)"/>
+<path d="M15 21H35M15 29H22M15 37H37" stroke="#163257" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M28 29H48" stroke="#3d7fe0" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

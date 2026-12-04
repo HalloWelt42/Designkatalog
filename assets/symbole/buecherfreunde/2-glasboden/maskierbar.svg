@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Glasboden</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4f1eb"/><stop offset="0.42" stop-color="#dcece5"/><stop offset="0.7" stop-color="#c3dcd1"/><stop offset="1" stop-color="#a3c6b8"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="320" cy="250" r="780"><stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.855"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.646"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.418"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.228"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.095"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.027"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.1" stop-color="#8fceb5"/><stop offset="0.3" stop-color="#e4f5ee"/><stop offset="0.62" stop-color="#9ad0bb"/><stop offset="0.86" stop-color="#3f947a"/><stop offset="1" stop-color="#1f6b57"/></linearGradient>
+<linearGradient id="bu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#164a41" stop-opacity="0.5"/><stop offset="0.3" stop-color="#164a41" stop-opacity="0.16"/><stop offset="1" stop-color="#164a41" stop-opacity="0"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#071a17"/><stop offset="0.16" stop-color="#1c5a4e"/><stop offset="0.3" stop-color="#2c7c6b"/><stop offset="0.52" stop-color="#144a40"/><stop offset="1" stop-color="#081f1b"/></linearGradient>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8842a"/><stop offset="0.18" stop-color="#f5d68c"/><stop offset="0.34" stop-color="#fff0c2"/><stop offset="0.55" stop-color="#e0b04c"/><stop offset="0.82" stop-color="#b8842a"/><stop offset="1" stop-color="#7d5608"/></linearGradient>
+<linearGradient id="c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f8a70"/><stop offset="0.2" stop-color="#8fe0c2"/><stop offset="0.36" stop-color="#c9f4e4"/><stop offset="0.6" stop-color="#4fb898"/><stop offset="1" stop-color="#16705a"/></linearGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.5"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.45"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.34"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.05"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.014"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="716" fill="url(#gl)"/>
+<rect y="792" width="1024" height="150" fill="url(#bu)"/>
+<rect y="716" width="1024" height="76" fill="url(#bo)"/>
+<rect y="716" width="1024" height="7" fill="#ffffff"/>
+<rect y="786" width="1024" height="6" fill="#134f40"/>
+<g transform="matrix(1.1 0 0 1.1 -53 -71.6)">
+<ellipse cx="520" cy="716" rx="330" ry="26" fill="url(#sch)"/>
+<path d="M240 716V332Q240 314 258 314H376Q394 314 394 332V716Z" fill="url(#a)"/>
+<path d="M240 378H394V396H240ZM240 636H394V654H240Z" fill="#e0b04c"/>
+<path d="M410 716V246Q410 228 428 228H562Q580 228 580 246V716Z" fill="url(#b)"/>
+<rect x="436" y="300" width="118" height="128" rx="6" fill="#0c2b26"/><rect x="448" y="312" width="94" height="104" rx="3" fill="none" stroke="#e0b04c" stroke-width="5"/>
+<path d="M410 640H580V652H410ZM410 664H580V676H410Z" fill="#0c2b26" fill-opacity=".75"/>
+<g transform="translate(668 716) rotate(-12)">
+<path d="M0 0V-404Q0 -422 18 -422H124Q142 -422 142 -404V0Z" fill="url(#c)"/>
+<path d="M0 -352H142V-336H0ZM0 -86H142V-70H0Z" fill="#ffffff" fill-opacity=".8"/>
+</g>
+</g>
+</svg>

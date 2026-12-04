@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Buch-B</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3cf80"/><stop offset="1" stop-color="#b8842a"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M15 11H24.500V53H15ZM26.500 11H36A11 11 0 0 1 36 33H26.500Z" fill="#0a241f"/>
+<path d="M26.500 30H37.500A11.500 11.500 0 0 1 37.500 53H26.500Z" fill="#0a241f"/>
+<path d="M26.500 17.500H35.500A5.250 5.250 0 0 1 35.500 28H26.500ZM26.500 35.500H37A5.500 5.500 0 0 1 37 46.500H26.500Z" fill="#fdfaf0"/>
+</svg>

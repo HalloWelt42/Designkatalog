@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Leseherz</title>
+<defs><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eec163"/><stop offset="1" stop-color="#b07a1e"/></linearGradient><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4dbb98"/><stop offset="1" stop-color="#1b7a63"/></linearGradient></defs>
+<path d="M32 43C24 35.500 13.500 26.500 13.500 16C13.500 8 19.500 4 25 4C28.500 4 31 5.800 32 8.500Z" fill="url(#m)"/>
+<path d="M32 43C40 35.500 50.500 26.500 50.500 16C50.500 8 44.500 4 39 4C35.500 4 33 5.800 32 8.500Z" fill="url(#t)"/>
+<path d="M32 47C25 40 14 37 3 39V54.500C14 52.500 25 54 32 60.500C39 54 50 52.500 61 54.500V39C50 37 39 40 32 47Z" fill="#2f9a7d"/>
+</svg>

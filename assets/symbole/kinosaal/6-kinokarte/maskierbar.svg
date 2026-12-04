@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Kinokarte</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2740"/><stop offset="0.55" stop-color="#0b0f1a"/><stop offset="1" stop-color="#05070c"/></linearGradient>
+<radialGradient id="gs" gradientUnits="userSpaceOnUse" cx="512" cy="470" r="520"><stop offset="0" stop-color="#ffd98a" stop-opacity="0.26"/><stop offset="0.15" stop-color="#ffd98a" stop-opacity="0.234"/><stop offset="0.3" stop-color="#ffd98a" stop-opacity="0.177"/><stop offset="0.45" stop-color="#ffd98a" stop-opacity="0.114"/><stop offset="0.6" stop-color="#ffd98a" stop-opacity="0.062"/><stop offset="0.75" stop-color="#ffd98a" stop-opacity="0.026"/><stop offset="0.88" stop-color="#ffd98a" stop-opacity="0.007"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="si" gradientUnits="userSpaceOnUse" x1="0" y1="340" x2="0" y2="684"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient>
+<linearGradient id="ka" gradientUnits="userSpaceOnUse" x1="0" y1="340" x2="0" y2="684"><stop offset="0" stop-color="#b82336"/><stop offset="0.45" stop-color="#8f1726"/><stop offset="1" stop-color="#3d070d"/></linearGradient>
+<linearGradient id="gz" gradientUnits="userSpaceOnUse" x1="0" y1="340" x2="0" y2="684"><stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.4" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.6"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.54"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.408"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.264"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.144"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.06"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.017"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gs)"/>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<ellipse cx="512" cy="790" rx="340" ry="40" fill="url(#sch)"/>
+<g transform="rotate(-14 512 512)">
+<path d="M230.0 340H616.0A34.0 34.0 0 0 0 684.0 340H794.0A34.0 34.0 0 0 0 828 374.0V650.0A34.0 34.0 0 0 0 794.0 684H684.0A34.0 34.0 0 0 0 616.0 684H230.0A34.0 34.0 0 0 0 196 650.0V374.0A34.0 34.0 0 0 0 230.0 340Z" fill="url(#si)"/>
+<path d="M238.4 354H621.6A28.4 28.4 0 0 0 678.4 354H785.6A28.4 28.4 0 0 0 814 382.4V641.6A28.4 28.4 0 0 0 785.6 670H678.4A28.4 28.4 0 0 0 621.6 670H238.4A28.4 28.4 0 0 0 210 641.6V382.4A28.4 28.4 0 0 0 238.4 354Z" fill="url(#ka)"/>
+<path d="M238.4 354H621.6A28.4 28.4 0 0 0 678.4 354H785.6A28.4 28.4 0 0 0 814 382.4V641.6A28.4 28.4 0 0 0 785.6 670H678.4A28.4 28.4 0 0 0 621.6 670H238.4A28.4 28.4 0 0 0 210 641.6V382.4A28.4 28.4 0 0 0 238.4 354Z" fill="url(#gz)"/>
+<path d="M650 398V626" stroke="url(#si)" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 26"/>
+<path d="M360 420.0L510 512.0L360 604.0Z" fill="url(#si)" stroke="url(#si)" stroke-width="28" stroke-linejoin="round"/>
+<path d="M704 442.0H774M704 512.0H774M704 582.0H774" stroke="url(#si)" stroke-width="16" stroke-linecap="round" opacity=".7"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Buch-B</title>
+<defs>
+<linearGradient id="g" x1="0.1" y1="0" x2="0.9" y2="1"><stop offset="0" stop-color="#f9e3a6"/><stop offset="0.45" stop-color="#e0b04c"/><stop offset="1" stop-color="#9c6b17"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="240" cy="120" r="760"><stop offset="0" stop-color="#fff8e0" stop-opacity="0.85"/><stop offset="0.15" stop-color="#fff8e0" stop-opacity="0.765"/><stop offset="0.3" stop-color="#fff8e0" stop-opacity="0.578"/><stop offset="0.45" stop-color="#fff8e0" stop-opacity="0.374"/><stop offset="0.6" stop-color="#fff8e0" stop-opacity="0.204"/><stop offset="0.75" stop-color="#fff8e0" stop-opacity="0.085"/><stop offset="0.88" stop-color="#fff8e0" stop-opacity="0.024"/><stop offset="1" stop-color="#fff8e0" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#061714"/><stop offset="0.2" stop-color="#1f6658"/><stop offset="0.36" stop-color="#2c8472"/><stop offset="0.6" stop-color="#114138"/><stop offset="1" stop-color="#061714"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24705f"/><stop offset="0.12" stop-color="#164a41"/><stop offset="0.8" stop-color="#0b2a24"/><stop offset="1" stop-color="#061714"/></linearGradient>
+<linearGradient id="p" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f0f8f4"/><stop offset="1" stop-color="#cfe4da"/></linearGradient>
+<linearGradient id="ps" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0c2b26" stop-opacity="0.5"/><stop offset="1" stop-color="#0c2b26" stop-opacity="0"/></linearGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.5"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.45"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.34"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.22"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.05"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.014"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1.06 0 0 1.06 -22.72 -44.72)">
+<ellipse cx="520" cy="826" rx="300" ry="30" fill="url(#sch)"/>
+<path d="M400 536Q400 520 416 520H618A150 150 0 0 1 618 820H416Q400 820 400 804Z" fill="url(#d)"/><path d="M400 566H618A104 104 0 0 1 618 774H400Z" fill="url(#p)"/><path d="M400 607.6H687" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 649.2H706" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 690.8H706" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 732.4H687" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 566H460V774H400Z" fill="url(#ps)"/><path d="M416 525H618" stroke="#74d6b0" stroke-opacity=".55" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M400 246Q400 230 416 230H584A139 139 0 0 1 584 508H416Q400 508 400 492Z" fill="url(#d)"/><path d="M400 274H584A95 95 0 0 1 584 464H400Z" fill="url(#p)"/><path d="M400 312.0H646" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 350.0H663" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 388.0H663" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 426.0H646" stroke="#2c8472" stroke-opacity=".34" stroke-width="5" fill="none"/><path d="M400 274H460V464H400Z" fill="url(#ps)"/><path d="M416 235H584" stroke="#74d6b0" stroke-opacity=".55" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M264 820V228Q264 204 288 204H364Q388 204 388 228V820Q388 826 382 826H270Q264 826 264 820Z" fill="url(#r)"/>
+<path d="M264 276H388V292H264ZM264 310H388V318H264ZM264 724H388V732H264ZM264 750H388V766H264Z" fill="#e0b04c"/>
+</g>
+</svg>

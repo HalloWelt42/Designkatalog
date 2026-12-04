@@ -1,0 +1,36 @@
+{
+  "titel": "K aus Papier",
+  "beschreibung": "Ein großes K aus Faltpapier, dessen Arme ein einziger Streifen sind, am Stamm umgeschlagen mit blauer Rückseite.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "Klartext"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

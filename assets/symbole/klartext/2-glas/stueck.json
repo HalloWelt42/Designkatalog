@@ -1,0 +1,36 @@
+{
+  "titel": "Klares Glas",
+  "beschreibung": "Ein geschliffener Glaskristall liegt auf einem Blatt, unter ihm stehen die Zeilen scharf und hell: klar sehen, Klartext.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Klartext"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

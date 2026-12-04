@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Seitenbaum</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)"><path d="M237 160H453L507 214V297H349V500H237Z"/><path d="M295 534V559Q295 585 321 585H343" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M377 325H593L647 379V462H489V665H377Z"/><path d="M435 699V724Q435 750 461 750H483" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path fill-rule="evenodd" d="M517 490H733L787 544V830H517ZM557 542h140v24h-140ZM557 602h150v16h-150ZM557 642h136v16h-136ZM557 682h156v16h-156ZM557 722h96v16h-96ZM557 762h128v16h-128Z"/></g>
+</svg>

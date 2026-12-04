@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Lichtkegel</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path fill-rule="evenodd" d="M202 206H822V570H202ZM254 258V518H770V258Z"/>
+<path d="M498 800L292 596H732L526 800Z" opacity=".55"/>
+<path d="M319 734V640Q319 604 355 604H401Q437 604 437 640V734ZM453 734V640Q453 604 489 604H535Q571 604 571 640V734ZM587 734V640Q587 604 623 604H669Q705 604 705 640V734Z"/>
+</g>
+</svg>

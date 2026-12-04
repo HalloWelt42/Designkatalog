@@ -1,0 +1,32 @@
+{
+  "titel": "Kinokarte",
+  "beschreibung": "Eine Eintrittskarte in Samtrot mit silberner Kante und Abriss, darauf das Zeichen für Abspielen.",
+  "set": "app-symbole-2026-11",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "Kinosaal"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

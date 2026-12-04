@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Vitrine</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a5a4d"/><stop offset="1" stop-color="#081f1b"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#f0b84a"/></linearGradient><linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a5d5c4"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M11 14Q11 11 14 11H19V53H14Q11 53 11 50Z" fill="#4aa98e"/>
+<path d="M19 11H50Q53 11 53 14V50Q53 53 50 53H19Z" fill="#b8842a"/>
+<rect x="21" y="14.500" width="28.500" height="35" fill="url(#l)"/>
+<path d="M41 49.500V33H45V49.500Z" fill="#12443a"/>
+<path d="M19 11.500L37 5.500V58.500L19 52.500Z" fill="url(#t)"/>
+<rect x="32" y="28" width="2.800" height="8" rx="1.400" fill="#b8842a"/>
+</svg>

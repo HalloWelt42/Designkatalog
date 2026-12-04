@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Vorhang</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2740"/><stop offset="1" stop-color="#05070c"/></linearGradient><radialGradient id="l" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f0b552"/></radialGradient>
+<linearGradient id="v" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b82336"/><stop offset="0.5" stop-color="#650f19"/><stop offset="1" stop-color="#b82336"/></linearGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<rect x="9" y="11" width="46" height="42" rx="5" fill="url(#s)"/>
+<rect x="12" y="14" width="40" height="36" rx="3" fill="url(#l)"/>
+<path d="M12 14H30C28 24 24 31 19 35C22 41 24 46 25 50H12Z" fill="url(#v)"/>
+<path d="M52 14H34C36 24 40 31 45 35C42 41 40 46 39 50H52Z" fill="url(#v)"/>
+<path d="M12 14H52V19Q42 23 32 19Q22 23 12 19Z" fill="#650f19"/>
+</svg>

@@ -1,0 +1,32 @@
+{
+  "titel": "Leseherz",
+  "beschreibung": "Zwei Seiten rollen sich zu einem Herz, eine aus Messing, eine aus Glas.",
+  "set": "app-symbole-2026-11",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "BücherFreunde"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

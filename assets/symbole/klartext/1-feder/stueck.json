@@ -1,0 +1,36 @@
+{
+  "titel": "Feder auf Blatt",
+  "beschreibung": "Ein Füllhalter aus schwarzem Lack mit Goldfeder schreibt eine feine Tintenlinie auf ein leicht gewölbtes Blatt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Klartext"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

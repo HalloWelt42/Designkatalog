@@ -32,7 +32,9 @@
   function werte(achse) {
     const zahl = new Map();
     for (const s of vonArt(art)) for (const w of s.achsen[achse.id] ?? []) zahl.set(w, (zahl.get(w) ?? 0) + 1);
-    const rang = (w) => (achse.reihenfolge?.includes(w) ? achse.reihenfolge.indexOf(w) : Infinity);
+    // Sets in der Reihenfolge von sets.json (neuere zuerst), andere Achsen nach ihrer reihenfolge
+    const folge = achse.id === 'set' ? assets.sets.map((x) => x.id) : achse.reihenfolge;
+    const rang = (w) => (folge?.includes(w) ? folge.indexOf(w) : Infinity);
     return [...zahl].sort(([a], [b]) => rang(a) - rang(b) || a.localeCompare(b, 'de')).map(([wert, anzahl]) => ({ wert, anzahl }));
   }
 

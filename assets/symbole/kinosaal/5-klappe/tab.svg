@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Filmklappe</title>
+<defs><radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8f1726"/><stop offset="1" stop-color="#1e0306"/></radialGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient><linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2740"/><stop offset="1" stop-color="#05070c"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<rect x="9" y="28" width="46" height="28" rx="3" fill="url(#s)"/>
+<rect x="12" y="31" width="40" height="22" rx="2" fill="url(#t)"/>
+<path d="M9 21H55V27H9Z" fill="#0b0e13"/><path d="M13 21H19L17 27H11ZM25 21H31L29 27H23ZM37 21H43L41 27H35ZM49 21H55L53 27H47Z" fill="url(#s)"/>
+<g transform="rotate(-17 10 20)"><path d="M9 13H55V19H9Z" fill="#0b0e13"/><path d="M13 13H19L17 19H11ZM25 13H31L29 19H23ZM37 13H43L41 19H35ZM49 13H55L53 19H47Z" fill="url(#s)"/></g>
+</svg>

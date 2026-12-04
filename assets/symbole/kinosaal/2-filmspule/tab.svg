@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Filmspule</title>
+<defs><radialGradient id="g" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8f1726"/><stop offset="1" stop-color="#1e0306"/></radialGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<path d="M30 44L58 34V44L34 54Z" fill="#14171c"/>
+<path fill-rule="evenodd" fill="url(#s)" d="M8 29a21 21 0 1 0 42 0a21 21 0 1 0 -42 0ZM24 18a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM14 31a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM34 31a5 5 0 1 0 10 0a5 5 0 1 0 -10 0ZM24 40a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z"/>
+</svg>

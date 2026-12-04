@@ -1,0 +1,32 @@
+{
+  "titel": "Filmspule",
+  "beschreibung": "Eine silberne Filmspule auf rotem Samt, aus der ein Streifen Film mit leuchtenden Bildern läuft.",
+  "set": "app-symbole-2026-11",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Kinosaal"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

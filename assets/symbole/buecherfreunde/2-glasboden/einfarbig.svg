@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Glasboden</title>
+<path d="M250 690V356Q250 340 266 340H370Q386 340 386 356V690Z"/>
+<path d="M408 690V276Q408 260 424 260H546Q562 260 562 276V690Z"/>
+<g transform="translate(648 690) rotate(-12)"><path d="M0 0V-364Q0 -380 16 -380H112Q128 -380 128 -364V0Z"/></g>
+<rect x="200" y="712" width="624" height="52" rx="14"/>
+</svg>

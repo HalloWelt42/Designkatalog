@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Sitzreihe</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M212 210H812V420H212ZM240 238V392H784V238Z"/>
+<path d="M220 730V564Q220 494 290 494H326Q396 494 396 564V730Z"/><path d="M424 730V564Q424 494 494 494H530Q600 494 600 564V730Z"/><path d="M628 730V564Q628 494 698 494H734Q804 494 804 564V730Z"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Klares Glas</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<clipPath id="ea"><path clip-rule="evenodd" d="M0 0H1024V1024H0ZM324.7 397L654.3 350.7L716 399.7L745.1 606.8L699.3 671L369.7 717.3L308 668.3L278.9 461.2Z"/></clipPath>
+<path fill-rule="evenodd" d="M282 196H742Q756 196 756 210V814Q756 828 742 828H282Q268 828 268 814V210Q268 196 282 196ZM298 226V798H726V226Z"/>
+<g clip-path="url(#ea)">
+<path d="M330 276H520" stroke="currentColor" stroke-width="34" stroke-linecap="round"/>
+<path d="M330 340H690M330 712H660M330 766H560" stroke="currentColor" stroke-width="24" stroke-linecap="round"/>
+</g>
+<path fill-rule="evenodd" d="M-142 -138L142 -138L190 -90L190 90L142 138L-142 138L-190 90L-190 -90ZM-100 -84L100 -84L128 -56L128 56L100 84L-100 84L-128 56L-128 -56Z" transform="translate(512 534) rotate(-8)"/>
+<clipPath id="et"><path d="M-94 -78L94 -78L122 -50L122 50L94 78L-94 78L-122 50L-122 -50Z" transform="translate(512 534) rotate(-8)"/></clipPath>
+<path clip-path="url(#et)" d="M414 506H600M414 566H630" stroke="currentColor" stroke-width="30" stroke-linecap="round"/>
+</g>
+</svg>

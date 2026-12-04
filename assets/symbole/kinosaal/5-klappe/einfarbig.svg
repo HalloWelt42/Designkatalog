@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Filmklappe</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M232 440H792V800H232ZM262 470V770H762V470Z"/>
+<path d="M152 372H222L182 432H112ZM292 372H362L322 432H252ZM432 372H502L462 432H392ZM572 372H642L602 432H532ZM712 372H782L742 432H672ZM852 372H922L882 432H812Z" clip-path="url(#e1)"/>
+<clipPath id="e1"><rect x="232" y="372" width="560" height="68"/></clipPath>
+<clipPath id="e2"><rect x="232" y="300" width="560" height="72"/></clipPath>
+<g transform="rotate(-17 238 372)"><path d="M152 300H222L182 358H112ZM292 300H362L322 358H252ZM432 300H502L462 358H392ZM572 300H642L602 358H532ZM712 300H782L742 358H672ZM852 300H922L882 358H812Z" clip-path="url(#e2)"/></g>
+</g>
+</svg>

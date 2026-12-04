@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Lichtkegel</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a2b"/><stop offset="0.6" stop-color="#0b0f1a"/><stop offset="1" stop-color="#05070c"/></linearGradient>
+<linearGradient id="ra" gradientUnits="userSpaceOnUse" x1="0" y1="206" x2="0" y2="570"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient>
+<radialGradient id="lw" gradientUnits="userSpaceOnUse" cx="512" cy="420" r="360"><stop offset="0" stop-color="#fffaf0"/><stop offset="0.45" stop-color="#fff0c8"/><stop offset="0.85" stop-color="#ffd98a"/><stop offset="1" stop-color="#f0b552"/></radialGradient>
+<linearGradient id="ke" gradientUnits="userSpaceOnUse" x1="0" y1="540" x2="0" y2="800"><stop offset="0" stop-color="#fff0c8" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff0c8" stop-opacity="0.42"/><stop offset="1" stop-color="#fffaf0" stop-opacity="0.85"/></linearGradient>
+<radialGradient id="li" gradientUnits="userSpaceOnUse" cx="512" cy="800" r="70"><stop offset="0" stop-color="#fffaf0" stop-opacity="0.95"/><stop offset="0.15" stop-color="#fffaf0" stop-opacity="0.855"/><stop offset="0.3" stop-color="#fffaf0" stop-opacity="0.646"/><stop offset="0.45" stop-color="#fffaf0" stop-opacity="0.418"/><stop offset="0.6" stop-color="#fffaf0" stop-opacity="0.228"/><stop offset="0.75" stop-color="#fffaf0" stop-opacity="0.095"/><stop offset="0.88" stop-color="#fffaf0" stop-opacity="0.027"/><stop offset="1" stop-color="#fffaf0" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1a"/><stop offset="1" stop-color="#05070c"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<g transform="matrix(0.86 0 0 0.86 71.68 59.68)">
+<path fill-rule="evenodd" fill="url(#ra)" d="M228 206H796Q822 206 822 232V544Q822 570 796 570H228Q202 570 202 544V232Q202 206 228 206ZM232 236V540H792V236Z"/>
+<rect x="232" y="236" width="560" height="304" fill="url(#lw)"/>
+<path d="M498 800L262 534H762L526 800Z" fill="url(#ke)"/>
+<path d="M319 734V640Q319 604 355 604H401Q437 604 437 640V734ZM453 734V640Q453 604 489 604H535Q571 604 571 640V734ZM587 734V640Q587 604 623 604H669Q705 604 705 640V734Z" fill="url(#st)"/>
+<circle cx="512" cy="800" r="70" fill="url(#li)"/>
+<circle cx="512" cy="800" r="16" fill="#ffffff"/>
+</g>
+</svg>

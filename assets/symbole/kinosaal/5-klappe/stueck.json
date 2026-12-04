@@ -1,0 +1,32 @@
+{
+  "titel": "Filmklappe",
+  "beschreibung": "Eine geöffnete Filmklappe in Silber und Nacht auf rotem Samt.",
+  "set": "app-symbole-2026-11",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Kinosaal"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

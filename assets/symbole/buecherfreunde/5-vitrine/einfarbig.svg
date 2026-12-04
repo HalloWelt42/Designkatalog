@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Vitrine</title>
+<path d="M272 252Q272 220 304 220H322V804H304Q272 804 272 772Z"/>
+<path fill-rule="evenodd" d="M344 232L552 166Q574 160 574 182V842Q574 864 552 858L344 792ZM510 466A16 16 0 0 0 494 482V542A16 16 0 0 0 526 542V482A16 16 0 0 0 510 466Z"/>
+<path d="M596 220H712Q748 220 748 256V768Q748 804 712 804H596V756H690Q700 756 700 746V278Q700 268 690 268H596Z"/>
+<rect x="616" y="560" width="36" height="176" rx="6"/><rect x="616" y="330" width="36" height="150" rx="6"/>
+</svg>

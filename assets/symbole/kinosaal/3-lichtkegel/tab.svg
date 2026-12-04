@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Lichtkegel</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121a2b"/><stop offset="1" stop-color="#05070c"/></linearGradient><radialGradient id="l" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f0b552"/></radialGradient><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.16" stop-color="#eef1f4"/><stop offset="0.38" stop-color="#c3c9d0"/><stop offset="0.5" stop-color="#7d858f"/><stop offset="0.58" stop-color="#a4abb4"/><stop offset="0.82" stop-color="#e6eaee"/><stop offset="1" stop-color="#f8fafb"/></linearGradient>
+<linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c8" stop-opacity="0.15"/><stop offset="1" stop-color="#fffaf0" stop-opacity="0.8"/></linearGradient></defs>
+<rect width="64" height="64" rx="14" fill="url(#g)"/>
+<rect x="8" y="10" width="48" height="26" rx="3" fill="url(#s)"/>
+<rect x="10" y="12" width="44" height="22" rx="2" fill="url(#l)"/>
+<path d="M31 54L14 35H50L33 54Z" fill="url(#k)"/>
+<path d="M8 60V47Q8 44 11 44H19Q22 44 22 47V60ZM25 60V47Q25 44 28 44H36Q39 44 39 47V60ZM42 60V47Q42 44 45 44H53Q56 44 56 47V60Z" fill="#05070c"/>
+</svg>
