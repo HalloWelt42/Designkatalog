@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Geflügelter Brief (schlicht)</title>
+<g transform="matrix(0.82 0 0 0.82 92.16 92.16)">
+<path d="M600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" transform="translate(372 470) scale(0.95) translate(-580 -455)"/><path d="M600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" transform="translate(652 470) scale(-0.95 0.95) translate(-580 -455)"/>
+<path fill-rule="evenodd" d="M322 440H702V700H322ZM346 458L512 576L678 458Z"/>
+</g>
+</svg>

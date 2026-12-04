@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Geflügelter Brief (schlicht)</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#3f9be6"/><stop offset="1" stop-color="#0b3a78"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M24 30C18 22 10 16 3 14C6 18 7 21 8 24C5 23 3 24 1 25C5 27 8 29 9 31C14 33 19 33 24 33Z" fill="#eef3f9"/>
+<path d="M40 30C46 22 54 16 61 14C58 18 57 21 56 24C59 23 61 24 63 25C59 27 56 29 55 31C50 33 45 33 40 33Z" fill="#eef3f9"/>
+<rect x="17" y="28" width="30" height="21" rx="2" fill="#f6efdc"/><path d="M17 28L32 38L47 28" fill="none" stroke="#b9a77f" stroke-width="1.600"/>
+</svg>

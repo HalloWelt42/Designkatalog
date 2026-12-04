@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Papiertaube (schlicht)</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="0.5" stop-color="#155fa8"/><stop offset="1" stop-color="#071f45"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="520"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.198"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.097"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.053"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.022"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.006"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 -14 110)">
+<g transform="translate(14 22)" opacity=".22"><polygon points="560,450 500,150 650,420" fill="#000"/><polygon points="780,380 690,340 560,450 600,560" fill="#000"/><polygon points="780,380 600,560 220,600" fill="#000"/><polygon points="560,450 600,560 220,600" fill="#000"/><polygon points="220,600 330,560 290,650" fill="#000"/><polygon points="560,450 250,210 470,480" fill="#000"/><polygon points="560,450 470,480 600,540" fill="#000"/></g>
+<polygon points="560,450 500,150 650,420" fill="#8fa9c8"/><polygon points="780,380 690,340 560,450 600,560" fill="#dbe6f2"/><polygon points="780,380 600,560 220,600" fill="#ffffff"/><polygon points="560,450 600,560 220,600" fill="#c3d3e6"/><polygon points="220,600 330,560 290,650" fill="#a9bfd9"/><polygon points="560,450 250,210 470,480" fill="#f4f8fc"/><polygon points="560,450 470,480 600,540" fill="#b4c7de"/>
+<polygon points="780,380 836,398 776,404" fill="#f0a92e"/>
+<circle cx="718" cy="380" r="10" fill="#14233a"/>
+</g>
+</svg>

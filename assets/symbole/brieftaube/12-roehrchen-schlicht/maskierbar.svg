@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Taube mit Röhrchen (schlicht)</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="0.5" stop-color="#155fa8"/><stop offset="1" stop-color="#071f45"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="520"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.198"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.097"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.053"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.022"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.006"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="tk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#eef4fb"/><stop offset="1" stop-color="#b9cbe0"/></linearGradient>
+<linearGradient id="tf" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3e0ef"/></linearGradient>
+<linearGradient id="th" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b9cbe0"/><stop offset="1" stop-color="#8aa4c4"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#c8800f"/></linearGradient>
+<linearGradient id="ro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c9"/><stop offset="0.35" stop-color="#ffd27a"/><stop offset="0.7" stop-color="#f0a92e"/><stop offset="1" stop-color="#c8800f"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(0.8 0 0 0.8 102.4 118.4)">
+<g transform="translate(500 440) scale(1.05 1.05) translate(-505 -400)"><path d="M492 590L500 650M532 584L540 640" stroke="#d98a6a" stroke-width="12" stroke-linecap="round"/><rect x="452" y="642" width="120" height="40" rx="20" fill="url(#ro)" transform="rotate(-12 512 662)"/>
+<path d="M470 652H556" stroke="#fff" stroke-opacity=".6" stroke-width="6" stroke-linecap="round" transform="rotate(-12 512 662)"/></g>
+<g transform="translate(500 440) scale(1.05 1.05) translate(-505 -400)"><path d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" fill="#000" opacity=".22" transform="translate(14 22)"/><path d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430Z" fill="url(#th)"/><path d="M650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360Z" fill="url(#tk)"/><path d="M600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" fill="url(#tf)"/><path d="M560 470C480 460 380 440 280 410" fill="none" stroke="#9fb6d2" stroke-width="6" stroke-linecap="round" opacity=".6"/><circle cx="690" cy="392" r="11" fill="#14233a"/><circle cx="687" cy="388" r="3.500" fill="#fff"/><path d="M732 384L784 398L734 414Z" fill="url(#sn)"/></g>
+</g>
+</svg>

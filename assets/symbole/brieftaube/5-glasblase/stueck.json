@@ -1,0 +1,36 @@
+{
+  "titel": "Glasblase",
+  "beschreibung": "Eine Sprechblase aus klarem Glas mit Glanzkante und blauem Schein, in der eine weiße Taube fliegt: Nachrichten, getragen von der Brieftaube.",
+  "set": "app-symbole-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

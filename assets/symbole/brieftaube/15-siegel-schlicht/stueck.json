@@ -1,0 +1,36 @@
+{
+  "titel": "Siegel mit Taube (schlicht)",
+  "beschreibung": "Ein elfenbeinfarbener Briefumschlag, verschlossen mit einem roten Wachssiegel, in das eine Taube geprägt ist.",
+  "set": "app-symbole-2026-12",
+  "nummer": 15,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

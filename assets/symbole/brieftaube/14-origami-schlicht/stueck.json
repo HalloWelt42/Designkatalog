@@ -1,0 +1,36 @@
+{
+  "titel": "Papiertaube (schlicht)",
+  "beschreibung": "Eine Taube aus gefaltetem Papier, ihre Flächen in Weiß und kühlem Blaugrau wie Licht und Schatten auf Falten, mit Bernsteinschnabel.",
+  "set": "app-symbole-2026-12",
+  "nummer": 14,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

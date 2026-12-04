@@ -1,0 +1,36 @@
+{
+  "titel": "Taube mit Brief (schlicht)",
+  "beschreibung": "Eine weiße Taube mit erhobenen Flügeln fliegt nach rechts und trägt einen elfenbeinfarbenen Brief im Schnabel.",
+  "set": "app-symbole-2026-12",
+  "nummer": 9,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

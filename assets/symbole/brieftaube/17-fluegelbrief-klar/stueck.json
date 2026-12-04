@@ -1,0 +1,36 @@
+{
+  "titel": "Geflügelter Brief, klar",
+  "beschreibung": "Der versiegelte Umschlag mit zwei großen, ruhig geformten Flügeln: drei breite Schwungfedern je Seite statt vieler Einzelfedern, damit die Flügel auch klein sofort erkennbar sind.",
+  "set": "app-symbole-2026-12",
+  "nummer": 17,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

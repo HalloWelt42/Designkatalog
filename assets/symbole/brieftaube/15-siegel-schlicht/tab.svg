@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Siegel mit Taube (schlicht)</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#3f9be6"/><stop offset="1" stop-color="#0b3a78"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="6" y="14" width="52" height="36" rx="2.500" fill="#f6efdc"/>
+<path d="M6 14L32 34L58 14" fill="none" stroke="#b9a77f" stroke-width="2"/>
+<circle cx="32" cy="33" r="11" fill="#d6322a"/>
+<path transform="translate(32.5 33) scale(0.026 0.026) translate(-505 -400)" d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470ZM732 384L784 398L734 414Z" fill="#8a120c"/>
+</svg>

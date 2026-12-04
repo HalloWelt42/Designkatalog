@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Taube mit Röhrchen (schlicht)</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path transform="translate(500 440) scale(1.05 1.05) translate(-505 -400)" d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470ZM732 384L784 398L734 414Z" fill="currentColor"/>
+<g transform="translate(500 440) scale(1.05 1.05) translate(-505 -400)"><path d="M492 590L500 650M532 584L540 640" stroke="currentColor" stroke-width="16" stroke-linecap="round"/>
+<rect x="452" y="642" width="120" height="40" rx="20" transform="rotate(-12 512 662)"/></g>
+</g>
+</svg>

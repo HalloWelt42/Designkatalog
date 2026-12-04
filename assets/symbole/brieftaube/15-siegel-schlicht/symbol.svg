@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Siegel mit Taube (schlicht)</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="0.5" stop-color="#155fa8"/><stop offset="1" stop-color="#071f45"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="520"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.198"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.097"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.053"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.022"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.006"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.6"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.54"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.408"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.264"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.144"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.06"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.017"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="pa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="0.6" stop-color="#f6efdc"/><stop offset="1" stop-color="#e2d6b8"/></linearGradient>
+<radialGradient id="si" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ff8a7a"/><stop offset="0.5" stop-color="#d6322a"/><stop offset="1" stop-color="#8a120c"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g>
+<ellipse cx="512" cy="760" rx="320" ry="26" fill="url(#sch)"/>
+<g transform="rotate(0 512.0 500.0)"><rect x="232" y="316" width="580" height="400" rx="24.0" fill="#000" opacity=".25"/><rect x="222" y="300" width="580" height="400" rx="24.0" fill="url(#pa)"/><path d="M222 700L512.0 468.0L802 700" fill="none" stroke="#b9a77f" stroke-width="5" stroke-linejoin="round" opacity=".7"/><path d="M222 300L512.0 520.0L802 300" fill="#f6efdc" stroke="#b9a77f" stroke-width="5" stroke-linejoin="round"/></g>
+<path d="M630.0 520.0L636.8 548.5L618.3 571.2L612.1 599.8L585.6 612.3L567.5 635.3L538.3 635.0L512.0 648.0L485.7 635.0L456.5 635.3L438.4 612.3L411.9 599.8L405.7 571.2L387.2 548.5L394.0 520.0L387.2 491.5L405.7 468.8L411.9 440.2L438.4 427.7L456.5 404.7L485.7 405.0L512.0 392.0L538.3 405.0L567.5 404.7L585.6 427.7L612.1 440.2L618.3 468.8L636.8 491.5Z" fill="#000" opacity=".3" transform="translate(8 12)"/>
+<path d="M630.0 520.0L636.8 548.5L618.3 571.2L612.1 599.8L585.6 612.3L567.5 635.3L538.3 635.0L512.0 648.0L485.7 635.0L456.5 635.3L438.4 612.3L411.9 599.8L405.7 571.2L387.2 548.5L394.0 520.0L387.2 491.5L405.7 468.8L411.9 440.2L438.4 427.7L456.5 404.7L485.7 405.0L512.0 392.0L538.3 405.0L567.5 404.7L585.6 427.7L612.1 440.2L618.3 468.8L636.8 491.5Z" fill="url(#si)"/>
+<path d="M426 520A86 86 0 1 0 598 520A86 86 0 1 0 426 520Z" fill="none" stroke="#8a120c" stroke-width="6" opacity=".6"/>
+<path transform="translate(518 524) scale(0.24 0.24) translate(-505 -400)" d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470ZM732 384L784 398L734 414Z" fill="#8a120c"/>
+<ellipse cx="468" cy="464" rx="34" ry="16" fill="#fff" opacity=".35"/>
+</g>
+</svg>

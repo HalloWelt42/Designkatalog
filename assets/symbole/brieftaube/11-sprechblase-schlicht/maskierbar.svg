@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Taube in der Sprechblase (schlicht)</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="0.5" stop-color="#155fa8"/><stop offset="1" stop-color="#071f45"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="520"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.198"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.097"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.053"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.022"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.006"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="bl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e7f6"/></linearGradient>
+<linearGradient id="tb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="1" stop-color="#155fa8"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(0.84 0 0 0.84 81.92 73.92)">
+<path d="M300 230H724Q824 230 824 330V610Q824 710 724 710H420L300 810L320 710H300Q200 710 200 610V330Q200 230 300 230Z" fill="#000" opacity=".25" transform="translate(12 18)"/>
+<path d="M300 230H724Q824 230 824 330V610Q824 710 724 710H420L300 810L320 710H300Q200 710 200 610V330Q200 230 300 230Z" fill="url(#bl)"/>
+<path transform="translate(512 470) scale(0.66 0.66) translate(-505 -400)" d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470ZM732 384L784 398L734 414Z" fill="url(#tb)"/>
+</g>
+</svg>

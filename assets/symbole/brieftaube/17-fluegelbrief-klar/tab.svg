@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Geflügelter Brief, klar</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1b4a8f"/><stop offset="1" stop-color="#05122b"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<g transform="translate(-6.4 -4.4) scale(.075)">
+<g fill="#eef3f9"><path d="M404 452C384 318 262 184 112 184Q62 300 180 330Q150 430 262 420Q236 516 350 500Q330 560 384 548Z"/><path d="M404 452C384 318 262 184 112 184Q62 300 180 330Q150 430 262 420Q236 516 350 500Q330 560 384 548Z" transform="translate(1024 0) scale(-1 1)"/></g>
+<rect x="302" y="440" width="420" height="290" rx="18" fill="#f7f0de"/>
+<path d="M302 450L512 600L722 450" fill="none" stroke="#b8a27a" stroke-width="22"/>
+<circle cx="512" cy="600" r="50" fill="#e0402f"/>
+</g>
+</svg>

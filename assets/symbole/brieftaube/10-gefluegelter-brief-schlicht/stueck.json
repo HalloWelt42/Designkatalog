@@ -1,0 +1,36 @@
+{
+  "titel": "Geflügelter Brief (schlicht)",
+  "beschreibung": "Ein elfenbeinfarbener Briefumschlag, dem links und rechts weiße Taubenflügel wachsen: die Nachricht fliegt selbst.",
+  "set": "app-symbole-2026-12",
+  "nummer": 10,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Aufsteigende Taube (schlicht)</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f9be6"/><stop offset="0.5" stop-color="#155fa8"/><stop offset="1" stop-color="#071f45"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="520"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.15" stop-color="#ffffff" stop-opacity="0.198"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.15"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.097"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.053"/><stop offset="0.75" stop-color="#ffffff" stop-opacity="0.022"/><stop offset="0.88" stop-color="#ffffff" stop-opacity="0.006"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.6"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.54"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.408"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.264"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.144"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.06"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.017"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="tk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#eef4fb"/><stop offset="1" stop-color="#b9cbe0"/></linearGradient>
+<linearGradient id="tf" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d3e0ef"/></linearGradient>
+<linearGradient id="th" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b9cbe0"/><stop offset="1" stop-color="#8aa4c4"/></linearGradient>
+<linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#c8800f"/></linearGradient>
+<linearGradient id="pa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffdf6"/><stop offset="0.6" stop-color="#f6efdc"/><stop offset="1" stop-color="#e2d6b8"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 0 -20)">
+<ellipse cx="512" cy="872" rx="290" ry="26" fill="url(#sch)"/>
+<path d="M262 560L512 390L762 560Z" fill="#e2d6b8"/>
+<rect x="312" y="470" width="400" height="260" rx="10" fill="#ffffff"/>
+<path d="M352 520H672M352 566H620" stroke="#8aa4c4" stroke-width="10" stroke-linecap="round"/>
+<path d="M262 560L512 710L762 560V832Q762 850 744 850H280Q262 850 262 832Z" fill="url(#pa)"/>
+<path d="M262 560L512 710L762 560" fill="none" stroke="#b9a77f" stroke-width="5" stroke-linejoin="round"/>
+<path d="M262 850L470 680M762 850L554 680" stroke="#b9a77f" stroke-width="5" opacity=".6"/>
+<g transform="translate(560 300) scale(0.62 0.62) translate(-505 -400)"><path d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430ZM650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360ZM600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" fill="#000" opacity=".22" transform="translate(14 22)"/><path d="M610 420C600 330 560 230 480 160C490 220 490 260 480 300C520 330 560 380 590 430Z" fill="url(#th)"/><path d="M650 360C610 360 590 400 560 430C500 480 420 500 350 520L230 560L250 600L220 640L330 600C420 610 520 600 600 560C680 520 730 470 735 420C738 380 710 350 650 360Z" fill="url(#tk)"/><path d="M600 440C560 360 470 260 330 200C360 240 380 270 390 300C340 280 300 280 260 290C320 320 360 350 380 380C340 380 310 390 280 410C380 440 480 460 560 470Z" fill="url(#tf)"/><path d="M560 470C480 460 380 440 280 410" fill="none" stroke="#9fb6d2" stroke-width="6" stroke-linecap="round" opacity=".6"/><circle cx="690" cy="392" r="11" fill="#14233a"/><circle cx="687" cy="388" r="3.500" fill="#fff"/><path d="M732 384L784 398L734 414Z" fill="url(#sn)"/></g>
+</g>
+</svg>

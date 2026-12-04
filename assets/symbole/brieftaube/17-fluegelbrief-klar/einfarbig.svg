@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Geflügelter Brief, klar</title>
+<g transform="matrix(0.8 0 0 0.8 102.4 118.4)">
+<path d="M404 452C384 318 262 184 112 184Q62 300 180 330Q150 430 262 420Q236 516 350 500Q330 560 384 548Z"/><path d="M404 452C384 318 262 184 112 184Q62 300 180 330Q150 430 262 420Q236 516 350 500Q330 560 384 548Z" transform="translate(1024 0) scale(-1 1)"/>
+<path fill-rule="evenodd" d="M302 440H722V730H302ZM326 458L512 600L698 458Z"/>
+</g>
+</svg>

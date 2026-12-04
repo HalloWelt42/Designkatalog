@@ -1,0 +1,36 @@
+{
+  "titel": "Taube mit Röhrchen (schlicht)",
+  "beschreibung": "Die klassische Brieftaube: eine weiße Taube im Flug, am Bein ein Nachrichtenröhrchen aus Bernstein.",
+  "set": "app-symbole-2026-12",
+  "nummer": 12,
+  "achsen": {
+    "app": [
+      "Brieftaube"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}
