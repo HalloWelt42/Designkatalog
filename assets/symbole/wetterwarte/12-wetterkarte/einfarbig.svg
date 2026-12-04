@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wetterkarte</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 51.68)">
+<path fill-rule="evenodd" d="M220 380L400 340L624 380L804 340V800L624 840L400 800L220 840ZM290 600A70 50 0 1 0 430 600A70 50 0 1 0 290 600ZM600 640A60 44 0 1 0 720 640A60 44 0 1 0 600 640Z"/>
+<circle cx="700" cy="270" r="80"/>
+</g>
+</svg>

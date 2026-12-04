@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Sturmglas</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M27 6H37V16Q48 20 48 34V52Q48 56 44 56H20Q16 56 16 52V34Q16 20 27 16Z" fill="#cfe7ff"/>
+<ellipse cx="30" cy="50" rx="10" ry="4" fill="#ffffff"/><ellipse cx="38" cy="47" rx="5" ry="4" fill="#ffffff"/>
+<path d="M32 30V38M28 34H36" stroke="#ffffff" stroke-width="2"/>
+<rect x="26" y="3" width="12" height="4" rx="1" fill="#c9962c"/><path d="M14 56H50L52 61H12Z" fill="#7a4520"/>
+</svg>

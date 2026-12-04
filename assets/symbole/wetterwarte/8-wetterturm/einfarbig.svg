@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wetterturm</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 81.68)">
+<path d="M444 880L462 500H562L580 880Z"/>
+<path fill-rule="evenodd" d="M398 350H626V474H398ZM420 370V454H500V370ZM524 370V454H604V370Z"/>
+<path d="M378 326H646V356H378ZM440 326A72 72 0 0 1 584 326Z"/>
+<rect x="382" y="474" width="260" height="30"/>
+</g>
+</svg>

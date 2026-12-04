@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wetterhahn</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path d="M380 420Q360 360 400 330Q420 280 470 300L490 260L510 300Q560 290 570 340L640 330Q610 360 620 380Q700 330 720 250Q760 330 730 420Q700 500 600 510L560 560H460L470 510Q400 500 380 420Z"/>
+<rect x="498" y="540" width="28" height="320" rx="8"/>
+<path d="M292 700H732M512 600V800" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+</g>
+</svg>

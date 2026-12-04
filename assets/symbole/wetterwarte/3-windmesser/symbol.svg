@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Windmesser</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4a"/><stop offset="0.55" stop-color="#1d4b8f"/><stop offset="0.85" stop-color="#4a78b8"/><stop offset="1" stop-color="#d8925a"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="360" r="560"><stop offset="0" stop-color="#ffd75a" stop-opacity="0.18"/><stop offset="0.15" stop-color="#ffd75a" stop-opacity="0.162"/><stop offset="0.3" stop-color="#ffd75a" stop-opacity="0.122"/><stop offset="0.45" stop-color="#ffd75a" stop-opacity="0.079"/><stop offset="0.6" stop-color="#ffd75a" stop-opacity="0.043"/><stop offset="0.75" stop-color="#ffd75a" stop-opacity="0.018"/><stop offset="0.88" stop-color="#ffd75a" stop-opacity="0.005"/><stop offset="1" stop-color="#ffd75a" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="ma" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eef1f5"/><stop offset="0.5" stop-color="#8d95a3"/><stop offset="1" stop-color="#dbe0e8"/></linearGradient>
+<radialGradient id="sc" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#d6dce4"/><stop offset="1" stop-color="#5d6572"/></radialGradient>
+<linearGradient id="fa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b5a"/><stop offset="1" stop-color="#b3261e"/></linearGradient>
+<linearGradient id="so" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f4a"/><stop offset="1" stop-color="#14161c"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 0 10)">
+<ellipse cx="512" cy="872" rx="240" ry="28" fill="url(#sch)"/>
+<rect x="496" y="330" width="32" height="520" rx="10" fill="url(#ma)"/>
+<path d="M512 560H312L272 520H362L412 560" fill="url(#fa)"/>
+<path d="M512 560H700L740 540L700 600Z" fill="url(#ma)" opacity="0"/>
+<path d="M512 548H690L730 520L760 560L730 600L690 572H512Z" fill="url(#fa)"/>
+<path d="M512 548H292L262 520V600L292 572H512Z" fill="url(#ma)"/>
+<path d="M512 330L322 270" stroke="url(#ma)" stroke-width="14" stroke-linecap="round"/><path d="M512 330L702 270" stroke="url(#ma)" stroke-width="14" stroke-linecap="round"/><path d="M512 330L512 180" stroke="url(#ma)" stroke-width="14" stroke-linecap="round"/><circle cx="322" cy="270" r="56" fill="url(#sc)"/><circle cx="334" cy="276" r="34" fill="#4a5262"/><circle cx="702" cy="270" r="56" fill="url(#sc)"/><circle cx="714" cy="276" r="34" fill="#4a5262"/><circle cx="512" cy="180" r="56" fill="url(#sc)"/><circle cx="524" cy="186" r="34" fill="#4a5262"/>
+<circle cx="512" cy="330" r="30" fill="url(#ma)"/>
+<rect x="400" y="836" width="224" height="40" rx="12" fill="url(#so)"/>
+</g>
+</svg>

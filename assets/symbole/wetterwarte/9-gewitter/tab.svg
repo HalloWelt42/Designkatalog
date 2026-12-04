@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Gewitter</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M7.8 36.0A12.1 12.1 0 0 1 4.5 14.0A14.3 14.3 0 0 1 25.4 4.1A18.7 18.7 0 0 1 54.0 11.8A13.2 13.2 0 0 1 57.3 36.0Z" fill="#7a88a0"/>
+<path d="M34 34L26 46H32L28 58L40 42H34L38 34Z" fill="#ffd75a"/>
+</svg>

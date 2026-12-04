@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Barometer</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<path fill-rule="evenodd" d="M182 512A330 330 0 1 0 842 512A330 330 0 1 0 182 512ZM232 512A280 280 0 1 0 792 512A280 280 0 1 0 232 512Z"/>
+<path d="M307.2 655.4L348.2 626.7M270.5 447.3L318.8 460.2M406.3 285.4L427.5 330.7M617.7 285.4L596.5 330.7M753.5 447.3L705.2 460.2M716.8 655.4L675.8 626.7M512 512L612.0 338.8" stroke="currentColor" stroke-width="28" stroke-linecap="round"/>
+<path d="M472 512A40 40 0 1 0 552 512A40 40 0 1 0 472 512Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wetterradar</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)">
+<path fill-rule="evenodd" d="M176 512A336 336 0 1 0 848 512A336 336 0 1 0 176 512ZM212 512A300 300 0 1 0 812 512A300 300 0 1 0 212 512Z"/>
+<path d="M512 512V212A300 300 0 0 1 772 362Z"/>
+<path d="M540 420A80 80 0 1 0 700 420A80 80 0 1 0 540 420ZM344 640A56 56 0 1 0 456 640A56 56 0 1 0 344 640Z"/>
+<path fill="none" stroke="currentColor" stroke-width="14" d="M512 312A200 200 0 1 0 712 512"/>
+</g>
+</svg>

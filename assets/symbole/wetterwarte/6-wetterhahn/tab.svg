@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Wetterhahn</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.25" stop-color="#e8c169"/><stop offset="0.55" stop-color="#b98a2c"/><stop offset="0.8" stop-color="#e2b862"/><stop offset="1" stop-color="#7a5510"/></linearGradient></defs>
+<path d="M31 40V60M12 50H52" stroke="#c3c9d0" stroke-width="3"/>
+<path d="M14 24Q12 16 18 13Q20 7 26 9L28 5L30 9Q36 9 37 15L44 14Q42 18 43 20Q51 15 53 6Q57 15 54 24Q51 33 40 34L37 40H27L28 34Q18 33 14 24Z" fill="url(#m)"/>
+</svg>

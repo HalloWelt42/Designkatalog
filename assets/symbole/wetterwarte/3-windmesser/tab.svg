@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Windmesser</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M32 18V58" stroke="#dbe0e8" stroke-width="4"/>
+<path d="M32 18L14 13M32 18L50 13M32 18V5" stroke="#dbe0e8" stroke-width="3"/>
+<circle cx="14" cy="13" r="6" fill="#eef1f5"/><circle cx="50" cy="13" r="6" fill="#eef1f5"/><circle cx="32" cy="6" r="5" fill="#eef1f5"/>
+<path d="M32 34H52L58 37L52 40H32Z" fill="#e53935"/><path d="M32 34H14L10 31V43L14 40H32Z" fill="#c3c9d0"/>
+</svg>

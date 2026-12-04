@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Sonne und Regen</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="24" cy="22" r="13" fill="#ffd75a"/>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient></defs>
+<path d="M17.3 46.0A9.4 9.4 0 0 1 14.8 29.0A11.1 11.1 0 0 1 30.9 21.3A14.5 14.5 0 0 1 53.0 27.3A10.2 10.2 0 0 1 55.5 46.0Z" fill="url(#w)"/>
+<path d="M24 50l-3 8M34 50l-3 8M44 50l-3 8" stroke="#7cc4ff" stroke-width="3" stroke-linecap="round"/>
+</svg>

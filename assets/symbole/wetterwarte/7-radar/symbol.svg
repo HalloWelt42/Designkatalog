@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Wetterradar</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4a"/><stop offset="0.55" stop-color="#1d4b8f"/><stop offset="0.85" stop-color="#4a78b8"/><stop offset="1" stop-color="#d8925a"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="560"><stop offset="0" stop-color="#ffd75a" stop-opacity="0.18"/><stop offset="0.15" stop-color="#ffd75a" stop-opacity="0.162"/><stop offset="0.3" stop-color="#ffd75a" stop-opacity="0.122"/><stop offset="0.45" stop-color="#ffd75a" stop-opacity="0.079"/><stop offset="0.6" stop-color="#ffd75a" stop-opacity="0.043"/><stop offset="0.75" stop-color="#ffd75a" stop-opacity="0.018"/><stop offset="0.88" stop-color="#ffd75a" stop-opacity="0.005"/><stop offset="1" stop-color="#ffd75a" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="ri" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.15" stop-color="#e6e9ee"/><stop offset="0.45" stop-color="#8d95a3"/><stop offset="0.55" stop-color="#5e6573"/><stop offset="0.85" stop-color="#dbe0e8"/><stop offset="1" stop-color="#f6f8fb"/></linearGradient>
+<radialGradient id="sc" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#0f3a3a"/><stop offset="0.7" stop-color="#06201f"/><stop offset="1" stop-color="#020c0c"/></radialGradient>
+<linearGradient id="st" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#7dffb0" stop-opacity="0.0"/><stop offset="1" stop-color="#7dffb0" stop-opacity="0.75"/></linearGradient>
+<radialGradient id="z1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ff4d3d"/><stop offset="0.35" stop-color="#ffb02e"/><stop offset="0.7" stop-color="#3fdc7a" stop-opacity="0.85"/><stop offset="1" stop-color="#3fdc7a" stop-opacity="0"/></radialGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/><stop offset="0.6" stop-color="#ffffff" stop-opacity="0.0"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g>
+<ellipse cx="512" cy="872" rx="320" ry="32" fill="url(#sch)"/>
+<circle cx="512" cy="526" r="336" fill="#000" opacity=".35"/>
+<circle cx="512" cy="512" r="336" fill="url(#ri)"/>
+<circle cx="512" cy="512" r="300" fill="url(#sc)"/>
+<g fill="none" stroke="#3fdc7a" stroke-opacity=".35" stroke-width="5">
+<circle cx="512" cy="512" r="100"/><circle cx="512" cy="512" r="200"/><path d="M212 512H812M512 212V812"/></g>
+<ellipse cx="620" cy="420" rx="120" ry="90" fill="url(#z1)" transform="rotate(-25 620 420)"/>
+<ellipse cx="400" cy="640" rx="80" ry="60" fill="url(#z1)" opacity=".8"/>
+<path d="M512 512L512 212A300 300 0 0 1 772 362Z" fill="url(#st)"/>
+<path d="M512 512L772 362" stroke="#b8ffd4" stroke-width="8" stroke-linecap="round"/>
+<circle cx="512" cy="512" r="14" fill="#b8ffd4"/>
+<path d="M260 420A270 270 0 0 1 640 250Q470 300 260 420Z" fill="url(#gl)"/>
+</g>
+</svg>

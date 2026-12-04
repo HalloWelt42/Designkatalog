@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Sturmglas</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4a"/><stop offset="0.55" stop-color="#1d4b8f"/><stop offset="0.85" stop-color="#4a78b8"/><stop offset="1" stop-color="#d8925a"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="420" cy="300" r="560"><stop offset="0" stop-color="#ffd75a" stop-opacity="0.18"/><stop offset="0.15" stop-color="#ffd75a" stop-opacity="0.162"/><stop offset="0.3" stop-color="#ffd75a" stop-opacity="0.122"/><stop offset="0.45" stop-color="#ffd75a" stop-opacity="0.079"/><stop offset="0.6" stop-color="#ffd75a" stop-opacity="0.043"/><stop offset="0.75" stop-color="#ffd75a" stop-opacity="0.018"/><stop offset="0.88" stop-color="#ffd75a" stop-opacity="0.005"/><stop offset="1" stop-color="#ffd75a" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/><stop offset="0.25" stop-color="#d8ecff" stop-opacity="0.35"/><stop offset="0.7" stop-color="#a9d2ff" stop-opacity="0.3"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.8"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe7ff" stop-opacity="0.5"/><stop offset="1" stop-color="#7fb6ef" stop-opacity="0.7"/></linearGradient>
+<radialGradient id="kr" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#e6f2ff" stop-opacity="0.9"/><stop offset="1" stop-color="#e6f2ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="ho" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#93582a"/><stop offset="1" stop-color="#3a1a08"/></linearGradient>
+<linearGradient id="me" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.5" stop-color="#c9962c"/><stop offset="1" stop-color="#7a5510"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 0 -20)">
+<ellipse cx="512" cy="900" rx="280" ry="28" fill="url(#sch)"/>
+<path d="M452 200H572V330Q700 380 700 560V780Q700 840 640 840H384Q324 840 324 780V560Q324 380 452 330Z" fill="url(#fl)"/>
+<clipPath id="fk"><path d="M452 200H572V330Q700 380 700 560V780Q700 840 640 840H384Q324 840 324 780V560Q324 380 452 330Z"/></clipPath>
+<g clip-path="url(#fk)"><ellipse cx="470" cy="760" rx="110" ry="50" fill="url(#kr)"/><ellipse cx="580" cy="770" rx="90" ry="40" fill="url(#kr)"/><ellipse cx="420" cy="700" rx="50" ry="40" fill="url(#kr)"/><ellipse cx="600" cy="690" rx="60" ry="46" fill="url(#kr)"/><ellipse cx="520" cy="640" rx="40" ry="50" fill="url(#kr)"/><ellipse cx="450" cy="520" rx="30" ry="36" fill="url(#kr)"/><path d="M560 482V518M542 500H578M548 488L572 512M548 512L572 488" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M420 592V628M402 610H438M408 598L432 622M408 622L432 598" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M630 582V618M612 600H648M618 588L642 612M618 612L642 588" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M452 200H572V330Q700 380 700 560V780Q700 840 640 840H384Q324 840 324 780V560Q324 380 452 330Z" fill="url(#gl)"/>
+<rect x="440" y="170" width="144" height="44" rx="10" fill="url(#me)"/>
+<path d="M300 840H724L760 892H264Z" fill="url(#ho)"/>
+<rect x="356" y="420" width="26" height="340" rx="13" fill="#ffffff" opacity=".5"/>
+</g>
+</svg>

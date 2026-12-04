@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Windmesser</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<rect x="490" y="330" width="44" height="520" rx="12"/>
+<path d="M512 330L322 270M512 330L702 270M512 330V180" stroke="currentColor" stroke-width="24" stroke-linecap="round"/>
+<path d="M262 270A60 60 0 1 0 382 270A60 60 0 1 0 262 270ZM642 270A60 60 0 1 0 762 270A60 60 0 1 0 642 270ZM452 180A60 60 0 1 0 572 180A60 60 0 1 0 452 180Z"/>
+<path d="M512 540H690L730 512L768 560L730 608L690 580H512ZM512 540H292L254 508V612L292 580H512Z"/>
+<rect x="400" y="836" width="224" height="44" rx="12"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Sturmglas</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path fill-rule="evenodd" d="M452 200H572V330Q700 380 700 560V780Q700 840 640 840H384Q324 840 324 780V560Q324 380 452 330ZM470 740H620Q640 740 640 760V790H384V760Q384 740 404 740ZM530 500A30 30 0 1 0 590 500A30 30 0 1 0 530 500Z"/>
+<rect x="440" y="170" width="144" height="44" rx="10"/>
+<path d="M300 850H724L760 900H264Z"/>
+</g>
+</svg>

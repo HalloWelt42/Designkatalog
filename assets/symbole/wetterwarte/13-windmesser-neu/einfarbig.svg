@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Windmesser neu</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<rect x="490" y="372" width="44" height="478" rx="10"/>
+<path d="M512 360L318 318M512 360L706 318M512 370V448M300 620H740" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+<path d="M234 318A66 66 0 1 0 366 318A66 66 0 1 0 234 318ZM658 318A66 66 0 1 0 790 318A66 66 0 1 0 658 318ZM442 476A70 70 0 1 0 582 476A70 70 0 1 0 442 476Z"/>
+<path d="M790 620L726 584L740 620L726 656ZM250 560L340 596V644L250 680L276 620ZM380 846H644L620 876H404Z"/>
+</g>
+</svg>

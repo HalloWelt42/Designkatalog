@@ -1,0 +1,36 @@
+{
+  "titel": "Wetterturm",
+  "beschreibung": "Die Warte selbst: ein schlanker Beobachtungsturm mit warm leuchtender Glaskanzel, auf dem Dach Radarkuppel und Windmesser.",
+  "set": "app-symbole-2026-12",
+  "nummer": 8,
+  "achsen": {
+    "app": [
+      "Wetterwarte"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

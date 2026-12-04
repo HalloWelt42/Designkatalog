@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Thermometer</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path fill-rule="evenodd" d="M512 170H512Q572 170 572 230V670Q572 730 512 730H512Q452 730 452 670V230Q452 170 512 170ZM402 770A110 110 0 1 0 622 770A110 110 0 1 0 402 770Z"/>
+<path d="M170 300A110 110 0 1 0 390 300A110 110 0 1 0 170 300Z"/>
+<path d="M760 580V700M708 610L812 670M708 670L812 610" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+</g>
+</svg>

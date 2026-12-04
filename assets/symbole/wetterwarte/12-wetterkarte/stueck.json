@@ -1,0 +1,36 @@
+{
+  "titel": "Wetterkarte",
+  "beschreibung": "Eine gefaltete Wetterkarte mit Land, Isobaren um Hoch und Tief und einer Kaltfront, darüber Sonne und Wolke: die Daten der Warte auf einen Blick.",
+  "set": "app-symbole-2026-12",
+  "nummer": 12,
+  "achsen": {
+    "app": [
+      "Wetterwarte"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Wetterturm</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M27 60L29 30H35L37 60Z" fill="#dbe0e8"/>
+<rect x="21" y="20" width="22" height="11" rx="2" fill="#ffd27a"/>
+<rect x="19" y="17" width="26" height="4" rx="1" fill="#3a4458"/>
+<path d="M26 17A6 6 0 0 1 38 17Z" fill="#eef1f5"/>
+<path d="M40 17V8M36 7L44 7" stroke="#dbe0e8" stroke-width="2"/>
+</svg>

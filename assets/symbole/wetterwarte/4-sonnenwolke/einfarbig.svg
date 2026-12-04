@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Sonne und Regen</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path fill-rule="evenodd" d="M220 360A170 170 0 1 1 560 360A170 170 0 1 1 220 360Z"/>
+<path d="M340.0 650.0A110.0 110.0 0 0 1 310.0 450.0A130.0 130.0 0 0 1 500.0 360.0A170.0 170.0 0 0 1 760.0 430.0A120.0 120.0 0 0 1 790.0 650.0Z" fill="currentColor"/>
+<path d="M420 720l-20 60M520 740l-20 60M620 720l-20 60" stroke="currentColor" stroke-width="28" stroke-linecap="round"/>
+</g>
+</svg>

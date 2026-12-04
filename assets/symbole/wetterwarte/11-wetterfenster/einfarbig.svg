@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Wetterfenster</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)">
+<path fill-rule="evenodd" d="M182 512A330 330 0 1 0 842 512A330 330 0 1 0 182 512ZM232 512A280 280 0 1 0 792 512A280 280 0 1 0 232 512Z"/>
+<path d="M497 240H527V784H497ZM240 497H784V527H240Z"/>
+<path d="M550 410A60 60 0 1 0 670 410A60 60 0 1 0 550 410Z"/>
+<path d="M240 650Q380 560 520 630T784 610V700Q600 660 420 690T240 720Z"/>
+</g>
+</svg>

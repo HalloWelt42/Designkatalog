@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Wetterhäuschen</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="46" cy="16" r="10" fill="#ffd75a"/>
+<path d="M12 24L32 16L52 24Z" fill="#e6ebf1"/>
+<rect x="14" y="23" width="36" height="26" rx="2" fill="#ffffff"/>
+<path d="M18 29H30M18 34H30M18 39H30M18 44H30M34 29H46M34 34H46M34 39H46M34 44H46" stroke="#9aa8ba" stroke-width="1.800"/>
+<path d="M18 49L16 60M46 49L48 60" stroke="#6b4a2a" stroke-width="3"/>
+</svg>

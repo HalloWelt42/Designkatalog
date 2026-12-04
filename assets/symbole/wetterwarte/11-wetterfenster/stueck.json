@@ -1,0 +1,36 @@
+{
+  "titel": "Wetterfenster",
+  "beschreibung": "Ein rundes Fenster im Messingrahmen mit Sprossenkreuz, dahinter grüne Hügel, Sonne und eine Wolke: der Blick hinaus aufs Wetter.",
+  "set": "app-symbole-2026-12",
+  "nummer": 11,
+  "achsen": {
+    "app": [
+      "Wetterwarte"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

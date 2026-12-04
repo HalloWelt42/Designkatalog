@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Sonne und Regen</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4a"/><stop offset="0.55" stop-color="#1d4b8f"/><stop offset="0.85" stop-color="#4a78b8"/><stop offset="1" stop-color="#d8925a"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="380" cy="320" r="560"><stop offset="0" stop-color="#ffd75a" stop-opacity="0.18"/><stop offset="0.15" stop-color="#ffd75a" stop-opacity="0.162"/><stop offset="0.3" stop-color="#ffd75a" stop-opacity="0.122"/><stop offset="0.45" stop-color="#ffd75a" stop-opacity="0.079"/><stop offset="0.6" stop-color="#ffd75a" stop-opacity="0.043"/><stop offset="0.75" stop-color="#ffd75a" stop-opacity="0.018"/><stop offset="0.88" stop-color="#ffd75a" stop-opacity="0.005"/><stop offset="1" stop-color="#ffd75a" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="so" cx="0.4" cy="0.35" r="0.7"><stop offset="0" stop-color="#fff6d0"/><stop offset="0.45" stop-color="#ffd75a"/><stop offset="0.85" stop-color="#f6a623"/><stop offset="1" stop-color="#c86f0a"/></radialGradient>
+<linearGradient id="wo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#e6f2ff"/><stop offset="0.75" stop-color="#a9d2ff"/><stop offset="1" stop-color="#5fa6f5"/></linearGradient>
+<linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fa6f5"/><stop offset="1" stop-color="#1a4f9e"/></linearGradient>
+<linearGradient id="re" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4ecff"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(0.8 0 0 0.8 86.4 94.4)">
+<circle cx="390" cy="360" r="170" fill="url(#so)"/>
+<path d="M340.0 650.0A110.0 110.0 0 0 1 310.0 450.0A130.0 130.0 0 0 1 500.0 360.0A170.0 170.0 0 0 1 760.0 430.0A120.0 120.0 0 0 1 790.0 650.0Z" fill="url(#wt)" transform="translate(0 14)" opacity=".7"/>
+<path d="M340.0 650.0A110.0 110.0 0 0 1 310.0 450.0A130.0 130.0 0 0 1 500.0 360.0A170.0 170.0 0 0 1 760.0 430.0A120.0 120.0 0 0 1 790.0 650.0Z" fill="url(#wo)"/>
+<path d="M420 700q-22 40 0 52q22-12 0-52z" fill="url(#re)"/><path d="M520 740q-22 40 0 52q22-12 0-52z" fill="url(#re)"/><path d="M620 700q-22 40 0 52q22-12 0-52z" fill="url(#re)"/><path d="M470 800q-22 40 0 52q22-12 0-52z" fill="url(#re)"/><path d="M570 820q-22 40 0 52q22-12 0-52z" fill="url(#re)"/>
+</g>
+</svg>

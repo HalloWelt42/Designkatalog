@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Wetterturm</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f4a"/><stop offset="0.55" stop-color="#1d4b8f"/><stop offset="0.85" stop-color="#4a78b8"/><stop offset="1" stop-color="#d8925a"/></linearGradient>
+<radialGradient id="gl" gradientUnits="userSpaceOnUse" cx="512" cy="300" r="560"><stop offset="0" stop-color="#ffd75a" stop-opacity="0.18"/><stop offset="0.15" stop-color="#ffd75a" stop-opacity="0.162"/><stop offset="0.3" stop-color="#ffd75a" stop-opacity="0.122"/><stop offset="0.45" stop-color="#ffd75a" stop-opacity="0.079"/><stop offset="0.6" stop-color="#ffd75a" stop-opacity="0.043"/><stop offset="0.75" stop-color="#ffd75a" stop-opacity="0.018"/><stop offset="0.88" stop-color="#ffd75a" stop-opacity="0.005"/><stop offset="1" stop-color="#ffd75a" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="sch" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000000" stop-opacity="0.8"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.72"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.544"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.352"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.192"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.08"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.022"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="tu" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f2f5f9"/><stop offset="0.5" stop-color="#c3ccd8"/><stop offset="1" stop-color="#7d8aa0"/></linearGradient>
+<linearGradient id="ka" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#ffd27a"/></linearGradient>
+<radialGradient id="ku" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="0.6" stop-color="#dde4ec"/><stop offset="1" stop-color="#8d99ab"/></radialGradient>
+<linearGradient id="da" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4458"/><stop offset="1" stop-color="#1a2030"/></linearGradient>
+<linearGradient id="bo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3346"/><stop offset="1" stop-color="#0e121b"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#g)"/>
+<rect width="1024" height="1024" fill="url(#gl)"/>
+<g transform="matrix(1 0 0 1 0 -10)">
+<ellipse cx="512" cy="884" rx="240" ry="28" fill="url(#sch)"/>
+<path d="M444 880L462 470H562L580 880Z" fill="url(#tu)"/>
+<path d="M452 640H572M448 760H576" stroke="#8d99ab" stroke-width="8"/>
+<rect x="490" y="780" width="44" height="100" rx="20" fill="url(#da)"/>
+<rect x="382" y="470" width="260" height="24" rx="6" fill="url(#da)"/>
+<rect x="398" y="350" width="228" height="124" rx="14" fill="url(#ka)"/>
+<path d="M455 350V474M512 350V474M569 350V474" stroke="#c3ccd8" stroke-width="8"/>
+<rect x="378" y="326" width="268" height="30" rx="8" fill="url(#da)"/>
+<path d="M440 326A72 72 0 0 1 584 326Z" fill="url(#ku)"/>
+<path d="M600 326V220M600 220L560 206M600 220L640 206M600 220V180" stroke="#dbe0e8" stroke-width="8" stroke-linecap="round"/>
+<circle cx="560" cy="206" r="16" fill="#eef1f5"/><circle cx="640" cy="206" r="16" fill="#eef1f5"/><circle cx="600" cy="178" r="14" fill="#eef1f5"/>
+<rect x="356" y="868" width="312" height="24" rx="8" fill="url(#bo)"/>
+</g>
+</svg>

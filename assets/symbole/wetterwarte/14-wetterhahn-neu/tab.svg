@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Wetterhahn neu</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2f4a7a"/><stop offset="1" stop-color="#070b14"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<defs><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="0.25" stop-color="#e8c169"/><stop offset="0.55" stop-color="#b98a2c"/><stop offset="0.8" stop-color="#e2b862"/><stop offset="1" stop-color="#7a5510"/></linearGradient></defs>
+<g transform="translate(-14 -14) scale(0.09)">
+<path d="M512 650V872" stroke="#c3c9d0" stroke-width="40"/>
+<path d="M290 650H750" stroke="#c3c9d0" stroke-width="30"/>
+<path d="M236 650L304 618L292 650L304 682ZM742 650L790 612H826L784 650L826 688H790ZM352 318L394 300Q402 268 432 266Q470 264 480 300Q488 340 502 380Q540 408 600 410L640 420Q662 470 630 512Q582 560 500 556Q420 550 400 482Q390 430 412 382Q404 352 396 334ZM598 420Q636 296 724 244Q702 330 692 382Q680 446 640 484ZM608 444Q680 356 770 356Q736 412 704 452Q672 492 630 502ZM618 474Q700 452 760 486Q704 528 636 524Z" fill="url(#m)"/>
+<path d="M492 552V640M536 552V640" stroke="#e8c169" stroke-width="30"/>
+<path d="M404 280Q392 250 414 244Q416 220 438 226Q448 202 466 218Q486 210 482 240Q490 258 476 274ZM398 332Q390 368 410 374Q428 364 416 332Z" fill="#e53935"/>
+</g>
+</svg>
