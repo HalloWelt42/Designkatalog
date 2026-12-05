@@ -1,0 +1,36 @@
+{
+  "titel": "Knotenkugel",
+  "beschreibung": "In der Mitte eine glühende Kugel aus Bernsteinglas in Messingfassung, von ihr laufen Leitungen mit wandernden Lichtpunkten zu vier Rechnern: die Leitstelle verteilt die Aufträge.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

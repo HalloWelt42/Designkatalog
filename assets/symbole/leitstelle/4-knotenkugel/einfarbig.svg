@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Knotenkugel</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path d="M512 490L246 250" stroke="currentColor" stroke-width="26" stroke-linecap="round"/><path d="M512 490L778 250" stroke="currentColor" stroke-width="26" stroke-linecap="round"/><path d="M512 490L246 730" stroke="currentColor" stroke-width="26" stroke-linecap="round"/><path d="M512 490L778 730" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+<rect x="162" y="188" width="168" height="124" rx="18"/><rect x="694" y="188" width="168" height="124" rx="18"/><rect x="162" y="668" width="168" height="124" rx="18"/><rect x="694" y="668" width="168" height="124" rx="18"/>
+<path fill-rule="evenodd" d="M342 490A170 170 0 1 0 682 490A170 170 0 1 0 342 490ZM362 490A150 150 0 1 0 662 490A150 150 0 1 0 362 490Z"/><circle cx="512" cy="490" r="128"/>
+</g>
+</svg>

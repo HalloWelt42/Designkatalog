@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Radarschirm</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#05080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="32" cy="32" r="28" fill="#cfd6dd"/><circle cx="32" cy="32" r="24" fill="#0c2016"/>
+<circle cx="32" cy="32" r="12" fill="none" stroke="#3fd46a" stroke-width="1.500" opacity=".6"/>
+<path d="M32 32L23 9A24 24 0 0 1 49 15Z" fill="#7dff9a" opacity=".45"/><path d="M32 32L49 15" stroke="#b8ffc8" stroke-width="2"/>
+<circle cx="40" cy="22" r="3.500" fill="#ffd27a"/><circle cx="24" cy="40" r="3" fill="#8ae6f5"/>
+</svg>

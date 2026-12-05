@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Funkmast</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#05080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M22 58L31 18M42 58L33 18M25 46H39M27 36H37M24 52L38 40M40 52L26 40" stroke="#cfd6dd" stroke-width="3" stroke-linecap="round"/>
+<path d="M22 6A12 12 0 0 0 22 24M42 6A12 12 0 0 1 42 24" fill="none" stroke="#f5a623" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M15 2A20 20 0 0 0 15 28M49 2A20 20 0 0 1 49 28" fill="none" stroke="#f5a623" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+<circle cx="32" cy="15" r="5" fill="#ffd27a"/>
+</svg>

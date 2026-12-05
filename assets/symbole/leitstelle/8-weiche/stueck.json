@@ -1,0 +1,36 @@
+{
+  "titel": "Weiche mit Aufträgen",
+  "beschreibung": "Ein Gleis von oben, das sich über Weichen in drei Wege teilt: goldene Auftragspakete fahren heran und werden auf drei Rechner verteilt, so wie die Leitstelle jeden Auftrag an seinen Platz bringt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 8,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Radarschirm</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)">
+<path fill-rule="evenodd" d="M186 500A326 326 0 1 0 838 500A326 326 0 1 0 186 500ZM246 500A266 266 0 1 0 778 500A266 266 0 1 0 246 500Z"/>
+<path fill-rule="evenodd" d="M332.44 500A179.56 179.56 0 1 0 691.56 500A179.56 179.56 0 1 0 332.44 500ZM340.44 500A171.56 171.56 0 1 0 683.56 500A171.56 171.56 0 1 0 340.44 500Z"/>
+<path d="M512 500L466 238A266 266 0 0 1 716 329Z"/>
+<circle cx="600" cy="380" r="22"/><circle cx="420" cy="560" r="22"/><circle cx="640" cy="590" r="22"/><circle cx="452" cy="410" r="22"/>
+</g>
+</svg>

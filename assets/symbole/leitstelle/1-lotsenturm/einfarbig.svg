@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Lotsenturm</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 71.44)">
+<path d="M452 430L432 820H592L572 430Z"/><rect x="396" y="812" width="232" height="26" rx="6"/>
+<path d="M376 404H648L626 440H398Z"/><path d="M340 400H684" stroke="currentColor" stroke-width="14" stroke-linecap="round"/>
+<path fill-rule="evenodd" d="M346 262H678L640 404H384ZM372 282L400 386H496V282ZM528 282V386H624L652 282Z"/>
+<path d="M326 238H698L678 264H346Z"/><rect x="430" y="210" width="164" height="28" rx="4"/>
+<path d="M512 210V136" stroke="currentColor" stroke-width="12"/><circle cx="512" cy="120" r="20"/>
+</g>
+</svg>

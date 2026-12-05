@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Stelltafel</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)">
+<path fill-rule="evenodd" d="M186 260H838V740H186ZM212 286V714H812V286Z"/>
+<path d="M250 500H420" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M420 500L500 380H700" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M420 500H700" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M470 500L540 620H700" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 500H420L500 380H700" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="380" r="24"/><circle cx="720" cy="500" r="24"/><circle cx="720" cy="620" r="24"/>
+</g>
+</svg>

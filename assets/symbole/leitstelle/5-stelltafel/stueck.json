@@ -1,0 +1,36 @@
+{
+  "titel": "Stelltafel",
+  "beschreibung": "Eine Stelltafel im Messingrahmen mit Gleisbild wie im Stellwerk: ein Gleis kommt an, zwei Weichen verteilen auf drei Ziele; der gestellte Fahrweg leuchtet in Bernstein, das Signal am Ziel zeigt Grün.",
+  "set": "app-symbole-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

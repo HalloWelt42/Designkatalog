@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Hebelbank</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 61.68)">
+<g transform="rotate(0 292 660)"><rect x="279" y="260" width="26" height="400" rx="10" fill="currentColor"/><rect x="262" y="220" width="60" height="70" rx="14" fill="currentColor"/></g><g transform="rotate(0 402 660)"><rect x="389" y="260" width="26" height="400" rx="10" fill="currentColor"/><rect x="372" y="220" width="60" height="70" rx="14" fill="currentColor"/></g><g transform="rotate(-24 512 660)"><rect x="499" y="260" width="26" height="400" rx="10" fill="currentColor"/><rect x="482" y="220" width="60" height="70" rx="14" fill="currentColor"/></g><g transform="rotate(0 622 660)"><rect x="609" y="260" width="26" height="400" rx="10" fill="currentColor"/><rect x="592" y="220" width="60" height="70" rx="14" fill="currentColor"/></g><g transform="rotate(0 732 660)"><rect x="719" y="260" width="26" height="400" rx="10" fill="currentColor"/><rect x="702" y="220" width="60" height="70" rx="14" fill="currentColor"/></g>
+<rect x="196" y="640" width="632" height="160" rx="20"/>
+</g>
+</svg>

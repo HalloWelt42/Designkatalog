@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Weiche mit Aufträgen</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path d="M512 860V560C512 470 300 440 260 300" fill="none" stroke="currentColor" stroke-width="40"/><path d="M512 860V300" fill="none" stroke="currentColor" stroke-width="40"/><path d="M512 860V560C512 470 724 440 764 300" fill="none" stroke="currentColor" stroke-width="40"/>
+<rect x="176" y="174" width="168" height="112" rx="18"/><rect x="428" y="174" width="168" height="112" rx="18"/><rect x="680" y="174" width="168" height="112" rx="18"/>
+<rect x="472" y="700" width="80" height="80" rx="12" stroke="#000" stroke-width="0"/>
+</g>
+</svg>

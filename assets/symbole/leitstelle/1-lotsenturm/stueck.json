@@ -1,0 +1,36 @@
+{
+  "titel": "Lotsenturm",
+  "beschreibung": "Ein Lotsenturm wie am Flughafen: schlanker Schaft mit erleuchteten Fenstern, oben die gläserne Kanzel im warmen Bernsteinlicht, darüber das rote Warnlicht; von hier wird jeder Auftrag gelenkt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

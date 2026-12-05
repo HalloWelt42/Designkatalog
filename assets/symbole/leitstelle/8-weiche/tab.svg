@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Weiche mit Aufträgen</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#05080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M32 62V40C32 32 14 30 12 18M32 62V18M32 40C32 32 50 30 52 18" fill="none" stroke="#cfd6dd" stroke-width="4"/>
+<g fill="#cfd6dd"><rect x="4" y="4" width="16" height="12" rx="2"/><rect x="24" y="4" width="16" height="12" rx="2"/><rect x="44" y="4" width="16" height="12" rx="2"/></g>
+<rect x="27" y="45" width="10" height="10" rx="2" fill="#f5a623"/><rect x="40" y="24" width="9" height="9" rx="2" fill="#f5a623"/>
+</svg>

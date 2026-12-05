@@ -1,0 +1,48 @@
+{
+  "titel": "Funkmast",
+  "beschreibung": "Ein Gittermast aus Stahl auf dunklem Sockel, oben eine Signallampe in Bernstein, die nach beiden Seiten Wellen aussendet: das alte Zeichen der Leitstelle, plastisch und leuchtend.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Freigestellt",
+      "datei": "freigestellt.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

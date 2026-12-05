@@ -1,0 +1,36 @@
+{
+  "titel": "Lichtsignal",
+  "beschreibung": "Ein Lichtsignal am Stahlmast mit dunklem Schirm und Blenden: oben leuchtet Grün, Bernstein und Rot ruhen; die Leitstelle gibt die Fahrt frei.",
+  "set": "app-symbole-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

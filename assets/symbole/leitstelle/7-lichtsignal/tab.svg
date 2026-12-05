@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Lichtsignal</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#05080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="29" y="44" width="6" height="18" fill="#cfd6dd"/>
+<rect x="18" y="2" width="28" height="44" rx="6" fill="#2a3442"/>
+<circle cx="32" cy="12" r="6.500" fill="#5ee87a"/><circle cx="32" cy="25" r="5.500" fill="#6e4204"/><circle cx="32" cy="37" r="5.500" fill="#6a1208"/>
+</svg>

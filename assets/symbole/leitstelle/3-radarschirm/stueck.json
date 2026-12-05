@@ -1,0 +1,36 @@
+{
+  "titel": "Radarschirm",
+  "beschreibung": "Ein runder Radarschirm hinter Glas in einer verschraubten Stahlfassung: der grüne Zeiger streicht über das Feld, Ziele leuchten in Bernstein, Cyan und Grün, jedes ein Auftrag auf seinem Rechner.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "Leitstelle"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

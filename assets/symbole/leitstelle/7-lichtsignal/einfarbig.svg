@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Lichtsignal</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<rect x="490" y="590" width="44" height="250" rx="8"/><rect x="440" y="826" width="144" height="24" rx="6"/>
+<path fill-rule="evenodd" d="M404 190H620A40 40 0 0 1 660 230V560A40 40 0 0 1 620 600H404A40 40 0 0 1 364 560V230A40 40 0 0 1 404 190ZM462 280A50 50 0 1 0 562 280A50 50 0 1 0 462 280ZM462 395A50 50 0 1 0 562 395A50 50 0 1 0 462 395ZM462 510A50 50 0 1 0 562 510A50 50 0 1 0 462 510Z"/>
+<circle cx="512" cy="280" r="36"/>
+</g>
+</svg>
