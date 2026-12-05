@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Sofortbild mit Schlüssel</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 61.68)">
+<g transform="rotate(-6 466 446)"><path fill-rule="evenodd" d="M246 186H686V706H246ZM281 221V590H651V221Z"/>
+<path d="M281 480L380 360L460 440L540 380L651 470V590H281Z"/></g>
+<g transform="translate(676 640) rotate(-32)"><path fill-rule="evenodd" d="M-452 0A82 82 0 1 0 -288 0A82 82 0 1 0 -452 0ZM-410 0A40 40 0 1 0 -330 0A40 40 0 1 0 -410 0Z" fill="currentColor"/><rect x="-300" y="-18" width="300" height="36" rx="10" fill="currentColor"/><rect x="-312" y="-30" width="24" height="60" rx="8" fill="currentColor"/><path d="M0 -18H70V0H50V24H34V0H22V34H6V0H0Z" transform="translate(-60 18)" fill="currentColor"/></g>
+</g>
+</svg>

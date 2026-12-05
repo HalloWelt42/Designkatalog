@@ -1,0 +1,36 @@
+{
+  "titel": "Sofortbild mit Schlüssel",
+  "beschreibung": "Ein Sofortbild mit Landschaft, quer darüber ein alter Schlüssel aus Messing: der Schlüssel zur eigenen Bildersammlung.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "ImageVault"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

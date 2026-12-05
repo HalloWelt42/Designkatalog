@@ -1,0 +1,36 @@
+{
+  "titel": "Tresortür mit Bildfenster",
+  "beschreibung": "Eine runde Tresortür aus gebürstetem Stahl mit Riegeln und Bolzen; in der Mitte ein Fenster mit Messingrahmen, durch das ein Landschaftsbild leuchtet.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "ImageVault"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

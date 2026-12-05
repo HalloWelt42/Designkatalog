@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Fotos mit Siegel</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)">
+<g transform="rotate(-14 396 470)"><path fill-rule="evenodd" d="M206 250H586V690H206ZM236 280V590H556V280Z"/></g>
+<path fill-rule="evenodd" d="M312 210H712V680H312ZM344 242V576H680V242Z"/>
+<path d="M344 470L440 360L520 440L590 390L680 470V576H344Z"/>
+<path fill-rule="evenodd" d="M572 650A118 118 0 1 0 808 650A118 118 0 1 0 572 650ZM617.2 650A72.8 72.8 0 1 0 762.8 650A72.8 72.8 0 1 0 617.2 650Z"/>
+<path d="M654 650L682 678L730 624" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

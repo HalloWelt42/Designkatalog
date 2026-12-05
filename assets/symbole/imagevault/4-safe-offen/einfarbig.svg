@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Offener Safe</title>
+<g transform="matrix(0.88 0 0 0.88 41.44 61.44)">
+<path fill-rule="evenodd" d="M196 236H676V756H196ZM236 276V716H636V276Z"/>
+<path d="M676 236L846 196V796L676 756Z"/>
+<rect x="266" y="326" width="150" height="200"/><rect x="426" y="316" width="170" height="216"/><rect x="286" y="566" width="300" height="140"/>
+</g>
+</svg>

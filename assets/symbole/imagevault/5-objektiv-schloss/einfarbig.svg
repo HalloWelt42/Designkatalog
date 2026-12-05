@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Objektiv als Zahlenschloss</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 81.68)">
+<path fill-rule="evenodd" d="M176 500A336 336 0 1 0 848 500A336 336 0 1 0 176 500ZM242 500A270 270 0 1 0 782 500A270 270 0 1 0 242 500Z"/>
+<path fill-rule="evenodd" d="M257 500A255 255 0 1 0 767 500A255 255 0 1 0 257 500ZM298 500A214 214 0 1 0 726 500A214 214 0 1 0 298 500Z"/>
+<path fill-rule="evenodd" d="M316 500A196 196 0 1 0 708 500A196 196 0 1 0 316 500ZM422 500A90 90 0 1 0 602 500A90 90 0 1 0 422 500Z"/>
+<path d="M512 148L486 100H538Z"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Offener Safe</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1e4a5a"/><stop offset="1" stop-color="#04080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="5" y="10" width="40" height="44" rx="4" fill="#aab4be"/><rect x="9" y="14" width="32" height="36" rx="1" fill="#16222c"/>
+<rect x="13" y="18" width="24" height="18" fill="#6fb0ea"/><circle cx="30.28" cy="23.40" r="2.34" fill="#ffd36a"/><path d="M13.00 31.50L20.20 24.84L25.48 28.80L29.80 26.10L37.00 30.96V36H13Z" fill="#3f7a5a"/>
+<path d="M45 10L59 7V57L45 54Z" fill="#d9dfe5"/><circle cx="52" cy="32" r="4" fill="#d9a83c"/>
+</svg>

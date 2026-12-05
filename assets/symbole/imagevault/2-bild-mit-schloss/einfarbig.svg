@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Bild mit Schloss</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 51.44)">
+<path fill-rule="evenodd" d="M222 214H802V654H222ZM266 258V610H758V258Z"/>
+<path d="M266 490L422 384L522 474L602 414L758 510V610H266Z"/>
+<circle cx="639.5999999999999" cy="354" r="34"/>
+<path d="M450 680V620A62 62 0 0 1 574 620V680" fill="none" stroke="currentColor" stroke-width="30"/>
+<path fill-rule="evenodd" d="M412 670H612V830H412ZM503 720H521V788H503Z"/>
+</g>
+</svg>

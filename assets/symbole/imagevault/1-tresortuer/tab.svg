@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Tresortür mit Bildfenster</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1e4a5a"/><stop offset="1" stop-color="#04080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="32" cy="32" r="27" fill="#aab4be"/><circle cx="32" cy="32" r="23" fill="#d9dfe5"/>
+<circle cx="32" cy="32" r="14" fill="#d9a83c"/>
+<defs><clipPath id="tf"><circle cx="32" cy="32" r="11"/></clipPath></defs><g clip-path="url(#tf)"><rect x="21" y="21" width="22" height="22" fill="#6fb0ea"/><circle cx="36.84" cy="27.60" r="2.86" fill="#ffd36a"/><path d="M21.00 37.50L27.60 29.36L32.44 34.20L36.40 30.90L43.00 36.84V43H21Z" fill="#3f7a5a"/></g>
+</svg>

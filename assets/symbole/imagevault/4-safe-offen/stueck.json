@@ -1,0 +1,36 @@
+{
+  "titel": "Offener Safe",
+  "beschreibung": "Ein Safe aus Stahl, die schwere Tür mit Messingrad steht offen; innen im warmen Licht stehen und liegen gerahmte Abzüge.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "ImageVault"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

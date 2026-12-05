@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Fotos mit Siegel</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1e4a5a"/><stop offset="1" stop-color="#04080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="6" y="10" width="40" height="44" rx="2" fill="#e6e9ee" transform="rotate(-10 26 32)"/>
+<rect x="12" y="7" width="40" height="46" rx="2" fill="#ffffff"/><rect x="15" y="10" width="34" height="30" fill="#6fb0ea"/><circle cx="39.48" cy="19.00" r="3.90" fill="#ffd36a"/><path d="M15.00 32.50L25.20 21.40L32.68 28.00L38.80 23.50L49.00 31.60V40H15Z" fill="#3f7a5a"/>
+<path d="M40 50L37 62L43 58L46 62L48 50Z" fill="#b8202e"/>
+<circle cx="45" cy="45" r="10" fill="#e8b94c"/><circle cx="45" cy="45" r="6.500" fill="#d9a83c"/>
+</svg>

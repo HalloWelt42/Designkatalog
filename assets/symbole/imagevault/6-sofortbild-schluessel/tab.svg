@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Sofortbild mit Schlüssel</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1e4a5a"/><stop offset="1" stop-color="#04080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="9" y="5" width="38" height="46" rx="2" fill="#ffffff" transform="rotate(-6 28 28)"/>
+<g transform="rotate(-6 28 28)"><rect x="12" y="8" width="32" height="30" fill="#6fb0ea"/><circle cx="35.04" cy="17.00" r="3.90" fill="#ffd36a"/><path d="M12.00 30.50L21.60 19.40L28.64 26.00L34.40 21.50L44.00 29.60V38H12Z" fill="#3f7a5a"/></g>
+<g transform="translate(50 50) rotate(-35)"><circle cx="-22" cy="0" r="7" fill="none" stroke="#e8b94c" stroke-width="4"/><rect x="-16" y="-2" width="20" height="4" fill="#e8b94c"/><rect x="-2" y="2" width="5" height="5" fill="#e8b94c"/></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Bild mit Schloss</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#1e4a5a"/><stop offset="1" stop-color="#04080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="6" y="9" width="52" height="38" rx="2" fill="#d9a83c"/>
+<rect x="11" y="14" width="42" height="28" fill="#6fb0ea"/><circle cx="41.24" cy="22.40" r="3.64" fill="#ffd36a"/><path d="M11.00 35.00L23.60 24.64L32.84 30.80L40.40 26.60L53.00 34.16V42H11Z" fill="#3f7a5a"/>
+<path d="M26 47V42A6 6 0 0 1 38 42V47" fill="none" stroke="#cfd6dd" stroke-width="3"/>
+<rect x="22" y="45" width="20" height="15" rx="3" fill="#e8b94c"/><circle cx="32" cy="51" r="2.200" fill="#3a2a10"/>
+</svg>
