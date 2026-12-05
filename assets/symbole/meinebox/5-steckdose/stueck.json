@@ -1,0 +1,40 @@
+{
+  "titel": "Steckdose",
+  "beschreibung": "Das Gerät mit einem schaltbaren Zwischenstecker: Netz und Smart Home, beides steuert MeineBox. Der orange Ring zeigt an.",
+  "set": "app-symbole-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "MeineBox"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    }
+  ]
+}

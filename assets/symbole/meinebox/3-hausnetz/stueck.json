@@ -1,0 +1,36 @@
+{
+  "titel": "Hausnetz",
+  "beschreibung": "Das Gerät als Mitte: drei Geräte im Haus hängen an ihm. Nimmt die drei Knoten des bisherigen Zeichens auf und stellt die Box darunter.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "MeineBox"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

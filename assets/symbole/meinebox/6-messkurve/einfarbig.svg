@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Messkurve</title>
+<g transform="matrix(0.84 0 0 0.84 81.92 81.92)"><path d="M192.0 680.3L236.8 499.2H787.2L832.0 680.3Z"/><path fill-rule="evenodd" d="M192.0 696.6H832.0V767.4Q832.0 800.0 799.4 800.0H224.6Q192.0 800.0 192.0 767.4ZM249.6 736.9h38.4v19.6h-38.4ZM294.4 736.9h38.4v19.6h-38.4ZM339.2 736.9h38.4v19.6h-38.4ZM384.0 736.9h38.4v19.6h-38.4Z"/><path d="M200 470L300 400L390 440L480 330L570 380L660 270L760 300L830 220" fill="none" stroke="currentColor" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><circle cx="830" cy="220" r="40"/></g>
+</svg>
