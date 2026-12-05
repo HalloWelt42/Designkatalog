@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Esse</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#33414a"/><stop offset="1" stop-color="#0c0e12"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M14 48C14 30 24 22 32 6C40 22 50 30 50 48Z" fill="#f26b1d"/>
+<path d="M20 48C20 36 27 30 32 20C37 30 44 36 44 48Z" fill="#ffb43a"/>
+<path d="M24 30L31 36L24 42M33 44H41" fill="none" stroke="#fffbe8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 48H56L52 58H12Z" fill="#9aa4ae"/>
+</svg>

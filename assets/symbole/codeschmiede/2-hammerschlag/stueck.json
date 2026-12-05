@@ -1,0 +1,36 @@
+{
+  "titel": "Hammerschlag",
+  "beschreibung": "Der Schmiedehammer mit Eschenstiel schlägt auf den glühenden Code am Amboss, ein Funkenregen spritzt nach oben: Programmieren als Handwerk in Bewegung.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Codeschmiede"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

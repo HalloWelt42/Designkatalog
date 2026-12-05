@@ -1,0 +1,36 @@
+{
+  "titel": "Hammer mit Code",
+  "beschreibung": "Der Hammer aus der Kopfleiste, nun groß und plastisch mit blankem Stahlkopf und Eschenstiel, im Kopf leuchtet das Codezeichen in Türkis, Funken in derselben Farbe.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "Codeschmiede"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

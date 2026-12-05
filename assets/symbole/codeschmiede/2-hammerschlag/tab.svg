@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Hammerschlag</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#33414a"/><stop offset="1" stop-color="#0c0e12"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M10 44H50L48 50H38V56H20V50H16C10 50 7 48 5 46Z" fill="#9aa4ae"/>
+<path d="M18 26L12 33L18 40M30 26L36 33L30 40M26 24L22 42" fill="none" stroke="#ffb43a" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="rotate(-35 46 22)"><rect x="43" y="22" width="6" height="30" rx="3" fill="#b07a44"/><rect x="36" y="14" width="22" height="10" rx="2" fill="#cfd6dd"/></g>
+</svg>

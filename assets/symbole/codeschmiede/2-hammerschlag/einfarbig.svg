@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Hammerschlag</title>
+<g transform="matrix(0.88 0 0 0.88 61.44 61.44)"><path d="M770 556H380C330 556 280 562 228 578C284 596 336 612 378 630C418 642 448 656 462 680V716C436 730 398 742 378 772H800C782 742 750 730 724 716V680C744 656 760 640 770 616Z" fill="currentColor"/><path d="M372.8 424.0L320.8 476.0L372.8 528.0M487.2 424.0L539.2 476.0L487.2 528.0M451.8 416.2L408.2 535.8" fill="none" stroke="currentColor" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(640 380) rotate(-35) scale(1.0)"><rect x="-22" y="30" width="44" height="380" rx="20" fill="currentColor"/><path d="M-110 -48H96L118 -36V36L96 48H-110Z" fill="currentColor"/></g></g>
+</svg>

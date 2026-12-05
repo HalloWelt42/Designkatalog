@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Glühender Barren</title>
+<g transform="matrix(0.82 0 0 0.82 92.16 92.16)"><g transform="translate(430 440) rotate(15)" fill="currentColor"><rect x="-190" y="-62" width="380" height="124" rx="24"/></g><g transform="translate(430 440) rotate(15)"><g transform="translate(150 0) rotate(-90) scale(0.9)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M-74 -60Q-80 -10 -10 30L-24 400" stroke-width="26"/><path d="M74 -60Q80 -10 10 30L24 400" stroke-width="26"/><circle cx="0" cy="30" r="16" fill="currentColor" stroke-width="0"/></g></g></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Glühender Barren</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#33414a"/><stop offset="1" stop-color="#0c0e12"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<g transform="rotate(15 26 30)"><rect x="4" y="20" width="40" height="20" rx="4" fill="#ffb43a"/>
+<path d="M16 25L11 30L16 35M30 25L35 30L30 35M25 23L21 37" fill="none" stroke="#a8300c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38 16L46 28L62 28M38 44L46 32L62 32" fill="none" stroke="#9aa4ae" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

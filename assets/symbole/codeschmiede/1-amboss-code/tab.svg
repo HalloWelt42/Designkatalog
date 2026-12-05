@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Amboss mit Code</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#33414a"/><stop offset="1" stop-color="#0c0e12"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M14 40H52L50 46H40V52H46V56H18V52H24V46H18C12 46 8 44 6 42Z" fill="#9aa4ae"/>
+<path d="M22 14L14 24L22 34M42 14L50 24L42 34M35 12L29 36" fill="none" stroke="#ffb43a" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
