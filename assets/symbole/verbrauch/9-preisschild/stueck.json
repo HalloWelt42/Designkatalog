@@ -1,0 +1,36 @@
+{
+  "titel": "Heizkörper mit Preisschild",
+  "beschreibung": "Ein glühender Heizkörper, am Ventil hängt an einer dünnen Schnur ein Preisschild mit Euro-Zeichen, darunter ein Tropfen: es geht ums Geld, das Wärme kostet.",
+  "set": "app-symbole-2026-12",
+  "nummer": 9,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

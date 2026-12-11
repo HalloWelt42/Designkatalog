@@ -1,0 +1,36 @@
+{
+  "titel": "Glühender Heizkörper",
+  "beschreibung": "Der Heizkörper groß und frontal mit sechs glühenden Rippen, dahinter ein warmer Schein, oben drei Wärmewellen, am Ventil ein Tropfen. Kräftig, auch klein gut lesbar.",
+  "set": "app-symbole-2026-12",
+  "nummer": 8,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "titel": "Warm und kalt",
+  "beschreibung": "Eine Scheibe im Stahlring, durch eine Welle geteilt: oben warme Glut mit heller Flamme, unten kühles Wasser mit hellem Tropfen. Ein ruhiges, klares Zeichen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

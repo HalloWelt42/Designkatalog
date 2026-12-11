@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Heizgroschen</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<circle cx="28" cy="30" r="20" fill="#e8b94c"/>
+<circle cx="28" cy="30" r="15" fill="none" stroke="#9a6a12" stroke-width="2"/>
+<path d="M28 42C21 42 20 35 23 31C24 33 25 33 26 32C25 27 28 22 30 19C31 24 34 27 34 32C34 38 32 42 28 42Z" fill="#9a6a12"/>
+<path d="M48 34C50 39 56 43 56 49A8 8 0 0 1 40 49C40 43 46 39 48 34Z" fill="#4fb0f2"/>
+</svg>

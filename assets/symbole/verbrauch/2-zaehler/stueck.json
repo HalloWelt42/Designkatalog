@@ -1,0 +1,36 @@
+{
+  "titel": "Zähler",
+  "beschreibung": "Ein runder Zähler im Stahlring: die Skala läuft von warmem Korall in kühles Blau, der Zeiger steht, darunter das Zählwerk. Flamme und Tropfen sitzen klein im Zifferblatt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

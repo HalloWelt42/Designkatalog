@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Glühender Heizkörper</title>
+<g transform="matrix(0.8 0 0 0.8 92.4 132.4)"><rect x="196" y="330" width="86" height="460" rx="43"/><rect x="298" y="330" width="86" height="460" rx="43"/><rect x="400" y="330" width="86" height="460" rx="43"/><rect x="502" y="330" width="86" height="460" rx="43"/><rect x="604" y="330" width="86" height="460" rx="43"/><rect x="706" y="330" width="86" height="460" rx="43"/><path d="M316 290C282 250 350 210 316 170C282 130 350 90 316 60" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M494.0 290C460.0 250 528.0 210 494.0 170C460.0 130 528.0 90 494.0 60" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M672 290C638 250 706 210 672 170C638 130 706 90 672 60" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/></g>
+</svg>

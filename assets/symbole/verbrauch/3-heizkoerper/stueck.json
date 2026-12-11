@@ -1,0 +1,36 @@
+{
+  "titel": "Heizkörper",
+  "beschreibung": "Ein glühender Rippenheizkörper mit Stahlrohren, darüber steigen drei Wärmewellen. Am Ventil hängt ein blauer Tropfen für das Warmwasser.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

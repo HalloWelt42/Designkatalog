@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Heizkörper</title>
+<g transform="matrix(0.86 0 0 0.86 51.68 101.68)"><rect x="236" y="400" width="84" height="360" rx="42.0"/><rect x="342" y="400" width="84" height="360" rx="42.0"/><rect x="448" y="400" width="84" height="360" rx="42.0"/><rect x="554" y="400" width="84" height="360" rx="42.0"/><rect x="660" y="400" width="84" height="360" rx="42.0"/><path d="M326 340C292 300 360 260 326 220" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M490.0 340C456.0 300 524.0 260 490.0 220" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M654 340C620 300 688 260 654 220" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round"/><path d="M822.0 720.0C835.9 744.2 861.6 772.6 861.6 790.4A39.6 39.6 0 0 1 782.4 790.4C782.4 772.6 808.1 744.2 822.0 720.0Z" fill="currentColor"/></g>
+</svg>

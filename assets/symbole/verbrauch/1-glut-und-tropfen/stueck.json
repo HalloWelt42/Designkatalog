@@ -1,0 +1,36 @@
+{
+  "titel": "Glut und Tropfen",
+  "beschreibung": "Eine Flamme in Korall und ein Wassertropfen in Himmelblau stehen nebeneinander auf dunklem Grund, jedes mit eigenem Schein: Heizung und Warmwasser, auf einen Blick.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

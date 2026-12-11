@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Zähler</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M12 42A21 21 0 0 1 32 16" fill="none" stroke="#ff7a4a" stroke-width="7" stroke-linecap="round"/>
+<path d="M32 16A21 21 0 0 1 52 42" fill="none" stroke="#4fb0f2" stroke-width="7" stroke-linecap="round"/>
+<path d="M32 40L44 26" stroke="#f4f7fa" stroke-width="5" stroke-linecap="round"/>
+<circle cx="32" cy="40" r="5" fill="#f4f7fa"/>
+<rect x="20" y="49" width="24" height="8" rx="2" fill="#cfd6dd"/>
+</svg>

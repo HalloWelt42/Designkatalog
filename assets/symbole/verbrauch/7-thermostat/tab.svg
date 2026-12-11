@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Heizkörper mit Thermostat</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="8" y="22" width="6" height="32" rx="3" fill="#f1eee9"/><rect x="9" y="34" width="4" height="16" rx="2" fill="#ff7a4a"/><rect x="16" y="22" width="6" height="32" rx="3" fill="#f1eee9"/><rect x="17" y="34" width="4" height="16" rx="2" fill="#ff7a4a"/><rect x="24" y="22" width="6" height="32" rx="3" fill="#f1eee9"/><rect x="25" y="34" width="4" height="16" rx="2" fill="#ff7a4a"/><rect x="32" y="22" width="6" height="32" rx="3" fill="#f1eee9"/><rect x="33" y="34" width="4" height="16" rx="2" fill="#ff7a4a"/><rect x="40" y="22" width="6" height="32" rx="3" fill="#f1eee9"/><rect x="41" y="34" width="4" height="16" rx="2" fill="#ff7a4a"/>
+<rect x="48" y="14" width="9" height="16" rx="4" fill="#f1eee9"/>
+<path d="M52 40C53 44 57 47 57 50A5 5 0 0 1 47 50C47 47 51 44 52 40Z" fill="#4fb0f2"/>
+<path d="M14 16C12 13 16 10 14 6M26 16C24 13 28 10 26 6M38 16C36 13 40 10 38 6" fill="none" stroke="#ff7a4a" stroke-width="2.500" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Warm und kalt</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<clipPath id="tk"><circle cx="32" cy="32" r="24"/></clipPath>
+<g clip-path="url(#tk)"><rect width="64" height="64" fill="#4fb0f2"/><path d="M8 34C16 26 24 26 32 33C40 40 48 40 56 32V0H8Z" fill="#ff7a4a"/></g>
+</svg>

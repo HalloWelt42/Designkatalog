@@ -1,0 +1,36 @@
+{
+  "titel": "Heizkörper mit Thermostat",
+  "beschreibung": "Ein weiß lackierter Rippenheizkörper wie in der Wohnung, innen glühen die Rippen in Korall, rechts der Thermostatkopf, darunter ein blauer Tropfen; darüber steigt Wärme.",
+  "set": "app-symbole-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

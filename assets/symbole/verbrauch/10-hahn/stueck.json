@@ -1,0 +1,40 @@
+{
+  "titel": "Heizkörper und Hahn",
+  "beschreibung": "Links ein glühender Heizkörper mit Wärmewellen, rechts ein Warmwasserhahn mit rotem Griff, aus dem ein blauer Tropfen fällt: Heizung und Warmwasser, beide Kosten in einem Bild.",
+  "set": "app-symbole-2026-12",
+  "nummer": 10,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    }
+  ]
+}

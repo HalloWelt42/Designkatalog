@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Zähler</title>
+<g transform="matrix(0.86 0 0 0.86 71.68 71.68)">
+<path d="M267.8 661.0A282 282 0 0 1 756.2 661.0" fill="none" stroke="currentColor" stroke-width="44" stroke-linecap="round"/>
+<path d="M512 520L615.5 307.9" stroke="currentColor" stroke-width="30" stroke-linecap="round"/>
+<circle cx="512" cy="520" r="48"/>
+<rect x="378" y="640" width="268" height="90" rx="16"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Glühender Heizkörper</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="7.0" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/><rect x="15.5" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/><rect x="24.0" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/><rect x="32.5" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/><rect x="41.0" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/><rect x="49.5" y="18" width="7" height="38" rx="3.500" fill="#ff7a4a"/>
+<path d="M18 14C16 11 20 8 18 4M32 14C30 11 34 8 32 4M46 14C44 11 48 8 46 4" fill="none" stroke="#ffb08f" stroke-width="2.500" stroke-linecap="round"/>
+</svg>

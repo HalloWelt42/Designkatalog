@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Heizkörper mit Preisschild</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#2c3a4e"/><stop offset="1" stop-color="#06080d"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="7" y="20" width="5" height="32" rx="2.500" fill="#ff7a4a"/><rect x="14" y="20" width="5" height="32" rx="2.500" fill="#ff7a4a"/><rect x="21" y="20" width="5" height="32" rx="2.500" fill="#ff7a4a"/><rect x="28" y="20" width="5" height="32" rx="2.500" fill="#ff7a4a"/><rect x="35" y="20" width="5" height="32" rx="2.500" fill="#ff7a4a"/>
+<path d="M42 30L47 26H58V48H47L42 44Z" fill="#f4ead2"/>
+<path d="M55 33A5 5 0 1 0 55 41M47 36H53M47 39H52" fill="none" stroke="#d9542b" stroke-width="2" stroke-linecap="round"/>
+</svg>

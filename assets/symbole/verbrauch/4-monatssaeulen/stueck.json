@@ -1,0 +1,36 @@
+{
+  "titel": "Monatssäulen",
+  "beschreibung": "Eine dunkle Tafel mit sechs Säulen wie im Diagramm der App: Heizung in Korall, oben ein Stück Warmwasser in Blau, im Winter hoch, im Sommer flach, darüber gestrichelt das Vorjahr.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "Verbrauch"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}
