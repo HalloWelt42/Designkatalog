@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Schatzkästchen</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<path fill-rule="evenodd" d="M262 160H762Q794 160 800 192L822 470H202L224 192Q230 160 262 160ZM284 196H740Q760 196 764 216L782 456H242L260 216Q264 196 284 196Z"/>
+<path d="M512.0 260.0L554.3 351.8L654.7 363.6L580.5 432.2L600.2 531.4L512.0 482.0L423.8 531.4L443.5 432.2L369.3 363.6L469.7 351.8Z" stroke="currentColor" stroke-width="26" stroke-linejoin="round"/>
+<path fill-rule="evenodd" d="M168 560H856L830 812Q828 842 798 842H226Q196 842 194 812ZM472 600H552V660Q552 684 512 696Q472 684 472 660Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Karteikasten</title>
+<g transform="matrix(0.94 0 0 0.94 30.72 30.72)">
+<path d="M296 232H446Q466 232 470 252L476 300H266L272 252Q276 232 296 232Z" opacity=".6"/>
+<path d="M636 304H786Q806 304 810 324L816 372H606L612 324Q616 304 636 304Z" opacity=".85"/>
+<rect x="250" y="296" width="524" height="220" rx="16"/>
+<path fill-rule="evenodd" d="M196 540H828L806 828Q803 850 780 850H244Q221 850 218 828ZM512.0 594.0L539.1 652.7L603.3 660.3L555.8 704.2L568.4 767.7L512.0 736.1L455.6 767.7L468.2 704.2L420.7 660.3L484.9 652.7Z"/>
+</g>
+</svg>

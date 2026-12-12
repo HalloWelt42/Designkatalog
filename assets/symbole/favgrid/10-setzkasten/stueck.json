@@ -1,0 +1,36 @@
+{
+  "titel": "Setzkasten",
+  "beschreibung": "Ein Setzkasten aus warmem Holz mit neun Fächern auf leuchtendem Violett. In jedem Fach liegt eine Kachel aus farbigem Glas wie ein gesammelter Schatz, in der Mitte strahlt der goldene Stern.",
+  "set": "app-symbole-2026-12",
+  "nummer": 10,
+  "achsen": {
+    "app": [
+      "FavGrid"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

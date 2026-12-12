@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Kachelfächer</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<g opacity=".55"><rect x="347.0" y="250" width="330" height="330" rx="80" transform="rotate(-30 512 700)"/><rect x="347.0" y="250" width="330" height="330" rx="80" transform="rotate(15 512 700)"/></g>
+<path fill-rule="evenodd" d="M427.0 260H597.0A80 80 0 0 1 677.0 340V510A80 80 0 0 1 597.0 590H427.0A80 80 0 0 1 347.0 510V340A80 80 0 0 1 427.0 260ZM512.0 313.0L545.9 386.4L626.1 395.9L566.8 450.8L582.5 530.1L512.0 490.6L441.5 530.1L457.2 450.8L397.9 395.9L478.1 386.4Z"/>
+</g>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "titel": "Glasraster",
+  "beschreibung": "Vier dicke Kacheln aus leuchtendem Glas im Raster, genau wie die Favoriten der Startseite, auf tiefem Königsblau. Auf der violetten sitzt der geschliffene goldene Stern.",
+  "set": "app-symbole-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "FavGrid"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

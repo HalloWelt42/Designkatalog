@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Setzkasten</title>
+<g transform="matrix(0.92 0 0 0.92 40.96 40.96)">
+<path fill-rule="evenodd" d="M212 178h600v600h-600ZM252.0 218.0h157.3v157.3h-157.3ZM433.3 218.0h157.3v157.3h-157.3ZM614.7 218.0h157.3v157.3h-157.3ZM252.0 399.3h157.3v157.3h-157.3ZM433.3 399.3h157.3v157.3h-157.3ZM614.7 399.3h157.3v157.3h-157.3ZM252.0 580.7h157.3v157.3h-157.3ZM433.3 580.7h157.3v157.3h-157.3ZM614.7 580.7h157.3v157.3h-157.3Z"/>
+<rect x="277.2" y="243.2" width="107.0" height="107.0" rx="25.2"/><rect x="458.5" y="243.2" width="107.0" height="107.0" rx="25.2"/><rect x="639.8" y="243.2" width="107.0" height="107.0" rx="25.2"/><rect x="277.2" y="424.5" width="107.0" height="107.0" rx="25.2"/><rect x="639.8" y="424.5" width="107.0" height="107.0" rx="25.2"/><rect x="277.2" y="605.8" width="107.0" height="107.0" rx="25.2"/><rect x="458.5" y="605.8" width="107.0" height="107.0" rx="25.2"/><rect x="639.8" y="605.8" width="107.0" height="107.0" rx="25.2"/>
+<path d="M512.0 422.0L528.9 458.7L569.1 463.5L539.4 490.9L547.3 530.5L512.0 510.8L476.7 530.5L484.6 490.9L454.9 463.5L495.1 458.7Z" stroke="currentColor" stroke-width="12" stroke-linejoin="round"/>
+</g>
+</svg>

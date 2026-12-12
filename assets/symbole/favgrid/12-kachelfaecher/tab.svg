@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Kachelfächer</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.25" r="0.95"><stop offset="0" stop-color="#3d2bf0"/><stop offset="0.6" stop-color="#2414b0"/><stop offset="1" stop-color="#0a0548"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="10" y="12" width="26" height="26" rx="6" fill="#00d4b0" transform="rotate(-26 32 60)"/>
+<rect x="28" y="12" width="26" height="26" rx="6" fill="#ff1f7a" transform="rotate(26 32 60)"/>
+<rect x="17" y="14" width="30" height="30" rx="7" fill="#7b2dff"/>
+<path d="M32.0 20.0L34.8 26.1L41.5 26.9L36.6 31.5L37.9 38.1L32.0 34.8L26.1 38.1L27.4 31.5L22.5 26.9L29.2 26.1Z" fill="#ffd400" stroke="#ffd400" stroke-width="2" stroke-linejoin="round"/>
+</svg>

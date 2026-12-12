@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Glasraster</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.25" r="0.95"><stop offset="0" stop-color="#3d2bf0"/><stop offset="0.6" stop-color="#2414b0"/><stop offset="1" stop-color="#0a0548"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<rect x="8" y="8" width="22" height="22" rx="5.5" fill="#00d4b0"/>
+<rect x="34" y="8" width="22" height="22" rx="5.5" fill="#7b2dff"/>
+<rect x="8" y="34" width="22" height="22" rx="5.5" fill="#ff4d1f"/>
+<rect x="34" y="34" width="22" height="22" rx="5.5" fill="#ffc400"/>
+<path d="M45.0 12.0L47.1 16.6L52.2 17.3L48.5 20.7L49.5 25.7L45.0 23.2L40.5 25.7L41.5 20.7L37.8 17.3L42.9 16.6Z" fill="#ffd400" stroke="#ffd400" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

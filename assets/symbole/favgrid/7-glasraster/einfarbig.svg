@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Glasraster</title>
+<g transform="matrix(0.9 0 0 0.9 51.2 51.2)">
+<rect x="190.0" y="170" width="300" height="300" rx="72"/>
+<rect x="190.0" y="514" width="300" height="300" rx="72"/>
+<rect x="534.0" y="514" width="300" height="300" rx="72"/>
+<path d="M684.0 188.0L723.5 273.6L817.1 284.7L747.9 348.8L766.3 441.3L684.0 395.2L601.7 441.3L620.1 348.8L550.9 284.7L644.5 273.6Z" stroke="currentColor" stroke-width="28" stroke-linejoin="round"/>
+</g>
+</svg>
