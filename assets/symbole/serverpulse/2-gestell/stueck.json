@@ -1,0 +1,44 @@
+{
+  "titel": "Gestell",
+  "beschreibung": "Ruhiges Gestell ohne Linie; zwei Leuchten grün, eine in Bernstein wie eine Meldung. Sachlich, erkennbar als Werkzeug für Server.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "ServerPulse"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    },
+    {
+      "fassung": "Tab flach",
+      "datei": "tab-flach.svg"
+    },
+    {
+      "fassung": "Tab flach 16",
+      "datei": "tab-flach-16.svg"
+    }
+  ]
+}

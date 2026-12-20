@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Ring</title>
+<defs>
+<linearGradient id="grund" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262c35"/><stop offset="0.55" stop-color="#171b21"/><stop offset="1" stop-color="#0c0e11"/></linearGradient>
+<radialGradient id="grund-schein" gradientUnits="userSpaceOnUse" cx="512" cy="540" r="470"><stop offset="0" stop-color="#3ddc84" stop-opacity="0.12"/><stop offset="0.15" stop-color="#3ddc84" stop-opacity="0.108"/><stop offset="0.3" stop-color="#3ddc84" stop-opacity="0.082"/><stop offset="0.45" stop-color="#3ddc84" stop-opacity="0.053"/><stop offset="0.6" stop-color="#3ddc84" stop-opacity="0.029"/><stop offset="0.75" stop-color="#3ddc84" stop-opacity="0.012"/><stop offset="0.88" stop-color="#3ddc84" stop-opacity="0.003"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="240" y1="240" x2="800" y2="800"><stop offset="0" stop-color="#9cf5c2"/><stop offset="0.55" stop-color="#3ddc84"/><stop offset="1" stop-color="#16924f"/></linearGradient>
+<linearGradient id="ring-bahn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/></linearGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#grund)"/>
+<rect width="1024" height="1024" fill="url(#grund-schein)"/>
+<g transform="matrix(0.98 0 0 0.98 10.24 10.24)">
+<path d="M299.9 732.1A300 300 0 1 1 724.1 732.1" fill="none" stroke-linecap="round" stroke-width="64" stroke="url(#ring-bahn)"/>
+<path d="M299.9 732.1A300 300 0 1 1 770.2 367.3" fill="none" stroke-linecap="round" stroke-width="128" stroke="#3ddc84" opacity="0.16"/>
+<path d="M299.9 732.1A300 300 0 1 1 770.2 367.3" fill="none" stroke-linecap="round" stroke-width="64" stroke="url(#ring)"/>
+<path d="M294.8 520.0L428.0 520.0L456.8 478.0L485.6 520.0L514.4 520.0L544.4 370.0L581.6 641.2L612.8 520.0L729.2 520.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="102" opacity="0.077"/>
+<path d="M294.8 520.0L428.0 520.0L456.8 478.0L485.6 520.0L514.4 520.0L544.4 370.0L581.6 641.2L612.8 520.0L729.2 520.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="63" opacity="0.22"/>
+<path d="M294.8 520.0L428.0 520.0L456.8 478.0L485.6 520.0L514.4 520.0L544.4 370.0L581.6 641.2L612.8 520.0L729.2 520.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="30"/>
+<path d="M294.8 520.0L428.0 520.0L456.8 478.0L485.6 520.0L514.4 520.0L544.4 370.0L581.6 641.2L612.8 520.0L729.2 520.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#9cf5c2" stroke-width="10.8" opacity="0.9"/>
+</g>
+</svg>

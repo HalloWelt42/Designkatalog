@@ -1,0 +1,36 @@
+{
+  "titel": "Hell",
+  "beschreibung": "Wie Puls, aber silberweiße Einschübe auf hellem Grund, Linie im tiefen Grün der hellen Darstellung. Freundlicher, passt zum hellen Dock.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "ServerPulse"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

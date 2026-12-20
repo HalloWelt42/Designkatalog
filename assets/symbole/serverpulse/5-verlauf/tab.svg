@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Verlauf</title>
+<rect width="64" height="64" rx="14" fill="#15191e"/><path d="M8 50L16 44L23 47L30 36L37 40L44 26L56 16V56H8Z" fill="#3ddc84" opacity="0.3"/><path d="M8 50L16 44L23 47L30 36L37 40L44 26L56 16" fill="none" stroke="#3ddc84" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

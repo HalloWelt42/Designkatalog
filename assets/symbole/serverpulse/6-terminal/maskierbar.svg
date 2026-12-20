@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Terminal</title>
+<defs>
+<linearGradient id="grund" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262c35"/><stop offset="0.55" stop-color="#171b21"/><stop offset="1" stop-color="#0c0e11"/></linearGradient>
+<radialGradient id="grund-schein" gradientUnits="userSpaceOnUse" cx="512" cy="540" r="470"><stop offset="0" stop-color="#3ddc84" stop-opacity="0.1"/><stop offset="0.15" stop-color="#3ddc84" stop-opacity="0.09"/><stop offset="0.3" stop-color="#3ddc84" stop-opacity="0.068"/><stop offset="0.45" stop-color="#3ddc84" stop-opacity="0.044"/><stop offset="0.6" stop-color="#3ddc84" stop-opacity="0.024"/><stop offset="0.75" stop-color="#3ddc84" stop-opacity="0.01"/><stop offset="0.88" stop-color="#3ddc84" stop-opacity="0.003"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="fenster" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3039"/><stop offset="1" stop-color="#14171c"/></linearGradient>
+<linearGradient id="fenster-kopf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414b"/><stop offset="1" stop-color="#2c323a"/></linearGradient>
+<linearGradient id="fenster-kante" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="0.3" stop-color="#ffffff" stop-opacity="0.04"/><stop offset="1" stop-color="#000" stop-opacity="0.3"/></linearGradient>
+<radialGradient id="fenster-schatten" gradientUnits="userSpaceOnUse" cx="512" cy="800" r="360"><stop offset="0" stop-color="#000000" stop-opacity="0.6"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.54"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.408"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.264"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.144"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.06"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.017"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#grund)"/>
+<rect width="1024" height="1024" fill="url(#grund-schein)"/>
+<g transform="matrix(0.82 0 0 0.82 92.16 92.16)">
+<ellipse cx="512" cy="798" rx="380" ry="56" fill="url(#fenster-schatten)"/>
+<rect x="172" y="250" width="680" height="540" rx="44" fill="url(#fenster)"/>
+<path d="M172 342V294a44 44 0 0 1 44 -44h592a44 44 0 0 1 44 44V342Z" fill="url(#fenster-kopf)"/>
+<rect x="172" y="250" width="680" height="540" rx="44" fill="none" stroke="url(#fenster-kante)" stroke-width="5"/>
+<circle cx="228" cy="296" r="14" fill="#ff5f57"/><circle cx="272" cy="296" r="14" fill="#febc2e"/><circle cx="316" cy="296" r="14" fill="#28c840"/>
+<path d="M242 420l52 44l-52 44" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="26"/>
+<rect x="322" y="486" width="92" height="24" rx="12" fill="#3ddc84" opacity="0.85"/>
+<path d="M229.6 632.0L402.8 632.0L440.2 577.4L477.7 632.0L515.1 632.0L554.1 437.0L602.5 789.6L643.0 632.0L794.4 632.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="88.4" opacity="0.063"/>
+<path d="M229.6 632.0L402.8 632.0L440.2 577.4L477.7 632.0L515.1 632.0L554.1 437.0L602.5 789.6L643.0 632.0L794.4 632.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="54.6" opacity="0.18"/>
+<path d="M229.6 632.0L402.8 632.0L440.2 577.4L477.7 632.0L515.1 632.0L554.1 437.0L602.5 789.6L643.0 632.0L794.4 632.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="26"/>
+<path d="M229.6 632.0L402.8 632.0L440.2 577.4L477.7 632.0L515.1 632.0L554.1 437.0L602.5 789.6L643.0 632.0L794.4 632.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#9cf5c2" stroke-width="9.36" opacity="0.9"/>
+</g>
+</svg>

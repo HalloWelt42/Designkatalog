@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Puls</title>
+<defs>
+<linearGradient id="grund" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262c35"/><stop offset="0.55" stop-color="#171b21"/><stop offset="1" stop-color="#0c0e11"/></linearGradient>
+<radialGradient id="grund-schein" gradientUnits="userSpaceOnUse" cx="512" cy="540" r="470"><stop offset="0" stop-color="#3ddc84" stop-opacity="0.16"/><stop offset="0.15" stop-color="#3ddc84" stop-opacity="0.144"/><stop offset="0.3" stop-color="#3ddc84" stop-opacity="0.109"/><stop offset="0.45" stop-color="#3ddc84" stop-opacity="0.07"/><stop offset="0.6" stop-color="#3ddc84" stop-opacity="0.038"/><stop offset="0.75" stop-color="#3ddc84" stop-opacity="0.016"/><stop offset="0.88" stop-color="#3ddc84" stop-opacity="0.004"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0.0"/></radialGradient>
+<linearGradient id="einschub" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a525d"/><stop offset="0.08" stop-color="#363c45"/><stop offset="0.92" stop-color="#262b32"/><stop offset="1" stop-color="#1a1e23"/></linearGradient>
+<linearGradient id="einschub-kante" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.25"/></linearGradient>
+<linearGradient id="schlitz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0.55"/><stop offset="1" stop-color="#000" stop-opacity="0.15"/></linearGradient>
+<radialGradient id="led-gruen" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#9cf5c2"/><stop offset="1" stop-color="#3ddc84"/></radialGradient>
+<radialGradient id="led-schein" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3ddc84" stop-opacity="0.55"/><stop offset="0.15" stop-color="#3ddc84" stop-opacity="0.495"/><stop offset="0.3" stop-color="#3ddc84" stop-opacity="0.374"/><stop offset="0.45" stop-color="#3ddc84" stop-opacity="0.242"/><stop offset="0.6" stop-color="#3ddc84" stop-opacity="0.132"/><stop offset="0.75" stop-color="#3ddc84" stop-opacity="0.055"/><stop offset="0.88" stop-color="#3ddc84" stop-opacity="0.015"/><stop offset="1" stop-color="#3ddc84" stop-opacity="0.0"/></radialGradient>
+<radialGradient id="gestell-schatten" gradientUnits="userSpaceOnUse" cx="512" cy="770" r="330"><stop offset="0" stop-color="#000000" stop-opacity="0.55"/><stop offset="0.15" stop-color="#000000" stop-opacity="0.495"/><stop offset="0.3" stop-color="#000000" stop-opacity="0.374"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.242"/><stop offset="0.6" stop-color="#000000" stop-opacity="0.132"/><stop offset="0.75" stop-color="#000000" stop-opacity="0.055"/><stop offset="0.88" stop-color="#000000" stop-opacity="0.015"/><stop offset="1" stop-color="#000000" stop-opacity="0.0"/></radialGradient>
+</defs>
+<rect width="1024" height="1024" fill="url(#grund)"/>
+<rect width="1024" height="1024" fill="url(#grund-schein)"/>
+<g transform="matrix(0.8 0 0 0.8 102.4 102.4)">
+<ellipse cx="512" cy="744" rx="313.6" ry="58" fill="url(#gestell-schatten)"/>
+<rect x="232.0" y="286" width="560" height="132" rx="28" fill="url(#einschub)"/>
+<rect x="232.0" y="286" width="560" height="132" rx="28" fill="none" stroke="url(#einschub-kante)" stroke-width="4"/>
+<circle cx="298.0" cy="352.0" r="54.4" fill="url(#led-schein)"/>
+<circle cx="298.0" cy="352.0" r="17" fill="url(#led-gruen)"/>
+<circle cx="350.0" cy="352.0" r="10.54" fill="#4a525d"/>
+<rect x="718.0" y="320" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="684.0" y="320" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="650.0" y="320" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="616.0" y="320" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="582.0" y="320" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="232.0" y="446" width="560" height="132" rx="28" fill="url(#einschub)"/>
+<rect x="232.0" y="446" width="560" height="132" rx="28" fill="none" stroke="url(#einschub-kante)" stroke-width="4"/>
+<circle cx="298.0" cy="512.0" r="54.4" fill="url(#led-schein)"/>
+<circle cx="298.0" cy="512.0" r="17" fill="url(#led-gruen)"/>
+<circle cx="350.0" cy="512.0" r="10.54" fill="#4a525d"/>
+<rect x="718.0" y="480" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="684.0" y="480" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="650.0" y="480" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="616.0" y="480" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="582.0" y="480" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="232.0" y="606" width="560" height="132" rx="28" fill="url(#einschub)"/>
+<rect x="232.0" y="606" width="560" height="132" rx="28" fill="none" stroke="url(#einschub-kante)" stroke-width="4"/>
+<circle cx="298.0" cy="672.0" r="54.4" fill="url(#led-schein)"/>
+<circle cx="298.0" cy="672.0" r="17" fill="url(#led-gruen)"/>
+<circle cx="350.0" cy="672.0" r="10.54" fill="#4a525d"/>
+<rect x="718.0" y="640" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="684.0" y="640" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="650.0" y="640" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="616.0" y="640" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<rect x="582.0" y="640" width="14" height="64" rx="7" fill="url(#schlitz)"/>
+<path d="M150.0 540.0L372.0 540.0L420.0 470.0L468.0 540.0L516.0 540.0L566.0 290.0L628.0 742.0L680.0 540.0L874.0 540.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="115.6" opacity="0.077"/>
+<path d="M150.0 540.0L372.0 540.0L420.0 470.0L468.0 540.0L516.0 540.0L566.0 290.0L628.0 742.0L680.0 540.0L874.0 540.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="71.4" opacity="0.22"/>
+<path d="M150.0 540.0L372.0 540.0L420.0 470.0L468.0 540.0L516.0 540.0L566.0 290.0L628.0 742.0L680.0 540.0L874.0 540.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#3ddc84" stroke-width="34"/>
+<path d="M150.0 540.0L372.0 540.0L420.0 470.0L468.0 540.0L516.0 540.0L566.0 290.0L628.0 742.0L680.0 540.0L874.0 540.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#9cf5c2" stroke-width="12.24" opacity="0.9"/>
+</g>
+</svg>
