@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Werkzeugkasten</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#3a2a9e"/><stop offset="1" stop-color="#06041a"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M30 12L22 34" stroke="#cfd6dd" stroke-width="5" stroke-linecap="round"/>
+<path d="M38 12L44 34" stroke="#ffc400" stroke-width="5" stroke-linecap="round"/>
+<path d="M10 32H54L51 52H13Z" fill="#ff3d00"/>
+<rect x="27" y="38" width="10" height="6" rx="2" fill="#cfd6dd"/>
+</svg>

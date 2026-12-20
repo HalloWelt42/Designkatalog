@@ -1,0 +1,36 @@
+{
+  "titel": "Werkheft",
+  "beschreibung": "Ein aufgeschlagenes Rechenheft mit Karos in violettem Einband: links das Eingabezeichen und ein grüner Haken, rechts Codezeilen in den Stufenfarben, darüber ein gelber Bleistift.",
+  "set": "app-symbole-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

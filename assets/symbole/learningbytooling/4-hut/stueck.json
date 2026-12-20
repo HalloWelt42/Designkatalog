@@ -1,0 +1,36 @@
+{
+  "titel": "Laptop mit Doktorhut",
+  "beschreibung": "Ein aufgeklappter Laptop mit Codezeilen in den Stufenfarben und leuchtendem Eingabezeichen, auf seiner Ecke sitzt schräg ein Doktorhut mit gelber Quaste.",
+  "set": "app-symbole-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

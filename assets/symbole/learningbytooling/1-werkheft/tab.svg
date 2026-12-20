@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<title>Werkheft</title>
+<defs><radialGradient id="tg" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#3a2a9e"/><stop offset="1" stop-color="#06041a"/></radialGradient></defs><rect width="64" height="64" rx="14" fill="url(#tg)"/>
+<path d="M32 18C26 15 16 14 8 16V50C16 48 26 49 32 52C38 49 48 48 56 50V16C48 14 38 15 32 18Z" fill="#fbf8f1"/>
+<path d="M32 18V52" stroke="#c9bfa8" stroke-width="1.5"/>
+<path d="M37 25H50M40 31H52M40 37H48M37 43H50" stroke="#7c4dff" stroke-width="3" stroke-linecap="round"/>
+<path d="M12 26L17 30L12 34M18 36H24" fill="none" stroke="#2a2f45" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

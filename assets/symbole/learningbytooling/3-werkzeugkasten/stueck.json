@@ -1,0 +1,36 @@
+{
+  "titel": "Werkzeugkasten",
+  "beschreibung": "Ein offener Werkzeugkasten in leuchtendem Rot mit stählernem Schloss, aus dem ein Schraubenschlüssel, ein gelber Bleistift und ein Lineal ragen; darüber leuchtet das Codezeichen in Türkis.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

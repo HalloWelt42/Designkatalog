@@ -1,0 +1,36 @@
+{
+  "titel": "Glühbirne mit Eingabe",
+  "beschreibung": "Eine Glühbirne aus violett getöntem Glas mit stählerner Fassung; statt des Glühfadens leuchtet das Eingabezeichen in warmem Gelb, ringsum Lichtstrahlen.",
+  "set": "app-symbole-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}
