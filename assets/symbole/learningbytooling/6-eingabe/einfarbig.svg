@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="currentColor">
+<title>Eingabe</title>
+<path fill-rule="evenodd" d="M274 262h476a52 52 0 0 1 52 52v396a52 52 0 0 1 -52 52h-476a52 52 0 0 1 -52 -52v-396a52 52 0 0 1 52 -52zM262 412v310h500v-310z"/><path d="M342 476L446.5 571.0L342 666" fill="none" stroke="currentColor" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/><rect x="522" y="618" width="150" height="50" rx="12"/>
+</svg>

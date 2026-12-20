@@ -1,0 +1,36 @@
+{
+  "titel": "Eingabe",
+  "beschreibung": "Ein Fenster aus Papier auf kräftigem Blau, oben die vier Farbpunkte des Zeichens, darin die Spitze der Eingabe und eine Schreibmarke in Koralle. Hier wird gleich selbst getippt.",
+  "set": "app-symbole-2026-12",
+  "nummer": 6,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}

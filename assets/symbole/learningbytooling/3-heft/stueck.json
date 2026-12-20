@@ -1,0 +1,36 @@
+{
+  "titel": "Heft",
+  "beschreibung": "Das Werkheft selbst: ein Rechenheft mit dunklem Rücken auf Koralle, darin drei Zeilen Code in den Stufenfarben, unten rechts der grüne Haken der bestandenen Aufgabe. Papier und Programm in einem Bild.",
+  "set": "app-symbole-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "LearningByTooling"
+    ],
+    "status": [
+      "archiviert"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Symbol",
+      "datei": "symbol.svg"
+    },
+    {
+      "fassung": "Maskierbar",
+      "datei": "maskierbar.svg"
+    },
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    },
+    {
+      "fassung": "Tab",
+      "datei": "tab.svg"
+    },
+    {
+      "fassung": "Einfarbig",
+      "datei": "einfarbig.svg"
+    }
+  ]
+}
