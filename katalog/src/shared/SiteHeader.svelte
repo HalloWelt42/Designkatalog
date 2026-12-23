@@ -50,6 +50,8 @@
     <span class="grow"></span>
     {@render children?.()}
     <PrefsControls />
+    <!-- Baustein des Appkerns, der Ablauf für GitHub Pages legt ihn dazu -->
+    <seiten-teilen></seiten-teilen>
   </div>
 </header>
 
@@ -87,6 +89,13 @@
   }
   .grow {
     flex: 1;
+  }
+  seiten-teilen {
+    --seite-taste: 2.25rem;
+    color: var(--muted);
+  }
+  seiten-teilen:hover {
+    color: var(--text);
   }
   @media (max-width: 40rem) {
     .label,

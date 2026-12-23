@@ -77,9 +77,11 @@
       {/if}
     </div>
   </div>
-  <p class="foot muted">
-    Designkatalog {version} · © 2025-2026 HalloWelt42, alle Designs · <a href="{BASIS}catalog.json">catalog.json</a>
-  </p>
+  <div class="foot muted">
+    <span>Designkatalog {version} · © 2025-2026 HalloWelt42, alle Designs · <a href="{BASIS}catalog.json">catalog.json</a></span>
+    <!-- wie in SiteFooter: Baustein des Appkerns für öffentliche Seiten -->
+    <seiten-fuss></seiten-fuss>
+  </div>
 </section>
 
 <style>
@@ -170,6 +172,15 @@
     margin: 0;
     padding: 0.25rem 1.25rem 0.6rem;
     font-size: 0.875rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0 0.5rem;
+  }
+  seiten-fuss {
+    --seite-taste: 2rem;
+    font-size: inherit;
   }
   @media (max-width: 40rem) {
     .label {
