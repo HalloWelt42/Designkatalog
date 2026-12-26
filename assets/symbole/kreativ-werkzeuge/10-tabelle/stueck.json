@@ -1,0 +1,20 @@
+{
+  "titel": "Tabelle",
+  "beschreibung": "Kopfzeile, gefärbte Werte, Balken und Summenzelle",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 10,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "titel": "Startrampe",
+  "beschreibung": "Rakete mit einem Schweif aus App-Kacheln",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 2,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

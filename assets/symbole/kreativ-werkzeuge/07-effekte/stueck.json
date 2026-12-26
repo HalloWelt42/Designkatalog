@@ -1,0 +1,20 @@
+{
+  "titel": "Effekte",
+  "beschreibung": "Ebenen übereinander, obenauf ein Lichteffekt",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 7,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

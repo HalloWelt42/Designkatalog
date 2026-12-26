@@ -1,0 +1,20 @@
+{
+  "titel": "PDF",
+  "beschreibung": "PDF lesen, markieren und unterschreiben",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 16,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

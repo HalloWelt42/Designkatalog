@@ -1,0 +1,20 @@
+{
+  "titel": "Software verstehen",
+  "beschreibung": "Lupe zeigt das Getriebe im Fenster",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 4,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

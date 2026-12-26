@@ -1,0 +1,20 @@
+{
+  "titel": "Mail und Kalender",
+  "beschreibung": "Offener Umschlag mit Kalenderblatt",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 13,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

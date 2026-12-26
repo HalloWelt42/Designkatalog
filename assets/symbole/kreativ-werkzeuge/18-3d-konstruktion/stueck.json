@@ -1,0 +1,20 @@
+{
+  "titel": "3D-Konstruktion",
+  "beschreibung": "Winkel mit Bohrungen und Maß",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 18,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

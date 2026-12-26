@@ -1,0 +1,20 @@
+{
+  "titel": "Materialien",
+  "beschreibung": "Drei Knoten speisen eine Kugel aus Kupfer und Glas",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 14,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

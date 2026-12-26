@@ -1,0 +1,20 @@
+{
+  "titel": "Präsentation",
+  "beschreibung": "Leinwand mit fertiger Folie",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 5,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

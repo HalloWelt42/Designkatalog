@@ -1,0 +1,20 @@
+{
+  "titel": "Tonstudio",
+  "beschreibung": "Mischpult mit Wellenform, Reglern und Pegeln",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 19,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

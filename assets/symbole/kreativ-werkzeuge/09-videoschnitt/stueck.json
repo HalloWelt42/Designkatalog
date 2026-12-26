@@ -1,0 +1,20 @@
+{
+  "titel": "Videoschnitt",
+  "beschreibung": "Filmklappe mit Zeitleiste und Schnitten",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 9,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

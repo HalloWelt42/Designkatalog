@@ -1,0 +1,20 @@
+{
+  "titel": "Oberflächenentwurf",
+  "beschreibung": "Zwei App-Seiten, Auswahl und Prototyp-Pfeil",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 8,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

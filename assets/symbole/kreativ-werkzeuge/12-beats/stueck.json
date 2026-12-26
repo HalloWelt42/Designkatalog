@@ -1,0 +1,20 @@
+{
+  "titel": "Beats",
+  "beschreibung": "Takt als Ring aus sechzehn Schritten, in der Mitte die Note",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 12,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

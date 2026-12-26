@@ -1,0 +1,20 @@
+{
+  "titel": "Vektorgrafik",
+  "beschreibung": "Zeichenfeder setzt einen Ankerpunkt auf der Kurve",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 22,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

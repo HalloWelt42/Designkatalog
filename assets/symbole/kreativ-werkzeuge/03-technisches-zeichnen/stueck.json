@@ -1,0 +1,20 @@
+{
+  "titel": "Technisches Zeichnen",
+  "beschreibung": "Zirkel, Bogen und Maßlinie auf Blaupapier",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 3,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

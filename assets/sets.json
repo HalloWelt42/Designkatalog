@@ -2,6 +2,12 @@
   "summary": "Sets, in denen Assets veröffentlicht werden. Jedes Stück nennt sein Set; die Liste zeigt neuere Sets zuerst.",
   "sets": [
     {
+      "id": "kreativ-werkzeuge-2026-12",
+      "title": "Symbole für Kreativ-Werkzeuge",
+      "datum": "2026-12-26",
+      "summary": "23 Mac-Symbole in einem gemeinsamen Stil: jedes zeigt als plastischer Gegenstand, wofür das Programm da ist"
+    },
+    {
       "id": "app-symbole-2026-12",
       "title": "App-Symbole Dezember 2026",
       "datum": "2026-12-04",

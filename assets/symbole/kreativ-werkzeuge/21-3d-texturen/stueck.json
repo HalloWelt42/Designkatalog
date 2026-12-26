@@ -1,0 +1,20 @@
+{
+  "titel": "3D-Texturen",
+  "beschreibung": "Würfel aus Ziegel, Holz und Fliesen mit Pinsel",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 21,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "titel": "2D-Animation",
+  "beschreibung": "Ein Ball hüpft Bild für Bild über die Zeitleiste",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 1,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

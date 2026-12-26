@@ -1,0 +1,20 @@
+{
+  "titel": "Fotos entwickeln",
+  "beschreibung": "Vorher flau, nachher leuchtend, darunter die Regler",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 11,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

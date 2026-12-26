@@ -1,0 +1,20 @@
+{
+  "titel": "Bildbearbeitung",
+  "beschreibung": "Ballon wird mit dem Pinsel freigestellt",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 17,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}

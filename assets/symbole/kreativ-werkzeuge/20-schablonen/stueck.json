@@ -1,0 +1,20 @@
+{
+  "titel": "Schablonen",
+  "beschreibung": "Das Messer folgt der Schnittlinie eines Sterns",
+  "set": "kreativ-werkzeuge-2026-12",
+  "nummer": 20,
+  "achsen": {
+    "app": [
+      "Kreativ-Werkzeuge"
+    ],
+    "status": [
+      "gewählt"
+    ]
+  },
+  "dateien": [
+    {
+      "fassung": "Mac",
+      "datei": "mac.svg"
+    }
+  ]
+}
